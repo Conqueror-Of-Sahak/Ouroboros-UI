@@ -1,0 +1,14 @@
+{
+  "revision": 85,
+  "original_files_verified": 86,
+  "dialogue_original_files_verified": 1,
+  "compiled_movies_verified": 15,
+  "media_files_scanned": 2158,
+  "retired_paths_absent": 491,
+  "errors": [],
+  "passed": true,
+  "browser_or_game_render_verified": false,
+  "r82_textures": 43,
+  "r82_compiled_libraries_verified": 57
+}
+

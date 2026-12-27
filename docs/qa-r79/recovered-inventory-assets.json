@@ -1,0 +1,151 @@
+{
+  "assets": {
+    "stats.png": {
+      "sha256": "ddb6adfdc5808466b5574422bb6114831420ab7ee616be0920073b181f301880",
+      "identicalRuntimeCopies": 3,
+      "size": [
+        834,
+        1885
+      ],
+      "runtimePaths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/stats.png",
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/stats.png",
+        "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/stats.png"
+      ]
+    },
+    "equipment-arch.png": {
+      "sha256": "b8aba9b4ea1b310feb56dd23675c4bee6c971b77369f2fb05a0fcd11da75872a",
+      "identicalRuntimeCopies": 3,
+      "size": [
+        999,
+        1574
+      ],
+      "runtimePaths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/equipment-arch.png",
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/equipment-arch.png",
+        "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/equipment-arch.png"
+      ]
+    },
+    "party.png": {
+      "sha256": "45eb7cf866050a1778991fa82fce2fddb68dc8e5b22e0d6552de265157774532",
+      "identicalRuntimeCopies": 3,
+      "size": [
+        2170,
+        725
+      ],
+      "runtimePaths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/party.png",
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/party.png",
+        "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/party.png"
+      ]
+    },
+    "main-plaque.png": {
+      "sha256": "7b7d943afc2360616547ff7c5442bdf5514d578ae9faa944680d1c13d420fc26",
+      "identicalRuntimeCopies": 3,
+      "size": [
+        933,
+        1686
+      ],
+      "runtimePaths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/main-plaque.png",
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/main-plaque.png",
+        "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/main-plaque.png"
+      ]
+    },
+    "divider.png": {
+      "sha256": "fce172c8aad45913be9582b76ec24aeb1cea01ac4628d81f13bd0a1a6a338194",
+      "identicalRuntimeCopies": 3,
+      "size": [
+        2172,
+        724
+      ],
+      "runtimePaths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/divider.png",
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/divider.png",
+        "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/divider.png"
+      ]
+    },
+    "message-frame.png": {
+      "sha256": "d56abbe7f5ccfc62f02727ca83329af8587cd023efdc8c1ace239cdb982bad01",
+      "identicalRuntimeCopies": 3,
+      "size": [
+        1671,
+        941
+      ],
+      "runtimePaths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/message-frame.png",
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/message-frame.png",
+        "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/message-frame.png"
+      ]
+    },
+    "perk-vitals-frame.png": {
+      "sha256": "3158b3e7fc8bf89e8b2a8c3c9e7c1553b6ff78f88aaf06d7cfd180ff8727bb13",
+      "identicalRuntimeCopies": 1,
+      "size": [
+        1695,
+        928
+      ],
+      "runtimePaths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/perk-vitals-frame.png"
+      ]
+    },
+    "main-load-chrome.png": {
+      "sha256": "a63f3d40e955cfa39a0547d95085cee43ad5ff54e2de5dc5575a9f433bad69dc",
+      "identicalRuntimeCopies": 1,
+      "size": [
+        1586,
+        992
+      ],
+      "runtimePaths": [
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/main-load-chrome.png"
+      ]
+    }
+  },
+  "geometry": {
+    "stats": {
+      "slices": 139,
+      "sourceBoundsValid": true,
+      "stageBoundsValid": true
+    },
+    "equipmentArch": {
+      "slices": 55,
+      "sourceBoundsValid": true,
+      "stageBoundsValid": true
+    },
+    "party": {
+      "slices": 44,
+      "sourceBoundsValid": true,
+      "stageBoundsValid": true
+    }
+  },
+  "staticXPRemoved": true,
+  "excludedCyanPixels": 5724,
+  "archivedHUDAssets": {
+    "hud-orb-metal-v31.png": {
+      "sha256": "784c5c41d3d29090dde3e3d427b02710fd2e4ff7fc5fc292990945b3884c6d62",
+      "path": "authoring/approved-silver-r79/hud-orb-metal-v31.png",
+      "runtimeCopies": 0
+    },
+    "hud-potion-shrine-v22.png": {
+      "sha256": "ef9820ae416bf21d360999ae2e28f0515f16848b4a1aca1b4f268bd2b197448a",
+      "path": "authoring/approved-silver-r79/hud-potion-shrine-v22.png",
+      "runtimeCopies": 0
+    },
+    "hud-journal-orb-v31.png": {
+      "sha256": "e31405e34b0fcdcaacb984d4b2c908e7d87b0c4660532f89f0a82028ac6dc1ca",
+      "path": "authoring/approved-silver-r79/hud-journal-orb-v31.png",
+      "runtimeCopies": 0
+    },
+    "hud-journal-bars-v31.png": {
+      "sha256": "b2ca22f616ff7c5cf738031017a0aa1fd62f24c4ae413978399bab97e7b03c32",
+      "path": "authoring/approved-silver-r79/hud-journal-bars-v31.png",
+      "runtimeCopies": 0
+    }
+  },
+  "mainChromeMasks": {
+    "positivePolygons": 10,
+    "forbiddenLiveRegions": 6,
+    "intersections": 0,
+    "outerEdgePoints": 164
+  }
+}

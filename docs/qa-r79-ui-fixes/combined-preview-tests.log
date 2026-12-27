@@ -1,0 +1,46 @@
+✔ shipping grid creates exactly85 true locks at153/238 and excludes the two padding cells (6.773002ms)
+✔ live and static lock painter uses the original silver glyph with native aspect-correct fit (8.58001ms)
+✔ shipping D-pad focus reaches every locked cell, scrolls the lower rows, and rejects final padding (7.026138ms)
+✔ all menu frames use the same textured open-knot material, with main menu excluded (32.231641ms)
+✔ resizing preserves corner proportions and uses eight nonrepeating bounded crops (258.770001ms)
+✔ continuous material is below source artwork and inventory aperture retains its owner (2.860915ms)
+✔ frame rebuild preserves the corrected R79 square inventory cells and approved grid bounds (6.476771ms)
+✔ message boxes use the four-corner symbol image and do not change main-menu art (4.74781ms)
+✔ message borders preserve four triquetra corners at 35 units from the approved ornate source (3.826861ms)
+✔ large menu shell attachment uses the same rounded bitmap as inventory (6.039701ms)
+✔ all eight routes retain exact inventory dimensions and a raised active arch inside the viewport (8.124943ms)
+✔ shared renderer restores visible clickable tabs, selected state and both prompt styles on every route (69.841984ms)
+✔ reference navigation sends each route to the same renderer, including System and MCM (5.790781ms)
+✔ keyboard navigation focuses the visible destination icon, with all original handlers preserved (0.801241ms)
+✔ player portrait fallback is an actual face and capture never reinstates the old full panel (0.767281ms)
+✔ thumb size communicates visible proportion; edges and invalid offsets stay bounded (4.077684ms)
+✔ live thumb tracks real content, hides without overflow, and keeps a single scroll subscription (2.133743ms)
+✔ dragging a handle preserves the grab offset and reaches both ends; keyboard pages (1.873346ms)
+✔ hover stays centered over the approved character area across aspect ratios and content lengths (23.270445ms)
+✔ ten-column ownership stays153/238 and the visible sixteen rows remain square (8.905202ms)
+✔ scroll extent exposes remaining locked slots, preserves recovery, and removes unused fully-unlocked rows (3.951587ms)
+✔ Quest/Keys opens only for player browsing and closes to the saved main-grid focus (1.136389ms)
+✔ content-sized tooltip width and height shrink for simple items without scaling type or adding cavities (3.412614ms)
+✔ compact inventory controls reuse the character base and restore other-menu styles (3.229752ms)
+✔ close clears stale inline display, pending work, model and accessibility ownership; reopening is allowed only in inventory (4.12187ms)
+✔ late artwork load from a closed card cannot reposition it or interfere with a newly opened card (1.478659ms)
+✔ scheduled fitting exits before mutating closed or detached cards (1.391649ms)
+✔ whole short labels fit beside natural-width values; narrow/long fields stack without reducing text size (1.353102ms)
+✔ active card styling leaves visibility to hidden and removes fact-container divider and numeric-column shrink (4.604137ms)
+✔ live tier compositor resolves every image, including the consolidated backing plate (33.08804ms)
+✔ all five tier borders survive hover, comparison, compaction and repeat layout (8.279201ms)
+✔ the silhouette has opaque backing before textures decode, clipped below original relief (5.065763ms)
+✔ a failed material load reports failure but leaves card lifecycle and opaque fallback active (2.336985ms)
+✔ native tooltips also preserve their own borders and material fallback (0.711909ms)
+✔ content-sized slim shells preserve corner and crest proportions with no divider pieces (10.969743ms)
+✔ compact hover keeps readable approved relief and replaces the previous tier instead of stacking frames (2.504484ms)
+✔ R44 cycles every tab and uses the original page renderer in both directions (7.079167ms)
+✔ both shipping themes embed the navigation and map the 2K atlas to its logical regions (111.991529ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 400.543012

@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "renderTarget": [
+    2560,
+    1440
+  ],
+  "physicalFramePixels": [
+    1672,
+    941
+  ],
+  "compiledSlices": [
+    {
+      "slice": "T",
+      "maxTexelError": 0.018102658551903524
+    },
+    {
+      "slice": "B",
+      "maxTexelError": 0.029396717542104822
+    },
+    {
+      "slice": "L",
+      "maxTexelError": 0.0025475829401383487
+    },
+    {
+      "slice": "R",
+      "maxTexelError": 0.02112216847440962
+    },
+    {
+      "slice": "TL",
+      "maxTexelError": 0.018102658551903524
+    },
+    {
+      "slice": "TR",
+      "maxTexelError": 0.02112216847440962
+    },
+    {
+      "slice": "BL",
+      "maxTexelError": 0.029396717542104822
+    },
+    {
+      "slice": "BR",
+      "maxTexelError": 0.029396717542104822
+    }
+  ],
+  "transparentCenter": true,
+  "sourceUnmodified": true,
+  "browserRendered": false
+}

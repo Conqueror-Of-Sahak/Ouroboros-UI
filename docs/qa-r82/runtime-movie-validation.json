@@ -1,0 +1,10 @@
+{
+  "revision": 82,
+  "compatibilityManifest": "build-tools/R81RuntimeAssets.json",
+  "manifestSha256": "262b819ec8661d973884ba73db183177712002e9524478b090f4b22fe60454b7",
+  "compiledMoviesVerified": 15,
+  "atomicManifestReplacement": true,
+  "protectedR81ManifestSha256": "a0b5db0986420482477347b6747c04a09e8c0635b2dcc74eb863d4fe06812bd3",
+  "protectedR81ManifestUnchanged": true,
+  "themeSha256": "b35de4a7afe317aba1cffd0cf58f35c47fc8c2d49ca39db8dce21e55af3f6c32"
+}

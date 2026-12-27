@@ -1,0 +1,37 @@
+node:assert:152
+  throw new AssertionError(obj);
+  ^
+
+AssertionError [ERR_ASSERTION]: 2 == 0
+    at Object.<anonymous> (/workspace/scratch/8c8e2f4df367/implementation-r80/Ouroboros_UI_R80/tests/action-gate62.test.cjs:36:59)
+    at Module._compile (node:internal/modules/cjs/loader:1929:14)
+    at Object..js (node:internal/modules/cjs/loader:2060:10)
+    at Module.load (node:internal/modules/cjs/loader:1651:32)
+    at Module._load (node:internal/modules/cjs/loader:1443:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 2,
+  expected: 0,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.22.1
+✖ tests/action-gate62.test.cjs (51.988786ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 59.288069
+
+✖ failing tests:
+
+test at tests/action-gate62.test.cjs:1:1
+✖ tests/action-gate62.test.cjs (51.988786ms)
+  'test failed'

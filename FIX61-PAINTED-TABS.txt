@@ -1,0 +1,55 @@
+OUROBOROS FIX61 — PAINTED TABS AND FOG
+
+Integrates the selected paintings into the existing UI. Existing menu frames,
+panel positions, character/equipment areas, loading art, main-menu background,
+vertical buttons and all six FOMOD poetry choices are retained.
+
+TOP NAVIGATION
+Inventory: a hero's hand holding the supplied bronze-hilt Flawed Iron Sword.
+Magic: a pale hand holding an ivory-outlined blacklight fireball.
+Skill Tree: painted Yggdrasil without deer.
+Map: a ringed hand tracing a parchment map.
+These four controls remain at the top screen edge in Inventory, Magic, the
+native Skill Tree and native Map. Existing keyboard/gamepad routing is retained.
+
+MAGIC
+One icon category row replaces the old Spells/Powers/Shouts/Effects strip and
+separate school buttons: Destruction, Alteration, Conjuration, Illusion,
+Restoration, Shouts, Powers, Status Effects. The existing record lists, live
+preview, descriptions, favourites and left/right/voice equip paths remain.
+The favourites-only control is a checkbox; effect filtering is a dropdown.
+
+TRANSITIONS
+Two cached painted mist layers accompany the UI fade. Inventory opening takes
+720 ms; tab/category changes take 520 ms. Input remains available. Animation
+work stops when the transition finishes. On Skyrim's native Map/Skill Tree,
+the fog overlays the native view and the custom top tabs fade; the native
+renderer stays owned by Skyrim.
+Durations can be set to 0 under [Animation] in
+Data/SKSE/Plugins/OuroborosMenuControls.ini. The browser respects reduced motion.
+Original PNGs are retained at full resolution. Small tab textures use the
+existing viewport-aware GPU upload path (192 px at 1080p, 384 px at 4K).
+
+PREVIEW
+Extract BOTH current preview ZIP parts into the same fresh folder, open START.html,
+then choose Silver or Crimson. The title must say FIX 61 — PAINTED TABS.
+Inventory opens first; Magic shows the single eight-category row.
+All eight scenes remain. The Main Menu scene keeps the vertical layout and
+the requested lines. The separate Main Menu HTML is a smaller standalone
+interaction preview of that screen only.
+
+MOD BUILD
+For a new source installation, extract all three current full-source ZIPs into
+the same fresh folder, then run RUN-ME.bat and install the resulting FOMOD.
+For an existing complete Fix60 source tree, merge the Fix60-to-Fix61 source
+update, then run RUN-ME.bat. The update contains source and art, not a new DLL.
+
+ARTWORK
+The 12 final paintings are in authoring/approved-art-source/*_v061.png.
+Prompt specifications and reference roles are in
+authoring/painted_tabs61_prompts.json. Built-in image generation was used.
+The generated layout reference is not used as a replacement menu background.
+
+VALIDATION
+See docs/qa-fix61/validation-summary.json for completed checks and limits.
+Windows native compilation, live Skyrim rendering and FPS remain unverified.

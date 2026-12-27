@@ -1,0 +1,181 @@
+{
+  "revision": 79,
+  "passed": true,
+  "exportsChecked": 24,
+  "compiledBoundsMatchAS2": true,
+  "menuShellExportStyle": "Outer",
+  "smallFrameExportStyle": "Plain",
+  "messageExportStyle": "Message",
+  "sourceCropIndependentOfLogicalBounds": true,
+  "symbols": [
+    {
+      "symbol": "Plain0",
+      "logicalSize": [
+        1404,
+        100
+      ]
+    },
+    {
+      "symbol": "Plain1",
+      "logicalSize": [
+        1404,
+        100
+      ]
+    },
+    {
+      "symbol": "Plain2",
+      "logicalSize": [
+        100,
+        646
+      ]
+    },
+    {
+      "symbol": "Plain3",
+      "logicalSize": [
+        100,
+        646
+      ]
+    },
+    {
+      "symbol": "Plain4",
+      "logicalSize": [
+        100,
+        100
+      ]
+    },
+    {
+      "symbol": "Plain5",
+      "logicalSize": [
+        100,
+        100
+      ]
+    },
+    {
+      "symbol": "Plain6",
+      "logicalSize": [
+        100,
+        100
+      ]
+    },
+    {
+      "symbol": "Plain7",
+      "logicalSize": [
+        100,
+        100
+      ]
+    },
+    {
+      "symbol": "Outer0",
+      "logicalSize": [
+        1392,
+        116
+      ]
+    },
+    {
+      "symbol": "Outer1",
+      "logicalSize": [
+        1392,
+        116
+      ]
+    },
+    {
+      "symbol": "Outer2",
+      "logicalSize": [
+        116,
+        659
+      ]
+    },
+    {
+      "symbol": "Outer3",
+      "logicalSize": [
+        116,
+        659
+      ]
+    },
+    {
+      "symbol": "Outer4",
+      "logicalSize": [
+        116,
+        116
+      ]
+    },
+    {
+      "symbol": "Outer5",
+      "logicalSize": [
+        116,
+        116
+      ]
+    },
+    {
+      "symbol": "Outer6",
+      "logicalSize": [
+        116,
+        116
+      ]
+    },
+    {
+      "symbol": "Outer7",
+      "logicalSize": [
+        116,
+        116
+      ]
+    },
+    {
+      "symbol": "Message0",
+      "logicalSize": [
+        1132,
+        250
+      ]
+    },
+    {
+      "symbol": "Message1",
+      "logicalSize": [
+        1132,
+        250
+      ]
+    },
+    {
+      "symbol": "Message2",
+      "logicalSize": [
+        250,
+        425
+      ]
+    },
+    {
+      "symbol": "Message3",
+      "logicalSize": [
+        250,
+        425
+      ]
+    },
+    {
+      "symbol": "Message4",
+      "logicalSize": [
+        260,
+        250
+      ]
+    },
+    {
+      "symbol": "Message5",
+      "logicalSize": [
+        260,
+        250
+      ]
+    },
+    {
+      "symbol": "Message6",
+      "logicalSize": [
+        260,
+        250
+      ]
+    },
+    {
+      "symbol": "Message7",
+      "logicalSize": [
+        260,
+        250
+      ]
+    }
+  ],
+  "scaleformRuntimeRendered": false
+}

@@ -1,0 +1,17 @@
+Runtime adapter references checked against the exact CommonLib commit pinned by CMake:
+https://github.com/alandtse/CommonLibVR/tree/0e167dd4c3981d586a53953e2c1a608e2c4ccedf
+BGSSkillPerkTreeNode.h: perkGridX/Y, horizontalPosition/verticalPosition, children.
+BSModelDB.h: Demand(path, NiPointer<NiNode>&, DBTraits::ArgsType).
+BSGeometry.h: GetGeometryRuntimeData().shaderProperty.
+BSShaderProperty.h: GetBaseTexture().
+NiSourceTexture.h: rendererTexture/resourceView and texture dimensions.
+
+Installed skydome layout reference:
+https://github.com/Exit-9B/CustomSkills/wiki/Skydome
+Only the game's existing model/texture resolver is called; no StatsMenu opens.
+
+Native UI smoke harness uses real ImGui 1.92.8 and explicit synthetic engine/D3D
+boundaries. The perk body and helpers are extracted from production source,
+not rewritten for the test. This establishes API syntax, input/transaction flow
+and finite drawing geometry; it does not establish visual or engine fidelity
+in Skyrim. Use the runtime verification steps in verification.json.

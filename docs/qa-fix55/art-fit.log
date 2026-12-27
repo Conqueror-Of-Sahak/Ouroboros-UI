@@ -1,0 +1,2 @@
+PASS: 10920 native crop rectangles, 64 target sizes; all axes proportional and within bounds
+PASS: 20 engraved button sizes keep outlines inside carvings and clear of maximum-width text

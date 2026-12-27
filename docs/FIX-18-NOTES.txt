@@ -1,0 +1,51 @@
+CRIMSON RELIC OUROBOROS - UI FIX 18
+Includes all Fix17 and earlier changes.
+
+ACTUAL XP NUMBERS
+Player XP bars display current XP / XP required for the next level using the
+real player skills data, without spaces: for example 1200/15000.
+Numbers are rounded to whole XP and use the supplied Ouroboros Carolingia font.
+Current XP is not capped at the threshold; banked XP remains visible.
+Only the visual fill is clamped to the bar's bounds, as before.
+
+Inventory reads the same XP and levelThreshold values used by its existing
+fill calculation. HUD, journal and loading overlays receive a read-only
+snapshot of those values through the existing menu-theme integration.
+When raw totals are unavailable, the existing native meter percentage is
+shown with its percent symbol, such as 62%. No denominator is guessed.
+After an attribute level-up, the already-read new totals also refresh the
+label while gameplay is paused. Loading a different save clears the old
+totals until fresh values arrive; ordinary travel retains the same session's
+last valid pair. The loading screen's existing animated fill is preserved.
+
+DARKER METALLIC X MARKS
+Locked-cell X surfaces use 30% of their previous RGB values (70% darker),
+with small translucent gloss facets inside the existing bevels. Their shape,
+size, cell inset, and Ouroboros frame/material artwork remain unchanged.
+The effect uses vector geometry and introduces no extra raster texture.
+
+GRID BACKGROUND
+The Ouroboros inventory grid body uses one black rectangle at alpha 51/255:
+20% opacity, or 80% transparency. The previous gradient and per-cell wash
+are removed so their opacity cannot stack with the new background.
+The grid lines, items, frames, and locked-cell metal wells retain their
+individual styling. Other interface skins keep their existing backgrounds.
+
+PRESERVED BEHAVIOR
+XP awards, level thresholds, stamina unlocks, inventory capacity, packing,
+sorting, equipment handling, keyboard/controller input, and loading bar
+animations are unchanged. Fix17's connected stat rails, clearer XP fills,
+helmet alignment, and all previous Ouroboros UI styling remain included.
+
+BUILD AND INSTALL
+Extract into your existing build-kit folder on F:, replace matching files,
+and keep .build and its caches. Run RUN-ME.bat, then install the completed
+dist\Ouroboros_UI_AIO_v0.1_UI_Fix_18.zip as a new MO2 mod.
+Disable previous Ouroboros UI AIO/fix mods; keep True Flasks NG enabled.
+The build kit itself contains source/build inputs, not an installable mod.
+F: build/cache and D: temporary storage handling remain unchanged.
+
+The updated menu controller is compiled in this kit. The native Windows DLLs
+still require the included build. RUN-ME validates the new DLLs and regression
+checks before producing an installable archive. Verification performed here
+is recorded in UI-FIX-18-VALIDATION.json; in-game testing is still required.

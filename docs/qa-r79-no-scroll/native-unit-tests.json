@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "cases": 12,
+  "records": [
+    {
+      "name": "OuroborosProfileTests",
+      "passed": true,
+      "output": "Physical item sizes, preserved bag/custom shape data and mixed-item packing passed.\n",
+      "error": ""
+    },
+    {
+      "name": "OuroborosPackingTests",
+      "passed": true,
+      "output": "Packing: deterministic type bands, rotations, masks, failure rollback; 469 random layouts verified.153 cells pack in9 logical rows; all9 square rows remain visible at4 resolutions.\n",
+      "error": ""
+    },
+    {
+      "name": "OuroborosInventoryViewportTests",
+      "passed": true,
+      "output": "153 fixed cells,76 capacity locks, 77 starting usable cells; focus and wheel cannot expose removed rows.\n",
+      "error": ""
+    },
+    {
+      "name": "OuroborosCatalogueTests",
+      "passed": true,
+      "output": "Physical board, all Stamina thresholds, temporary slots, focus and filters passed.\n",
+      "error": ""
+    },
+    {
+      "name": "OuroborosCompanionNavigationTests",
+      "passed": true,
+      "output": "Fixed follower/container focus, screen bounds, independent positions and source invalidation passed.\n",
+      "error": ""
+    },
+    {
+      "name": "OuroborosReferenceControlsTests",
+      "passed": true,
+      "output": "Legacy boards and current153-cell capacity, book-access tray and ten equipment targets reachable; repeats debounced; footer and reference panels fit four display shapes\n",
+      "error": ""
+    },
+    {
+      "name": "OuroborosLayoutTests",
+      "passed": true,
+      "output": "7 viewport shapes: full-width17-column153-cell square cells,153 visible slots, unchanged source masks, centered character and right-side stats passed\n",
+      "error": ""
+    },
+    {
+      "name": "OuroborosPartyRulesTests",
+      "passed": true,
+      "output": "Follower cadence, roster selection, preserved excess records and 250 inventories without overlaps passed\n",
+      "error": ""
+    },
+    {
+      "name": "OuroborosNavigationTests",
+      "passed": true,
+      "output": "Navigation rules, unchanged input, serialized transitions, screen-top geometry and four-edge backdrop feather passed.\n",
+      "error": ""
+    },
+    {
+      "name": "OuroborosCharacterRulesTests",
+      "passed": true,
+      "output": "70 layout and visibility cases plus portrait edge/milestone checks passed\n",
+      "error": ""
+    },
+    {
+      "name": "OuroborosMagicRulesTests",
+      "passed": true,
+      "output": "Original-outline parser, counters, truncation, pagination and layout checks passed.\n",
+      "error": ""
+    },
+    {
+      "name": "OuroborosBookCoverFitTests",
+      "passed": true,
+      "output": "R61: 28 stable material fits, 19 complete assembled frame fits, proportional corners, continuous rails, authored colour, two optional crests and measured arch aperture passed.\n",
+      "error": ""
+    }
+  ],
+  "gameTested": false,
+  "windowsDllBuilt": false
+}

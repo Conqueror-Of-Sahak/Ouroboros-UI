@@ -1,0 +1,13 @@
+✔ loading background fits uniformly and leaves the native model and water clock untouched (2.979399ms)
+✔ all modal sizes use the approved Message frame and cache stationary chrome (2.025261ms)
+✔ quest titles retain readable fixed type when long content wraps (1.265301ms)
+✔ main crescent is uniformly inset and save title rows wrap instead of sliding (2.762288ms)
+✔ main-panel differential transitions exclude frames, water and ground (0.163282ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 118.002157

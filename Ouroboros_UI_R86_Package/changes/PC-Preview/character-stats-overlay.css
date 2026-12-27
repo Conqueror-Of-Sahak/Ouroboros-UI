@@ -1,0 +1,123 @@
+/* The housing expands around unchanged grid, portrait and equipment geometry. */
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #forgedHousing{background:none!important;left:-76.9333333333px!important;top:-40px!important;width:1642.9333333333px!important;height:865px!important}
+#forgedHousing>canvas{width:100%;height:100%;display:block}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #board,
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack:has(#sideStorage65:not([hidden])) #board{left:-7.9333333333px!important;top:97px!important;width:799.8666666667px!important;height:706px!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #boardInner{width:561px!important;zoom:1.422222222222!important;min-height:495px!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #forgedFilters,
+#screen #forgedCard,#screen #characterStatsOverlay,#screen #characterStatsButton,#screen #characterStatsBack{display:none!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #equipment{left:1039px!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #character45{left:1132px!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #character45:not([data-undressed=true])[data-flat-pose=true]::before{transform:translateX(var(--pan41,0px))!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #characterPanel46,
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #characterPanel46:not(:has(>.oa50-art[data-original="0"][data-ready="1"])){left:1138px!important;width:271px!important}
+/* Larger portraits fill the raised header; the grid and full stats card stay fixed. */
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] .side-stats{left:155px!important;top:-28px!important;width:380px!important;height:77px!important;transform:scale(1.5)!important;transform-origin:top left!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] .side-stats>.party43-tabs{top:0!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] .side-stats>.party43-tabs>.party43-tab{height:77px!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] .side-stats .party43-tab .photo{height:56.6666666667px!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] .side-stats .party43-tab .name{font-size:11.3333333333px!important;line-height:16px!important;height:16px!important;bottom:0!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] .side-stats .party-trigger34{top:24px!important;font-size:9.3333333333px!important}
+/* The navigation buttons sit outside the complete silver serpent end work. */
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] .side-stats .party-trigger34.previous{left:-20px!important;right:auto!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] .side-stats .party-trigger34.next{left:auto!important;right:-21px!important}
+/* Full selected-character statistics stay visible under the enlarged special tray. */
+#screen #characterIdentity{position:absolute;left:802px;top:253px;width:210px;height:501px;box-sizing:border-box;z-index:4;color:#e4e6e8;font-family:OuroborosInventoryIronbound,serif;border:none;overflow:hidden;background:none}
+#screen #characterIdentityPortraitFrame{position:absolute;left:10px;top:10px;width:42px;height:42px;border:1px solid #7a808477;box-sizing:border-box}
+#screen #characterIdentityPortrait{position:absolute;inset:3px;width:34px;height:34px;object-fit:contain;filter:none;transform:none}
+#screen #characterIdentityPending{position:absolute;inset:3px;display:grid;place-items:center;font-size:10px;text-align:center;color:#a9afae}
+#screen #characterIdentity :is(h2,p){position:absolute;margin:0;padding:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.2;font-family:inherit;font-weight:normal;color:inherit;text-shadow:none}
+#screen #characterIdentity #characterIdentityName{left:62px;top:8px;width:136px;height:26px;font-size:22px;line-height:26px;text-align:left}
+#screen #characterIdentity #characterIdentityRace{left:62px;top:34px;width:136px;height:20px;font-size:18px;line-height:20px;text-align:left;color:#b5b7b7}
+#screen #characterIdentityLevel{left:10px;top:57px;width:190px;height:20px;font-size:19px;line-height:20px;text-align:center}
+#screen #characterIdentityXP{position:absolute;left:10px;top:81px;width:190px;height:5px;background:#252b2f;box-shadow:inset 0 0 0 1px #737a7e80;overflow:hidden}
+#screen #characterIdentityXPFill{display:block;height:100%;width:0;background:linear-gradient(0deg,#536c7b,#c1dce8 65%,#738b99);box-shadow:inset 0 1px #d3e7ef80}
+#screen #characterIdentityXPText{left:10px;top:89px;width:190px;height:16px;font-size:14px;line-height:16px;text-align:center;color:#b5c8d3}
+#screen #characterIdentityPools{position:absolute;left:10px;top:112px;width:190px;height:72px;display:grid;grid-template-rows:repeat(3,24px)}
+#screen #characterIdentityEquipment{position:absolute;left:10px;top:194px;width:190px;height:72px}
+#screen #characterIdentityResists{position:absolute;left:10px;top:276px;width:190px;height:96px}
+#screen #characterIdentityRegen{position:absolute;left:10px;top:382px;width:190px;height:72px}
+#screen #characterIdentityGold{position:absolute;left:10px;top:464px;width:190px;height:26px}
+#screen #characterIdentity .identity-stat-group{display:grid;grid-auto-rows:24px;border-top:1px solid #a4aab036}
+#screen #characterIdentity :is(.identity-stat-group,#characterIdentityPools)>div{position:relative;min-width:0;color:var(--resource-color,inherit)}
+#screen #characterIdentity [data-resource=health]{--resource-color:#ee9694}
+#screen #characterIdentity [data-resource=magicka]{--resource-color:#9dceed}
+#screen #characterIdentity [data-resource=stamina]{--resource-color:#badb98}
+#screen #characterIdentity [data-stat=fire]{--resource-color:#e6a17b}
+#screen #characterIdentity [data-stat=frost]{--resource-color:#b7d7e6}
+#screen #characterIdentity [data-stat=shock]{--resource-color:#b4c7f5}
+#screen #characterIdentity [data-stat=poison]{--resource-color:#bfd992}
+#screen #characterIdentity :is(.identity-stat-group,#characterIdentityPools) img{position:absolute!important;left:0!important;top:2px!important;width:20px!important;height:20px!important;object-fit:contain!important;transform:none!important;filter:none!important;margin:0!important;padding:0!important}
+#screen #characterIdentity :is(.identity-stat-group,#characterIdentityPools) :is(span,b){position:absolute;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-family:inherit;font-weight:normal}
+#screen #characterIdentity :is(.identity-stat-group,#characterIdentityPools) span{left:28px;top:1px;width:108px;height:22px;font-size:18px;line-height:22px;text-align:left}
+#screen #characterIdentity :is(.identity-stat-group,#characterIdentityPools) b{left:140px;top:0;width:50px;height:24px;font-size:20px;line-height:24px;text-align:right}
+#screen #characterIdentity #characterIdentityEquipment span{width:91px}
+#screen #characterIdentity #characterIdentityEquipment b,#screen #characterIdentity #characterIdentityGold b{left:124px;width:66px}
+#screen #characterIdentity [hidden]{display:none!important}
+#screen #sideStorage65{left:802px!important;top:98px!important;width:216px!important;height:143px!important}
+#screen #sideStorage65>section,#screen #sideStorage65>section+section{left:0!important;top:38px!important;width:216px!important;height:105px!important}
+#screen #sideStorage65>section[hidden]{display:none!important}
+#screen #specialTabs65{position:absolute;left:0;top:0;width:210px;height:30px;display:grid;grid-template-columns:1fr 1fr}
+#screen #specialTabs65 button{position:relative;margin:0;padding:0 4px;min-width:0;font:normal 19px/28px OuroborosInventoryIronbound,serif;color:#d6dcde;border:0;border-bottom:1px solid #747d8055;background:transparent;box-shadow:none;border-radius:0;cursor:pointer;outline-offset:-2px}
+#screen #specialTabs65 button[aria-selected=true]{color:#f0f2f0;border-bottom-color:#b7c2c6;background:linear-gradient(0deg,#9caeb21a,transparent)}
+#screen #specialTabs65 button[data-pad-focus]{outline:1px solid #c9d9d7;outline-offset:-2px}
+#screen #sideStorage65 .side-viewport65{position:absolute;left:0;top:0;width:216px;height:105px;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#8e9497 #151719;outline:1px solid #777e8277;outline-offset:-1px}
+#screen #sideStorage65 .side-viewport65::-webkit-scrollbar{width:4px}
+#screen #sideStorage65 .side-viewport65::-webkit-scrollbar-thumb{background:#8e9497}
+#screen #sideStorage65 .side-cells65{position:relative!important;left:0!important;top:0!important;width:198px!important;transform:none!important;zoom:1.060606060606;min-height:99px}
+#screen #sideStorage65 .side-cells65::before{display:none}
+html[data-weathered-finish=crimson] #sideStorage65 .side-viewport65{scrollbar-color:#8e3547 #151719}
+html[data-weathered-finish=crimson] #sideStorage65 .side-viewport65::-webkit-scrollbar-thumb{background:#8e3547}
+#screen #equipment>.slot42[data-pad-focus]::after{content:'';position:absolute;inset:5px;pointer-events:none;z-index:12;border:1px solid #cfddd9;box-shadow:inset 0 0 10px #cce0db24;background:linear-gradient(135deg,#cce0db12,transparent 55%)}
+/* Centre the native-width meter and both live labels inside the existing loading frame. */
+#screen #scene-loading .level-banner{box-sizing:border-box!important;padding:0!important}
+#screen #scene-loading .level-banner>label{position:absolute!important;left:0!important;top:6px!important;width:100%!important;height:26px!important;line-height:26px!important;display:flex!important;justify-content:center!important;margin:0!important}
+#screen #scene-loading .level-banner>.xp-track{position:absolute!important;left:50%!important;right:auto!important;top:35px!important;bottom:auto!important;width:194px!important;height:15px!important;margin:0!important;transform:translateX(-50%)!important}
+#screen #scene-loading .level-banner .xp-value{left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;text-align:center!important}
+
+/* The shared silver foreground replaces the former outer rim at this owner.
+   Inventory keeps its expanded perimeter; all content coordinates stay fixed. */
+html #screen #menuWindow48:has(#scene-inventory:not([hidden]) #backpack:not([hidden])) #menuFrame48{left:-5.0086805556%!important;top:-4.6296296296%!important;width:106.9618055556%!important;height:100.1157407407%!important;background:none!important}
+
+/* The entire inventory shares the selected cover beneath its content. Grid lines,
+   item frames, and metal fittings remain independent of the material exposure. */
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #board{background:transparent!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #boardInner{
+ background-color:transparent!important;
+ background-image:linear-gradient(to right,#62666b50 1px,transparent 1px),linear-gradient(to bottom,#62666b50 1px,transparent 1px)!important;
+ background-size:33px 33px,33px 33px!important;
+ background-repeat:repeat,repeat!important;
+}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #sideStorage65 .side-cells65{
+ background-color:transparent!important;
+ background-image:linear-gradient(90deg,#949ba3b3 1.5px,transparent 1.5px),linear-gradient(#949ba3b3 1.5px,transparent 1.5px)!important;
+ background-size:33px 33px,33px 33px!important;
+ background-repeat:repeat,repeat!important;
+}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack :is(#boardInner,.side-cells65)>.bag-item[data-rarity=Common]{background:transparent!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #equipment>.slot42[data-forged-slot]{background:linear-gradient(135deg,#180e084d,#24170e66 64%,#160d074d)!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] .side-stats .party43-tab .name{background:#180f0999}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged]:has(#backpack:not([hidden])) #referenceControls34{isolation:isolate}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged]:has(#backpack:not([hidden])) #referenceControls34::before{
+ content:"";position:absolute;inset:-3px 0;z-index:-1;pointer-events:none;
+ background:none;
+}
+
+/* The complete cover carving needs a real content gutter. The spell columns,
+   icon sizes, row heights and type stay fixed; only empty left-column width moves. */
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43 #nativePage #magicSchoolsFrame34 h2{margin-left:58px!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43 #nativePage .magic61-categories{left:72px!important;width:216px!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43 #nativePage .magic61-category{width:216px!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43 #nativePage .magic61-category>span{width:134px!important}
+html #screen #menuWindow48 #scene-inventory #invCanvas.concept43 #nativePage .magic61-category[data-compact43=true]>span{width:168px!important}
+
+/* Shared pause-page folio: title and date occupy the quiet middle header band,
+   with the live chapter/title typography retained. List contents keep their size. */
+html #screen #menuWindow48 #scene-pause .folio59{position:absolute!important;left:205px!important;right:205px!important;top:35px!important;height:auto!important;margin:0!important;padding:0!important;border:0!important;overflow:visible!important;pointer-events:none;z-index:3}
+html #screen #menuWindow48 #scene-pause .folio59>div{position:static!important;display:flex!important;flex-direction:row!important;align-items:baseline!important;justify-content:flex-start!important;gap:12px!important}
+html #screen #menuWindow48 #scene-pause .pause-head>div:last-child:not(#pauseTabs){top:24px!important;bottom:auto!important;right:185px!important;white-space:nowrap}
+html #screen #menuWindow48 #scene-pause .pause-head::after{left:180px!important;right:180px!important}
+html #screen #menuWindow48 #scene-pause .pause-content>.fix36-scroll-shell{left:33.3333333333px!important}
+html #screen #menuWindow48 #scene-pause .pause-foot::before{left:30.3333333333px!important;right:30.3333333333px!important}
+html #screen #menuWindow48 #scene-pause .pause-footer44{clip-path:inset(0 51px 0 82.3333333333px)}
+

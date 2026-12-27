@@ -1,0 +1,1 @@
+PASS: actual AS2 handlers hold state/actions through exit; once-only terminal/save callbacks, journal change and external navigation

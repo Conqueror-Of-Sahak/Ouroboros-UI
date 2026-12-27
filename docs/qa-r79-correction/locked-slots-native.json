@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "scope": "Compiled actual locked-cell artwork loop, ownership predicates and ComputeDropCandidate with recording adapters",
+  "paintCases": 207,
+  "dropCandidates": 3542,
+  "staminaStates": 23,
+  "initialVisibleLocks": 76,
+  "totalBaseLocks": 76,
+  "baseOwned": 77,
+  "maximumOwned": 153,
+  "columns": 17,
+  "visibleRows": 9,
+  "lockedExtentRows": 9,
+  "paddingIndices": [],
+  "output": "207 production locked-art cases and 3519 production drop candidates passed:76 initially visible locks,23 stamina progression states, unchanged atlas/raster/vector glyph paths,153 real cells, nine complete rows, crossing-footprint rejection and recovery ownership.",
+  "sources": {
+    "native/GridInventory/src/ui/Grid.cpp": "58f25e33ec6773e3a5a8894cce0f98eedf45fc94c53df0df01d87addf9c51edb",
+    "native/GridInventory/src/ui/OuroborosInventoryViewport.h": "503ee65cfb28635db513be08f97b2311176ef1ec7db8a9a7c889465d715b3b7d",
+    "native/GridInventory/src/ui/OuroborosProfile.h": "74c2499a82c1fbecf23edbd5f70ef9528c69036bfdd2055166bd388d924e7c11",
+    "native/GridInventory/src/ui/OuroborosFocusModel.h": "edd88fb81e4aac7f010561a0c425a166dfa57bbb062d997c4b6e074b57d6e01e"
+  },
+  "preservedArchivedFunctions": {},
+  "artwork": {
+    "primary": "concepts-v2/02_Inventory.png",
+    "source": [
+      87,
+      757,
+      23,
+      29
+    ],
+    "fallback": "r60/lock.png",
+    "finalFallback": "existing vector shackle and body",
+    "unchanged": true
+  },
+  "companionPolicy": "Unchanged separate follower content extent; player capacity locks are not applied to companions.",
+  "relatedGates": [
+    "OuroborosInventoryViewportTests",
+    "tests/inventory-runtime-contract-r79.py"
+  ],
+  "windowsDllBuilt": false,
+  "gameTested": false,
+  "gpuRendered": false
+}

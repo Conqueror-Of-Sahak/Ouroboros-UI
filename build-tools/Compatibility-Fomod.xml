@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<compatibility>
+  <moduleDependencies operator="Or">
+    <fileDependency file="SKSE\Plugins\GridInventory.dll" state="Active" />
+    <fileDependency file="SKSE\Plugins\GridInventory.dll" state="Inactive" />
+  </moduleDependencies>
+  <installStep name="0 - Requirements and detected integrations">
+    <optionalFileGroups order="Explicit">
+      <group name="Detected mods — integrations activate automatically in game" type="SelectAny">
+        <plugins order="Explicit">
+          <plugin name="Grid Inventory — required">
+            <description>Install Grid Inventory first. Ouroboros replaces its DLL with the matching Ouroboros build. Do not overwrite it with Grid Inventory D2. Detection checks the installed DLL, not an ESP.</description>
+            <typeDescriptor>
+              <dependencyType>
+                <defaultType name="NotUsable" />
+                <patterns>
+                  <pattern>
+                    <dependencies operator="Or">
+                      <fileDependency file="SKSE\Plugins\GridInventory.dll" state="Active" />
+                      <fileDependency file="SKSE\Plugins\GridInventory.dll" state="Inactive" />
+                    </dependencies>
+                    <type name="Required" />
+                  </pattern>
+                </patterns>
+              </dependencyType>
+            </typeDescriptor>
+          </plugin>
+          <plugin name="Description Framework — optional">
+            <description>Detected when its DLL is present. Version 3.0+ supplies live item and spell descriptions, including Papyrus changes. Older versions use static *_DESC.ini text only. HTML styling and embedded SWF images are not reproduced by the native grid.</description>
+            <typeDescriptor>
+              <dependencyType>
+                <defaultType name="NotUsable" />
+                <patterns>
+                  <pattern>
+                    <dependencies operator="Or">
+                      <fileDependency file="SKSE\Plugins\DescriptionFramework.dll" state="Active" />
+                      <fileDependency file="SKSE\Plugins\DescriptionFramework.dll" state="Inactive" />
+                    </dependencies>
+                    <type name="Required" />
+                  </pattern>
+                </patterns>
+              </dependencyType>
+            </typeDescriptor>
+          </plugin>
+          <plugin name="LoreBox — optional">
+            <description>Detected when its DLL is present. LoreBox keyword translations appear in item and magic descriptions. Spell effect keywords are included. Rich text is flattened; embedded images and LoreBox window positioning/delay settings do not apply to the native inspector.</description>
+            <typeDescriptor>
+              <dependencyType>
+                <defaultType name="NotUsable" />
+                <patterns>
+                  <pattern>
+                    <dependencies operator="Or">
+                      <fileDependency file="SKSE\Plugins\LoreBox.dll" state="Active" />
+                      <fileDependency file="SKSE\Plugins\LoreBox.dll" state="Inactive" />
+                    </dependencies>
+                    <type name="Required" />
+                  </pattern>
+                </patterns>
+              </dependencyType>
+            </typeDescriptor>
+          </plugin>
+          <plugin name="Inventory Interface Information Injector — optional">
+            <description>Detected when its DLL is present. I4 keeps working in Scaleform menus. Ouroboros retains its native 3D model tiles and does not import I4 SWF icon replacements. This is coexistence, not native-grid icon integration.</description>
+            <typeDescriptor>
+              <dependencyType>
+                <defaultType name="NotUsable" />
+                <patterns>
+                  <pattern>
+                    <dependencies operator="Or">
+                      <fileDependency file="SKSE\Plugins\InventoryInjector.dll" state="Active" />
+                      <fileDependency file="SKSE\Plugins\InventoryInjector.dll" state="Inactive" />
+                    </dependencies>
+                    <type name="Required" />
+                  </pattern>
+                </patterns>
+              </dependencyType>
+            </typeDescriptor>
+          </plugin>
+          <plugin name="Character Select — automatic support">
+            <description>Automatically selected when Character Select is installed. Ouroboros hides its HUD and releases inventory, navigation, dialogue and character-preview input while the character lobby is open. Your lobby location, layout, hotkey and main-menu mode stay under Character Select’s control. Install Character Select and its requirements separately; its files and saves are never overwritten.</description>
+            <typeDescriptor>
+              <dependencyType>
+                <defaultType name="NotUsable" />
+                <patterns>
+                  <pattern>
+                    <dependencies operator="Or">
+                      <fileDependency file="SKSE\Plugins\CharSelect.dll" state="Active" />
+                      <fileDependency file="SKSE\Plugins\CharSelect.dll" state="Inactive" />
+                    </dependencies>
+                    <type name="Required" />
+                  </pattern>
+                </patterns>
+              </dependencyType>
+            </typeDescriptor>
+          </plugin>
+        </plugins>
+      </group>
+      <group name="Optional existing DiabloRim installation" type="SelectAny">
+        <plugins order="Explicit">
+          <plugin name="Restrained loot profile — only if you keep DiabloRim">
+            <description>DiabloRim is NOT required. Ouroboros classifies actual enchantments on its own. This optional profile is recommended only when DiabloInSkyrim.dll is detected: it restricts future rolls and removes generated name prefixes/suffixes. Existing saved enchantments are not rerolled; disable additional affix packs. Leave this unchecked for a standalone installation.</description>
+            <files>
+              <folder source="options\compat-diablorim" destination="" priority="160" />
+            </files>
+            <typeDescriptor>
+              <dependencyType>
+                <defaultType name="Optional" />
+                <patterns>
+                  <pattern>
+                    <dependencies operator="Or">
+                      <fileDependency file="SKSE\Plugins\DiabloInSkyrim.dll" state="Active" />
+                      <fileDependency file="SKSE\Plugins\DiabloInSkyrim.dll" state="Inactive" />
+                    </dependencies>
+                    <type name="Recommended" />
+                  </pattern>
+                </patterns>
+              </dependencyType>
+            </typeDescriptor>
+          </plugin>
+        </plugins>
+      </group>
+    </optionalFileGroups>
+  </installStep>
+</compatibility>

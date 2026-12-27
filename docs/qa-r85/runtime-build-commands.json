@@ -1,0 +1,44 @@
+[
+  {
+    "stage": "asset-pipeline-tests",
+    "exitCode": 0,
+    "seconds": 0.648,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tests/asset-pipeline-r85.test.py"
+    ],
+    "log": "docs/qa-r85/asset-pipeline-tests.log"
+  },
+  {
+    "stage": "image-library-build",
+    "exitCode": 0,
+    "seconds": 21.657,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "authoring/build_assets_r82.py",
+      "--mtasc",
+      "/workspace/scratch/8c8e2f4df367/compiler-r79/extracted/usr/bin/mtasc",
+      "--std",
+      "/workspace/scratch/8c8e2f4df367/compiler-r79/extracted/usr/share/mtasc/std"
+    ],
+    "log": "docs/qa-r85/image-library-build.log"
+  },
+  {
+    "stage": "native-theme-build",
+    "exitCode": 0,
+    "seconds": 0.702,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "authoring/compile_theme_r82.py",
+      "--mtasc",
+      "/workspace/scratch/8c8e2f4df367/compiler-r79/extracted/usr/bin/mtasc",
+      "--std",
+      "/workspace/scratch/8c8e2f4df367/compiler-r79/extracted/usr/share/mtasc/std",
+      "--protected-theme",
+      "/workspace/scratch/dd0598cc2770/Ouroboros_UI_R84/runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf",
+      "--report",
+      "/workspace/scratch/dd0598cc2770/Ouroboros_UI_R85/docs/qa-r85/native-theme-build.json"
+    ],
+    "log": "docs/qa-r85/native-theme-build.log"
+  }
+]

@@ -1,0 +1,221 @@
+[
+  {
+    "name": "OuroborosPortraitRulesTests",
+    "status": "pass",
+    "error": ""
+  },
+  {
+    "name": "OuroborosRarityRulesTests",
+    "status": "pass",
+    "error": "Standalone rarity boundaries and generated-name cleanup passed.\n"
+  },
+  {
+    "name": "OuroborosTooltipLayoutTests",
+    "status": "pass",
+    "error": "Five original tier borders, one continuous material, typed Weight/Value ledger, intact frame/model aspect, complete UTF-8 text, long-description scroll and paired edge fitting at seven viewport shapes passed.\n"
+  },
+  {
+    "name": "OuroborosTooltipModelRulesTests",
+    "status": "pass",
+    "error": "Selected-unit identity, source/stamp/parking gates, stale frame rejection, 24fps capture pacing and model aspect containment passed.\n"
+  },
+  {
+    "name": "OuroborosTooltipContentTests",
+    "status": "pass",
+    "error": "Content-sized short cards, fixed-size wrapped text, empty/valueless-field suppression, one title divider before identity, populated-section spacing, complete scroll text, FullDetails model and 14 bounded character placements passed.\n"
+  },
+  {
+    "name": "OuroborosTooltipHeader80Tests",
+    "status": "pass",
+    "error": "24 tooltip layouts preserve the upper-right model aperture, text bounds and bottom ink clearance.\n"
+  },
+  {
+    "name": "OuroborosLootTests",
+    "status": "pass",
+    "error": "Generic records, five at-rest engravings, schools and 511 occupancy masks passed.\n"
+  },
+  {
+    "name": "OuroborosCompanionNavigationTests",
+    "status": "pass",
+    "error": "Fixed follower/container focus, screen bounds, independent positions and source invalidation passed.\n"
+  },
+  {
+    "name": "OuroborosPartyRulesTests",
+    "status": "pass",
+    "error": "Follower cadence, roster selection, preserved excess records and 250 inventories without overlaps passed\n"
+  },
+  {
+    "name": "OuroborosCharacterRulesTests",
+    "status": "pass",
+    "error": "70 layout and visibility cases plus portrait edge/milestone checks passed\n"
+  },
+  {
+    "name": "OuroborosSpellArchiveTests",
+    "status": "pass",
+    "error": "Spell archive transactions, recovery, codec bounds and save isolation passed\n"
+  },
+  {
+    "name": "OuroborosBackdropTests",
+    "status": "requires-pinned-ImGui-library",
+    "error": "Source recorder lacks full ImGui runtime; Windows build uses imgui::imgui."
+  },
+  {
+    "name": "OuroborosAudioRulesTests",
+    "status": "pass",
+    "error": "WAV bounds, metadata, cue safety, duplicate clicks, menu lifecycle and load cancellation passed\n"
+  },
+  {
+    "name": "OuroborosProgressionTests",
+    "status": "pass",
+    "error": "Perk success/failure, duplicate clicks, external charging, requirements, cancellation and reload checks passed\nAll attributes, unchanged displayed level, XP/threshold commits, carry weight and refused-advance rollback passed\nZero/banked points, missing/extra engine awards, byte limits, duplicate claims and multiple pending levels passed\n"
+  },
+  {
+    "name": "OuroborosProgressionFlowTests",
+    "status": "pass",
+    "error": "Production flow: choose each attribute, award point, request custom Perk Tree, preserve transactional perk awards passed\nHidden chooser, duplicate clicks, queued cancellation, failed advance, reopen and stacked levels passed\nPerk and level-up cues fire once after success, never after cancellation, refusal or duplicate claims passed\n"
+  },
+  {
+    "name": "OuroborosPackingTests",
+    "status": "pass",
+    "error": "Packing: deterministic type bands, rotations, masks, failure rollback; 469 random layouts verified.153 cells pack in17 logical rows; all17 square rows remain visible at4 resolutions.\n"
+  },
+  {
+    "name": "OuroborosPageModelTests",
+    "status": "pass",
+    "error": "Authored constellation geometry, OR groups, rank progress and anchored smooth zoom passed\n"
+  },
+  {
+    "name": "OuroborosMenuSoundsTests",
+    "status": "pass",
+    "error": "Separate menu cues: defaults, overrides, per-cue mute, section isolation and invalid-ID fallback passed\n"
+  },
+  {
+    "name": "OuroborosProfileTests",
+    "status": "pass",
+    "error": "Physical item sizes, preserved bag/custom shape data and mixed-item packing passed.\n"
+  },
+  {
+    "name": "OuroborosInventoryViewportTests",
+    "status": "pass",
+    "error": "153 fixed cells,76 capacity locks, 77 starting usable cells; focus and wheel cannot expose removed rows.\n"
+  },
+  {
+    "name": "OuroborosNordicFrameTests",
+    "status": "pass",
+    "error": ""
+  },
+  {
+    "name": "OuroborosCarrySlotsTests",
+    "status": "pass",
+    "error": "Carry slot conversion, effect expiry, stamina independence, caps and descriptions passed.\n"
+  },
+  {
+    "name": "OuroborosSelectionTests",
+    "status": "pass",
+    "error": "511 footprint masks, 25 equipment sizes and device-specific button colours passed.\n"
+  },
+  {
+    "name": "OuroborosLockedCellTests",
+    "status": "pass",
+    "error": "7 cell scales: complete mesh, positive facets, cell containment, connected X, contained narrow gloss and invalid-size guards passed.\n"
+  },
+  {
+    "name": "OuroborosXPStateTests",
+    "status": "pass",
+    "error": "XP snapshot: real totals, overflow, missing data, frozen travel, load/new-session generations and coherent concurrent reads passed\n"
+  },
+  {
+    "name": "OuroborosPotionImageTests",
+    "status": "pass",
+    "error": "PASS fixed ABI layout and maximums\nPASS only three slots and no repeated-request queue growth\nPASS pending metadata contains no fabricated image\nPASS only the exact claimed form and token can publish\nPASS metadata query and small buffers never partially write\nPASS replacement and cancellation reject old captures and copies\nPASS save/reset cannot reuse ready pixels or preceding-save tokens\nPASS failed models do not requeue each packet\nPASS leaving Backpack defers only the active matching request\nPASS pixel size bounds reject malformed inputs\nPASS bounded alpha-aware image preserves detail and aspect\nPASS ready readback cannot bypass its bounded deadline\nPASS concurrent requests, capture publication, reset and copy remain paired\n13 potion image checks passed\n"
+  },
+  {
+    "name": "OuroborosTextureMetricsTests",
+    "status": "pass",
+    "error": ""
+  },
+  {
+    "name": "OuroborosNavigationTests",
+    "status": "pass",
+    "error": ""
+  },
+  {
+    "name": "OuroborosQuestNoticeTests",
+    "status": "pass",
+    "error": ""
+  },
+  {
+    "name": "OuroborosMagicRulesTests",
+    "status": "pass",
+    "error": "Original-outline parser, counters, truncation, pagination and layout checks passed.\n"
+  },
+  {
+    "name": "OuroborosLoadingScaleTests",
+    "status": "pass",
+    "error": "Loading records remain unmodified at full authored scale, including aliases/repeated calls, and 20 proportional border sizes passed.\n"
+  },
+  {
+    "name": "OuroborosArtFitTests",
+    "status": "pass",
+    "error": "PASS: 10920 native crop rectangles, 64 target sizes; all axes proportional and within bounds\nPASS: 20 engraved button sizes keep outlines inside carvings and clear of maximum-width text\n"
+  },
+  {
+    "name": "OuroborosGridIconFitTests",
+    "status": "pass",
+    "error": "Grid icon contain, aspect, rotation, nudge and perimeter tests passed.\n"
+  },
+  {
+    "name": "OuroborosFogMorphTests",
+    "status": "pass",
+    "error": ""
+  },
+  {
+    "name": "OuroborosActionGateTests",
+    "status": "pass",
+    "error": ""
+  },
+  {
+    "name": "OuroborosPerkPreviewTests",
+    "status": "pass",
+    "error": "Custom perk routing, directional navigation, confirmation, live source freshness, model warming and measured R62 preview geometry passed\n"
+  },
+  {
+    "name": "OuroborosReferenceControlsTests",
+    "status": "pass",
+    "error": "Legacy boards and current153-cell capacity, book-access tray and ten equipment targets reachable; repeats debounced; footer and reference panels fit four display shapes\n"
+  },
+  {
+    "name": "OuroborosLayoutTests",
+    "status": "pass",
+    "error": "7 viewport shapes: tall9-column153-cell square cells,153 visible slots, unchanged source masks, centered character and right-side stats passed\n"
+  },
+  {
+    "name": "OuroborosModalOcclusionTests",
+    "status": "pass",
+    "error": "Modal occlusion: exact overlap, disjoint clips, foreground range isolation, callbacks and current-frame close/reopen lifecycle passed\n"
+  },
+  {
+    "name": "OuroborosBookCoverFitTests",
+    "status": "pass",
+    "error": "R61: 4 stable material fits, 19 complete assembled frame fits, proportional corners, continuous rails, authored colour, two optional crests and measured arch aperture passed.\n"
+  },
+  {
+    "name": "OuroborosJournalShaderTests",
+    "status": "requires-Windows-D3DCompiler"
+  },
+  {
+    "name": "OuroborosCoinPouchTests",
+    "status": "pass",
+    "error": "Pouch thresholds, resize transitions, preserved metadata and mixed-item packing passed.\n"
+  },
+  {
+    "name": "OuroborosCarriedUnitsTests",
+    "status": "pass",
+    "error": "Worn armor, duplicate spares, dual wield, two-handers and quiver counts conserved\n"
+  },
+  {
+    "name": "OuroborosStackBulkTests",
+    "status": "pass",
+    "error": ""
+  }
+]

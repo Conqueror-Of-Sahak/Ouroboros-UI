@@ -1,0 +1,126 @@
+{
+  "pngBytes": 290185,
+  "swfBytes": 269230,
+  "regions": {
+    "TL": {
+      "alphaBounds": [
+        8,
+        8,
+        241,
+        225
+      ],
+      "transparentFraction": 0.658829,
+      "opaqueFraction": 0.282074,
+      "metalLuminancePercentiles": [
+        61.28,
+        104.86,
+        149.65,
+        168.86,
+        204.79
+      ],
+      "metalLuminanceStd": 43.0,
+      "clippedWhiteMetalFraction": 0.0,
+      "sha256Rgba": "e1abcd7fd5fc811fb979420ac915055734ea5fa35a570a03feb97c1d84261b68"
+    },
+    "TR": {
+      "alphaBounds": [
+        15,
+        8,
+        248,
+        225
+      ],
+      "transparentFraction": 0.658829,
+      "opaqueFraction": 0.282074,
+      "metalLuminancePercentiles": [
+        62.07,
+        101.02,
+        148.07,
+        167.86,
+        196.86
+      ],
+      "metalLuminanceStd": 41.903,
+      "clippedWhiteMetalFraction": 0.0,
+      "sha256Rgba": "26643ed521c499ec2e16b30105a2d819724d7f41b58d5b1b55a5c978251f91ce"
+    },
+    "BL": {
+      "alphaBounds": [
+        8,
+        31,
+        241,
+        248
+      ],
+      "transparentFraction": 0.658829,
+      "opaqueFraction": 0.282074,
+      "metalLuminancePercentiles": [
+        61.35,
+        102.86,
+        150.86,
+        169.13,
+        197.63
+      ],
+      "metalLuminanceStd": 42.223,
+      "clippedWhiteMetalFraction": 0.0,
+      "sha256Rgba": "fa295864a71da84e1ee021d3c51c54b3d07da598f43d18e91f3ee87fa8fb90ca"
+    },
+    "BR": {
+      "alphaBounds": [
+        15,
+        31,
+        248,
+        248
+      ],
+      "transparentFraction": 0.658829,
+      "opaqueFraction": 0.282074,
+      "metalLuminancePercentiles": [
+        61.14,
+        106.86,
+        151.86,
+        168.86,
+        206.07
+      ],
+      "metalLuminanceStd": 43.345,
+      "clippedWhiteMetalFraction": 0.0,
+      "sha256Rgba": "787cdf15b98c88d7b49549c28ab0736c0495c0e30e3197e9adf8485417151515"
+    },
+    "H": {
+      "alphaBounds": [
+        0,
+        0,
+        2048,
+        8
+      ],
+      "transparentFraction": 0.0,
+      "opaqueFraction": 0.5,
+      "metalLuminancePercentiles": [
+        76.86,
+        104.36,
+        142.25,
+        175.7,
+        186.86
+      ],
+      "metalLuminanceStd": 42.083,
+      "clippedWhiteMetalFraction": 0.0,
+      "sha256Rgba": "c0481f019cc1be625acf99485ec21533c0cdae93c7490fb504df689b2dcca01c"
+    },
+    "V": {
+      "alphaBounds": [
+        0,
+        0,
+        8,
+        2024
+      ],
+      "transparentFraction": 0.0,
+      "opaqueFraction": 0.5,
+      "metalLuminancePercentiles": [
+        156.65,
+        157.86,
+        160.86,
+        166.86,
+        173.86
+      ],
+      "metalLuminanceStd": 5.947,
+      "clippedWhiteMetalFraction": 0.0,
+      "sha256Rgba": "5a50bea2652da530ed4da0e843af28146dab3aa0d6cd300121ac1f41b60ea759"
+    }
+  }
+}

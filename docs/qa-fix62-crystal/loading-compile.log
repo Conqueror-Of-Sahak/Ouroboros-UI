@@ -1,0 +1,74 @@
+[
+  {
+    "material": "Crimson",
+    "symbols": [
+      165,
+      162,
+      1001,
+      1217,
+      1219,
+      1221,
+      166,
+      172
+    ],
+    "native_timeline_unchanged": true,
+    "sha256": "a0e17e4e3a8a0f293d8c0d4e489fcabce9cd4b5b35693976c1dd24b80e2b6a87",
+    "file": "runtime/30-Loading-Menu/Interface/loadingmenu.swf",
+    "frames": 360,
+    "seconds": 12,
+    "no_rotation": true,
+    "stationary_hand_and_water": true,
+    "mist_layers": 2,
+    "gentle_ripples": 2,
+    "mist_rises_and_fades": true,
+    "mist_horizontal_motion": false,
+    "mist_loop_reset_invisible": true,
+    "downward_fading_painted_trails": 3,
+    "waterline_mask": true,
+    "background_panels": 5,
+    "native_actions_preserved": true,
+    "painted_water_texture_reused": true,
+    "ripples_anchored_in_foreground": [
+      28,
+      42
+    ],
+    "mist_brightness": 2.0,
+    "ripple_brightness": 1.55
+  },
+  {
+    "material": "Silver",
+    "symbols": [
+      165,
+      162,
+      1001,
+      1217,
+      1219,
+      1221,
+      166,
+      172
+    ],
+    "native_timeline_unchanged": true,
+    "sha256": "9ea92e799274e458db722496112d4d5eba31b5d46785077774307058459d0fba",
+    "file": "installer/options/material-crimson-silver/Interface/loadingmenu.swf",
+    "frames": 360,
+    "seconds": 12,
+    "no_rotation": true,
+    "stationary_hand_and_water": true,
+    "mist_layers": 2,
+    "gentle_ripples": 2,
+    "mist_rises_and_fades": true,
+    "mist_horizontal_motion": false,
+    "mist_loop_reset_invisible": true,
+    "downward_fading_painted_trails": 3,
+    "waterline_mask": true,
+    "background_panels": 5,
+    "native_actions_preserved": true,
+    "painted_water_texture_reused": true,
+    "ripples_anchored_in_foreground": [
+      28,
+      42
+    ],
+    "mist_brightness": 2.0,
+    "ripple_brightness": 1.55
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "revision": 77,
+  "date": "2026-11-10",
+  "node": {
+    "passed": 37,
+    "failed": 0,
+    "browserUsed": false
+  },
+  "pythonInstaller": {
+    "passed": 23,
+    "failed": 0,
+    "skipped": 2,
+    "skipReason": "PowerShell execution unavailable in Linux"
+  },
+  "portableNative": [
+    {
+      "test": "Layout",
+      "source": "native/GridInventory/tests/OuroborosLayoutTests.cpp",
+      "compile": 0,
+      "run": 0,
+      "output": "7 viewport shapes: unchanged square cells, 238 cells fully visible, unobscured plaque, vertical stats and exact socket/hitbox geometry passed\n"
+    },
+    {
+      "test": "Tooltip",
+      "source": "native/GridInventory/tests/OuroborosTooltipLayoutTests.cpp",
+      "compile": 0,
+      "run": 0,
+      "output": "Five original tier borders, one continuous material, typed Weight/Value ledger, intact frame/model aspect, complete UTF-8 text, long-description scroll and paired edge fitting at seven viewport shapes passed.\n"
+    },
+    {
+      "test": "Modal",
+      "source": "native/GridInventory/tests/OuroborosModalOcclusionTests.cpp",
+      "compile": 0,
+      "run": 0,
+      "output": "Modal occlusion: exact overlap, disjoint clips, foreground range isolation, callbacks and current-frame close/reopen lifecycle passed\n"
+    },
+    {
+      "test": "Frame",
+      "source": "native/GridInventory/tests/OuroborosNordicFrameTests.cpp",
+      "compile": 0,
+      "run": 0,
+      "output": ""
+    },
+    {
+      "test": "Compatibility",
+      "source": "tests/compatibility-r77.cpp",
+      "compile": 0,
+      "run": 0,
+      "output": ""
+    }
+  ],
+  "scaleform": {
+    "compiler": "MTASC 1.14",
+    "compiledAdapters": 3,
+    "newMetalSpriteExports": 24
+  },
+  "installer": {
+    "automaticCharacterSelectDetection": true,
+    "combinationsValidated": 20160,
+    "appearancePages": 9
+  },
+  "assets": {
+    "rasterFilesChecked": 1829,
+    "maximumEdge": 2560,
+    "newAlphaFrames": 9,
+    "transparentCentres": true,
+    "originalTierImagesUnchanged": true
+  },
+  "preview": {
+    "editions": [
+      "Silver",
+      "Crimson"
+    ],
+    "embeddedScriptsParsed": 176,
+    "sourceSynchronized": true,
+    "rendered": false,
+    "screenshots": 0
+  },
+  "windowsNativeBuilt": false,
+  "skyrimTested": false,
+  "pendingWindowsOutputs": [
+    "Interface/Ouroboros/dragon_script.swf",
+    "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI.TTF",
+    "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI_BOLD.TTF",
+    "SKSE/Plugins/GridInventory.dll",
+    "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI.TTF",
+    "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI_BOLD.TTF",
+    "SKSE/Plugins/OuroborosDialogue.dll",
+    "SKSE/Plugins/OuroborosHUD.dll"
+  ],
+  "browserLimitation": "Automatic approval review rejected the local preview route. No alternate browser path or generated screenshot was used."
+}

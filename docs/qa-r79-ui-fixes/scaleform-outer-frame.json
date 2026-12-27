@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "physicalSize": [
+    2048,
+    1152
+  ],
+  "approvedPngSha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+  "embeddedPremultipliedArgbPixelsExact": true,
+  "canonicalSealPoints": 318,
+  "sealInsetSourcePixels": 3,
+  "sourceGroundBoundaryMinimumAlpha": 249,
+  "proportionalRails": true,
+  "tiling": {
+    "passed": true,
+    "proportionalRails": true,
+    "actualAS2FunctionsExecuted": true,
+    "previewPieceStreamsMatch": true,
+    "maskCropTransformsMatch": true,
+    "wholeBraidPeriods": true,
+    "geometryFixtures": 14,
+    "comparedPieces": 522,
+    "maximumPieces": 68,
+    "maximumRealMenuAspectError": 0.012361336580086535,
+    "verticalTailCropsChecked": 28,
+    "perMenu": {
+      "inventory": {
+        "pieces": 38,
+        "maximumAspectError": 0.010720224897054154
+      },
+      "magic": {
+        "pieces": 42,
+        "maximumAspectError": 0.0033159312278631115
+      },
+      "journal": {
+        "pieces": 42,
+        "maximumAspectError": 0.007028032942667184
+      },
+      "stats": {
+        "pieces": 40,
+        "maximumAspectError": 0.002600606630211777
+      },
+      "system": {
+        "pieces": 40,
+        "maximumAspectError": 0.00287929975429968
+      },
+      "mcm": {
+        "pieces": 38,
+        "maximumAspectError": 0.012361336580086535
+      },
+      "container": {
+        "pieces": 40,
+        "maximumAspectError": 0.01208166833166846
+      },
+      "inspect": {
+        "pieces": 42,
+        "maximumAspectError": 0.009093740561763708
+      }
+    },
+    "helperSha256": "83819ae573e49fe150efa70dff3d6fb8eaa527d7c5c4b40acb5ebf7d53d8313e",
+    "rendererSha256": "1048aaf873fb668155ce5fe27e0dc47aa676c8d61e57c7c04a45df78e7d93c91"
+  },
+  "metalLibrarySha256": "53b1499da42cbc21dab1aa70be10702b3a6cd68a9686d3d60c9a21bd404ca12c",
+  "scaleformRendered": false
+}

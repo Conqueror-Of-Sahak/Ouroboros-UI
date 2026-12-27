@@ -1,0 +1,147 @@
+{
+  "revision": "R79",
+  "version": "R79 Weathered Silver \u2014 corrected6807 layout and slim tooltips",
+  "passed": true,
+  "utc": "2026-11-13T22:49:41.578864+00:00",
+  "scope": "Focused source/native/preview/artwork correction gates passed. Full Windows linking, browser and Skyrim execution are separate pending gates.",
+  "layoutAuthority": {
+    "reference": "authoring/reference-approved/6807.png",
+    "sha256": "f35ff5f6be98d28b92b93fb5e7c045f4b8a016825fb09723220971e9798b073b",
+    "contract": "authoring/approved-inventory-layout-r79.json",
+    "columns": [
+      "inventory",
+      "character/equipment",
+      "statistics"
+    ]
+  },
+  "gates": {
+    "portableNative": {
+      "passed": true,
+      "targetsPassed": 12,
+      "report": "docs/qa-r79-correction/native-summary.json",
+      "scope": "GCC portable targets and production functions with recording adapters"
+    },
+    "productionFunctions": {
+      "passed": true,
+      "countedCases": 594,
+      "tooltipCases": 360,
+      "additionalGridRecordingChecks": true,
+      "recoveredChromeDrawCommands": 20664,
+      "chromeViewports": 7,
+      "textureUploadSizes": 2,
+      "savedInventoryReflow": true,
+      "productionSourceHashesCurrent": true,
+      "preservedHandlers": 5,
+      "report": "docs/qa-r79-correction/native-summary.json"
+    },
+    "preview": {
+      "passed": true,
+      "focusedTests": 12,
+      "failed": 0,
+      "syntaxChecks": 8,
+      "htmlEditions": 2,
+      "embeddedCurrentModuleCopies": 20,
+      "report": "docs/qa-r79-correction/preview-summary.json"
+    },
+    "tooltipArtwork": {
+      "passed": true,
+      "regeneratedTiers": 5,
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "internalDividers": false,
+      "shippingCopies": 10,
+      "sourcePixelsEditedAfterGeneration": false,
+      "allActiveHashesMatch": true,
+      "originalsPreserved": true,
+      "report": "docs/qa-r79-correction/slim-tooltip-art.json"
+    },
+    "visualSourceReview": {
+      "passed": true,
+      "images": 3,
+      "sourceAndAssetHashesCurrent": true,
+      "report": "docs/qa-r79-correction/final-visual-review.json",
+      "scope": "Static source render with fixture content, not a browser or game screenshot"
+    },
+    "sourcePackageInputs": {
+      "passed": true,
+      "required": 716,
+      "supplied": 708,
+      "exactDeclaredMissingSet": true,
+      "pendingWindowsOutputs": [
+        "Interface/Ouroboros/dragon_script.swf",
+        "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI.TTF",
+        "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI_BOLD.TTF",
+        "SKSE/Plugins/GridInventory.dll",
+        "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI.TTF",
+        "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI_BOLD.TTF",
+        "SKSE/Plugins/OuroborosDialogue.dll",
+        "SKSE/Plugins/OuroborosHUD.dll"
+      ],
+      "report": "docs/qa-r79-correction/package-inputs.json"
+    },
+    "hudPreservation": {
+      "passed": true,
+      "filesChecked": 175,
+      "changed": 0,
+      "report": "docs/qa-r79-correction/hud-preservation.json"
+    },
+    "compiledAssetsPreservation": {
+      "passed": true,
+      "swfFilesChecked": 159,
+      "changed": 0,
+      "recompiledThisCorrection": false,
+      "report": "docs/qa-r79-correction/compiled-assets-preservation.json"
+    }
+  },
+  "behavior": {
+    "visibleGrid": [
+      10,
+      16
+    ],
+    "logicalRows": 24,
+    "baseCapacity": 153,
+    "maximumCapacity": 238,
+    "invalidPaddingCells": 2,
+    "conditionalRowScrolling": true,
+    "statsOnRight": true,
+    "identityAboveStats": true,
+    "tooltipContentSized": true,
+    "internalTooltipDividers": false,
+    "hoverReservesModelSpace": false,
+    "fullDetailsKeepsLiveModel": true,
+    "textShrinksForLongContent": false
+  },
+  "sourceSnapshots": {
+    "native/GridInventory/src/ui/Grid.cpp": "c2ad7770e8d4759390cc3aeaaed25b646c48d306da3cea020bd5c4d5af437e2c",
+    "native/GridInventory/src/ui/OuroborosConceptNavigation62.h": "9f5f1d43bf61615f0b9cd46ba91269d418d0565c6da2f03013cc47ef3aea8ab4",
+    "native/GridInventory/src/ui/OuroborosMenuTabs.cpp": "a02b92812a7645a0a6f66abf05482bcba3fa791c722e4227cf6e632dc6759df1",
+    "native/GridInventory/src/game/OuroborosParty.cpp": "75d18d0d5900f3651f70c8ca464ab58353a1d76570ce30a454c2db939cb6c326",
+    "native/GridInventory/src/game/OuroborosPortrait.cpp": "483885ff692238c676be3c45dc67539543371a9547f4dbcc11f8b0a12d17b7c5",
+    "native/GridInventory/src/ui/OuroborosStatsPanel.cpp": "d94ab1d944c755632f00e54193f81f830d801f2de4e99ec07ad6d9ed4cb515eb",
+    "native/GridInventory/src/ui/OuroborosItemTooltip.cpp": "988c1a081ed70302dcde90b3d37ba1c52c9daf3b1eb7ae1d9f287e16b7ac850c",
+    "native/GridInventory/src/ui/OuroborosSlimTooltipFrames79.h": "6335c2f27532b6e661144b0e2e3d49fd7ae87f3282c1c11e155c380baecf9ed8",
+    "native/GridInventory/src/ui/OuroborosTooltipContent79.h": "db0281adde0fcbb82d9da2f85d65e2897ed8338b05464b27ca3c474e470e507a",
+    "native/GridInventory/src/ui/OuroborosTooltipLayout.h": "6c5f004df81ce2d54a50011fa2f9dd532181b769318d5ae16cb589b6b3e631f6"
+  },
+  "historicalEvidence": {
+    "report": "docs/qa-r79/verification-before-layout-correction.json",
+    "buildNotes": "docs/qa-r79/BUILD-VALIDATION-before-layout-correction.md",
+    "qualification": "Earlier R79 counts are preserved as historical evidence and are not presented as checks rerun on this correction."
+  },
+  "windowsNativeBuilt": false,
+  "skyrimTested": false,
+  "browserRendered": false,
+  "gpuRendered": false,
+  "remainingGates": [
+    "Windows native DLL build and game-font extraction through RUN-ME.bat",
+    "Rendered browser review of both preview materials",
+    "Skyrim rendering, controller input, live data and performance"
+  ],
+  "externalArchiveValidation": {
+    "report": "Ouroboros_UI_R79_Package_Checks.json",
+    "scope": "The packager writes CRC and per-entry SHA256 evidence after building the final archives. Archive results are kept outside the source tree to avoid self-referential hashes."
+  }
+}

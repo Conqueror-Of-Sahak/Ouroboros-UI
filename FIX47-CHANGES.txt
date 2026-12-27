@@ -1,0 +1,50 @@
+FIX 47 CHANGES
+- Uses your latest edited black-green book-cover PNG, unchanged in colour,
+  throughout the shared menu surfaces in both material variants.
+- Backgrounds crop proportionally inside the frames. Compiled menu surfaces
+  compensate for unequal parent scaling; native panels use centred crop UVs.
+- Metal button caps and centre details retain their proportions. Plain rail
+  segments repeat instead of stretching. Metal and lettering are separate
+  from the surface, preserving their opacity.
+- Background transparency: Original, 50%, 60%, 70%, or 80%. At 80% transparency
+  the background is 20% opaque. Frames, text, icons and fluids remain opaque.
+- Dialogue choices now show A · Select and B · Exit, with keyboard prompts
+  when appropriate. Original dialogue selection and exit handlers remain.
+- Magic: LT / RMB equips left; RT / LMB equips right. E also equips right.
+  Powers and shouts use the voice slot. Two-handed spells retain their record's
+  equip slot. Separate hand-equip buttons have been removed.
+- D-pad left/right switches Spells, Powers, Shouts and Effects. LB/RB retains
+  the outer tabs. Mouse tabs remain clickable. Subtabs remain 15% smaller.
+- Journal emblems retain all eleven original category outlines and now carry
+  their metal frame and shared background. Their native ornament depth is
+  replaced after loading; category changes refresh during quest highlighting.
+- Known native decorative selection art is hidden while its replacement loads,
+  and restored if a skin fails to load. Native input/data and symbol fonts stay.
+- Square equipment positions, visible grids, locked X cells, carry-slot bonuses,
+  follower selection, character rotation, portraits, HUD and audio are retained.
+
+PREVIEW
+Open PC-Preview\START.html and choose Silver (default) or Crimson.
+Use the Background transparency selector on any scene. Dialogue has the Select
+and Exit prompts. Magic supports mouse hands and a standard gamepad. Select Xbox
+prompts manually before testing triggers/D-pad. The preview never automatically
+changes prompt mode in response to mouse or controller activity.
+Inventory remains a fixed grid. The right stick rotates/tilts the character;
+Pose is above its indicator. The mannequin, quests and stats are browser fixtures.
+Live spell models, actual equipped characters and original Dragon_script render
+in Skyrim; the browser cannot run those game renderers.
+
+VALIDATION AND LIMITS
+See docs\qa-fix47. Both-material browser checks, 133 controller/dialogue/installer
+checks, 21 FOMOD tests (all 480 combinations), exact-background checks, compiled
+AS2 skins, portable crop tests, and PowerShell source validation passed here.
+Grid tests check painted pixels, not just DOM counts: all 132 initial locked
+cells and 15 sample items remain visible, with progression and carry bonuses.
+The full Windows native build and Skyrim were NOT run in this environment.
+This source package contains no compiled SKSE DLLs. In-game timing, live model
+capture, remaining third-party visual conflicts and FPS still need testing.
+
+CREDITS
+Existing licences and attribution are retained. Inventory Reforged is not a
+runtime requirement. The existing third-party compatibility patches and game
+requirements are unchanged; this update adds no new third-party menu patch.

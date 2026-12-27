@@ -1,0 +1,17 @@
+{
+  "scripts": 102,
+  "embedded": {
+    "Ouroboros_Silver_Fix62_PC_Preview.html": {
+      "scriptCount": 89,
+      "assetURLsChecked": 278,
+      "missingAssetURLs": []
+    },
+    "Ouroboros_Crimson_Fix62_PC_Preview.html": {
+      "scriptCount": 89,
+      "assetURLsChecked": 256,
+      "missingAssetURLs": []
+    }
+  },
+  "errors": [],
+  "browserRendered": false
+}

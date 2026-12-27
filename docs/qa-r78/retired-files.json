@@ -1,0 +1,16 @@
+{
+  "revision": 78,
+  "reason": "Retire unused R77 arch after restoring original fitted architecture. Exact hashes only.",
+  "removed": [
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/character-arch.png",
+      "bytes": 1493800,
+      "sha256": "32a00f77c9eda6e811ea44119e04c67a2673d9fed6320248c48504179d7ec0ef"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r77/character-arch.png",
+      "bytes": 1493800,
+      "sha256": "32a00f77c9eda6e811ea44119e04c67a2673d9fed6320248c48504179d7ec0ef"
+    }
+  ]
+}

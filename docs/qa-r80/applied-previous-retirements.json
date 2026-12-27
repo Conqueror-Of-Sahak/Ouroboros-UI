@@ -1,0 +1,76 @@
+{
+  "removed": [
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r73/weathered-silver-frame.swf",
+      "sha256": "6cef4c6652930d733f0195c9e5f5883990edb240337868f85bcaa3613d4872b7",
+      "bytes": 269230,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r73/weathered-silver-frame.json",
+      "sha256": "18ed13656e61d28e52a2b16dbe474c820591fb5950f3908c4499eb17a1135f58",
+      "bytes": 6484,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r73/weathered-silver-frame.png",
+      "sha256": "23677aaa35489a1b872db6da3629bf540ccd6b9391c3359c5d7458ef5a23b43a",
+      "bytes": 290185,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r73/weathered-silver-frame.png",
+      "sha256": "23677aaa35489a1b872db6da3629bf540ccd6b9391c3359c5d7458ef5a23b43a",
+      "bytes": 290185,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r73/weathered-silver-frame.json",
+      "sha256": "18ed13656e61d28e52a2b16dbe474c820591fb5950f3908c4499eb17a1135f58",
+      "bytes": 6484,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r73/weathered-silver-frame.png",
+      "sha256": "23677aaa35489a1b872db6da3629bf540ccd6b9391c3359c5d7458ef5a23b43a",
+      "bytes": 290185,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/fog-off.png",
+      "sha256": "d04ffc12fd1e81547db76317683f6a154777589c910491edbd844866899dedee",
+      "bytes": 1343865,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/fog-black.png",
+      "sha256": "0f2688ce714eb4a52750e29dc975f8622405a538e94150f1ce0d6e27000a1c94",
+      "bytes": 1359141,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/fog-off.png",
+      "sha256": "cb81846fbaf5c1f3696b8134d603a5298df9814ff7c1a72b13bfd0ed0fbb3081",
+      "bytes": 1451236,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/fog-black.png",
+      "sha256": "9701964ca4ac45638636bb6d556c4ffe4b87814973436f98c4e8a93da3b07fd2",
+      "bytes": 1478858,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "installer/options/fog-black/SKSE/Plugins/OuroborosFog.ini",
+      "sha256": "8b2612d7003c77dd46ac61f8872ed9d73dc1c02bc06de25d11f6bc38ea275c5d",
+      "bytes": 31,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "installer/options/fog-off/SKSE/Plugins/OuroborosFog.ini",
+      "sha256": "c269c48b07765cdf9c271b97a642e2c6787556a18b1c7f3976adf0fc7f3e7d50",
+      "bytes": 31,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    }
+  ]
+}

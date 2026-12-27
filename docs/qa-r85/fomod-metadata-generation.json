@@ -1,0 +1,21 @@
+{
+  "revision": 85,
+  "passed": true,
+  "xmlFiles": [
+    {
+      "path": "installer/fomod/info.xml",
+      "currentSha256": "d0f90f32b7bbb918c3d871c6b1d79b044510ded39425e5af6e2be2f032fa08da",
+      "regeneratedSha256": "d0f90f32b7bbb918c3d871c6b1d79b044510ded39425e5af6e2be2f032fa08da",
+      "byteIdentical": true
+    },
+    {
+      "path": "installer/fomod/ModuleConfig.xml",
+      "currentSha256": "ed31e4f3f89533b9d2513be4da7e20cc2d6df2bca8c1e8840bb513d5d975d9ef",
+      "regeneratedSha256": "ed31e4f3f89533b9d2513be4da7e20cc2d6df2bca8c1e8840bb513d5d975d9ef",
+      "byteIdentical": true
+    }
+  ],
+  "powerShellExecutable": null,
+  "powerShellExecutionVerified": false,
+  "nativeInstallerBuilt": false
+}

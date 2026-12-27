@@ -1,0 +1,1 @@
+PASS: actual fog-morph C++ translation unit, real ImGui, typed platform declarations; not a Windows/HLSL build.

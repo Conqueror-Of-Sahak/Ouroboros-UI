@@ -1,0 +1,56 @@
+OUROBOROS UI — FIX62 R5 / SEQUENTIAL MORPH + SHARED HUD REVEAL
+
+EXISTING FULL FIX62 SOURCE
+1. Close the builder.
+2. Extract Ouroboros_Fix62_R5_Sequential_Morph_Update.zip directly INTO your
+   existing full source folder, beside RUN-ME.bat. Replace the matching files.
+3. Run RUN-ME.bat, then install the newly built Ouroboros_UI_PC_FOMOD.zip.
+This is a cumulative source update from the original complete Fix62 package.
+It includes the previous R3 and R4 fixes. Do not install this source ZIP in MO2.
+
+FRESH FULL SOURCE
+Download all FOUR Ouroboros_Fix62_Full_Source_Part_N_of_4.zip files from this
+revision. Extract all four into the SAME empty parent folder, then run
+Ouroboros_UI_Fix62_Full_Source/RUN-ME.bat. These are ordinary ZIP archives with
+complementary contents, not a numbered .001 archive. All four are required.
+
+CHANGES IN R5
+- Navigation dispatch waits for a completely dissolved source frame. The old
+  page/category stays active until that frame has been drawn. The actual action
+  runs once, then the destination UI forms in. There is no concurrent page
+  crossfade. Each exit and entry uses the existing 1075 ms duration.
+- Apply this ordering to owned top tabs, magic categories, native menu routing,
+  main/save/load actions, journal/system pages, confirmation and Back handlers.
+  Retain delayed native validation/save callbacks; consume repeat activation.
+- Initial loading/HUD/journal/confirmation paint waits for component masks.
+  Loading begins after the source action's exit; its UI then forms in.
+- After the game is ready, the resource HUD, native compass and quest UI share
+  one post-load reveal deadline. Prepare the browser artwork before starting
+  that clock. Native and browser components use the same duration and easing.
+- Replace the repeated flat bar polygons in loading and inventory stats with
+  the ACTUAL HUD blood/energy material images and continuous glass-depth shade.
+  Crop to preserve proportions, keep the material fixed as the fill changes,
+  and retain an almost-black unfilled ruby channel in the loading screen.
+- Refresh both material branches of the installer previews. Keep Perk Tree,
+  existing art/layout, ring shapes, fixed neighbours, crystal resource colours,
+  component-only masks, framed fills and the previous cumulative fixes.
+
+CHECKED
+Both material themes and main/loading assets compiled with MTASC. Loading
+progress timelines, masks and native AVM1 actions remain unchanged by the bar
+art replacement. The 29 engine-free native tests passed. Tests execute the
+actual AS2 handler bodies for exit-first dispatch, one-shot load/save/quit,
+Back, journal changes, delayed callbacks and the first-paint wait. Native fog
+render flow and actual bar draw calls passed against real ImGui declarations.
+Both material previews pass action-order checks and component-only visual
+checks; wallpaper pixels remain identical during the morph. The production
+HUD test uses live heartbeat updates and verifies one readiness deadline.
+All 24 Python and 18 Node installer checks passed. PowerShell validates 210
+supplied runtime inputs, dependency manifests, launcher and script syntax.
+
+LIMITS
+Windows DLL compilation, Skyrim execution and in-game FPS were not run here.
+Rebuild on Windows. Engine-driven teardown, gamepad input, Infinity UI/CNO and
+third-party menu callbacks still need verification in the installed game.
+The existing main texture remains 3840x2160, upscaled from its original
+1672x941 image-generation source; no new native-4K detail is claimed.

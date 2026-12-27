@@ -1,0 +1,4 @@
+Repaired 229 legacy installer files; restored 115 current paths.
+Original files preserved in: /workspace/scratch/885732773a1a/verification44-repair/full-fixture/build-recovery/legacy-installer-20261025-183802-059-ae7f8285
+FOMOD validated: all 96 choices preserve independent settings and undeclared base files.
+PASS: mixed legacy/current full installer, second run and actual package stager. DLL/font placeholders are confined to the test fixture; no native compilation claimed.

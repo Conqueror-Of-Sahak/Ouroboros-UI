@@ -1,0 +1,1 @@
+PASS: 60 actual AS2 quest cases (5 statuses × 12 categories), whole backing/frame/emblem/text masks, native exit visibility, queue calls and non-quest isolation

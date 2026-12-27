@@ -1,0 +1,18 @@
+✔ Silver: delivered direct links select existing current tabs (8.796264ms)
+✔ Silver: General Stats opens its page inside the System route (1.143761ms)
+✔ Crimson: delivered direct links select existing current tabs (8.937065ms)
+✔ Crimson: General Stats opens its page inside the System route (0.924235ms)
+✔ all routes raise the selected tab without stretching its dimensions (10.986062ms)
+✔ shared renderer restores visible clickable tabs, selected state and both prompt styles on every route (47.129949ms)
+✔ selected tabs move upward with identical artwork dimensions (17.474143ms)
+✔ reference navigation sends each route to the same renderer, including System and MCM (1.838985ms)
+✔ keyboard navigation focuses the visible destination icon, with all original handlers preserved (1.440683ms)
+✔ player portrait fallback is an actual face and capture never reinstates the old full panel (1.209409ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 281.140047

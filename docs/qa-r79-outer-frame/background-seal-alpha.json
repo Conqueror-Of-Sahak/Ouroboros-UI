@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "referenceSha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+  "oracle": "closed PNG-alpha topology projected through recorded native UVs; no generated seal contour reused",
+  "sources": {
+    "tests/approved-reference-chrome-r79.cpp": "a66ddb34439df632216dbe838fc46bb4aa5718db07de26045d84e85c03408d5d",
+    "tests/outer-background-seal-r79.py": "dbdeb3de9c02bf602106c2138d6be2d8e44783d4063dbae9e9fa55b3c0881538",
+    "native/GridInventory/src/ui/OuroborosConceptInventory62.h": "c4974edecfb9c912baed0b0813bbec1e6431de750828a596335790bf46ce12b7",
+    "native/GridInventory/src/ui/OuroborosOuterFrame79.h": "ff7ac5d4a01253d06daff6132996ae26b4dfb7639c11d94648f4ee98e35185ec",
+    "native/GridInventory/src/ui/OuroborosLayout.h": "668f6207b7fa04a6602fb549f14bc2cdded6bdafd6dd39442031b9e647726ec2"
+  },
+  "viewports": [
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "actualOuterTiles": 42,
+      "underlayQuads": 626,
+      "groundPixels": 691586,
+      "sealedCornerPixels": 25615,
+      "exteriorSpillPixels": 0,
+      "unfilledCornerPixels": 0,
+      "rectangularRegressionPixelsDetected": 308
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "actualOuterTiles": 42,
+      "underlayQuads": 626,
+      "groundPixels": 1555484,
+      "sealedCornerPixels": 59149,
+      "exteriorSpillPixels": 0,
+      "unfilledCornerPixels": 0,
+      "rectangularRegressionPixelsDetected": 741
+    },
+    {
+      "viewport": [
+        2560,
+        1440
+      ],
+      "actualOuterTiles": 42,
+      "underlayQuads": 626,
+      "groundPixels": 2764080,
+      "sealedCornerPixels": 105640,
+      "exteriorSpillPixels": 0,
+      "unfilledCornerPixels": 0,
+      "rectangularRegressionPixelsDetected": 3699
+    },
+    {
+      "viewport": [
+        3840,
+        2160
+      ],
+      "actualOuterTiles": 42,
+      "underlayQuads": 626,
+      "groundPixels": 6215603,
+      "sealedCornerPixels": 243021,
+      "exteriorSpillPixels": 0,
+      "unfilledCornerPixels": 0,
+      "rectangularRegressionPixelsDetected": 11753
+    },
+    {
+      "viewport": [
+        3440,
+        1440
+      ],
+      "actualOuterTiles": 42,
+      "underlayQuads": 626,
+      "groundPixels": 2764080,
+      "sealedCornerPixels": 105640,
+      "exteriorSpillPixels": 0,
+      "unfilledCornerPixels": 0,
+      "rectangularRegressionPixelsDetected": 3699
+    },
+    {
+      "viewport": [
+        1600,
+        1200
+      ],
+      "actualOuterTiles": 42,
+      "underlayQuads": 626,
+      "groundPixels": 1103025,
+      "sealedCornerPixels": 41280,
+      "exteriorSpillPixels": 0,
+      "unfilledCornerPixels": 0,
+      "rectangularRegressionPixelsDetected": 512
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "actualOuterTiles": 42,
+      "underlayQuads": 626,
+      "groundPixels": 452702,
+      "sealedCornerPixels": 16211,
+      "exteriorSpillPixels": 0,
+      "unfilledCornerPixels": 0,
+      "rectangularRegressionPixelsDetected": 211
+    }
+  ],
+  "gpuRendered": false,
+  "browserRendered": false,
+  "skyrimTested": false
+}

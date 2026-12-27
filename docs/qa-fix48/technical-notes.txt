@@ -1,0 +1,49 @@
+Ouroboros UI Fix48 technical notes
+
+Asset inputs
+The brighter selection master is hsdhdsr.png; the repeated hsdhdsr(1).png
+has the identical SHA-256. The approved background remains the prior image:
+Weathered black-green book cover with ornate border(3).png has the same bytes
+as the approved version (2). Neither source is recoloured or stretched.
+The copied sword archives have identical SHA-256
+36b48aaaa3777334bb86cd5408e8d4c3196b73accf73c13eb8f7fe0944c033df.
+Runed Iron Sword maps to meshes/weapons/fourironswords/engraved_knotwork.nif.
+The painted adaptation uses the archive's actual four-sword preview reference.
+The attempted gvjf(1).jpg was unavailable; readable gvjf.jpg supplied the pose.
+
+Loading implementation
+Five loading panels now use Art.carved, with an independent clip mask and
+aspect compensation. No full-screen opaque overlay obscures the game model.
+The existing 1004 indicator symbol now has 300 transform keyframes at 30fps.
+It contains two fixed textures, one waterline mask and a cosine translation.
+A low-opacity crop of the painted mist is static below the model. No bitmap is
+reloaded per frame. No rotation is applied. Native original AVM1 actions remain
+byte-identical; only existing approved decorative drivers are added.
+Model scaling executes once at SKSE DataLoaded via TESLoadScreen.LoadNIFData.
+Null models, zero/nonfinite/negative scales and duplicate data pointers are
+handled. Model paths, original game record files and translations are unchanged.
+API checked against pinned CommonLibVR commit
+0e167dd4c3981d586a53953e2c1a608e2c4ccedf, include/RE/T/TESLoadScreen.h and
+TESDataHandler.h. No per-frame world scan is added.
+
+Selections
+The brighter master is sampled directly. Native and browser corners keep
+uniform scale, with cropped repeated edge sections. Irregular inventory item
+boundaries still follow occupied cells; the grid and locks remain intact.
+The new AS2 selector library compensates parent X/Y scale at load and when its
+layout changes. Unchanged dimensions are cached; it has no onEnterFrame handler.
+Original native input and mouse hit areas are retained.
+
+Anti-aliasing limit
+Current SWF bitmap fills already use the smoothed 0x41 sampler. Native ImGui
+edges and texture mip sampling remain enabled. This update adds no blur or
+sharpening and makes no TAA changes. These paths do not establish anti-aliasing
+for Skyrim's separate loading-screen 3D renderer. An in-game render diagnosis
+is still required; this issue is explicitly unresolved.
+
+Build
+Authoring: python authoring/build_fix48.py --mtasc PATH --std PATH
+The full source ships compiled SWFs; RUN-ME.bat requires only the documented
+Windows native build toolchain. MTASC receives its bitmap library uncompressed
+and the resulting movie is recompressed after compilation.
+No new external mod/menu patch or runtime dependency was introduced.

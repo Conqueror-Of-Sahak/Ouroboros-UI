@@ -1,0 +1,45 @@
+CRIMSON RELIC OUROBOROS - UI FIX 25
+
+ORB AND POTION HOUSING
+The three fixed potion wells now meet the orb resource assembly through a
+fitted Ouroboros Crimson mounting joint. The potion surround remains visible
+beside the rings instead of being cut away behind them. Matching carved
+details finish the magicka and stamina channel ends. The orb health readout,
+blood fill, potion models, counts, selection glow and controls are retained.
+
+STAMINA AND STATUES
+The pale glow outside the stamina ring is removed. The green fill and flowing
+animation remain. Dragon, Paladin and Kawa have restrained deep crimson
+accents in both Orb and Crystal Bars layouts. Their weathered marble, figure
+identities and existing sculpted frame connections remain the design basis.
+The original v23 artwork is retained alongside the selected v25 edits.
+
+PRESERVATION
+This release changes HUD presentation and its release metadata. The Fix 24
+Engraved typeface, inventory/HUD/loading XP frames and current/required XP,
+shared enchantment rail, separate shout cooldown, no visible LT/RT labels,
+controller colors, compass support, inventory/menu/dialogue art, native game
+logic and six FOMOD selections are retained. Crystal Bars keep their slim
+smooth resource fills. No game input, item use or progression is reassigned.
+
+BUILD AND INSTALL
+The smaller Update_From_Fix_24 ZIP applies to a complete Fix 24 source kit.
+Extract into that kit on F:, replace matching files and keep .build caches.
+For an older or incomplete kit, extract the complete Fix 25 source kit instead.
+Run RUN-ME.bat. Its persistent console and startup/error logs are retained;
+only the release labels and expected archive filename advance to Fix 25.
+Build/cache remains on F:, existing temporary paths on D:, and native build
+parallelism is unchanged. Install the freshly completed
+dist\Ouroboros_UI_AIO_v0.1_UI_Fix_25_FOMOD.zip through MO2.
+Choose Crystal Bars or Orb, then Dragon, Paladin or Kawa. All six choices retain
+the complete required UI package. See START-HERE.txt for the existing setup.
+
+VALIDATION AND LIMITS
+FOMOD metadata version is 0.1.25; native OuroborosHUD DLL source remains 0.4.15.
+This deliverable is a source/native build kit. Windows DLL compilation and
+in-game verification cannot run in this environment. The included Windows
+builder creates the installable FOMOD after its normal checks succeed.
+The standalone preview uses sample state and sample potion artwork; live
+installed potion images still require a normal inventory render in Skyrim.
+See UI-FIX-25-VALIDATION.json for source hashes, preservation checks and preview
+results. QA captures and unselected generation candidates are not packaged.

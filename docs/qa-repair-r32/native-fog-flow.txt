@@ -1,0 +1,1 @@
+PASS: production capture ordering, page/category scopes, live navigation/mist, unchanged category frames, changing frame capture, HUD curve, full exits, hitch, first-frame clock, rapid retarget, resize, GPU failure and zero idle passes

@@ -1,0 +1,73 @@
+{
+  "label": "Portable source tests; no Skyrim or native DLL execution",
+  "results": [
+    {
+      "name": "OuroborosMagicRulesTests",
+      "compile": 0,
+      "command": [
+        "g++",
+        "-std=c++20",
+        "-O2",
+        "-I",
+        "/tmp/ouroboros-r85-dd0598cc2770/Ouroboros_UI_R85/native/GridInventory/src",
+        "/tmp/ouroboros-r85-dd0598cc2770/Ouroboros_UI_R85/native/GridInventory/tests/OuroborosMagicRulesTests.cpp",
+        "-o",
+        "/workspace/scratch/dd0598cc2770/r85-native-parity-checks/OuroborosMagicRulesTests"
+      ],
+      "run": 0,
+      "stdout": "Original-outline parser, counters, truncation, pagination and layout checks passed.\n",
+      "stderr": ""
+    },
+    {
+      "name": "OuroborosPerkPreviewTests",
+      "compile": 0,
+      "command": [
+        "g++",
+        "-std=c++20",
+        "-O2",
+        "-I",
+        "/tmp/ouroboros-r85-dd0598cc2770/Ouroboros_UI_R85/native/GridInventory/src",
+        "/tmp/ouroboros-r85-dd0598cc2770/Ouroboros_UI_R85/native/GridInventory/tests/OuroborosPerkPreviewTests.cpp",
+        "-o",
+        "/workspace/scratch/dd0598cc2770/r85-native-parity-checks/OuroborosPerkPreviewTests"
+      ],
+      "run": 0,
+      "stdout": "Custom perk routing, directional navigation, confirmation, live source freshness, model warming and current preview geometry passed\n",
+      "stderr": ""
+    },
+    {
+      "name": "OuroborosLootTests",
+      "compile": 0,
+      "command": [
+        "g++",
+        "-std=c++20",
+        "-O2",
+        "-I",
+        "/tmp/ouroboros-r85-dd0598cc2770/Ouroboros_UI_R85/native/GridInventory/src",
+        "/tmp/ouroboros-r85-dd0598cc2770/Ouroboros_UI_R85/native/GridInventory/tests/OuroborosLootTests.cpp",
+        "-o",
+        "/workspace/scratch/dd0598cc2770/r85-native-parity-checks/OuroborosLootTests"
+      ],
+      "run": 0,
+      "stdout": "Generic records, five at-rest engravings, schools and 511 occupancy masks passed.\n",
+      "stderr": ""
+    },
+    {
+      "name": "OuroborosInventoryViewportTests",
+      "compile": 0,
+      "command": [
+        "g++",
+        "-std=c++20",
+        "-O2",
+        "-I",
+        "/tmp/ouroboros-r85-dd0598cc2770/Ouroboros_UI_R85/native/GridInventory/src",
+        "/tmp/ouroboros-r85-dd0598cc2770/Ouroboros_UI_R85/native/GridInventory/tests/OuroborosInventoryViewportTests.cpp",
+        "-o",
+        "/workspace/scratch/dd0598cc2770/r85-native-parity-checks/OuroborosInventoryViewportTests"
+      ],
+      "run": 0,
+      "stdout": "153 fixed cells,76 capacity locks, 77 starting usable cells; focus and wheel cannot expose removed rows.\n",
+      "stderr": ""
+    }
+  ]
+}

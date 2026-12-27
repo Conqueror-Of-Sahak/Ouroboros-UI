@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "targets": [
+    "OuroborosTextureMetricsTests",
+    "recovered-silver-r79"
+  ],
+  "compileExitCodes": [
+    0,
+    0
+  ],
+  "runExitCodes": [
+    0,
+    0
+  ],
+  "recordingDrawCommands": 20664,
+  "viewports": 7,
+  "silverUploadSizes": 2,
+  "assertionsEnabled": true,
+  "windowsNativeBuilt": false,
+  "gpuRendered": false,
+  "logs": [
+    "texture-metrics.log",
+    "recovered-silver.log"
+  ]
+}

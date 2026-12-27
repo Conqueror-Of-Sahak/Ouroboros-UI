@@ -1,0 +1,31 @@
+FIX 33 - LIQUID AND CRYSTAL RESOURCE SURFACES
+
+Cause found
+The Fix23 hud-design.css override explicitly removed bitmap, facet and repeating
+fill textures from Bars. That rule survived Fix32 and hid the older faceted fill.
+Orb liquid textures and their CSS motion remained in the source; a missing Orb
+animation in Skyrim has not been independently reproduced in this environment.
+
+Changes
+- Health Bars now use the Orb blood-depth bitmap. Magicka and Stamina use the same
+  blue and green liquid bitmaps as the Orb's live arc channels.
+- Three small clipped liquid layers move beneath faceted crystal faces. The live
+  width of the existing fill remains the sole authority for the resource value.
+- Orb liquid drift is more visible. Subtle glass facets now refract light above
+  the blood and both colored arc liquids, inside their existing live-value clips.
+- Zero values, delayed damage/phantom, survival penalties, resource flashes and
+  health values retain the existing reducer and aperture behavior.
+- Motion uses CSS transform and opacity only. No new timer, requestAnimationFrame,
+  native task, browser interop call, canvas or SVG filter animation was added.
+- Hidden, inactive-layout, paused and reduced-motion surfaces stop animation.
+- Existing frame/statue/potion geometry, six layout/character combinations,
+  native input, and the Fix32 native performance work remain unchanged.
+- Native version remains 0.4.16; frontend is 0.4.16-ui-fix33.
+
+Checks performed
+Existing HUD renderer compatibility, HUD integration and frontend performance
+checks pass. They include live-value/texture-clip alignment at zero/partial/full
+values, all six layout/character selections, stale-packet visibility rejection,
+and zero DOM mutations across 300 identical settled packets. Source/runtime HUD
+copies match byte for byte. These are source/harness checks, not an Ultralight or
+Skyrim performance measurement; in-game motion and frame cost still need checking.

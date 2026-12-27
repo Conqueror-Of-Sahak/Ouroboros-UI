@@ -1,0 +1,15 @@
+Native implementation API references
+
+Source code is based on the supplied Ouroboros archives. The new dialogue bridge
+also uses the published CommonLibSSE-NG API documentation:
+
+https://ng.commonlib.dev/structSKSE_1_1PluginVersionData.html
+https://ng.commonlib.dev/classRE_1_1MenuTopicManager.html
+https://ng.commonlib.dev/classRE_1_1SubtitleManager.html
+https://ng.commonlib.dev/classRE_1_1NiCamera.html
+https://ng.commonlib.dev/classRE_1_1TESCamera.html
+https://ng.commonlib.dev/classRE_1_1BSGraphics_1_1Renderer.html
+
+The projects pin their CommonLib commits in CMakeLists.txt. Published API docs
+cannot substitute for compiling those exact dependencies or testing in Skyrim.
+Build-AIO.ps1 fetches the pinned sources and stops if compilation fails.

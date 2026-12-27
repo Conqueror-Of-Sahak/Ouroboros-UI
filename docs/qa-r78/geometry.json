@@ -1,0 +1,102 @@
+{
+  "passed": true,
+  "statLabelsMeasured": [
+    {
+      "label": "HEALTH",
+      "font": 13.8,
+      "advance": 61.35,
+      "width": 70
+    },
+    {
+      "label": "MAGICKA",
+      "font": 13.8,
+      "advance": 70.85,
+      "width": 75
+    },
+    {
+      "label": "STAMINA",
+      "font": 13.8,
+      "advance": 69.49,
+      "width": 77
+    },
+    {
+      "label": "ARMOR",
+      "font": 13.8,
+      "advance": 56.19,
+      "width": 69
+    },
+    {
+      "label": "DAMAGE",
+      "font": 13.8,
+      "advance": 66.22,
+      "width": 73
+    },
+    {
+      "label": "CARRY SLOTS",
+      "font": 11.2,
+      "advance": 83.57,
+      "width": 84
+    },
+    {
+      "label": "FIRE",
+      "font": 13.8,
+      "advance": 35.49,
+      "width": 111
+    },
+    {
+      "label": "FROST",
+      "font": 13.8,
+      "advance": 49.94,
+      "width": 117
+    },
+    {
+      "label": "SHOCK",
+      "font": 13.8,
+      "advance": 53.67,
+      "width": 111
+    },
+    {
+      "label": "POISON",
+      "font": 13.8,
+      "advance": 58.89,
+      "width": 117
+    },
+    {
+      "label": "HEALTH REGEN.",
+      "font": 13.2,
+      "advance": 117.54,
+      "width": 137
+    },
+    {
+      "label": "MAGICKA REGEN.",
+      "font": 13.2,
+      "advance": 126.62,
+      "width": 137
+    },
+    {
+      "label": "STAMINA REGEN.",
+      "font": 13.2,
+      "advance": 125.32,
+      "width": 137
+    },
+    {
+      "label": "SEPTIMS",
+      "font": 15.5,
+      "advance": 75.31,
+      "width": 85
+    }
+  ],
+  "perkCaptionsChecked": [
+    "Armsman",
+    "Fighting Stance",
+    "Savage Strike",
+    "Critical Charge"
+  ],
+  "overlappingPerkCaptions": 0,
+  "grid": [
+    17,
+    14
+  ],
+  "cell": 42.25,
+  "browserRendered": false
+}

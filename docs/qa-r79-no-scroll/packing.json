@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "playerInventories": 15,
+  "sideItems": 42,
+  "followerItems": 502,
+  "output": "15 migrated inventories retain every item and owned-cell bounds.42 Quest/Keys and502 follower records retained; excess never changes visible geometry.",
+  "sources": {
+    "native/GridInventory/src/ui/Grid.cpp": "58f25e33ec6773e3a5a8894cce0f98eedf45fc94c53df0df01d87addf9c51edb",
+    "native/GridInventory/src/ui/OuroborosProfile.h": "74c2499a82c1fbecf23edbd5f70ef9528c69036bfdd2055166bd388d924e7c11",
+    "native/GridInventory/src/ui/OuroborosInventoryViewport.h": "503ee65cfb28635db513be08f97b2311176ef1ec7db8a9a7c889465d715b3b7d",
+    "native/GridInventory/src/game/OuroborosPartyRules.h": "4a3afe48744f5d3cac5bb14e4a03546e3b61b28d563d21596b85cb80e88c66b0"
+  },
+  "gameTested": false
+}

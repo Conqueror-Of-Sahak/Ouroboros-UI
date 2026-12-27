@@ -1,0 +1,470 @@
+{
+  "label": "Static source layout check",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "renderer": "Inkscape SVG rasterization",
+  "browserRendered": false,
+  "skyrimTested": false,
+  "interim": false,
+  "tooltipIncluded": true,
+  "productionFunctions": [
+    "approvedGeometry79",
+    "approvedChrome79",
+    "inventoryTab79",
+    "OuroborosTooltipContent79::Fit",
+    "OuroborosTooltipLayout::PlaceOverCharacter",
+    "compactShell79",
+    "lockedCell79",
+    "updateRange",
+    "navigationLayout79",
+    "footerSync",
+    "footer",
+    "samplePortrait79",
+    "OuroborosCrystalBar::Draw"
+  ],
+  "fixtureContent": "Existing offline preview portraits, live actor placeholder and subdued inventory-world-r75 background; representative explicit fixture stats and input labels.",
+  "tooltip": {
+    "tier": 0,
+    "mode": 0,
+    "outer": [
+      0,
+      0,
+      284.7550049,
+      214.5143127
+    ],
+    "placed": [
+      832.0012207,
+      536.5889893,
+      284.7550049,
+      214.5143127
+    ],
+    "body": [
+      38.76340866,
+      38.76340866,
+      207.2281799,
+      136.9874878
+    ],
+    "contentHeight": 136.9874878,
+    "maxScroll": 0,
+    "titleSize": 25.34999847,
+    "bodySize": 26.32499886,
+    "padding": 38.76340866,
+    "rules": [
+      32.17499924
+    ]
+  },
+  "geometryContract": "authoring/approved-inventory-layout-r79.json",
+  "geometry": {
+    "factor": 1.1477151965993624,
+    "offset": [
+      0.5100956429330381,
+      0.0
+    ]
+  },
+  "assetSha256": {
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/inventory-world-r75.png": "ab0f36ce1a3cf140caa9927850fc9dbdf33822f1189003859dcc4c0a2ff85972",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/approved-inventory-reference.png": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/02_Inventory.png": "eee4a59e8831e22041953858fc603273ede3f011b4a9f33c4a9fbb14cd4fce8b",
+    "PC-Preview/preview-assets/reference-r41/portrait_player_r41.png": "a933d4f65627d3b950e3b8c00e6c3b05dbb9f0b53e5e2639bdd148347bc2478a",
+    "PC-Preview/preview-assets/reference-r41/portrait_inigo_r41.png": "f1d4e86927bad5306840f8363ea881f730a0e26e1756cdca76bbd48db9f180ce",
+    "PC-Preview/preview-assets/reference-r41/portrait_lucien_r41.png": "e9e1e2d6899175f6721d9b0fd1d3a33e9a63456b8bdb45d860828fa253fdfd0e",
+    "PC-Preview/preview-assets/reference-r41/portrait_auri_r41.png": "082768d26e82a5e19e8552a2b4f363d83a6ee885cb67965160b41cb161fb14e4",
+    "PC-Preview/preview-assets/reference-r41/portrait_serana_r41.png": "313407a83859ee113a04304bdd558d0fee1eafbe5e60f55ef39917adf051d564",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/field-book.png": "e9c32604c6c575c81fbb083de3bb98eea03c9854cc9f247d36be5a4a6ba39e21",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/hud-energy-liquid-v20.png": "5505575780be3b7f1ea67f8e0b8ae6c4e69a1cf5bf0bba3e8537ec0519b55b01",
+    "PC-Preview/preview-assets/r79/approved-inventory-reference.png": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1"
+  },
+  "sourceSha256": {
+    "PC-Preview/concept-inventory-r62.css": "baf42e63dd8cc5cb0ab4fa6dd3e4af721cb79d6ebbe9c675e1bb75d6210fe2c2",
+    "PC-Preview/concept-inventory-r62.js": "a4b04cdca5dc8c509353b83b57a0c7b7754522ad7f9a9364448c677288198d6c",
+    "PC-Preview/concept-tooltip-r63.css": "768f523b49148a961961d358388bb3203771d420fd252c0c6d397d0ecff73166",
+    "PC-Preview/concept-tooltip-r63.js": "71a78ac91ee1b465012f530eb30fbfad9124129782533c648b2791e9751d655b",
+    "PC-Preview/fix43-party.js": "b909a77bce436ec99045747c74536862e9b803d0a6e45cca088c22c25f8c106e",
+    "PC-Preview/nordic-frame-r71.js": "12091c0704ded042bea8379f6509e482f522dc46ddc4bb40c1f300d15b74790a",
+    "PC-Preview/preview-core-r45.js": "5cc1560fe5b6df7c0f93750285e6cae562b3bb58df1b2ad41467c6b494fe9a07",
+    "PC-Preview/reference-layout-r34.js": "e93a5befecd9c195b6b69462aecc424c50877936ac29e45a51d58b991457a856",
+    "authoring/approved-inventory-layout-r79.json": "94b071a864b488cb3b3af1c0e00b70c6b3f802cb5e27a8aafa2255b2d782283f",
+    "authoring/approved-reference-chrome-r79.json": "6ed78d6b4e93095b2be8f164656bf655b3c5b3f0fcb052cd7527249f9413d75e",
+    "authoring/approved-reference-chrome-r79/GlyphArmor.json": "75f56c4283d2e9cbe8f93130c2b00775fa1bbfc699367eadd17cd7816a8b16cd",
+    "authoring/approved-reference-chrome-r79/GlyphCarry.json": "5a36e19f7bc363b40fbe9143ad2ea93ff1bf460862fc11f19ae61cbacf892988",
+    "authoring/approved-reference-chrome-r79/GlyphDamage.json": "47dbd1830d818f23f436e3fe99bfd94bfb390ad65ca80aad4ae32ade7926b69c",
+    "authoring/approved-reference-chrome-r79/GlyphFire.json": "215db48bcbf79bacdfec343946febb230441853b7729805de3e1546cd94d0a23",
+    "authoring/approved-reference-chrome-r79/GlyphFrost.json": "1e98a8397a04d818e426cbf4742c92a31d212658eaeb8bc766234a499a18a989",
+    "authoring/approved-reference-chrome-r79/GlyphHealth.json": "be3dd8ffb1079e197c190667c6448e7408cce686abf24bdb4bb618fd0667b3e6",
+    "authoring/approved-reference-chrome-r79/GlyphMagicka.json": "705ecced8bcb3edab2a896bfa6dd41dc30602d62b09e1bb9dcc98537e9f9809d",
+    "authoring/approved-reference-chrome-r79/GlyphPoison.json": "55513cf8e615c9327b39bddf2baaacf337b2610b23579fefde11ae53886ac210",
+    "authoring/approved-reference-chrome-r79/GlyphShock.json": "e4ddc011c6af7f4c61b6115528e0d6ee45e080c7195f4cf197e8e1193ec42235",
+    "authoring/approved-reference-chrome-r79/GlyphStamina.json": "85dcd98976a00b90c21029a3a9790cd7ece40f6b3edcff2b812df97c0f125ac6",
+    "authoring/approved-reference-chrome-r79/IdentityPortrait.json": "21b333ccddd2e8fca5658e71ea2ccd8eeeae4ae07b8870130ba4d9aeae188844",
+    "authoring/approved-reference-chrome-r79/IdentityXP.json": "05c5037c727d0c4e95543100592f9e7cadff4cd04758c435fbfc342c49f50e1e",
+    "authoring/approved-reference-chrome-r79/Stats.json": "169db516f95083578a4d949f0c3df5418fd95bac270050eea9ae93f26e25da18",
+    "authoring/approved-reference-chrome-r79/equipmentArch.json": "912ec425289371db43f1d2b53ff0baa8d4599723dd2281b2c4b154614a0ff47a",
+    "authoring/approved-reference-chrome-r79/equipmentBase.json": "fea2cd5b5044974e093d3459c972097fbad231ef3e8c610931a818c6db65a89f",
+    "authoring/approved-reference-chrome-r79/grid.json": "734c9a7f2d1096a6ad57a7c5aec517d26066f1cf5111a637d8a5228bdcaaa285",
+    "authoring/approved-reference-chrome-r79/outer.json": "74fa72d6193054b9c5b2cd000b88c3f9ed68f7236d99e6d5efd058aa7fc3644b",
+    "authoring/approved-reference-chrome-r79/party0.json": "fcca8eb4e685401da626f305670575cdb34bff8059941a7455b0fa53b32f68a5",
+    "authoring/approved-reference-chrome-r79/party1.json": "98194016aca6f096a16147842f1517eac056d58eb6e924830f8a77f545e39d88",
+    "authoring/approved-reference-chrome-r79/party2.json": "69e7acfe6a5d84cc1b47ad2e1680c06eefe1aa58b3ee6ed24c825b1b7ee773fa",
+    "authoring/approved-reference-chrome-r79/party3.json": "9526237659cfd8baacc34e32b302018f29b016d0b2910979e0bee96cfde6e60b",
+    "authoring/approved-reference-chrome-r79/party4.json": "e209fd2bfac554a0ac8a1af24a6dfd5ea5a811b4c3955486cb463d9fd8591b09",
+    "authoring/approved-reference-chrome-r79/tab0.json": "13eb55d1a6253aedc4b6738bc0e2d264c809790558e21ac5eac3d8a1052f550e",
+    "authoring/approved-reference-chrome-r79/tab1.json": "71b0aa9533f4251c6e4451a033759b23db2238dd8b89bc3953e34b5a06c035bc",
+    "authoring/approved-reference-chrome-r79/tab2.json": "3ee55031b4684dcdab3dc6635ab576f882bda7c3c83c4a7753caecfadb13178b",
+    "authoring/approved-reference-chrome-r79/tab3.json": "d493ef088bb46474026fd26f276293936153e45e9a8ad7b838dd81f32e6e6cc0",
+    "authoring/approved-reference-chrome-r79/tab4.json": "cafb3a5c39fa342368c2a289423326353d9843b863e9714ab833f7b55d2e3001",
+    "authoring/approved-reference-chrome-r79/tab5.json": "2a2fc79bff10ad0ca29b2b13a37856206e8b525b3b6f4b9cd2220b8c3fb8104b",
+    "authoring/approved-reference-chrome-r79/tab6.json": "cf1dd2826b6c14c6c4b85c8ef06c8cc80d960d40a5e404cd04ae77d999769159",
+    "authoring/approved-reference-chrome-r79/tooltip.json": "2508740ff87eb3f00676035f4c1eb2fbe1381c5d954cc4bebc81bcdcb07ffea1",
+    "authoring/approved-reference-chrome-r79/underlay.json": "c59739a25b23258f775bef841f9a01feaa5919e6420e38dc28f1abf2f8c8518e",
+    "authoring/concept-inventory-r62.json": "0065e7f65e13cc2bce6514d18148eea33e59ddf203554a39499ec48fb830c2f8",
+    "authoring/recovered-silver-r79.json": "7359172f7fcb836d6715a84f3da9151031ec085bdb14eb016085572835d9575a",
+    "authoring/render_static_inventory_r79.py": "5ed8cceed3307bec4e1c9dd39719e4f9175137bf55d1677057e8d82b0de9b50f",
+    "authoring/render_static_tooltips_r79.py": "becab747394b51eebc1e788f79c0b0ed5243f0b85ff44e5f27563fd3b64865c0",
+    "native/GridInventory/src/ui/Grid.cpp": "c85d65c13cbba03102973b61baf8539a55b5b3905c7b2f353406a71f1328f43a",
+    "native/GridInventory/src/ui/OuroborosApprovedReference79.h": "dbba23641312922a605cdc4d6cbc522177e7437760f5a9263799b3a45bd499ba",
+    "native/GridInventory/src/ui/OuroborosApprovedReferenceRenderer79.h": "04e2bcf14aa612193accb1e576a4d9686f1ace1ec1b3fcf13e9d3cefd268b2cb",
+    "native/GridInventory/src/ui/OuroborosConceptInventory62.h": "d6e7a170ff23e4a301f4c8fee9309ec02ae797cc2d0152caed57e84d19d64ebb",
+    "native/GridInventory/src/ui/OuroborosConceptNavigation62.h": "48fab129c054cee4ac4ee572d81da105f32831d7f598ef94ab5d0dfb688c2702",
+    "native/GridInventory/src/ui/OuroborosCrystalBar.h": "0ee4c8aea64e794590f637e2f226823a9c2d2f85d1843cc3a27075547fb78c17",
+    "native/GridInventory/src/ui/OuroborosInventoryLayout79.h": "afa4716858c31b21a4459a10beaa8ebfcc3af4952068035bf1f8f8f3d01e951c",
+    "native/GridInventory/src/ui/OuroborosInventoryViewport.h": "aa737c44fe7ababce948c0a600ffb2b5dcd3d685be2868f9f8e07e4f0ad15a15",
+    "native/GridInventory/src/ui/OuroborosItemTooltip.cpp": "8cf187fe69aa77f373c2af803896312a24c4c5680f80c409d0111cafc7913a9c",
+    "native/GridInventory/src/ui/OuroborosLayout.h": "00262b64331c959e189018de5ac8dcf3933a16d660ae278a4fdb14eff82b8fdf",
+    "native/GridInventory/src/ui/OuroborosStatsPanel.cpp": "71ce614740d09aa583a0b9f62ed733a2d882a1e702d22284ce7bade45c36837a",
+    "native/GridInventory/src/ui/OuroborosTooltipContent79.h": "6fddee779506a13a08f7520c449dfd1dd362e5091da22b87f46707eab5238e11",
+    "native/GridInventory/src/ui/OuroborosTooltipLayout.h": "6c5f004df81ce2d54a50011fa2f9dd532181b769318d5ae16cb589b6b3e631f6",
+    "native/GridInventory/src/ui/OuroborosTooltipStyle79.h": "41e6a9ecb7bfe6b419ad5573ce80ff233e4fdc08e2ccf4d0bf6ce759dffeee36",
+    "tests/tooltip-native-r79.py": "6779b54d303372715d8b41f7dd907de784eb6fc7a4394faa41083b6208a206bc"
+  },
+  "sourcesChangedDuringRender": [],
+  "svgSha256": "2646894ec9a0dd8e55c23e48b7d04d931a4797209283179522f00106a228ae64",
+  "pngSha256": "6f6ac4605fabfae8dddbb2cd7f6cd5f417628014b86ca6f0e0cc5cde038620ed",
+  "experience": {
+    "progress": 0.7,
+    "productionFunction": "OuroborosCrystalBar::Draw",
+    "commands": [
+      {
+        "kind": "rect",
+        "rect": [
+          1229.94,
+          265.874,
+          236.642,
+          12.5281
+        ],
+        "colour": 4279372549,
+        "radius": 3.13203
+      },
+      {
+        "kind": "clip",
+        "rect": [
+          1229.94,
+          265.874,
+          165.649,
+          12.5281
+        ]
+      },
+      {
+        "kind": "rect",
+        "rect": [
+          1229.94,
+          265.874,
+          236.642,
+          12.5281
+        ],
+        "colour": 4291805618,
+        "radius": 0
+      },
+      {
+        "kind": "image",
+        "rect": [
+          1229.94,
+          265.874,
+          236.642,
+          12.5281
+        ],
+        "uv": [
+          0,
+          0.473529,
+          1,
+          0.526471
+        ],
+        "colour": 4293579953
+      },
+      {
+        "kind": "gradient",
+        "rect": [
+          1229.94,
+          265.874,
+          236.642,
+          1.50339
+        ],
+        "colours": [
+          3189247236,
+          3189247236,
+          1862268129,
+          1862268129
+        ]
+      },
+      {
+        "kind": "gradient",
+        "rect": [
+          1229.94,
+          267.378,
+          236.642,
+          1.25281
+        ],
+        "colours": [
+          1862268129,
+          1862268129,
+          2449472501,
+          2449472501
+        ]
+      },
+      {
+        "kind": "gradient",
+        "rect": [
+          1229.94,
+          268.63,
+          236.642,
+          1.62863
+        ],
+        "colours": [
+          2449472501,
+          2449472501,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "gradient",
+        "rect": [
+          1229.94,
+          270.259,
+          236.642,
+          4.63541
+        ],
+        "colours": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "gradient",
+        "rect": [
+          1229.94,
+          274.895,
+          236.642,
+          3.50787
+        ],
+        "colours": [
+          0,
+          0,
+          2853177090,
+          2853177090
+        ]
+      },
+      {
+        "kind": "pop"
+      }
+    ],
+    "clip": "IdentityXP original pointed interior"
+  },
+  "footer": {
+    "hidden": true,
+    "rect": null,
+    "actions": []
+  },
+  "navigation": {
+    "rect": [
+      201.242604,
+      52.89645,
+      570.724852,
+      77.952663
+    ],
+    "tabs": [
+      {
+        "id": "inventory",
+        "rect": [
+          244.39497,
+          52.89645,
+          70.992604,
+          77.952663
+        ],
+        "iconRect": [
+          255.531065,
+          65.424556,
+          48.720414,
+          55.680473
+        ]
+      },
+      {
+        "id": "magic",
+        "rect": [
+          319.563609,
+          72.384615,
+          61.248521,
+          58.464497
+        ],
+        "iconRect": [
+          330.699704,
+          84.912722,
+          38.976331,
+          36.192308
+        ]
+      },
+      {
+        "id": "perks",
+        "rect": [
+          384.988166,
+          73.776627,
+          61.248521,
+          57.072485
+        ],
+        "iconRect": [
+          396.12426,
+          86.304734,
+          38.976331,
+          34.800296
+        ]
+      },
+      {
+        "id": "map",
+        "rect": [
+          449.02071,
+          73.776627,
+          64.032544,
+          57.072485
+        ],
+        "iconRect": [
+          460.156805,
+          86.304734,
+          41.760355,
+          34.800296
+        ]
+      },
+      {
+        "id": "journal",
+        "rect": [
+          515.837278,
+          73.776627,
+          62.640533,
+          57.072485
+        ],
+        "iconRect": [
+          526.973373,
+          86.304734,
+          40.368343,
+          34.800296
+        ]
+      },
+      {
+        "id": "stats",
+        "rect": [
+          582.653846,
+          73.776627,
+          66.816568,
+          57.072485
+        ],
+        "iconRect": [
+          593.789941,
+          86.304734,
+          44.544379,
+          34.800296
+        ]
+      },
+      {
+        "id": "system",
+        "rect": [
+          655.038462,
+          72.384615,
+          68.20858,
+          58.464497
+        ],
+        "iconRect": [
+          666.174556,
+          84.912722,
+          45.936391,
+          36.192308
+        ]
+      }
+    ],
+    "previous": [
+      201.242604,
+      87.696746,
+      37.58432,
+      27.840237
+    ],
+    "next": [
+      732.991124,
+      87.696746,
+      38.976331,
+      27.840237
+    ]
+  },
+  "portraits": [
+    "preview-assets/reference-r41/portrait_player_r41.png",
+    "preview-assets/reference-r41/portrait_inigo_r41.png",
+    "preview-assets/reference-r41/portrait_lucien_r41.png",
+    "preview-assets/reference-r41/portrait_auri_r41.png",
+    "preview-assets/reference-r41/portrait_serana_r41.png"
+  ],
+  "focusFixture": {
+    "rect": [
+      253.7910506213018,
+      304.7635906213018,
+      38.889330621301774,
+      38.889330621301774
+    ],
+    "source": "PC-Preview/concept-inventory-r62.css #padFocus34",
+    "emptyCell": true
+  },
+  "scrollbar": {
+    "rect": [
+      608.795026,
+      265.87426,
+      6,
+      622.22929
+    ],
+    "thumbTop": 0,
+    "thumbHeight": 414.81952666666666,
+    "trackColour": "#0e1214f5",
+    "thumbColour": "linear-gradient(90deg,#6d7473,#c4c8c3 45%,#8f9796)",
+    "productionFunction": "updateRange",
+    "conditionalVisible": true
+  },
+  "lockedSlots": {
+    "ownedCells": 153,
+    "totalCells": 238,
+    "lockedCells": 85,
+    "visibleRows": 16,
+    "scrollExtentRows": 24,
+    "firstVisibleRow": 0,
+    "visibleLockedCount": 7,
+    "visibleLockedIndices": [
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159
+    ],
+    "visibleInvalidPadding": [],
+    "glyphSource": [
+      87,
+      757,
+      23,
+      29
+    ],
+    "proportionalFit": [
+      0.42424242424242425,
+      0.6363636363636364
+    ],
+    "samePainterAsLivePreview": true,
+    "staticBitmapOptimization": "Lossless exact23x29 source-pixel crop, with recorded production viewport and fit unchanged"
+  }
+}

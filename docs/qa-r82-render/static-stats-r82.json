@@ -1,0 +1,1257 @@
+{
+  "mode": "stats",
+  "dimensions": [
+    2048,
+    1152
+  ],
+  "browserRendered": false,
+  "skyrimTested": false,
+  "sourceFunctions": [
+    "renderPause",
+    "installPause",
+    "installStats"
+  ],
+  "limitations": "Static source geometry with block/flex translation; no browser event/CSS engine, no native game. Original asset pixels intact. Interactive states, CSS pseudo-element effects, animation and live models are not executed. Legacy paint calls occur only in hidden owners or the separately drawn whole world fixture. Shipping TTF with DejaVu Sans fallback only for absent symbols.",
+  "sources": {
+    "PC-Preview/concept-inventory-r62.js": "c64519c823996d343ddcbce79df38cef242ccacb5eaefd4324d2f35d23ff8c6c",
+    "PC-Preview/concept-system-r62.css": "dffa6121282b48f1ca73d6dd7f9c8fa253c15bc98108d6051455d675ee8583b8",
+    "PC-Preview/concept-system-r62.js": "1bdc8ddf871a9f0af4d0a3da3bcbe86772685656118c1b91c2479e5d3e0963dd",
+    "PC-Preview/concept-world-r62.css": "2fe2912c820f0908135ff645a814cad3810d8c39ce2e0618b0d8f227b00dd32b",
+    "PC-Preview/concept-world-r62.js": "1a408deeb08b3f49448102f7513ba81de092c8838a1bed2c08e0fb669a72d82c",
+    "PC-Preview/nordic-frame-r71.js": "05d028a64c2fa7470d792b191acadf1a3c715dbb8e09c7dec64a95906a30e2d5",
+    "PC-Preview/original-assets-r81.js": "c2aa61d7934c013412f52fefd2812ed403aef84576a963060fe2ecbfed5c0f46",
+    "PC-Preview/preview-core-r45.js": "38c055896d6dd83c28de2c76341e245b2217f36c1f4c8a1eb253c85176d6eb1e",
+    "authoring/approved-inventory-layout-r79.json": "4aa6f63b75a58e3227cb40671a4410db93c3122db39b739960dc38db179247d6",
+    "authoring/original-assets-r81.json": "9d874abe3e835167a48992e0a6b65020f1250470a1f2a1aad3e0ce7abcb61668",
+    "authoring/record_menu_contents_r82.cjs": "29babf2be31392edee5a6a8607fa7667b0381a0f4013632bf49a937746639faa",
+    "authoring/record_source_layout_r82.cjs": "b3d6c460df7c55db5a05cb34ee01411aa202a1445eb346a6c11314a65167f7f1",
+    "authoring/render_menu_contents_r82.py": "ca253baecf9c50d04643985d52ad288ce8f6a3ac477478f6832aafdbfa23ffdc",
+    "authoring/render_source_layout_r82.py": "15b060ae3a01866ac8f2912ed9ce037fa3b61753f988a5a205ae48ed74ce1638",
+    "authoring/shared-menu-layout-r79.json": "c853bb4fb81f43944f12a8fd7f3e5f2a0e927ed887363e297dcbf12ea57e8e46",
+    "authoring/source_dom_r82.cjs": "7327dee75385c7fbbeda299996f6ac4ad2cb8a6295e2450f6ba64389f9e770c2"
+  },
+  "assets": {
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/hall-world-r75.png": "ed8aadb2a489504ebb9a35fdd75aff63639cfde7a2947a4dea459739e483abd1",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-leather.png": "5ee9f913bf35500cd71a13f2690e1856ab2959e3afd66f8205bc49ca88e78ade",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-frame.png": "8e37b868198d8198f137389a7005ace9f6af42b474b7cfbfb65d9902ab56af1e",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/nordic-divider.png": "2d2bb753ae320c02085864817d7f11b632d4491df897f46ffc32762f82e0977a",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/banner.png": "3e137ddd7a2a0fe18e00a18a1f388b687493be3499c902a9e49b5a32db41ead1",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/system-standing-stone.png": "dfeb55139d272a42a7827b1090ec0ab0cc7eaeb07f594695dfa78fea6e542eed",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-inventory.png": "f15f5cb0c8fc11f8f9591465bdb4378a9becffe4b340cadab6f72872ba23a7ba",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-magic.png": "3cb4cf1ff1835213cea80894305ce219763d9c9d869b27cb634cbbe2a55dc941",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-perks.png": "1653dd3a1c9b05fd932070b0d09019702a93a84ba2cc54a3dcbf93dd60425ffa",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-map.png": "de37b418aef55d58d1deb7704ce54765c59ccc43b83568e29574a9f263e18bf1",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-journal.png": "7d8882e5f203700e464cf0a6a27c780a92b5b3524b5a95b0d941c25efc284347",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-system.png": "945866c18356d9381ee91e0bc3f03f095004b2126442820bc54ae17d437a46f5"
+  },
+  "textRecords": [
+    {
+      "text": "System",
+      "box": [
+        88.75664187035069,
+        137.72582359192347,
+        205.82359192348565,
+        26.014877789585547
+      ],
+      "size": 24.484590860786398,
+      "advance": 72.1028161530287,
+      "fits": true,
+      "sourceId": "system82Heading",
+      "sourceClass": "system82-heading"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 24",
+      "box": [
+        818.7035069075451,
+        137.72582359192347,
+        374.9202975557917,
+        29.075451647183847
+      ],
+      "size": 18.363443145589798,
+      "advance": 210.61470510095648,
+      "fits": true,
+      "sourceId": "system82Identity",
+      "sourceClass": "system82-identity"
+    },
+    {
+      "text": "General Stats",
+      "box": [
+        367.26886291179596,
+        137.72582359192347,
+        390.2231668437832,
+        26.014877789585547
+      ],
+      "size": 24.484590860786398,
+      "advance": 131.2221041445271,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "General",
+      "box": [
+        367.26886291179596,
+        183.63443145589798,
+        382.57173219978745,
+        29.075451647183847
+      ],
+      "size": 22.954303931987248,
+      "advance": 72.6400604410202,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Locations discovered",
+      "box": [
+        374.15515409139215,
+        215.38788522848034,
+        150.0237861981934,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 150.0237861981934,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "83",
+      "box": [
+        732.2422954303931,
+        215.38788522848034,
+        17.598299681190223,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 17.598299681190223,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Dungeons cleared",
+      "box": [
+        374.15515409139215,
+        239.87247608926674,
+        126.55652231668438,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 126.55652231668438,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "21",
+      "box": [
+        732.2422954303931,
+        239.87247608926674,
+        17.598299681190223,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 17.598299681190223,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Days passed",
+      "box": [
+        374.15515409139215,
+        264.35706695005314,
+        87.48451613974495,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 87.48451613974495,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "37",
+      "box": [
+        732.2422954303931,
+        264.35706695005314,
+        17.598299681190223,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 17.598299681190223,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Gold found",
+      "box": [
+        374.15515409139215,
+        288.84165781083954,
+        80.65314492561104,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 80.65314492561104,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "12,481",
+      "box": [
+        701.4452709883103,
+        288.84165781083954,
+        48.39532412327312,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 48.39532412327312,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Quest",
+      "box": [
+        367.26886291179596,
+        334.3676939426142,
+        382.57173219978745,
+        29.075451647183847
+      ],
+      "size": 22.954303931987248,
+      "advance": 53.55257040382572,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Quests completed",
+      "box": [
+        374.15515409139215,
+        366.12114771519657,
+        125.60270822263548,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 125.60270822263548,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "18",
+      "box": [
+        732.2422954303931,
+        366.12114771519657,
+        17.598299681190223,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 17.598299681190223,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Miscellaneous objectives completed",
+      "box": [
+        374.15515409139215,
+        390.60573857598297,
+        255.0980090993623,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 255.0980090993623,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "32",
+      "box": [
+        732.2422954303931,
+        390.60573857598297,
+        17.598299681190223,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 17.598299681190223,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Main quests completed",
+      "box": [
+        374.15515409139215,
+        415.09032943676937,
+        163.23969679861847,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 163.23969679861847,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "4",
+      "box": [
+        741.0414452709883,
+        415.09032943676937,
+        8.799149840595112,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 8.799149840595112,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Combat",
+      "box": [
+        367.26886291179596,
+        485.1009564293305,
+        382.57173219978745,
+        29.075451647183847
+      ],
+      "size": 22.954303931987248,
+      "advance": 72.68489306588737,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "People killed",
+      "box": [
+        374.15515409139215,
+        516.8544102019129,
+        92.37388748671624,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 92.37388748671624,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "43",
+      "box": [
+        732.2422954303931,
+        516.8544102019129,
+        17.598299681190223,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 17.598299681190223,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Animals killed",
+      "box": [
+        374.15515409139215,
+        541.3390010626993,
+        104.11181588735386,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 104.11181588735386,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "19",
+      "box": [
+        732.2422954303931,
+        541.3390010626993,
+        17.598299681190223,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 17.598299681190223,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Critical strikes",
+      "box": [
+        374.15515409139215,
+        565.8235919234857,
+        103.12363011424016,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 103.12363011424016,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "12",
+      "box": [
+        732.2422954303931,
+        565.8235919234857,
+        17.598299681190223,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 17.598299681190223,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Sneak attacks",
+      "box": [
+        374.15515409139215,
+        590.308182784272,
+        96.26648014080766,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 96.26648014080766,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "8",
+      "box": [
+        741.0414452709883,
+        590.308182784272,
+        8.799149840595112,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 8.799149840595112,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Magic",
+      "box": [
+        817.173219978746,
+        183.63443145589798,
+        382.57173219978745,
+        29.075451647183847
+      ],
+      "size": 22.954303931987248,
+      "advance": 58.64107332624867,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Spells learned",
+      "box": [
+        824.0595111583422,
+        215.38788522848034,
+        99.20525870085015,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 99.20525870085015,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "27",
+      "box": [
+        1182.1466524973432,
+        215.38788522848034,
+        17.598299681190223,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 17.598299681190223,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Spells cast",
+      "box": [
+        824.0595111583422,
+        239.87247608926674,
+        74.78418072529223,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 74.78418072529223,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "146",
+      "box": [
+        1173.347502656748,
+        239.87247608926674,
+        26.397449521785333,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 26.397449521785333,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Shouts learned",
+      "box": [
+        824.0595111583422,
+        264.35706695005314,
+        104.10322296758767,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 104.10322296758767,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "3",
+      "box": [
+        1190.9458023379384,
+        264.35706695005314,
+        8.799149840595112,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 8.799149840595112,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Words of power learned",
+      "box": [
+        824.0595111583422,
+        288.84165781083954,
+        170.53508568012748,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 170.53508568012748,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "7",
+      "box": [
+        1190.9458023379384,
+        288.84165781083954,
+        8.799149840595112,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 8.799149840595112,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Crafting",
+      "box": [
+        817.173219978746,
+        334.3676939426142,
+        382.57173219978745,
+        29.075451647183847
+      ],
+      "size": 22.954303931987248,
+      "advance": 76.49566617959617,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Potions mixed",
+      "box": [
+        824.0595111583422,
+        366.12114771519657,
+        101.19881608660998,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 101.19881608660998,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "24",
+      "box": [
+        1182.1466524973432,
+        366.12114771519657,
+        17.598299681190223,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 17.598299681190223,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Weapons improved",
+      "box": [
+        824.0595111583422,
+        390.60573857598297,
+        137.32345078374067,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 137.32345078374067,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "9",
+      "box": [
+        1190.9458023379384,
+        390.60573857598297,
+        8.799149840595112,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 8.799149840595112,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Armour improved",
+      "box": [
+        824.0595111583422,
+        415.09032943676937,
+        127.56189392933048,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 127.56189392933048,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "6",
+      "box": [
+        1190.9458023379384,
+        415.09032943676937,
+        8.799149840595112,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 8.799149840595112,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Items enchanted",
+      "box": [
+        824.0595111583422,
+        439.57492029755576,
+        114.82718683581295,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 114.82718683581295,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "5",
+      "box": [
+        1190.9458023379384,
+        439.57492029755576,
+        8.799149840595112,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 8.799149840595112,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Crime",
+      "box": [
+        817.173219978746,
+        485.1009564293305,
+        382.57173219978745,
+        29.075451647183847
+      ],
+      "size": 22.954303931987248,
+      "advance": 57.37455167375132,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Items stolen",
+      "box": [
+        824.0595111583422,
+        516.8544102019129,
+        85.53392335281615,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 85.53392335281615,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "11",
+      "box": [
+        1182.1466524973432,
+        516.8544102019129,
+        17.598299681190223,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 17.598299681190223,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Locks picked",
+      "box": [
+        824.0595111583422,
+        541.3390010626993,
+        94.31588735387885,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 94.31588735387885,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "28",
+      "box": [
+        1182.1466524973432,
+        541.3390010626993,
+        17.598299681190223,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 17.598299681190223,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Times jailed",
+      "box": [
+        824.0595111583422,
+        565.8235919234857,
+        87.47592321997874,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 87.47592321997874,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "1",
+      "box": [
+        1190.9458023379384,
+        565.8235919234857,
+        8.799149840595112,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 8.799149840595112,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Largest bounty",
+      "box": [
+        824.0595111583422,
+        590.308182784272,
+        106.05381575451645,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 106.05381575451645,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "150",
+      "box": [
+        1173.347502656748,
+        590.308182784272,
+        26.397449521785333,
+        23.719447396386823
+      ],
+      "size": 17.598299681190223,
+      "advance": 26.397449521785333,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Quicksave",
+      "box": [
+        96.40807651434645,
+        184.39957492029757,
+        186.69500531349627,
+        28.310308182784272
+      ],
+      "size": 18.363443145589798,
+      "advance": 77.5066418703507,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "selectable"
+    },
+    {
+      "text": "Save",
+      "box": [
+        96.40807651434645,
+        221.89160467587675,
+        186.69500531349627,
+        28.310308182784272
+      ],
+      "size": 18.363443145589798,
+      "advance": 35.695735919234856,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "selectable"
+    },
+    {
+      "text": "Load",
+      "box": [
+        96.40807651434645,
+        259.3836344314559,
+        186.69500531349627,
+        28.310308182784272
+      ],
+      "size": 18.363443145589798,
+      "advance": 37.731137088204036,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "selectable"
+    },
+    {
+      "text": "Settings",
+      "box": [
+        96.40807651434645,
+        296.87566418703506,
+        186.69500531349627,
+        28.310308182784272
+      ],
+      "size": 18.363443145589798,
+      "advance": 59.179064824654624,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "selectable"
+    },
+    {
+      "text": "Controls",
+      "box": [
+        96.40807651434645,
+        334.3676939426142,
+        186.69500531349627,
+        28.310308182784272
+      ],
+      "size": 18.363443145589798,
+      "advance": 63.258833687566415,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "selectable"
+    },
+    {
+      "text": "General Stats",
+      "box": [
+        96.40807651434645,
+        371.8597236981934,
+        186.69500531349627,
+        28.310308182784272
+      ],
+      "size": 18.363443145589798,
+      "advance": 98.41657810839533,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "selectable active"
+    },
+    {
+      "text": "Mod Configuration",
+      "box": [
+        96.40807651434645,
+        409.35175345377263,
+        186.69500531349627,
+        28.310308182784272
+      ],
+      "size": 18.363443145589798,
+      "advance": 142.30771785334753,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "selectable"
+    },
+    {
+      "text": "Quit",
+      "box": [
+        96.40807651434645,
+        466.7375132837408,
+        186.69500531349627,
+        28.310308182784272
+      ],
+      "size": 18.363443145589798,
+      "advance": 32.647117428267805,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "selectable"
+    },
+    {
+      "text": "A",
+      "box": [
+        627.8556887619554,
+        622.8267800212541,
+        14.954303931987248,
+        16.83315621679065
+      ],
+      "size": 16.83315621679065,
+      "advance": 12.156366232731138,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "key"
+    },
+    {
+      "text": "Select",
+      "box": [
+        657.5220011955367,
+        619.7662061636557,
+        39.25992959617429,
+        22.954303931987248
+      ],
+      "size": 16.068012752391073,
+      "advance": 39.25992959617429,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    }
+  ],
+  "legacyPaintCalls": [
+    "07_General_Stats",
+    "hall-world-r75"
+  ],
+  "paintGeometry": [
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        489.0,
+        311.6930555555556,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        489.0,
+        343.6930555555556,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        489.0,
+        375.6930555555556,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        489.0,
+        407.6930555555556,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        489.0,
+        508.69305555555553,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        489.0,
+        540.6930555555555,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        489.0,
+        572.6930555555555,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        489.0,
+        705.6930555555555,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        489.0,
+        737.6930555555555,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        489.0,
+        769.6930555555555,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        489.0,
+        801.6930555555555,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        1077.0,
+        311.6930555555556,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        1077.0,
+        343.6930555555556,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        1077.0,
+        375.6930555555556,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        1077.0,
+        407.6930555555556,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        1077.0,
+        508.69305555555553,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        1077.0,
+        540.6930555555555,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        1077.0,
+        572.6930555555555,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        1077.0,
+        604.6930555555555,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        1077.0,
+        705.6930555555555,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        1077.0,
+        737.6930555555555,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        1077.0,
+        769.6930555555555,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "stats-row-bottom-rule",
+      "bounds": [
+        1077.0,
+        801.6930555555555,
+        490.99999999999994,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "stats82-row"
+    },
+    {
+      "kind": "controller-key-outer-stroke",
+      "bounds": [
+        814.6912543402779,
+        809.3465277777779,
+        31.306944444444444,
+        31.306944444444444
+      ],
+      "strokeIncluded": true,
+      "key": "A",
+      "sourceClass": "key"
+    }
+  ],
+  "statsFooterClearance": {
+    "method": "Resolved painted visible row-rule and controller key geometry, including strokes and save-list clipping; not a text-box-only check. All bounds in the canonical 1672\u00d7941 stage.",
+    "visibleRuleCount": 23,
+    "checks": [
+      {
+        "key": "A",
+        "controllerCircleIncludingStroke": [
+          814.6912543402779,
+          809.3465277777779,
+          31.306944444444444,
+          31.306944444444444
+        ],
+        "lastRuleIncludingStroke": [
+          489.0,
+          801.6930555555555,
+          490.99999999999994,
+          1.3069444444444445
+        ],
+        "lastRuleBottom": 802.9999999999999,
+        "controllerCircleTop": 809.3465277777779,
+        "clearanceCanonical": 6.346527777777965,
+        "clearanceExportPixels": 7.7671675219596725,
+        "passes": true
+      }
+    ],
+    "passes": true
+  }
+}

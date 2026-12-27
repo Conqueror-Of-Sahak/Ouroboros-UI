@@ -1,0 +1,57 @@
+{
+  "Crimson": {
+    "native_bitmap_dimensions": [
+      1672,
+      941
+    ],
+    "bitmap_pixels_equal_to_source": true,
+    "one_uniformly_contained_bitmap": true,
+    "post_color_transform": false,
+    "old_full_screen_slice_frame_removed": true,
+    "other_loading_frames_retained": 5,
+    "tip_and_text_shift_left": 28,
+    "indicator_shift_inward": 36,
+    "indicator_scale": 0.5,
+    "native_actions_preserved": true
+  },
+  "Silver": {
+    "native_bitmap_dimensions": [
+      1672,
+      941
+    ],
+    "bitmap_pixels_equal_to_source": true,
+    "one_uniformly_contained_bitmap": true,
+    "post_color_transform": false,
+    "old_full_screen_slice_frame_removed": true,
+    "other_loading_frames_retained": 5,
+    "tip_and_text_shift_left": 28,
+    "indicator_shift_inward": 36,
+    "indicator_scale": 0.5,
+    "native_actions_preserved": true
+  },
+  "Ultra Silver": {
+    "native_bitmap_dimensions": [
+      1672,
+      941
+    ],
+    "bitmap_pixels_equal_to_source": true,
+    "one_uniformly_contained_bitmap": true,
+    "post_color_transform": false,
+    "old_full_screen_slice_frame_removed": true,
+    "other_loading_frames_retained": 5,
+    "tip_and_text_shift_left": 28,
+    "indicator_shift_inward": 36,
+    "indicator_scale": 0.5,
+    "native_actions_preserved": true,
+    "main_replaces_only_wallpaper_child": true
+  },
+  "baseline": {
+    "standard_main_movies_and_existing_model_transform_source_unchanged": [
+      "runtime/20-Main-Menu/Interface/startmenu.swf",
+      "installer/options/material-crimson-silver/Interface/startmenu.swf",
+      "native/GridInventory/src/game/OuroborosLoadingScale.h"
+    ]
+  },
+  "windows_dll_built": false,
+  "skyrim_render_tested": false
+}

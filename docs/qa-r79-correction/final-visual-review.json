@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "consolidatedAtUTC": "2026-11-13T23:33:12.117923+00:00",
+  "method": "Consolidated previously performed root and preview-agent visual reviews of static source-rendered PNGs; no new browser or game review.",
+  "originalReviewAtUTC": "2026-11-13T22:49:41.578864+00:00",
+  "lockedSlotsReviewReportedCompleteUTC": "2026-11-13T23:20:41.649445+00:00",
+  "reviewTimestampQualification": "The locked-slot completion timestamp is the evidence report timestamp; no separate exact visual-review time was recorded.",
+  "previousReview": "docs/qa-r79-correction/before-locked-slot-fix/final-visual-review.json",
+  "lockedSlotsReviewEvidence": "docs/qa-r79-locked-slots/preview-summary.json#staticEvidence.visualReview",
+  "browserRendered": false,
+  "skyrimTested": false,
+  "gpuRendered": false,
+  "checks": [
+    "Confirmed6807 left grid, central character/equipment and far-right stats with separate identity",
+    "All five frame identities and coloured gems retained with proportional corners",
+    "Short cards materially smaller than long cards without smaller type",
+    "No internal tooltip divider lines or empty reserved sections",
+    "Moderate hover remains in the central character bay",
+    "Long-content end lines stay clear of the bottom ornaments",
+    "Seven padlocks are visible in the initial153-owned viewport; all85 padlocks are visible at bottom scroll.",
+    "Padlocks stay within their cells; invalid padding positions238/239 remain unmarked.",
+    "Scrollbar uses production updateRange geometry and existing colours; native original glyph pixels and153/238 capacity are retained."
+  ],
+  "images": [
+    {
+      "path": "docs/qa-r79/static-inventory-layout.png",
+      "sha256": "0e805a3981c2b01fa2ff39f35e379362ade31324dbcb3611df1b14ed0d77671f",
+      "bytes": 2415766,
+      "reviewEvidence": "docs/qa-r79-locked-slots/preview-summary.json"
+    },
+    {
+      "path": "docs/qa-r79/static-inventory-locked-bottom.png",
+      "sha256": "1a0451cd307676de10b45d116f796ddf8023043f59403b8edeb3e18712fa0a70",
+      "bytes": 2392826,
+      "reviewEvidence": "docs/qa-r79-locked-slots/preview-summary.json"
+    },
+    {
+      "path": "docs/qa-r79/static-tooltip-content.png",
+      "sha256": "edcc6bc849b9f99015cd6530a486eee11aaaf7b180b3ac76485d74e7f8a47123",
+      "bytes": 1141794,
+      "reviewEvidence": "docs/qa-r79-correction/before-locked-slot-fix/final-visual-review.json"
+    },
+    {
+      "path": "docs/qa-r79/static-tooltip-scroll-end.png",
+      "sha256": "3bc2dfad00e202e762f90d48428b4095c75bf237e8d03d61fa3792b80e4327d0",
+      "bytes": 1054202,
+      "reviewEvidence": "docs/qa-r79-correction/before-locked-slot-fix/final-visual-review.json"
+    }
+  ]
+}

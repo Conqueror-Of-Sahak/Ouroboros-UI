@@ -1,0 +1,34 @@
+{
+  "revision": "R79",
+  "compiler": "g++ -std=c++23 -O2 -UNDEBUG",
+  "kind": "engine-free native draw-command recording fixture",
+  "passed": true,
+  "viewports": 7,
+  "uploadSizesPerViewport": 2,
+  "recoveredSliceCommandsChecked": 3332,
+  "tests": [
+    {
+      "name": "recovered-silver-r79",
+      "compileExit": 0,
+      "runExit": 0,
+      "command": "g++ -std=c++23 -O2 -UNDEBUG -Itests/fixtures/sculpted-imgui -Inative/GridInventory/src tests/recovered-silver-r79.cpp -o /workspace/scratch/071a43ba344b/build_tools_local/recovered-silver-r79",
+      "output": "R79 recovered silver integration passed: 3332 slice commands across 7 viewports and 2 upload sizes; original stat glyphs preserved; shell/party ownership and unavailable assets checked (recording fixture; no rendering)."
+    },
+    {
+      "name": "sculpted-restoration-r78",
+      "compileExit": 0,
+      "runExit": 0,
+      "command": "g++ -std=c++23 -O2 -UNDEBUG -Itests/fixtures/sculpted-imgui -Inative/GridInventory/src tests/sculpted-restoration-r78.cpp -o /workspace/scratch/071a43ba344b/build_tools_local/sculpted-restoration-r78",
+      "output": "Native composition: R79 stats/party silver, original stat glyphs/badges, nine complete school glyphs, centered joined tabs, balanced texture commands passed (recording fixture; no rendering)."
+    }
+  ],
+  "originalStatGlyphsPreserved": true,
+  "recoveredAssetOwnershipVerified": true,
+  "missingAssetBehaviorVerified": true,
+  "gpuRendered": false,
+  "windowsPluginsCompiled": false,
+  "skyrimTested": false,
+  "status": "historical: superseded standalone artwork and routing before approved-reference restoration",
+  "currentValidation": false,
+  "supersededBy": "docs/qa-r79-ui-fixes/approved-reference-native-checks.json"
+}

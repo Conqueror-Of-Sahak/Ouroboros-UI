@@ -1,0 +1,110 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "viewport": [
+        640,
+        480
+      ],
+      "pixelAperture": [
+        25.97451235370613,
+        106.02426269960986,
+        594.5758127438232,
+        299.1730872842653
+      ],
+      "matteRectangles": 4,
+      "originalCallbacks": true
+    },
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "pixelAperture": [
+        58.0425052942436,
+        94.82508249595833,
+        1176.829441443818,
+        592.146013439431
+      ],
+      "matteRectangles": 4,
+      "originalCallbacks": true
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "pixelAperture": [
+        87.0637579413654,
+        142.2376237439375,
+        1765.244162165727,
+        888.2190201591466
+      ],
+      "matteRectangles": 4,
+      "originalCallbacks": true
+    },
+    {
+      "viewport": [
+        2560,
+        1440
+      ],
+      "pixelAperture": [
+        116.0850105884872,
+        189.65016499191665,
+        2353.658882887636,
+        1184.292026878862
+      ],
+      "matteRectangles": 4,
+      "originalCallbacks": true
+    },
+    {
+      "viewport": [
+        3440,
+        1440
+      ],
+      "pixelAperture": [
+        556.0850105884872,
+        189.65016499191665,
+        2353.658882887636,
+        1184.292026878862
+      ],
+      "matteRectangles": 4,
+      "originalCallbacks": true
+    },
+    {
+      "viewport": [
+        3840,
+        2160
+      ],
+      "pixelAperture": [
+        174.1275158827308,
+        284.475247487875,
+        3530.488324331454,
+        1776.4380403182931
+      ],
+      "matteRectangles": 4,
+      "originalCallbacks": true
+    },
+    {
+      "viewport": [
+        1280,
+        1024
+      ],
+      "pixelAperture": [
+        51.949024707412214,
+        244.0485253992197,
+        1189.1516254876465,
+        598.3461745685306
+      ],
+      "matteRectangles": 4,
+      "originalCallbacks": true
+    }
+  ],
+  "buttonSequenceAssertions": 81,
+  "nativeStageParityPixels": 0.003,
+  "vanillaMapOwner": true,
+  "terrainCameraMarkerTransformsChanged": false,
+  "conceptMapArtUsed": false,
+  "mapPresentation": "Original native map revealed through the common frame; opaque exterior; original footer fitted inside",
+  "validationLimit": "C++/AS2 source fixtures only. Local/world map, search, mouse/gamepad, travel confirmation and live compositor ordering require Skyrim testing."
+}

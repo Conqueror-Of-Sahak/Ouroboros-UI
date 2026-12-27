@@ -1,0 +1,2 @@
+PASS: complete OuroborosRaster.cpp compile check against real ImGui headers
+PASS: tab rise/fade and renderer compile check

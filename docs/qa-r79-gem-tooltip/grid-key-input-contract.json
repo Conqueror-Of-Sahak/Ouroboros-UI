@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "scope": "Compiled actual GridInventoryMenu::OnKeyEvent, actual GFxCodeToImGuiKeyTable/converter, and the two actual Full Details Page-key consumer statements",
+  "limitation": "Fixture models idempotent ImGui boolean-key states and explicit repeat ticks; it does not execute the full ImGui scheduler, Windows WndProc, GFx SDK, or Skyrim runtime.",
+  "sources": {
+    "native/GridInventory/src/ui/GridMenu.cpp": "1189c10b504a8d312f9e77f3f3b133a8e503f386aa3cbf8c97f2226f68e05387",
+    "native/GridInventory/src/ui/OuroborosItemTooltip.cpp": "e454a270e9fa9bc0ff55d9de0795fab8f3aa2779f337f28e475f28403072a756",
+    "tests/grid-key-input-r79.py": "6bd50157fe0159741ecd993b8bff2324aff4207aac1a49c244598ce47f539c22"
+  },
+  "output": "41 actual GFx OnKeyEvent/mapping cases passed: real key forwarding with inert grids, preserved legacy wheel routes, container Full Details, duplicate-road order/repeats/releases, opposite Page keys and context-change releases.",
+  "windowsTested": false,
+  "skyrimTested": false
+}

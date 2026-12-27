@@ -1,0 +1,45 @@
+✔ the shipped builder and launcher accept the same version as the actual runtime manifest (1.87472ms)
+✔ each FOMOD layout installs matching passive Scaleform metadata, independent of both materials (1.505581ms)
+✔ FOMOD installs bars + dragon + ultra-silver independently (4.396794ms)
+✔ FOMOD installs bars + dragon + crimson independently (3.024601ms)
+✔ FOMOD installs bars + paladin + ultra-silver independently (2.577756ms)
+✔ FOMOD installs bars + paladin + crimson independently (2.558428ms)
+✔ FOMOD installs bars + kawa + ultra-silver independently (2.756142ms)
+✔ FOMOD installs bars + kawa + crimson independently (3.336075ms)
+✔ FOMOD installs orb + dragon + ultra-silver independently (2.486931ms)
+✔ FOMOD installs orb + dragon + crimson independently (3.980384ms)
+✔ FOMOD installs orb + paladin + ultra-silver independently (2.088479ms)
+✔ FOMOD installs orb + paladin + crimson independently (2.30473ms)
+✔ FOMOD installs orb + kawa + ultra-silver independently (1.750966ms)
+✔ FOMOD installs orb + kawa + crimson independently (1.724927ms)
+✔ base supplies bars, dragon and Crimson before installer material overrides (0.624569ms)
+✔ reselecting layout preserves the selected artwork (0.405554ms)
+✔ reselecting artwork preserves the selected layout (0.434977ms)
+✔ reselecting material preserves both HUD choices and custom settings (0.407887ms)
+✔ actual title entry fades the five rows without mist and consumes held input through the full reveal (41.696684ms)
+✔ intro audio continues in the menu with no second voice, reset or late-promise pause (1.838316ms)
+✔ button sounds stay silent until enabled and supplied; disabling stops active clicks (1.0888ms)
+✔ repeated tab changes discard outgoing captions before the next word appears (0.797156ms)
+✔ all menu frames use the same textured open-knot material, with main menu excluded (12.381298ms)
+✔ resizing preserves corner proportions and uses eight nonrepeating bounded crops (1.985635ms)
+✔ continuous material is below source artwork and inventory aperture retains its owner (1.920429ms)
+✔ frame rebuild retains exact inventory cell dimensions after removing one complete row (2.298171ms)
+✔ message boxes use the four-corner symbol image and do not change main-menu art (1.877695ms)
+✔ live tier compositor resolves every image, including the consolidated backing plate (17.406817ms)
+✔ all five tier borders survive hover, comparison, compaction and repeat layout (6.87987ms)
+✔ the silhouette has opaque backing before textures decode, clipped below original relief (4.762057ms)
+✔ a failed material load reports failure but leaves card lifecycle and opaque fallback active (1.963642ms)
+✔ native tooltips also preserve their own borders and material fallback (0.860501ms)
+✔ opaque world stays below the isolated panel on every route reinstall (3.657965ms)
+✔ the foreground owner, not just its children, sits above the full-scene image (0.553474ms)
+✔ a repeated item hover cannot show a native title over the authored tooltip (1.853379ms)
+✔ equipment refresh preserves accessibility without reinstating a tooltip title (2.099004ms)
+✔ removing hover scrollbar chrome preserves access to overflowing item text (1.917494ms)
+ℹ tests 37
+ℹ suites 0
+ℹ pass 37
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 128.154049

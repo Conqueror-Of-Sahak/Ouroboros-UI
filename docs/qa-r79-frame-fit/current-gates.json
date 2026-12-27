@@ -1,0 +1,46 @@
+{
+  "inventoryFit": {
+    "passed": true,
+    "report": "docs/qa-r79-menu-fixes/inventory-visible-fit.json"
+  },
+  "nativeNavigation": {
+    "passed": true,
+    "report": "docs/qa-r79-menu-fixes/native-navigation.json"
+  },
+  "hoverScale": {
+    "passed": true,
+    "report": "docs/qa-r79-frame-fit/tooltip-hover-scale.json"
+  },
+  "tooltipContent": {
+    "passed": true,
+    "report": "docs/qa-r79-reference-tooltip/tooltip-native-contract.json"
+  },
+  "nativeChrome": {
+    "passed": true,
+    "report": "docs/qa-r79-frame-fit/native-chrome.json"
+  },
+  "backgroundSeal": {
+    "passed": true,
+    "report": "docs/qa-r79-outer-frame/background-seal-alpha.json"
+  },
+  "textureLimit": {
+    "passed": true,
+    "report": "docs/qa-r79-2k/texture-audit.json"
+  },
+  "scaleformBuild": {
+    "passed": true,
+    "report": "docs/qa-r79-ui-fixes/scaleform-build.json"
+  },
+  "scaleformExactFrame": {
+    "passed": true,
+    "report": "docs/qa-r79-ui-fixes/scaleform-outer-frame.json"
+  },
+  "staticProof": {
+    "passed": true,
+    "report": "docs/qa-r79-frame-fit/static-proof.json"
+  },
+  "frameDesign": {
+    "passed": true,
+    "report": "docs/qa-r79-frame-fit/frame-design.json"
+  }
+}

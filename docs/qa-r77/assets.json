@@ -1,0 +1,100 @@
+{
+  "rasterFilesChecked": 1829,
+  "maximumEdge": 2560,
+  "textureLimit": 2560,
+  "newAlphaArtwork": [
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-message.png",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "centreAlpha": 0,
+      "sha256": "ba63be512f2616324e68e764eb8886583c6120ab5894b6d7f910d95b937484b4"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-outer.png",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "centreAlpha": 0,
+      "sha256": "754b5986fd99a4d5d556546754ccf7c238821f9e7c6aafbe8a08e61442736df9"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/character-arch.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "centreAlpha": 0,
+      "sha256": "32a00f77c9eda6e811ea44119e04c67a2673d9fed6320248c48504179d7ec0ef"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "centreAlpha": 0,
+      "sha256": "4521f0a7fd6e8a8216f485997aa2b10bd3d081e9e34b3b8ddc2022f1b517f7e2"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r77/frame-inner.png",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "centreAlpha": 0,
+      "sha256": "4521f0a7fd6e8a8216f485997aa2b10bd3d081e9e34b3b8ddc2022f1b517f7e2"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r77/frame-message.png",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "centreAlpha": 0,
+      "sha256": "ba63be512f2616324e68e764eb8886583c6120ab5894b6d7f910d95b937484b4"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r77/frame-outer.png",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "centreAlpha": 0,
+      "sha256": "754b5986fd99a4d5d556546754ccf7c238821f9e7c6aafbe8a08e61442736df9"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r77/character-arch.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "centreAlpha": 0,
+      "sha256": "32a00f77c9eda6e811ea44119e04c67a2673d9fed6320248c48504179d7ec0ef"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r77/frame-inner.png",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "centreAlpha": 0,
+      "sha256": "4521f0a7fd6e8a8216f485997aa2b10bd3d081e9e34b3b8ddc2022f1b517f7e2"
+    }
+  ],
+  "oversized": [],
+  "pixelEditingPerformed": false,
+  "runtimeVisualReview": false
+}

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "requiredPackageInputs": 716,
+  "suppliedRuntimeInputs": 708,
+  "pendingWindowsOutputs": [
+    "Interface/Ouroboros/dragon_script.swf",
+    "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI.TTF",
+    "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI_BOLD.TTF",
+    "SKSE/Plugins/GridInventory.dll",
+    "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI.TTF",
+    "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI_BOLD.TTF",
+    "SKSE/Plugins/OuroborosDialogue.dll",
+    "SKSE/Plugins/OuroborosHUD.dll"
+  ],
+  "newSlimFramesRequired": 5,
+  "packagingCopiesRuntimeRecursively": true,
+  "exactPendingSetVerified": true,
+  "missingSetComparison": "FixedPackage.required minus all declared runtime components equals pendingWindowsOutputs path-for-path; no undeclared missing or incorrectly reported entries."
+}

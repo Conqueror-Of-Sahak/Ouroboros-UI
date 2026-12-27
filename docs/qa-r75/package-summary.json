@@ -1,0 +1,27 @@
+{
+  "release": "R75 2K Continuous Backgrounds",
+  "previousSourceBytes": 2380489691,
+  "currentSourceBytesBeforeManifest": 2388337892,
+  "parts": 5,
+  "display": [
+    2560,
+    1440
+  ],
+  "ownedTextureLimit": 2560,
+  "frameAtlas": [
+    2048,
+    2048
+  ],
+  "inventoryCellPixels": 42.25,
+  "inventoryRows": 14,
+  "nodeTestsPassed": 171,
+  "nativeWindowsBuilt": false,
+  "browserRendered": false,
+  "skyrimTested": false,
+  "newBackgrounds": 10,
+  "generatedMasterSize": [
+    1672,
+    941
+  ],
+  "rasterRepetition": false
+}

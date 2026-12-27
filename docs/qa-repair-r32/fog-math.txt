@@ -1,0 +1,1 @@
+PASS: actual production fog math, HUD cubic entry at 25%, monotonic spatial coverage, invalid-duration fallback and legacy overlap.

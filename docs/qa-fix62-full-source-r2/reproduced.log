@@ -1,0 +1,4 @@
+REPRODUCED: The property 'script' cannot be found on this object. Verify that the property exists.
+At /workspace/scratch/dc525f60b2e5/qa/fix62-spell-manager/legacy-baseline/build-tools/Repair-LegacyInstaller.ps1:23 char:17
++                 $paths=@($group.script)
++                 ~~~~~~~~~~~~~~~~~~~~~~~

@@ -1,0 +1,12 @@
+✔ hover size and position follow the fitted character area across aspect ratios and content lengths (6.908682ms)
+✔ hover without a fitted inventory stage retains its viewport reading scale (0.670567ms)
+✔ Quest/Keys opens only for player browsing and closes to the saved main-grid focus (1.039776ms)
+✔ tooltip shrinks for short content and grows for long content without scaling type or adding cavities (2.198208ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 75.332373

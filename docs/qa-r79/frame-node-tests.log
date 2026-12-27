@@ -1,0 +1,14 @@
+✔ all menu frames use the same textured open-knot material, with main menu excluded (31.40878ms)
+✔ resizing preserves corner proportions and uses eight nonrepeating bounded crops (191.031251ms)
+✔ continuous material is below source artwork and inventory aperture retains its owner (4.367776ms)
+✔ frame rebuild retains exact inventory cell dimensions after removing one complete row (7.633851ms)
+✔ message boxes use the four-corner symbol image and do not change main-menu art (5.871043ms)
+✔ message borders preserve four triquetra corners at 35 units from the approved ornate source (7.934084ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 447.277414

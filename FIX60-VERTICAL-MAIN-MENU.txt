@@ -1,0 +1,33 @@
+FIX 60 - VERTICAL MAIN MENU AND COMPANION TEXT
+
+The landing menu now uses a compact left-hand column with the existing carved
+button art, silver/crimson dragon emblem and dark etched background direction.
+The new wallpaper repositions the emblem; the original Fix55 PNG is retained.
+The four buttons keep the Fix59 dimensions and their original proportions.
+
+One companion line follows the hovered or keyboard/controller-focused button.
+Up/down now navigate the vertical main menu through the existing native handler.
+The controls keep their native activation, disabled-state and confirmation code.
+Companion text hides during confirmations and save browsing. The save browser
+retains its full-width preview and compact bottom navigation to prevent overlap.
+No new animated layers, timers, per-frame text rebuilding or native DLL changes.
+
+FOMOD page 8 offers six independent choices:
+- Your journey (default): the three exact requested lines plus a farewell.
+- The Long Road: original Tolkien-inspired journey/homecoming wording.
+- Beyond the Veil: original gothic wording.
+- Embers in the Dark: original adventurous wording.
+- Edgar Allan Poe: short attributed excerpts; see MAIN-MENU-TEXT.txt.
+- No companion text: retain layout and button labels without the extra line.
+The original button names always remain Continue / New Game / Load / Quit.
+
+Run RUN-ME.bat and install the resulting dist/Ouroboros_UI_PC_FOMOD.zip.
+This is a source update, not an already compiled SKSE mod. Existing Fix59 native
+corrections still require the complete Windows build if not already installed.
+Open PC-Preview/START.html to try both materials; the Menu text control auditions
+all six installer choices. Browser previews simulate game behavior.
+
+Validation: AS2 compiled for both materials; input forwarding, exact option text,
+installer combinations and browser geometry checked. Live Skyrim FPS, controller
+routing and Windows DLL compilation are not verified in this environment.
+All earlier Fix59 corrections are retained; the Bestiary crash is not addressed.

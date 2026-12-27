@@ -1,0 +1,26 @@
+{
+  "label": "Static source layout; sample data and 2D model fixture; not browser or Skyrim",
+  "sourceSha256": {
+    "PC-Preview/concept-system-r62.js": "0e7b71cf7ae8191c82cb8d82a50458c0db9f6786047159c69edef592ba14d27b",
+    "PC-Preview/concept-system-r62.css": "3a2b1d733561b5b57fb8407e71c1b1c649584f4db95905e3d7fd72fd8f6bd50a",
+    "PC-Preview/nordic-frame-r71.js": "f0332215c0558594c6a97e3c86025082c0544a930977538bcf9b75f76f2e5329",
+    "PC-Preview/compass-r30.js": "e851762fc7ef8945602f5b0c15e8b61bf92497a1f5df2d495cec061475f7cbd1",
+    "PC-Preview/fix42-quests.js": "d67a2dd4358fa665bdf7d036198a9cc234a89cae69767e4ed7622dcb37a2149b",
+    "authoring/theme/OuroborosLoadingLayout61.as": "cd8a5c359dfa7c9463854205abfdc1591217be245de158e2b98b806cbf170b66",
+    "authoring/theme/OuroborosBookCoverLoading.as": "16179dd8c43a460a8ca2a35f668bc882b867215b6711586e2d279078549e6a89",
+    "authoring/theme/OuroborosConceptSystem62.as": "576119f01d8e1a7d934636f5b68ed6f5d1c9b1fd40a7b93b24ac9076c9a3f965",
+    "authoring/theme/OuroborosMainLayout61.as": "cc7643a2099d9e64d3cf261bc71b83b9d227830aa68bdbfeeebf624ed69fe52d",
+    "authoring/record_loading_review_r79.cjs": "ff671f6842798275e776cf24869a2da90d3827f2c902e953df222b28a137a71f",
+    "authoring/render_loading_review_r79.py": "e208c7bbd1ef3bd03f90f4739e3b3c660bb31fd55370b9b459b1bf23e0dfc0fc"
+  },
+  "assets": {
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/black-leather-r62.png": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png": "64be7d8e3a1f49c6d5e15caa7b684e7ae767e86ade390900ae58ff8c3fdf64f4",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/10_Dialogue.png": "aaf9aaff06082392b866ae172fb19a8d98e8f2663d8d1ac1c4337c74c13e454d"
+  },
+  "pngSha256": "a1d46ebfd2a60163418b0013c65d993b80e04b0db12ac25e9d3f75748b325876",
+  "dimensions": [
+    1672,
+    941
+  ]
+}

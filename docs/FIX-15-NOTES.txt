@@ -1,0 +1,11 @@
+UI FIX 15 - all earlier fixes included
+
+Selected/hovered inventory items use the original Ouroboros crimson frame.
+Frame corners stay sharp; rails follow the occupied footprint, including holes.
+Controller prompts: A green, B red, X blue, Y yellow; action labels white.
+Native menu glyphs, remapped bindings and controller input handlers retained.
+Keyboard presses now restore keyboard prompts. Pouch controller confirmation fixed.
+
+Extract on F: and run RUN-ME.bat. Install UI_Fix_15.zip from the opened dist folder.
+Build/cache F:, temporary files D:. Existing builds/downloads and True Flasks NG retained.
+Preview and automated input checks passed. Windows build/gamepad hardware not tested here.

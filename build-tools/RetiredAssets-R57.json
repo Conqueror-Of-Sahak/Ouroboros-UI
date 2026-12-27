@@ -1,0 +1,16 @@
+{
+  "schema": "R57 stats base cleanup v1",
+  "baseline": "R56",
+  "assets": {
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r56/stats-binding.png": {
+      "sha256": "4ae70a283bbf536c286e6ef9a7222cb24fe5a8e3899e1926e9e784745c1fed92",
+      "bytes": 18885,
+      "reason": "Superseded by the exact approved integral R57 footer."
+    },
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r56/stats-interlace.png": {
+      "sha256": "8636a468a9fb08360392ee6f8fe16a5898bbf4d4572342fce38850ca8d29176a",
+      "bytes": 3402414,
+      "reason": "Superseded by the exact approved integral R57 footer."
+    }
+  }
+}

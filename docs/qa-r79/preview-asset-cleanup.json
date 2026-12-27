@@ -1,0 +1,749 @@
+{
+  "task": "R79 preview-only unused image cleanup",
+  "scope": "PC-Preview image files; live UI, styles, scripts, native sources, runtime assets, controls and behavior unchanged",
+  "imageFilesBefore": 823,
+  "imageFilesRemoved": 145,
+  "imageFilesRetained": 678,
+  "removedBytes": 99565721,
+  "formatsRemoved": {
+    ".png": 140,
+    ".svg": 4,
+    ".jpg": 1
+  },
+  "allPreexistingRetainedFilesHashIdentical": true,
+  "preexistingRetainedFileCount": 4919,
+  "codeChanged": false,
+  "runtimeChanged": false,
+  "styleChanged": false,
+  "dependencyCheck": "All preview entry HTML pages, their embedded code, referenced JS/CSS/JSON, referenced SVG content and external authoring code were inspected. No image with a live reference was removed. One legacy authoring input remains because unchanged source still uses it.",
+  "browserTested": false,
+  "skyrimTested": false,
+  "conceptImageInstalled": false,
+  "removedFiles": [
+    {
+      "path": "PC-Preview/preview-assets/perk-tree-r4-bddf36132c7a11fdea19.png",
+      "bytes": 68900,
+      "sha256": "bddf36132c7a11fdea19247054f8b110bc9999b1c49846fed463c4e506c3a2b9"
+    },
+    {
+      "path": "PC-Preview/preview-assets/9bfc7d1a497b04334b0a8c5f.png",
+      "bytes": 3011971,
+      "sha256": "9bfc7d1a497b04334b0a8c5fbd888e0c00deeec11cbd3b88d0af1cbab0e04d5a"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-fdcbbdc21daf381819d03296.png",
+      "bytes": 71171,
+      "sha256": "fdcbbdc21daf381819d032967fb3420a7334426cbc31ec7423cc08a9ee6350af"
+    },
+    {
+      "path": "PC-Preview/preview-assets/shared_ouroboros_tab_skill_tree_v061.png",
+      "bytes": 2993338,
+      "sha256": "4e09a2e24da59dffbbd8ab813480d80a3a16cd1f67c9441b2573a757b8b672f2"
+    },
+    {
+      "path": "PC-Preview/preview-assets/fe0e70f17a337f26d0776477.png",
+      "bytes": 70065,
+      "sha256": "fe0e70f17a337f26d0776477f8baafa2637c22e528472382df7e8e7f3cd44d25"
+    },
+    {
+      "path": "PC-Preview/preview-assets/f2e08e5f1ca8d439e760eee7.png",
+      "bytes": 71878,
+      "sha256": "f2e08e5f1ca8d439e760eee743583f87023ab4d49ad39912a0ff81865bdc4c18"
+    },
+    {
+      "path": "PC-Preview/preview-assets/3540bfe7b8fde08b9227c97a.png",
+      "bytes": 800833,
+      "sha256": "3540bfe7b8fde08b9227c97aabbd8b94512996bf83ec655067094c64e3dda482"
+    },
+    {
+      "path": "PC-Preview/preview-assets/d73d4a2a80fa6ebceb1d5630.png",
+      "bytes": 268680,
+      "sha256": "d73d4a2a80fa6ebceb1d5630ec0e396e1b46f8ffabb8d9dcb4f29b7e4910ce6e"
+    },
+    {
+      "path": "PC-Preview/preview-assets/13e512104d4fc512785469db.png",
+      "bytes": 3250998,
+      "sha256": "13e512104d4fc512785469dbf2180cdc762d32cb111fd608640ac46b9809bb7c"
+    },
+    {
+      "path": "PC-Preview/preview-assets/51655f1ae983e4a0c4fa2c8f.png",
+      "bytes": 68134,
+      "sha256": "51655f1ae983e4a0c4fa2c8fce6a1f5c21e9d1de0bb1ee78507bac61d952198f"
+    },
+    {
+      "path": "PC-Preview/preview-assets/shared_ouroboros_tab_inventory_v061.png",
+      "bytes": 839544,
+      "sha256": "9d51a6576c5e9f9cef92f7f435b0ba2330c41c1a79de90775fe33a00f6f3d322"
+    },
+    {
+      "path": "PC-Preview/preview-assets/956e71b7b02296e346f91bd5.png",
+      "bytes": 130441,
+      "sha256": "956e71b7b02296e346f91bd5ccdd0101405317067c0918a6aef22e95c9eb3484"
+    },
+    {
+      "path": "PC-Preview/preview-assets/6ad88dcc4304c78d349e9ac9.png",
+      "bytes": 150488,
+      "sha256": "6ad88dcc4304c78d349e9ac9a5299a533f75347be9774d331f63cdcbb6c4fc95"
+    },
+    {
+      "path": "PC-Preview/preview-assets/53caf73ff1ac2030353b292b.png",
+      "bytes": 724544,
+      "sha256": "53caf73ff1ac2030353b292b54491429ee828d3e9ca52383babe06b63c05f96d"
+    },
+    {
+      "path": "PC-Preview/preview-assets/shared_ouroboros_tab_magic_v061.png",
+      "bytes": 1128777,
+      "sha256": "cef72258e613c7148c76aa4d8f6968a7abf03446222b6812e953421768040c1e"
+    },
+    {
+      "path": "PC-Preview/preview-assets/ca0e6619a8bec9bfbb809526.png",
+      "bytes": 4391592,
+      "sha256": "ca0e6619a8bec9bfbb809526a2e6cdbce18406a62b4056f023d0a0f629b5d201"
+    },
+    {
+      "path": "PC-Preview/preview-assets/shared_ouroboros_tab_map_v061.png",
+      "bytes": 2658375,
+      "sha256": "30fdb62e893457a6a3d15b210c48f94af8bf326cee085560eb9c5b8d0fe0a555"
+    },
+    {
+      "path": "PC-Preview/preview-assets/155cbb024a69a52eb2166944.png",
+      "bytes": 1300435,
+      "sha256": "155cbb024a69a52eb21669440cbec25192f5b691745c05acded00962a9271058"
+    },
+    {
+      "path": "PC-Preview/preview-assets/d00fe29a377c7f5d2690d7f6.png",
+      "bytes": 68230,
+      "sha256": "d00fe29a377c7f5d2690d7f6584e10578060cf863c859ade69a336f4b7fa481e"
+    },
+    {
+      "path": "PC-Preview/preview-assets/2e4dce8cfb3f55795f3bce62.png",
+      "bytes": 65898,
+      "sha256": "2e4dce8cfb3f55795f3bce62d2713bc130641cc63529fb2000a44f8e65abbea8"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e60a869a358311538b3be97a.png",
+      "bytes": 53747,
+      "sha256": "e60a869a358311538b3be97a030c5a9be2d7f151b11696ac4cf103b05b17e678"
+    },
+    {
+      "path": "PC-Preview/preview-assets/b480ceb8484ccfe2d2dcb805.png",
+      "bytes": 1238288,
+      "sha256": "b480ceb8484ccfe2d2dcb8056d2a9f8216e5c948105cbe979138b9506b0cd858"
+    },
+    {
+      "path": "PC-Preview/preview-assets/9790ba3599c3a9769f75f3fe.png",
+      "bytes": 1213729,
+      "sha256": "9790ba3599c3a9769f75f3fe3ebeab076ee4b0e5921e1c6d57956f54ed342798"
+    },
+    {
+      "path": "PC-Preview/preview-assets/b9c156f5a55a44336f01976f.png",
+      "bytes": 93777,
+      "sha256": "b9c156f5a55a44336f01976f8c5c3a9f622b1bcab42bd213d9449bcd738fe443"
+    },
+    {
+      "path": "PC-Preview/preview-assets/725c5ec40aaafe4a2df6fb44.png",
+      "bytes": 901724,
+      "sha256": "725c5ec40aaafe4a2df6fb447d4f0432438590bb4eb9bdc36a98d738105e8ca8"
+    },
+    {
+      "path": "PC-Preview/preview-assets/3f85be1aac0bea5f23a95ad1.png",
+      "bytes": 786457,
+      "sha256": "3f85be1aac0bea5f23a95ad13b6248cab3611dc477f9d5b1ea158b4249d54cf2"
+    },
+    {
+      "path": "PC-Preview/preview-assets/16e58d73959e2ea15b045948.png",
+      "bytes": 817673,
+      "sha256": "16e58d73959e2ea15b045948f283a7244189288cf7592584a3d73108a595aa02"
+    },
+    {
+      "path": "PC-Preview/preview-assets/d7774420cfe0342f7d97075c.png",
+      "bytes": 65891,
+      "sha256": "d7774420cfe0342f7d97075cdc53b613aad57d89d2c39e978aa6bb7be06ca8b0"
+    },
+    {
+      "path": "PC-Preview/preview-assets/09bc1266c885c59181f2cc51.png",
+      "bytes": 74029,
+      "sha256": "09bc1266c885c59181f2cc515974f6fc42b029e9c41ca9c7a67052062716b92f"
+    },
+    {
+      "path": "PC-Preview/preview-assets/956bb1bbda73d4ba86aad1c4.png",
+      "bytes": 67617,
+      "sha256": "956bb1bbda73d4ba86aad1c4377520f3d69bb2793a7e55d307a8acf5877d54b4"
+    },
+    {
+      "path": "PC-Preview/preview-assets/9bd3664e51a6d4eb978b78c4.png",
+      "bytes": 2845683,
+      "sha256": "9bd3664e51a6d4eb978b78c4bb06d0985424b1f67bad9d8b67c4db649ae018fb"
+    },
+    {
+      "path": "PC-Preview/preview-assets/90686bb215683a3641c762d4.png",
+      "bytes": 27688,
+      "sha256": "90686bb215683a3641c762d4f436265ee55954f9a5b5fa367988a2a3cb795bee"
+    },
+    {
+      "path": "PC-Preview/preview-assets/5f94bc4d691d51da4377df2d.png",
+      "bytes": 3377933,
+      "sha256": "5f94bc4d691d51da4377df2d2f47fd09055542a8b09bc28bfcf46df17e9fb98c"
+    },
+    {
+      "path": "PC-Preview/preview-assets/ee9ee48362398c8d531c6232.png",
+      "bytes": 73148,
+      "sha256": "ee9ee48362398c8d531c62325a634b7da8bc0912516b53975fc2a54a78595397"
+    },
+    {
+      "path": "PC-Preview/preview-assets/9b987215510288ceb9a8bc08.png",
+      "bytes": 327326,
+      "sha256": "9b987215510288ceb9a8bc08b8f443728c08bd1e0b9f398ad4186dd4b7c27106"
+    },
+    {
+      "path": "PC-Preview/preview-assets/12bce362c49d5c113ae994a2.png",
+      "bytes": 850215,
+      "sha256": "12bce362c49d5c113ae994a2fbb47433bfb07f1f25ab31a59bd9ecc0856fbf78"
+    },
+    {
+      "path": "PC-Preview/preview-assets/d0d38f9c7e03a32c6c02a005.png",
+      "bytes": 375122,
+      "sha256": "d0d38f9c7e03a32c6c02a005d418e8018944d05a8c860804a3ca6d6f5e3b763d"
+    },
+    {
+      "path": "PC-Preview/preview-assets/94f44ed54c8b2511185876bf.png",
+      "bytes": 65555,
+      "sha256": "94f44ed54c8b2511185876bf24af8ffbfff15a2bf1c6c9fc47082df87168e81f"
+    },
+    {
+      "path": "PC-Preview/preview-assets/288efe63634d14394704503d.png",
+      "bytes": 1306458,
+      "sha256": "288efe63634d14394704503d49d0062c9370777c3b3cfc202575a0ec3ddf92bb"
+    },
+    {
+      "path": "PC-Preview/preview-assets/40d284bca8f605d62185b096.png",
+      "bytes": 66465,
+      "sha256": "40d284bca8f605d62185b0964a4e36b2dce9bc5b3687aac1c6b3da9bd93f4cde"
+    },
+    {
+      "path": "PC-Preview/preview-assets/a85d853c7a61f1917030d286.png",
+      "bytes": 256961,
+      "sha256": "a85d853c7a61f1917030d2863800260bd2ec9bc10f85acc16a778022b0dc9822"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e1b9f4bcb7bb1f0995c89b79.png",
+      "bytes": 78101,
+      "sha256": "e1b9f4bcb7bb1f0995c89b79565225a74223ad7869a2c271ed7bd859f6909535"
+    },
+    {
+      "path": "PC-Preview/preview-assets/96ae8c02c5d61e92e30cbad3.png",
+      "bytes": 73491,
+      "sha256": "96ae8c02c5d61e92e30cbad3f14f070bec0beb5973bd7eca90f382ff0088fb30"
+    },
+    {
+      "path": "PC-Preview/preview-assets/5490bd164ea92bf1a1fb4450.png",
+      "bytes": 886989,
+      "sha256": "5490bd164ea92bf1a1fb44504dc1fbdb97c6e80da0e68f6fad40d3bf25cbcc77"
+    },
+    {
+      "path": "PC-Preview/preview-assets/66694d9cc251214140a9c5e2.png",
+      "bytes": 1164044,
+      "sha256": "66694d9cc251214140a9c5e25f8ee588d8d295fdd6326471d2e42817bf7bd6ff"
+    },
+    {
+      "path": "PC-Preview/preview-assets/14acda1b0a652d0910814568.png",
+      "bytes": 62105,
+      "sha256": "14acda1b0a652d0910814568b879b4c359d1bb98260c9866596bea8353a3a097"
+    },
+    {
+      "path": "PC-Preview/preview-assets/34bf29f3f29d1df67992a2b0.png",
+      "bytes": 71946,
+      "sha256": "34bf29f3f29d1df67992a2b076035ecab4072ecc54ab450f35528070fb80af70"
+    },
+    {
+      "path": "PC-Preview/preview-assets/7fac93e41ea7fa4ac2711db7.svg",
+      "bytes": 420468,
+      "sha256": "8ed7a77c824883779dfe0004cd3987958b181a323bd837ad55c79688aede6bdf"
+    },
+    {
+      "path": "PC-Preview/preview-assets/b8f998159d7f5fc2e665b868.png",
+      "bytes": 51530,
+      "sha256": "b8f998159d7f5fc2e665b86850839d53c2bbd1a6c3e3064e2350a6ef42fd6d9b"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-14acda1b0a652d0910814568.png",
+      "bytes": 62105,
+      "sha256": "14acda1b0a652d0910814568b879b4c359d1bb98260c9866596bea8353a3a097"
+    },
+    {
+      "path": "PC-Preview/preview-assets/159c6207488cf7cf601505cc.png",
+      "bytes": 5920,
+      "sha256": "159c6207488cf7cf601505cc879fc0bd6ee5fb9c96ed9add998a5b383d0e28da"
+    },
+    {
+      "path": "PC-Preview/preview-assets/04d50ec344b7ddbcdcb3cd0d.png",
+      "bytes": 93203,
+      "sha256": "04d50ec344b7ddbcdcb3cd0d9ff504fe1e8599c1a800cf1e8e5ced823b782e62"
+    },
+    {
+      "path": "PC-Preview/preview-assets/24b9758685ae0fce18ce1762.png",
+      "bytes": 62487,
+      "sha256": "24b9758685ae0fce18ce17620704241bac9a1fc59147c73cead5f02e17247d58"
+    },
+    {
+      "path": "PC-Preview/preview-assets/14c846f1ebade100495013b8.png",
+      "bytes": 714253,
+      "sha256": "14c846f1ebade100495013b83ee7608c870d2948e3261b7ecd4d634b9b4c0967"
+    },
+    {
+      "path": "PC-Preview/preview-assets/9051300b2e5461a77d51a174.png",
+      "bytes": 20075,
+      "sha256": "9051300b2e5461a77d51a1740fb970c090a2dd679823cc909bf462760e1e80f3"
+    },
+    {
+      "path": "PC-Preview/preview-assets/66ad4d7446f2a3eababf2ca5.png",
+      "bytes": 70041,
+      "sha256": "66ad4d7446f2a3eababf2ca55acf550c2e32eb8c3a3041f880623384ab9e423a"
+    },
+    {
+      "path": "PC-Preview/preview-assets/4330909941436780ab50818d.png",
+      "bytes": 758202,
+      "sha256": "4330909941436780ab50818dde5a8f3defc9859143e6962c619de183191a07f4"
+    },
+    {
+      "path": "PC-Preview/preview-assets/db5481a37567a10375ea7988.png",
+      "bytes": 38561,
+      "sha256": "db5481a37567a10375ea79885439d779ecdab881e9aacec99fea057bc21ea698"
+    },
+    {
+      "path": "PC-Preview/preview-assets/399b4634e2dc4ac60d339467.png",
+      "bytes": 61388,
+      "sha256": "399b4634e2dc4ac60d3394671588cb88494b3f019412348c7fe77b387b51fd45"
+    },
+    {
+      "path": "PC-Preview/preview-assets/ad8afc262c41a5fe299c14ed.png",
+      "bytes": 634421,
+      "sha256": "ad8afc262c41a5fe299c14eddd5415d1ea712e89ddc5cea50ea5bf018eb300d3"
+    },
+    {
+      "path": "PC-Preview/preview-assets/c2d6bf028e3af718c5be9e36.svg",
+      "bytes": 419887,
+      "sha256": "786ead05b1178b46e7ec20f0a63cdaa27c88fe6a27fcb6d7352e796fb7960890"
+    },
+    {
+      "path": "PC-Preview/preview-assets/4ed729dbfabe7f4b36872674.svg",
+      "bytes": 421091,
+      "sha256": "e64ccbc68bf83d21171f4439ed888683e4ae2504bb764eb1cf8fd7ab00729a1f"
+    },
+    {
+      "path": "PC-Preview/preview-assets/9bdba1115b71d58b56e5e233.png",
+      "bytes": 359018,
+      "sha256": "9bdba1115b71d58b56e5e2339ebed502df7f695c4c33eccb65cf73a4b869fa43"
+    },
+    {
+      "path": "PC-Preview/preview-assets/0da9d2ed1cff2cf5ccef3f99.png",
+      "bytes": 729058,
+      "sha256": "0da9d2ed1cff2cf5ccef3f991a8dcbd35fa540d0535852955b386ab0f68d417a"
+    },
+    {
+      "path": "PC-Preview/preview-assets/975033c8ae62e2f3d19211ec.png",
+      "bytes": 72749,
+      "sha256": "975033c8ae62e2f3d19211ec518ed5b4be986c3ddbf73cae8dcddaf1de19e59d"
+    },
+    {
+      "path": "PC-Preview/preview-assets/3c2cdc717c01fdee3a17e4d7.png",
+      "bytes": 66537,
+      "sha256": "3c2cdc717c01fdee3a17e4d7f6bfefa1e8590ccddcfc95dc18c83bf9ca46372c"
+    },
+    {
+      "path": "PC-Preview/preview-assets/perk-tree-r4-756e5ec96ce8a79e66d3.png",
+      "bytes": 69649,
+      "sha256": "756e5ec96ce8a79e66d3eb45a078e948edd0ed03356b43de729698f92d7e27ee"
+    },
+    {
+      "path": "PC-Preview/preview-assets/854f105ef7facc2556a1f546.png",
+      "bytes": 1976,
+      "sha256": "854f105ef7facc2556a1f546cd6493c3ea340f09e3869579e1f7dcd23c5873fb"
+    },
+    {
+      "path": "PC-Preview/preview-assets/9fafbd53ae10853e649d9470.png",
+      "bytes": 4327410,
+      "sha256": "9fafbd53ae10853e649d94708634326aecff779f5b6df48adc5d94c7a03bab4a"
+    },
+    {
+      "path": "PC-Preview/preview-assets/64c27480a9f182d0407bea1b.png",
+      "bytes": 62442,
+      "sha256": "64c27480a9f182d0407bea1b041410e3a88be50314e394123516084780de8a30"
+    },
+    {
+      "path": "PC-Preview/preview-assets/047260cdd42f084da2db0d46.png",
+      "bytes": 663654,
+      "sha256": "047260cdd42f084da2db0d46c54a09694ac5d1a003a9b04e256379022f2896eb"
+    },
+    {
+      "path": "PC-Preview/preview-assets/0661c03467e5f1b78c330caa.png",
+      "bytes": 634260,
+      "sha256": "0661c03467e5f1b78c330caa46bc779aa1d3965b88066a21b8a7e0ee8b8dc978"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-fe0e70f17a337f26d0776477.png",
+      "bytes": 70065,
+      "sha256": "fe0e70f17a337f26d0776477f8baafa2637c22e528472382df7e8e7f3cd44d25"
+    },
+    {
+      "path": "PC-Preview/preview-assets/bc2979e414437359ad0c40c0.png",
+      "bytes": 804226,
+      "sha256": "bc2979e414437359ad0c40c0435598ef9b2b88f91874ae3aaf7fd818dc345020"
+    },
+    {
+      "path": "PC-Preview/preview-assets/c00e68bdd0d646d5c7136e79.png",
+      "bytes": 314877,
+      "sha256": "c00e68bdd0d646d5c7136e793080634827c85b4809aaf9591e3ee6752c137419"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e63e63646dc722e8c1c59097.png",
+      "bytes": 190302,
+      "sha256": "e63e63646dc722e8c1c5909714a80789ca2bed913905b8aed7893445982cfe37"
+    },
+    {
+      "path": "PC-Preview/preview-assets/crystal62-c94cf6469adf1aeb.png",
+      "bytes": 3002938,
+      "sha256": "c94cf6469adf1aeb265e8c8514a8a1b7d9eb803165709f83f34ac4c319bc1751"
+    },
+    {
+      "path": "PC-Preview/preview-assets/adabd83ac59297280921333f.png",
+      "bytes": 208392,
+      "sha256": "adabd83ac59297280921333f11f1026998fd7f4de82c0ea26ce2a19507dfbaca"
+    },
+    {
+      "path": "PC-Preview/preview-assets/128c13ae185e7715e5f5046b.png",
+      "bytes": 1400080,
+      "sha256": "128c13ae185e7715e5f5046b43835bab9416c761af8980cd2fc5787b90406501"
+    },
+    {
+      "path": "PC-Preview/preview-assets/a76ebce6694126f6869974a2.png",
+      "bytes": 74444,
+      "sha256": "a76ebce6694126f6869974a2f78fff0de9c84c794df79ed45520a3f36e247d1d"
+    },
+    {
+      "path": "PC-Preview/preview-assets/a53c87d7606431ae66085b02.png",
+      "bytes": 21714,
+      "sha256": "a53c87d7606431ae66085b023ca5d06799d8473bcc8a2b527a59bcd5944afb55"
+    },
+    {
+      "path": "PC-Preview/preview-assets/7b8330471edf48bad5da1256.png",
+      "bytes": 36232,
+      "sha256": "7b8330471edf48bad5da12568b11f65b7ac4ab4066e003f69e539ff247a7a165"
+    },
+    {
+      "path": "PC-Preview/preview-assets/54cc8e7e260376dac3903bc2.png",
+      "bytes": 1308971,
+      "sha256": "54cc8e7e260376dac3903bc2b3275094f9c193826483e00f5a9fd80ccebaa8d5"
+    },
+    {
+      "path": "PC-Preview/preview-assets/546445c8900877a1d4cfc574.png",
+      "bytes": 659300,
+      "sha256": "546445c8900877a1d4cfc574a92e7b098a0adc8988e52fd432067a401573e19f"
+    },
+    {
+      "path": "PC-Preview/preview-assets/7aac01e102b442a0943e3aef.png",
+      "bytes": 758267,
+      "sha256": "7aac01e102b442a0943e3aef2e71eb1d95fb65d8e8255355c09f5f1227e74c6d"
+    },
+    {
+      "path": "PC-Preview/preview-assets/272bbe0c02af432bdcaf1195.png",
+      "bytes": 98267,
+      "sha256": "272bbe0c02af432bdcaf1195ee7de931b2b32c0a0dd8180d43b94e07427bdaf3"
+    },
+    {
+      "path": "PC-Preview/preview-assets/ea1c11243ff7a18c9f8b7b32.png",
+      "bytes": 64873,
+      "sha256": "ea1c11243ff7a18c9f8b7b32c6ab0171f8232d6ec2bf7182a1d060b7954c804e"
+    },
+    {
+      "path": "PC-Preview/preview-assets/907986e971ae5465e284bee2.png",
+      "bytes": 624358,
+      "sha256": "907986e971ae5465e284bee2902191bbb6893a56760b4fb90a9dbd0be0c87557"
+    },
+    {
+      "path": "PC-Preview/preview-assets/fdcbbdc21daf381819d03296.png",
+      "bytes": 71171,
+      "sha256": "fdcbbdc21daf381819d032967fb3420a7334426cbc31ec7423cc08a9ee6350af"
+    },
+    {
+      "path": "PC-Preview/preview-assets/390939936abe2418f5ac6ea7.png",
+      "bytes": 667730,
+      "sha256": "390939936abe2418f5ac6ea7752453ac5ccaece9941c532ea12a5487f8dc674f"
+    },
+    {
+      "path": "PC-Preview/preview-assets/2840540cc64aecd3c761d80e.png",
+      "bytes": 140277,
+      "sha256": "2840540cc64aecd3c761d80e70eae09167dafcca8443a7325705c0ea5a8a7b1a"
+    },
+    {
+      "path": "PC-Preview/preview-assets/a8cfe6eb7ac56729e8d285c8.png",
+      "bytes": 70703,
+      "sha256": "a8cfe6eb7ac56729e8d285c848510285d52012e82036e7c98f22708de620d959"
+    },
+    {
+      "path": "PC-Preview/preview-assets/96a4f5300c5ff9e9b8338168.png",
+      "bytes": 100007,
+      "sha256": "96a4f5300c5ff9e9b8338168d8521bc02ad6fae29b6e7732a0d34a30260ccd0a"
+    },
+    {
+      "path": "PC-Preview/preview-assets/2b0f6704035211c274c4d69f.png",
+      "bytes": 85351,
+      "sha256": "2b0f6704035211c274c4d69f0c6b94ad899c8cd059c4fefffd9592ecb2f51cdf"
+    },
+    {
+      "path": "PC-Preview/preview-assets/f36c5024c6e06cf1a4b823ff.png",
+      "bytes": 27807,
+      "sha256": "f36c5024c6e06cf1a4b823ff60e3c6f465ec035170a553ffb6e9a2d3ba5c78bf"
+    },
+    {
+      "path": "PC-Preview/preview-assets/4fabfabd23979e6726e0f2ae.png",
+      "bytes": 31733,
+      "sha256": "4fabfabd23979e6726e0f2ae3615e9d530a2fe07b0e677fda3c8cb8cedd95756"
+    },
+    {
+      "path": "PC-Preview/preview-assets/903bb14269cf434b3cc39bdb.png",
+      "bytes": 66680,
+      "sha256": "903bb14269cf434b3cc39bdb2f2fc7e998c839ecd731737ad1b251fe305cbab3"
+    },
+    {
+      "path": "PC-Preview/preview-assets/5e3a96a6f8a7ae9adec94906.png",
+      "bytes": 193946,
+      "sha256": "5e3a96a6f8a7ae9adec94906e8b48258cbd652b5406dca895a09b5c14f49db99"
+    },
+    {
+      "path": "PC-Preview/preview-assets/9977c052b02eaddd15247464.png",
+      "bytes": 27769,
+      "sha256": "9977c052b02eaddd15247464b8e73587059cbb234ff8b0f3c49216ebed092326"
+    },
+    {
+      "path": "PC-Preview/preview-assets/9810f24a63a89539e3b3c594.png",
+      "bytes": 1465170,
+      "sha256": "9810f24a63a89539e3b3c59445fe2c743ffd90a2529b27461d047a785e35f5d0"
+    },
+    {
+      "path": "PC-Preview/preview-assets/c4c88d9cdc67de51b5aa9bec.png",
+      "bytes": 61787,
+      "sha256": "c4c88d9cdc67de51b5aa9becaf6ba87b4c38551d9106d1cbdcf02425262a97f4"
+    },
+    {
+      "path": "PC-Preview/preview-assets/title-r17-Silver.png",
+      "bytes": 168845,
+      "sha256": "f66c87372ba965a9093818a672d86ad23f1a94558f57e4887a5d0f381a1bc200"
+    },
+    {
+      "path": "PC-Preview/preview-assets/b3f18dbf1f208eb790903f85.png",
+      "bytes": 76512,
+      "sha256": "b3f18dbf1f208eb790903f85ec2607c63ea566fbb797404c5529dc5838503a9f"
+    },
+    {
+      "path": "PC-Preview/preview-assets/7a758f2dc418ad5727fda53e.png",
+      "bytes": 3212943,
+      "sha256": "7a758f2dc418ad5727fda53e4703db6a2f1251523d94a96c904bfbb711807d45"
+    },
+    {
+      "path": "PC-Preview/preview-assets/8ddb340d140ccc2e27cce8ed.png",
+      "bytes": 335620,
+      "sha256": "8ddb340d140ccc2e27cce8eddb55fc99fe5eca0c3fb8e44b8e75b60a8be48d57"
+    },
+    {
+      "path": "PC-Preview/preview-assets/7f3ea83423e5551f330caeec.png",
+      "bytes": 53329,
+      "sha256": "7f3ea83423e5551f330caeece57a7a19f5d25ff9e700aa1d3c0afdf5acbf6e46"
+    },
+    {
+      "path": "PC-Preview/preview-assets/d9423626a866c05419d2ccbb.png",
+      "bytes": 645132,
+      "sha256": "d9423626a866c05419d2ccbbc88285d7a36f41fe648e3f1e5c01d1ee17a51878"
+    },
+    {
+      "path": "PC-Preview/preview-assets/04b3fd8f9b248afd8b169571.png",
+      "bytes": 65101,
+      "sha256": "04b3fd8f9b248afd8b169571b6f029a5adf6c85a3c1b6837cf84587f0ac8ac42"
+    },
+    {
+      "path": "PC-Preview/preview-assets/cb64a1e41819a61854efe90b.png",
+      "bytes": 69413,
+      "sha256": "cb64a1e41819a61854efe90b8c4a988d48c609cfd38c5bb7c271f8a7a06bdd20"
+    },
+    {
+      "path": "PC-Preview/preview-assets/2439b8635bb950d2486501ba.png",
+      "bytes": 294593,
+      "sha256": "2439b8635bb950d2486501ba4c5bfd20b3d170f6c60efaf0ddf22851692e6708"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-64c27480a9f182d0407bea1b.png",
+      "bytes": 62442,
+      "sha256": "64c27480a9f182d0407bea1b041410e3a88be50314e394123516084780de8a30"
+    },
+    {
+      "path": "PC-Preview/preview-assets/7e2f73b3ad85e28f96005e08.png",
+      "bytes": 67432,
+      "sha256": "7e2f73b3ad85e28f96005e08d6106d40f3a0d6661cc81da5689508c9315bba5c"
+    },
+    {
+      "path": "PC-Preview/preview-assets/4bc4dd95f28108ca2168e1be.png",
+      "bytes": 3016789,
+      "sha256": "4bc4dd95f28108ca2168e1be94dd1e9492da1ab3d4f23afc3cb77bef5228d8b7"
+    },
+    {
+      "path": "PC-Preview/preview-assets/a0a9ce47b81ddf416fecd2cb.png",
+      "bytes": 205333,
+      "sha256": "a0a9ce47b81ddf416fecd2cbf24a734397bb2dccea25ae220abf98d7910889e0"
+    },
+    {
+      "path": "PC-Preview/preview-assets/f871aed1fbc76c232d8b6e61.png",
+      "bytes": 290285,
+      "sha256": "f871aed1fbc76c232d8b6e612c0b46b78062fb965637ae67696fc480617e8abb"
+    },
+    {
+      "path": "PC-Preview/preview-assets/29282053494ab91e7466d645.png",
+      "bytes": 3802,
+      "sha256": "29282053494ab91e7466d6456e7b25c21c94f1f31b2c71d2e9ef708ff471238c"
+    },
+    {
+      "path": "PC-Preview/preview-assets/65dad129267efd7f0de3d07b.png",
+      "bytes": 17529,
+      "sha256": "65dad129267efd7f0de3d07bc33ba8c77111fab7ec03dfdbc7b0ddfd80e74513"
+    },
+    {
+      "path": "PC-Preview/preview-assets/2aaf956e1ba2addc82468bc6.png",
+      "bytes": 1655555,
+      "sha256": "2aaf956e1ba2addc82468bc6c40b89b2cc1061d149d3641c0c62a211e84ee1d5"
+    },
+    {
+      "path": "PC-Preview/preview-assets/4af00b7a76d9674b4092df36.png",
+      "bytes": 1942,
+      "sha256": "4af00b7a76d9674b4092df36434a7f3532fbdb68e1513aadb39754c98891dc21"
+    },
+    {
+      "path": "PC-Preview/preview-assets/1b85d005b9f328f75f89d55a.png",
+      "bytes": 67308,
+      "sha256": "1b85d005b9f328f75f89d55a7867bd768522b392280eba5a970011d0dfafeb7c"
+    },
+    {
+      "path": "PC-Preview/preview-assets/69e6a8f198c085bd1a8bd742.png",
+      "bytes": 1308235,
+      "sha256": "69e6a8f198c085bd1a8bd742cad07f1bc25152c7de1cc13092c8615bdc8bd5d2"
+    },
+    {
+      "path": "PC-Preview/preview-assets/6d24cc4f8bc1eaf62786f507.png",
+      "bytes": 79946,
+      "sha256": "6d24cc4f8bc1eaf62786f50744c5c441f26024a5dd289579c00b410cfddb3504"
+    },
+    {
+      "path": "PC-Preview/preview-assets/f08e21e05c06d7ef949d1b00.png",
+      "bytes": 64372,
+      "sha256": "f08e21e05c06d7ef949d1b00c384ababfa870681e38e7c634665deca82ee9de0"
+    },
+    {
+      "path": "PC-Preview/preview-assets/76f58ce4cd22617fd0b835e9.png",
+      "bytes": 63030,
+      "sha256": "76f58ce4cd22617fd0b835e92728cf7e975146886d3c32492e686fd12d58100c"
+    },
+    {
+      "path": "PC-Preview/preview-assets/37bf38ccdb2b6e0f4a144389.png",
+      "bytes": 25290,
+      "sha256": "37bf38ccdb2b6e0f4a144389b9bb5fe68596d1314cd9b4b3b7ff13be00e5c880"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e3663068ce74abb1355040dc.png",
+      "bytes": 330456,
+      "sha256": "e3663068ce74abb1355040dc3fd91cd6a800e4fe60ff671e895f4bdf418c672b"
+    },
+    {
+      "path": "PC-Preview/preview-assets/72a614d7b34b641ec9b64cb2.png",
+      "bytes": 767647,
+      "sha256": "72a614d7b34b641ec9b64cb2a3810848b1a0542ac7c4d306784bbe3b23711357"
+    },
+    {
+      "path": "PC-Preview/preview-assets/d1b90f8709bc2e210c1952cf.png",
+      "bytes": 782307,
+      "sha256": "d1b90f8709bc2e210c1952cf8705111962a54bc94eb34ec58fcb3af400bad1dd"
+    },
+    {
+      "path": "PC-Preview/preview-assets/a1e2ca269f79ad0371b6444d.png",
+      "bytes": 907567,
+      "sha256": "a1e2ca269f79ad0371b6444df98729eccd6751ef3bd6d5a7ebe1650e9d8688f1"
+    },
+    {
+      "path": "PC-Preview/preview-assets/ae26b22d237b92c6bbbde91b.png",
+      "bytes": 70258,
+      "sha256": "ae26b22d237b92c6bbbde91be131baebdf5c3f77bffe1bf52f2784457f78de97"
+    },
+    {
+      "path": "PC-Preview/preview-assets/8186f4d0ac39282110def316.png",
+      "bytes": 1335104,
+      "sha256": "8186f4d0ac39282110def31693915b774b9c99353c2b76df5c1fbfa13a9169f0"
+    },
+    {
+      "path": "PC-Preview/preview-assets/8095c07d8d255d7bd1c3d232.svg",
+      "bytes": 419676,
+      "sha256": "96676da237b31514875da67f9b3b3388ea05333a2ba69853cd199704ddffd64a"
+    },
+    {
+      "path": "PC-Preview/review-art/loading-main-nologo-r7.png",
+      "bytes": 2743228,
+      "sha256": "47495c16d0dba551e2d3fbe962a6dda1367f040215bf5ccffccdb589f839a88e"
+    },
+    {
+      "path": "PC-Preview/review-art/loading-main-crimson-r7.png",
+      "bytes": 2584391,
+      "sha256": "a37fc20a575751ba7166bd87a601beebb85b54a617763ccb968498285c189257"
+    },
+    {
+      "path": "PC-Preview/review-art/loading-main-ultra-silver-sunlight-r9.png",
+      "bytes": 2332346,
+      "sha256": "c5398e4136970f122e2d46ea033bd6347c86d4e34fa487cdd7ee07e8d74136cb"
+    },
+    {
+      "path": "PC-Preview/art-r53/journal.jpg",
+      "bytes": 1053282,
+      "sha256": "272478415a18bb30086e377de010924e13d0b40aa36e06aeed1234a1f21124b2"
+    },
+    {
+      "path": "PC-Preview/preview-assets/reference-r43/oakflesh_r43.png",
+      "bytes": 2695031,
+      "sha256": "f0d09ac13dba59789a12988479eb31d3bdea334c382584a325ca77e2a07578c8"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r68/rock-platform.png",
+      "bytes": 171872,
+      "sha256": "5ac180b3921753ccfbc789414a91df139f5de402316d6c1a1832277a69243ae2"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r66/perks/perk-bg-thief-r66.png",
+      "bytes": 2361066,
+      "sha256": "89c0bb4c0f41d47609c103658045613c4be696f2954719de4462618f2fbcf332"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r66/perks/rarity-uncommon-r66.png",
+      "bytes": 481624,
+      "sha256": "d97e0a3dd8b0fa21a3491ce3179d0c1e3557c602911ed7da83119682ce0666d4"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r66/perks/rarity-exquisite-r66.png",
+      "bytes": 433261,
+      "sha256": "f5149f804c6b981a42ccbe408496267b331a17e7acbb4bae7a1fd437c4c6ef9f"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r66/perks/rarity-rare-r66.png",
+      "bytes": 417076,
+      "sha256": "c8f39e0874675406d16ef24764270689477140e4c1e33bd6b1af2407c7eb1dfc"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r66/perks/rarity-common-r66.png",
+      "bytes": 479473,
+      "sha256": "410a156abf04e77844812b0ce3f1ae3cc0e2c23c924d2f7c211d47c08a4b3fb9"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r66/perks/perk-bg-mage-r66.png",
+      "bytes": 2354507,
+      "sha256": "d742a300ad7d1f718fec53bab9c46733dc5cd7001c00436df9163f9f1e40406a"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r66/perks/perk-bg-warrior-r66.png",
+      "bytes": 2170495,
+      "sha256": "8c246b4b634c1725a5830cb4d5d997a4e6c81559f709fb8bcc4b579418846daa"
+    }
+  ]
+}

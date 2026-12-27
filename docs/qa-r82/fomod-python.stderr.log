@@ -1,0 +1,30 @@
+test_all_576_installations_keep_the_unrelated_base (__main__.FomodTests.test_all_576_installations_keep_the_unrelated_base) ... ok
+test_character_select_is_automatic_only_when_dll_is_present (__main__.FomodTests.test_character_select_is_automatic_only_when_dll_is_present) ... ok
+test_cno_quest_skin_is_declared_art_and_keeps_all_installations_valid (__main__.FomodTests.test_cno_quest_skin_is_declared_art_and_keeps_all_installations_valid) ... ok
+test_material_is_first_and_only_matching_preview_pages_are_visible (__main__.FomodTests.test_material_is_first_and_only_matching_preview_pages_are_visible) ... ok
+test_powershell_checks_all_576_installations (__main__.FomodTests.test_powershell_checks_all_576_installations) ... skipped 'PowerShell is needed to exercise the Windows build validator'
+test_production_stager_accepts_own_plugins_and_rejects_unknown (__main__.FomodTests.test_production_stager_accepts_own_plugins_and_rejects_unknown) ... skipped 'PowerShell required for production package staging'
+test_rejects_a_material_choice_changing_hud_settings (__main__.FomodTests.test_rejects_a_material_choice_changing_hud_settings) ... ok
+test_rejects_base_priority_winning_over_choice (__main__.FomodTests.test_rejects_base_priority_winning_over_choice) ... ok
+test_rejects_crimson_image_on_a_silver_page (__main__.FomodTests.test_rejects_crimson_image_on_a_silver_page) ... ok
+test_rejects_dialogue_settings_loaded_after_runtime (__main__.FomodTests.test_rejects_dialogue_settings_loaded_after_runtime) ... ok
+test_rejects_dll_inside_an_option (__main__.FomodTests.test_rejects_dll_inside_an_option) ... ok
+test_rejects_extra_qa_payload (__main__.FomodTests.test_rejects_extra_qa_payload) ... ok
+test_rejects_hidden_branch_that_ignores_material (__main__.FomodTests.test_rejects_hidden_branch_that_ignores_material) ... ok
+test_rejects_loading_settings_after_hud (__main__.FomodTests.test_rejects_loading_settings_after_hud) ... ok
+test_rejects_material_art_without_the_base_equivalent (__main__.FomodTests.test_rejects_material_art_without_the_base_equivalent) ... ok
+test_rejects_material_dll_even_if_manifest_declares_it (__main__.FomodTests.test_rejects_material_dll_even_if_manifest_declares_it) ... ok
+test_rejects_material_javascript_even_if_manifest_declares_it (__main__.FomodTests.test_rejects_material_javascript_even_if_manifest_declares_it) ... ok
+test_rejects_material_option_with_an_undeclared_extra_file (__main__.FomodTests.test_rejects_material_option_with_an_undeclared_extra_file) ... ok
+test_rejects_missing_selected_artwork (__main__.FomodTests.test_rejects_missing_selected_artwork) ... ok
+test_rejects_missing_silver_asset (__main__.FomodTests.test_rejects_missing_silver_asset) ... ok
+test_rejects_nonexclusive_choice (__main__.FomodTests.test_rejects_nonexclusive_choice) ... ok
+test_rejects_one_choice_resetting_the_other (__main__.FomodTests.test_rejects_one_choice_resetting_the_other) ... ok
+test_rejects_path_traversal (__main__.FomodTests.test_rejects_path_traversal) ... ok
+test_rejects_silver_without_a_real_payload (__main__.FomodTests.test_rejects_silver_without_a_real_payload) ... ok
+test_unrelated_infinity_ui_replacement_is_not_a_material_asset (__main__.FomodTests.test_unrelated_infinity_ui_replacement_is_not_a_material_asset) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.188s
+
+OK (skipped=2)

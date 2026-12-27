@@ -1,0 +1,43 @@
+OUROBOROS UI - FIX 47 BUILD REPAIR 2 (CUMULATIVE)
+
+For the Stability Candidate 4 / Fix 47 full source kit.
+Includes Compile Repair 1. Either original Fix 47 or Fix 47 + Repair 1 can use it.
+
+1. Extract this repair ZIP directly into F:\Ouroboros_UI_SC4_Full_Source,
+   the folder containing RUN-ME.bat and Build-AIO.ps1. Allow overwriting.
+2. Run RUN-ME.bat again. Keep .build so completed dependencies and DLL builds
+   can be reused. If the source folder is elsewhere, use that source root.
+
+The same repairs are included in the refreshed full source downloads.
+
+WHAT STOPPED THE LATEST BUILD
+All three DLLs compiled in the supplied Windows log. The subsequent texture
+test still expected the replaced 512px background. The actual approved image
+is 1111x1416. The stale expectation caused the assertion and stopped packaging.
+
+WHAT THIS REPAIR CHANGES
+- Updates the texture test to verify the actual image dimensions across all
+  nine shared background names, with the existing 2048px upload ceiling.
+- Checks authored/native dimensions against the approved PNG itself.
+- Adds a portable runner for all 24 engine-free test programs used by the
+  builder, so future source validation can run the complete native test set.
+- Corrects the final build message to say Silver is the default material.
+- Includes Repair 1's missing frame-scale declaration and compile check.
+
+The current repair does not change runtime rendering or reduce image quality.
+It does not disable tests or assertions. Artwork, grids, prompts, input,
+transparency options and the previously requested UI features are retained.
+
+VERIFICATION
+- Reproduced the old failing assertion before editing.
+- All 24 builder native test programs passed locally with assertions enabled.
+- All 215 builder frontend tests passed.
+- All 21 installer tests passed, including the actual PowerShell staging
+  checks and all 480 installer combinations.
+- All 4 approved-background checks passed, including byte-exact source art.
+- Source inputs, launcher/version consistency and PowerShell syntax passed.
+- Every file in the cumulative repair and refreshed full kit was hash checked.
+
+The user-supplied log confirms Windows DLL compilation, not a completed
+installable archive. Local checks run outside Skyrim; in-game stability and
+the final Windows packaging run still need validation on the gaming PC.

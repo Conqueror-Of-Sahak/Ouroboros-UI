@@ -1,0 +1,280 @@
+{
+  "revision": 82,
+  "scope": "Final source-package audit after the rebuilt theme, refreshed runtime hashes, installer preview repair, and corrected FOMOD metadata.",
+  "completedUTC": "2026-11-14T22:05:56.229908+00:00",
+  "allRequestedGatesExitZero": true,
+  "originalAssets": {
+    "revision": 82,
+    "original_files_verified": 82,
+    "dialogue_original_files_verified": 1,
+    "compiled_movies_verified": 15,
+    "media_files_scanned": 2147,
+    "retired_paths_absent": 491,
+    "errors": [],
+    "passed": true,
+    "browser_or_game_render_verified": false,
+    "r82_textures": 41,
+    "r82_compiled_libraries_verified": 55
+  },
+  "package": {
+    "version": "R82 Approved Frame and Menu Layouts",
+    "sourcePackageGatePassed": true,
+    "stagedInstaller": false,
+    "mergedBaseEntriesIncludingPendingSlots": 1322,
+    "actualMergedBaseFiles": 1314,
+    "declaredRequiredInputs": 772,
+    "declaredRequiredInputsPresent": 764,
+    "pendingWindowsBuildOrGameFontExtraction": [
+      "skse/plugins/gridinventory_fonts/skyrim_ui.ttf",
+      "skse/plugins/gridinventory_fonts/skyrim_ui_bold.ttf",
+      "skse/plugins/gridinventory.dll",
+      "interface/ouroboros/dragon_script.swf",
+      "skse/plugins/ouroboroshud.dll",
+      "prismaui/views/ouroboroshud/assets/skyrim_ui.ttf",
+      "prismaui/views/ouroboroshud/assets/skyrim_ui_bold.ttf",
+      "skse/plugins/ouroborosdialogue.dll"
+    ],
+    "installerCombinationCount": 576,
+    "allDeclaredInstallerCombinationsValid": true,
+    "installerPreviewCount": 36,
+    "choiceCounts": {
+      "layout": 2,
+      "character": 3,
+      "material": 2,
+      "camera": 2,
+      "time": 2,
+      "pose": 2,
+      "maintext": 6
+    },
+    "trueFlasksFilesOverwritten": false
+  },
+  "unitTests": {
+    "assetRegressions": {
+      "tests": 6,
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0
+    },
+    "fomodPython": {
+      "tests": 25,
+      "passed": 23,
+      "failed": 0,
+      "skipped": 2,
+      "skipDetails": [
+        "test_powershell_checks_all_576_installations (__main__.FomodTests.test_powershell_checks_all_576_installations) ... skipped 'PowerShell is needed to exercise the Windows build validator'",
+        "test_production_stager_accepts_own_plugins_and_rejects_unknown (__main__.FomodTests.test_production_stager_accepts_own_plugins_and_rejects_unknown) ... skipped 'PowerShell required for production package staging'"
+      ]
+    },
+    "fomodJavaScript": {
+      "tests": 18,
+      "passed": 18,
+      "failed": 0,
+      "skipped": 0
+    },
+    "total": {
+      "tests": 59,
+      "passed": 57,
+      "failed": 0,
+      "skipped": 2
+    },
+    "previewRouteNavigation": {
+      "tests": 10,
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "resolvedFailures": [
+    {
+      "finding": "Four installer preview PNGs had bytes identical to the retired R81 menu frame.",
+      "resolution": "Packaging owner replaced each atomically with the complete approved R82 frame; final hash gate passed.",
+      "evidence": "docs/qa-r82/installer-preview-repair.json"
+    },
+    {
+      "finding": "Installer info.xml advertised Version 81 while the package manifest requires R82, and its description listed removed options.",
+      "resolution": "Packaging owner corrected info.xml and its generator to R82 and the seven actual choice groups; final package gate passed."
+    }
+  ],
+  "commandsAndLogs": {
+    "original-assets": {
+      "command": [
+        "python",
+        "-B",
+        "build-tools/validate_original_assets_r81.py",
+        "--report",
+        "docs/qa-r82/original-assets-validation.json"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 1.651,
+      "stdoutLog": "docs/qa-r82/original-assets.stdout.log",
+      "stderrLog": "docs/qa-r82/original-assets.stderr.log"
+    },
+    "package": {
+      "command": [
+        "python",
+        "-B",
+        "-c",
+        "import sys,json;sys.path.insert(0,'build-tools');from validate_package import validate;print(json.dumps(validate(),indent=2))"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 1.872,
+      "stdoutLog": "docs/qa-r82/package.stdout.log",
+      "stderrLog": "docs/qa-r82/package.stderr.log"
+    },
+    "asset-regressions": {
+      "command": [
+        "python",
+        "-B",
+        "tests/r81-assets.test.py",
+        "-v"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.112,
+      "stdoutLog": "docs/qa-r82/asset-regressions.stdout.log",
+      "stderrLog": "docs/qa-r82/asset-regressions.stderr.log"
+    },
+    "fomod-python": {
+      "command": [
+        "python",
+        "-B",
+        "tests/fomod.test.py",
+        "-v"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.288,
+      "stdoutLog": "docs/qa-r82/fomod-python.stdout.log",
+      "stderrLog": "docs/qa-r82/fomod-python.stderr.log"
+    },
+    "fomod-javascript": {
+      "command": [
+        "node",
+        "--test",
+        "tests/fomod.test.cjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.322,
+      "stdoutLog": "docs/qa-r82/fomod-javascript.stdout.log",
+      "stderrLog": "docs/qa-r82/fomod-javascript.stderr.log"
+    },
+    "preview-checker": {
+      "command": [
+        "node",
+        "authoring/check_preview_sources_r82.cjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.696,
+      "stdoutLog": "docs/qa-r82/preview-checker.stdout.log",
+      "stderrLog": "docs/qa-r82/preview-checker.stderr.log"
+    },
+    "preview-route-navigation": {
+      "command": [
+        "node",
+        "--test",
+        "tests/preview-route-r81.test.cjs",
+        "tests/shared-navigation-r79.test.cjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.375,
+      "stdoutLog": "docs/qa-r82/preview-route-navigation.stdout.log",
+      "stderrLog": "docs/qa-r82/preview-route-navigation.stderr.log"
+    }
+  },
+  "buildHashesUnchangedDuringFinalGates": true,
+  "finalBuildHashes": {
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf": "b35de4a7afe317aba1cffd0cf58f35c47fc8c2d49ca39db8dce21e55af3f6c32",
+    "build-tools/R81RuntimeAssets.json": "262b819ec8661d973884ba73db183177712002e9524478b090f4b22fe60454b7",
+    "build-tools/R82AuthoredAssets.json": "636fa5e7d20d3e7857603694e7df81dab638ffba6634c9bd3fc70eaae28150a0",
+    "authoring/original-assets-r81.json": "fbdfe7076e443581bb8625a09a4b971329e2610a36cfadab955db0158f482480",
+    "authoring/original-assets-r82.json": "fbdfe7076e443581bb8625a09a4b971329e2610a36cfadab955db0158f482480",
+    "build-tools/FixedPackage.json": "456f5b77296b2c640e06313f70996e725f5ccea80e7e912d0d97034cd99b3df1"
+  },
+  "limits": [
+    "Source-package and declared installer-combination validation; no complete staged Windows installer was supplied.",
+    "Three Windows DLLs, four game-font copies and dragon_script.swf remain declared build/extraction inputs.",
+    "Two PowerShell-specific regression checks were skipped because neither pwsh nor OUROBOROS_PWSH was available.",
+    "No browser, Skyrim or Scaleform runtime execution is claimed."
+  ],
+  "previewVerification": {
+    "standaloneScriptsParsed": 102,
+    "editions": [
+      {
+        "edition": "Silver",
+        "sha256": "ad03281da335b19c4c40453b59b4c7236efe429dcfa3b2ee92f9eb8d7e61ff0c",
+        "executableBlocksParsed": 89,
+        "namedSources": 92,
+        "inheritedTransformsVerified": 6,
+        "embeddedScripts": [
+          {
+            "owner": "dialogue.js/book-cover-data.js",
+            "source": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/book-cover-data.js",
+            "sha256": "38f71d8f7d05b48b65224f9bb94e6d3c30d67ed59897f879f27f06e73c6da8b8",
+            "matchesRuntime": true
+          }
+        ]
+      },
+      {
+        "edition": "Crimson",
+        "sha256": "d473c29dc12ba8305ebfa25f7562b24bee65eb590e013d22c7f05ba291825242",
+        "executableBlocksParsed": 89,
+        "namedSources": 92,
+        "inheritedTransformsVerified": 6,
+        "embeddedScripts": [
+          {
+            "owner": "dialogue.js/book-cover-data.js",
+            "source": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/book-cover-data.js",
+            "sha256": "38f71d8f7d05b48b65224f9bb94e6d3c30d67ed59897f879f27f06e73c6da8b8",
+            "matchesRuntime": true
+          }
+        ]
+      }
+    ],
+    "inheritedTransformManifest": "authoring/preview-inherited-transforms-r82.json",
+    "inheritedTransformManifestSha256": "e55d90ab8cccef0934b7c8420aab810efbb3b1b35bc1caa22a0db870f62a6314",
+    "resolvedPngReferences": [
+      {
+        "file": "Ouroboros_Silver_Fix62_PC_Preview.html",
+        "reference": "assets/r81/menu-leather.png",
+        "resolvedPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r81/menu-leather.png",
+        "sha256": "5ee9f913bf35500cd71a13f2690e1856ab2959e3afd66f8205bc49ca88e78ade"
+      },
+      {
+        "file": "Ouroboros_Silver_Fix62_PC_Preview.html",
+        "reference": "assets/book-covers/frame-silver-bindings.png",
+        "resolvedPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/frame-silver-bindings.png",
+        "sha256": "4eda1412bf0afd85a7f2bcd131ece30a93af7952bd6591551badb3fe579c120d"
+      },
+      {
+        "file": "Ouroboros_Silver_Fix62_PC_Preview.html",
+        "reference": "../runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r81/menu-leather.png",
+        "resolvedPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r81/menu-leather.png",
+        "sha256": "5ee9f913bf35500cd71a13f2690e1856ab2959e3afd66f8205bc49ca88e78ade"
+      },
+      {
+        "file": "Ouroboros_Crimson_Fix62_PC_Preview.html",
+        "reference": "assets/r81/menu-leather.png",
+        "resolvedPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r81/menu-leather.png",
+        "sha256": "5ee9f913bf35500cd71a13f2690e1856ab2959e3afd66f8205bc49ca88e78ade"
+      },
+      {
+        "file": "Ouroboros_Crimson_Fix62_PC_Preview.html",
+        "reference": "assets/book-covers/frame-silver-bindings.png",
+        "resolvedPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/frame-silver-bindings.png",
+        "sha256": "4eda1412bf0afd85a7f2bcd131ece30a93af7952bd6591551badb3fe579c120d"
+      },
+      {
+        "file": "Ouroboros_Crimson_Fix62_PC_Preview.html",
+        "reference": "../runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r81/menu-leather.png",
+        "resolvedPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r81/menu-leather.png",
+        "sha256": "5ee9f913bf35500cd71a13f2690e1856ab2959e3afd66f8205bc49ca88e78ade"
+      }
+    ],
+    "routeNavigationTests": {
+      "tests": 10,
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0
+    },
+    "allOtherEmbeddedJsonBytesPreserved": true,
+    "browserExecuted": false
+  }
+}

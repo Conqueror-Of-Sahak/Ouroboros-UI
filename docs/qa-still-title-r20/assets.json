@@ -1,0 +1,92 @@
+{
+  "Crimson": {
+    "texture": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_face.png",
+    "texture_sha256": "6d24cc4f8bc1eaf62786f50744c5c441f26024a5dd289579c00b410cfddb3504",
+    "ornament_tiling": false,
+    "material_method": "continuous reflection sampled from frame metal; narrow static bevel",
+    "files": {
+      "intro": {
+        "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/title_screen_letters.swf",
+        "sha256": "fbe7a806febf44ec2d515ca303649cb45c4333d8db484bd0ac9fb2d537979f45",
+        "native_canvas": [
+          1000,
+          280
+        ],
+        "vector_outline": true,
+        "ornament_tiling": false,
+        "bevel_is_static": true
+      },
+      "menu": {
+        "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/title_main_logo.swf",
+        "sha256": "62a7d8f4e49a78e4284a33286882a39e3890abee82192d1104322d4574f354bc",
+        "native_canvas": [
+          1000,
+          480
+        ],
+        "vector_outline": true,
+        "ornament_tiling": false,
+        "bevel_is_static": true
+      }
+    }
+  },
+  "Silver": {
+    "texture": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_face.png",
+    "texture_sha256": "d73d4a2a80fa6ebceb1d5630ec0e396e1b46f8ffabb8d9dcb4f29b7e4910ce6e",
+    "ornament_tiling": false,
+    "material_method": "continuous reflection sampled from frame metal; narrow static bevel",
+    "files": {
+      "intro": {
+        "path": "installer/options/material-crimson-silver/Interface/Ouroboros/title_screen_letters.swf",
+        "sha256": "6931e67a05b2712557c7f152d1f748a1f17c828a9c2b7dfdc1fb2a23368f31c4",
+        "native_canvas": [
+          1000,
+          280
+        ],
+        "vector_outline": true,
+        "ornament_tiling": false,
+        "bevel_is_static": true
+      },
+      "menu": {
+        "path": "installer/options/material-crimson-silver/Interface/Ouroboros/title_main_logo.swf",
+        "sha256": "9081f8e1430224af581fa1064ad760236c5d05d132683161ef4c01504c09b607",
+        "native_canvas": [
+          1000,
+          480
+        ],
+        "vector_outline": true,
+        "ornament_tiling": false,
+        "bevel_is_static": true
+      }
+    }
+  },
+  "Ultra_Silver": {
+    "texture": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_face.png",
+    "texture_sha256": "2439b8635bb950d2486501ba4c5bfd20b3d170f6c60efaf0ddf22851692e6708",
+    "ornament_tiling": false,
+    "material_method": "continuous reflection sampled from frame metal; narrow static bevel",
+    "files": {
+      "intro": {
+        "path": "installer/options/material-ultra-silver/Interface/Ouroboros/title_screen_letters.swf",
+        "sha256": "db95268e548abe1e9ec2b294c89bc4c8dabaec189ac089f3b1509ac6d52e1751",
+        "native_canvas": [
+          1000,
+          280
+        ],
+        "vector_outline": true,
+        "ornament_tiling": false,
+        "bevel_is_static": true
+      },
+      "menu": {
+        "path": "installer/options/material-ultra-silver/Interface/Ouroboros/title_main_logo.swf",
+        "sha256": "ae28a077df21593e7d2b44f231a80f42ed4a37005c9539ed22c4e9f4d65c7e80",
+        "native_canvas": [
+          1000,
+          480
+        ],
+        "vector_outline": true,
+        "ornament_tiling": false,
+        "bevel_is_static": true
+      }
+    }
+  }
+}

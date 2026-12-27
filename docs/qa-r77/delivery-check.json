@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "compiledMovieCopies": 3,
+  "materialAdapterResolutions": 6,
+  "previewEditions": 2,
+  "parsedEmbeddedScriptBlocks": 176,
+  "requiredRuntimeInputs": 689,
+  "pendingWindowsOutputs": [
+    "Interface/Ouroboros/dragon_script.swf",
+    "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI.TTF",
+    "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI_BOLD.TTF",
+    "SKSE/Plugins/GridInventory.dll",
+    "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI.TTF",
+    "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI_BOLD.TTF",
+    "SKSE/Plugins/OuroborosDialogue.dll",
+    "SKSE/Plugins/OuroborosHUD.dll"
+  ],
+  "unusedHistoricalAliases": [],
+  "browserRendered": false,
+  "windowsNativeBuilt": false,
+  "skyrimTested": false
+}

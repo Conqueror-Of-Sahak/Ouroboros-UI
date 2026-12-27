@@ -1,0 +1,646 @@
+{
+  "revision": "Fix62 R7 / Natural Canopy Light R11",
+  "kind": "cumulative update for complete R7 source; also integrated in the four-part complete source kit",
+  "windows_rebuild_required": true,
+  "skyrim_tested": false,
+  "canopy_not_straight_shafts": true,
+  "native_indicator_and_fog_lighting": true,
+  "validation": "docs/qa-sunlight-r11/verification.json",
+  "update_files": [
+    {
+      "path": "CONTROLS-HOTFIX-MANIFEST.json",
+      "bytes": 4324,
+      "sha256": "6b19e241abbc186e9e2dde2c0832f8d8f3d2b1b68ff06ebe97b7ee3dfadb5f59"
+    },
+    {
+      "path": "FULL-SOURCE-PART-1-OF-4.txt",
+      "bytes": 219,
+      "sha256": "e7552907c5b147ce91c5caee4a0157f59d564799de5c5fb437d0aff2d9f8f074"
+    },
+    {
+      "path": "FULL-SOURCE-PART-2-OF-4.txt",
+      "bytes": 219,
+      "sha256": "d64d2210f542a2172c04b54045b63eaedacb24dda27cc26bc3af831f0c26d425"
+    },
+    {
+      "path": "FULL-SOURCE-PART-3-OF-4.txt",
+      "bytes": 219,
+      "sha256": "8691da65fb9f3f1e3dde573505201518c135fca03f0e9678de39460b35ce321d"
+    },
+    {
+      "path": "FULL-SOURCE-PART-4-OF-4.txt",
+      "bytes": 219,
+      "sha256": "ecc7a16743c6fdb72620b330d067172f3a373e3175ce74a1f009ff8ef2263020"
+    },
+    {
+      "path": "PC-Preview/PREVIEW-MANIFEST.json",
+      "bytes": 160793,
+      "sha256": "0ea9c59b26f7ecbf7764b70f6c014e5a10f0d508e4e1df39bf540259a610c5d7"
+    },
+    {
+      "path": "PC-Preview/READ-ME.txt",
+      "bytes": 4145,
+      "sha256": "7b580a3dba2ace1702f6206335a882164da312c907efbb1d3ad6dc332ea0d6db"
+    },
+    {
+      "path": "PC-Preview/README-LOADING-LIGHT-R11.txt",
+      "bytes": 3664,
+      "sha256": "4cda977a406be4ca2d2b2bcfaaa07c93a60139ff305111e431544ec8dd90e392"
+    },
+    {
+      "path": "PC-Preview/START.html",
+      "bytes": 2552,
+      "sha256": "31e4dfc54c18a8865433d4d84c8d1c00eac43ed5fe68e77bdbaa16dbb20532f0"
+    },
+    {
+      "path": "PC-Preview/dynamic-sunlight-r10.js",
+      "bytes": 5521,
+      "sha256": "86d521561aabcc40d52d8e2581ed4f6ccb9f419b5d2d1d09bc69f6be8f78161d"
+    },
+    {
+      "path": "PC-Preview/dynamic-sunlight-renderer-r10.js",
+      "bytes": 4880,
+      "sha256": "bedfaa92ddc4f169af36ff52c5b927e8028c8087fb82df3663fbb80c40f03b86"
+    },
+    {
+      "path": "PC-Preview/dynamic-sunlight-spec-r10.js",
+      "bytes": 1517768,
+      "sha256": "c10d8fde97c8bef27d723d3c31b40e869d951e07b03b1872fa0479c17762dbb8"
+    },
+    {
+      "path": "PC-Preview/fix48-loading-selection.js",
+      "bytes": 10854,
+      "sha256": "ea66e668efdfa289c4114b032831325d7637c4880c6f3611b4838b7816b34ef8"
+    },
+    {
+      "path": "PC-Preview/frame-light-r9.js",
+      "bytes": 5652,
+      "sha256": "15924fe8ca8ca876696e101cb2f05c552c7a54dcd82951cc7e82b9c3d9c04ad2"
+    },
+    {
+      "path": "PC-Preview/frame-light-spec-r9.js",
+      "bytes": 152255,
+      "sha256": "92bbaa3a907e4e6ec2ba8cf7d1654c4092027c64e73fbed0596dd7cb1458f6f5"
+    },
+    {
+      "path": "PC-Preview/loading-sunlight-r11.js",
+      "bytes": 5948,
+      "sha256": "30c7c5b764166addab5770e5659f80faec28706c9f6cff61693476e41a2e5aec"
+    },
+    {
+      "path": "PC-Preview/loading-sunlight-renderer-r11.js",
+      "bytes": 8166,
+      "sha256": "4027948d9cd7e7b092596af3d3680bab48fdd5734a377c42afbdd313710aa832"
+    },
+    {
+      "path": "PC-Preview/loading-sunlight-spec-r11.js",
+      "bytes": 1056578,
+      "sha256": "bbeb4275425a505803a9c10257a5fd2fb6a62e84a41a4a4f192489128c175647"
+    },
+    {
+      "path": "PC-Preview/review-art/loading-main-ultra-silver-r7.png",
+      "bytes": 2683834,
+      "sha256": "8e2b3155202da0ff8d9aa516c9d6be2ac150f85b90e7dd39d548aa494bfe2e6c"
+    },
+    {
+      "path": "PC-Preview/review-art/loading-main-ultra-silver-sunlight-r9.png",
+      "bytes": 2332346,
+      "sha256": "c5398e4136970f122e2d46ea033bd6347c86d4e34fa487cdd7ee07e8d74136cb"
+    },
+    {
+      "path": "PC-Preview/review-assets-r7.js",
+      "bytes": 708,
+      "sha256": "386a0777c9e37841e89659ea210c236e57a3ed82f3b5e95af4128b856f04733a"
+    },
+    {
+      "path": "PC-Preview/review-r7.js",
+      "bytes": 16327,
+      "sha256": "1f6a0e2b6bdd52605d8a3b60904eb86dd0e0fa21cb64f70d54fef3ac10cda13a"
+    },
+    {
+      "path": "README-BACKGROUND-BRIGHTNESS-HOTFIX.txt",
+      "bytes": 3981,
+      "sha256": "045cd3047b3db298090e728e0ca0efef9c3b30fc5d4860f90a16dd22e63b62ef"
+    },
+    {
+      "path": "README-CONTROLS-HOTFIX.txt",
+      "bytes": 2377,
+      "sha256": "595f1be4f96415e0d4ccdc3ff4ca827a49d86301c859875947833f0616649df6"
+    },
+    {
+      "path": "README-DYNAMIC-SUNLIGHT.txt",
+      "bytes": 3981,
+      "sha256": "045cd3047b3db298090e728e0ca0efef9c3b30fc5d4860f90a16dd22e63b62ef"
+    },
+    {
+      "path": "README-LOADING-LIGHT-R11.txt",
+      "bytes": 3664,
+      "sha256": "4cda977a406be4ca2d2b2bcfaaa07c93a60139ff305111e431544ec8dd90e392"
+    },
+    {
+      "path": "README-R7.txt",
+      "bytes": 7685,
+      "sha256": "af64b4ba70c76e75f6e160ce550ea8e6c6c966da624c708c11329e152e04c9cb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2674,
+      "sha256": "78d9d5e2f6c12918e73b04305d404e73f1e91e83161c8f1944bbbdc9a89c6bc7"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 2674,
+      "sha256": "78d9d5e2f6c12918e73b04305d404e73f1e91e83161c8f1944bbbdc9a89c6bc7"
+    },
+    {
+      "path": "READ_ME_FIRST.txt",
+      "bytes": 2674,
+      "sha256": "78d9d5e2f6c12918e73b04305d404e73f1e91e83161c8f1944bbbdc9a89c6bc7"
+    },
+    {
+      "path": "RUN-ME.bat",
+      "bytes": 1627,
+      "sha256": "a464f8f5c2ebc3775d4c910c5f41c0f17067d599b9909928145754c3594826a8"
+    },
+    {
+      "path": "SOURCE-FILES-SHA256.json",
+      "bytes": 637440,
+      "sha256": "27849f5f2ecbd85cd5b695f082f8777124e7ac7e6ee079185eeeadb61f78ffb1"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "bytes": 692006,
+      "sha256": "f541e5d099ea942a3198113bfea4dbe10583acd20f6614b7d2abab43902f1df9"
+    },
+    {
+      "path": "START-HERE.txt",
+      "bytes": 2674,
+      "sha256": "78d9d5e2f6c12918e73b04305d404e73f1e91e83161c8f1944bbbdc9a89c6bc7"
+    },
+    {
+      "path": "authoring/approved-art-source/ouroboros_loading_main_ultra-silver_r7.png",
+      "bytes": 2683834,
+      "sha256": "8e2b3155202da0ff8d9aa516c9d6be2ac150f85b90e7dd39d548aa494bfe2e6c"
+    },
+    {
+      "path": "authoring/approved-art-source/ouroboros_loading_main_ultra-silver_sunlight_r9.png",
+      "bytes": 2332346,
+      "sha256": "c5398e4136970f122e2d46ea033bd6347c86d4e34fa487cdd7ee07e8d74136cb"
+    },
+    {
+      "path": "authoring/approved-art-source/ultra-silver-sunlight-r9-prompt.txt",
+      "bytes": 2436,
+      "sha256": "96eec9b872c691df457c13e4a471fc1cad2b9d48bfcda82652aec889d297b090"
+    },
+    {
+      "path": "authoring/approved-art-source/ultra-silver-sunlight-r9-provenance.json",
+      "bytes": 1028,
+      "sha256": "c72ebf266e8887f7abc01e3f76e22d8480011762dcb24dc3d9112344054f4e90"
+    },
+    {
+      "path": "authoring/build_loading_backdrop_r7.py",
+      "bytes": 6973,
+      "sha256": "d1eb881348fbaeb297ab469c44d5a7f38369f629dc3c3a54150804fb7de24701"
+    },
+    {
+      "path": "authoring/build_loading_r7.py",
+      "bytes": 2155,
+      "sha256": "dc123fdb53ca1cacac9d2901d8d9c9cdfd09c51c7dc6ea9a6527f56044602235"
+    },
+    {
+      "path": "authoring/dynamic_sunlight_r10.json",
+      "bytes": 1517681,
+      "sha256": "a18381389033d2581a4c1bce38004c02cf362b4ef436bd5a8f96f7486e235bf5"
+    },
+    {
+      "path": "authoring/dynamic_sunlight_r10.py",
+      "bytes": 14183,
+      "sha256": "cca233cda81ebc37924f18b30c7717b47400105656b0ff237ab613e80df63c99"
+    },
+    {
+      "path": "authoring/frame_light_animation_r9.json",
+      "bytes": 152159,
+      "sha256": "ba57b99a0c380ff0575ca9628732a14a2eb682fcfd5cc0fca7bfefafddff7d9e"
+    },
+    {
+      "path": "authoring/light_loading_indicator_r11.py",
+      "bytes": 4448,
+      "sha256": "92d412219535820e052419dab08a1785da9d99497ef691aed24794b67692eae4"
+    },
+    {
+      "path": "authoring/loading_sunlight_r11.json",
+      "bytes": 1056484,
+      "sha256": "ec5561cc64350ff9b062deffd94e2118b4dab017b48a8d30ba8ff03cf9a60210"
+    },
+    {
+      "path": "authoring/loading_sunlight_r11.py",
+      "bytes": 17043,
+      "sha256": "9f87a7aa66cf1fccdcfa24e904561ced42e449e40ea10d349705d7bd515a230a"
+    },
+    {
+      "path": "authoring/mainmenu_art60.py",
+      "bytes": 1450,
+      "sha256": "41de8ca99e8c2e14957099248d974b8e86b6f9ac0a9393801d38ba9f081e8949"
+    },
+    {
+      "path": "authoring/ultra_sunlight_animation_r9.py",
+      "bytes": 14859,
+      "sha256": "7ecaffc2289a1248a62f5378da24ced4218516f4e45378753860cfb151e1119a"
+    },
+    {
+      "path": "docs/previous-packaging/before-r10-full-source/BACKGROUND-BRIGHTNESS-HOTFIX-MANIFEST.json",
+      "bytes": 19833,
+      "sha256": "f2bdac6b2164b0432297717f9f1fc5e469c9b3ee0198a2c1721770a8d7796d14"
+    },
+    {
+      "path": "docs/previous-packaging/before-r10-full-source/DYNAMIC-SUNLIGHT-R10-MANIFEST.json",
+      "bytes": 19833,
+      "sha256": "f2bdac6b2164b0432297717f9f1fc5e469c9b3ee0198a2c1721770a8d7796d14"
+    },
+    {
+      "path": "docs/previous-packaging/before-r10-full-source/README.md",
+      "bytes": 33091,
+      "sha256": "a342739a1f4e2c8aec8bdde0c8eb0c69dd59307290d78fa483e858379b3e4b0a"
+    },
+    {
+      "path": "docs/previous-packaging/before-r10-full-source/README.txt",
+      "bytes": 7837,
+      "sha256": "4942f8f407d9c3fb3f606961f8eca4dac82241cc80fb1fb5a5d2f9608b899ee6"
+    },
+    {
+      "path": "docs/previous-packaging/before-r10-full-source/READ_ME_FIRST.txt",
+      "bytes": 11204,
+      "sha256": "24114e3a84e7f1f8e39248fee125fe5c59a73ae2db4df5567a0dd5b7e4c72dcb"
+    },
+    {
+      "path": "docs/previous-packaging/before-r10-full-source/SOURCE-FILES-SHA256.json",
+      "bytes": 631254,
+      "sha256": "9c8abd17c163513379d1ef7035365c0e78bcdaf1c5a0508241005c42768e7809"
+    },
+    {
+      "path": "docs/previous-packaging/before-r10-full-source/SOURCE-MANIFEST.json",
+      "bytes": 695211,
+      "sha256": "e17f85a9961c061de1704ac8d183c689b87c20af12490ec8bca1c2b830e6b124"
+    },
+    {
+      "path": "docs/previous-packaging/before-r10-full-source/START-HERE.txt",
+      "bytes": 11204,
+      "sha256": "24114e3a84e7f1f8e39248fee125fe5c59a73ae2db4df5567a0dd5b7e4c72dcb"
+    },
+    {
+      "path": "docs/qa-fix62-r7-background-brightness/builder-reproduction.json",
+      "bytes": 423,
+      "sha256": "5f63b2f1ef7f0b1f57282faa0ee01308c141b7039192541e61d7ac7b16c1c46f"
+    },
+    {
+      "path": "docs/qa-fix62-r7-background-brightness/final-video-verification.json",
+      "bytes": 1192,
+      "sha256": "d6544d511c4e6893637a908920b43dd0914f33cee10cf49cc42b0badd98690f6"
+    },
+    {
+      "path": "docs/qa-fix62-r7-background-brightness/frame-animation-build.json",
+      "bytes": 2725,
+      "sha256": "c0f204e21d25ace681564f1fe5fdc525353ba8ea6ca7ca1a265f5b3af60047bd"
+    },
+    {
+      "path": "docs/qa-fix62-r7-background-brightness/frame-animation-validation.json",
+      "bytes": 2399,
+      "sha256": "a4f9791af183e8f00afd6e2bb40ed75fb62c3484f65d142cc39f71758aa3e93d"
+    },
+    {
+      "path": "docs/qa-fix62-r7-background-brightness/loading-byte-validation.json",
+      "bytes": 2142,
+      "sha256": "41146a764a83c09baaae60ddb50805c588d34844d8266ac5c6215e312b884d22"
+    },
+    {
+      "path": "docs/qa-fix62-r7-background-brightness/native-playback.json",
+      "bytes": 1662,
+      "sha256": "83252d1f421d1927e4916a53e608e2870bde11412287869b54e1a6246e87187a"
+    },
+    {
+      "path": "docs/qa-fix62-r7-background-brightness/package-validation.json",
+      "bytes": 985,
+      "sha256": "4b31d8cb9b5b0794efcee1dede3acb1dc41663b86a59c74ceb3ebd00f83f52b1"
+    },
+    {
+      "path": "docs/qa-fix62-r7-background-brightness/presentation-parity.json",
+      "bytes": 2832,
+      "sha256": "1acb0b7af28f161b49a311dd7901c8451162b27127751b6ac59f86118754dda9"
+    },
+    {
+      "path": "docs/qa-fix62-r7-background-brightness/preview-animation.json",
+      "bytes": 2161,
+      "sha256": "87b5a7b6e9dec2598e99ebbeb859870b66617e740b33f1b67894d64370d77834"
+    },
+    {
+      "path": "docs/qa-fix62-r7-background-brightness/preview-brightness.json",
+      "bytes": 1937,
+      "sha256": "49710bb76d9ee3101cd7afe585529b354e813391e7bd6c81be430915dc8ce41e"
+    },
+    {
+      "path": "docs/qa-fix62-r7-background-brightness/recording-report.json",
+      "bytes": 816,
+      "sha256": "744488a84a90b98aa6896b5a8225203d0c9efaf6cd4eb312e4407b8ddba6d489"
+    },
+    {
+      "path": "docs/qa-fix62-r7-background-brightness/validation-summary.json",
+      "bytes": 4025,
+      "sha256": "8999759a104cfaf0d56371ea5fa089afd60559bae11faf9d81929804bbc378f2"
+    },
+    {
+      "path": "docs/qa-fix62-r7-controls/preview-input-prompts.json",
+      "bytes": 1952,
+      "sha256": "b30bcbc206869257be558302f01b9a4bc760a58033648c4bdc170a50853c3409"
+    },
+    {
+      "path": "docs/qa-fix62-r7-controls/validation-summary.json",
+      "bytes": 2669,
+      "sha256": "772ba69a919e5fe1dc36513e9db8cbcd43bc7856c85304df40c38e0f90b79fbf"
+    },
+    {
+      "path": "docs/qa-full-source-r10/assembly-inputs.json",
+      "bytes": 1354,
+      "sha256": "eed732c9be5fd38517741d593f23c9aeb21a6ad732a06b32010e47d3f6517f49"
+    },
+    {
+      "path": "docs/qa-full-source-r10/installer-node.log",
+      "bytes": 1953,
+      "sha256": "c3f1ce026b672add978c76e6b6650c08290d6952a89e5eb39bc475cad701e84f"
+    },
+    {
+      "path": "docs/qa-full-source-r10/lifecycle.json",
+      "bytes": 468,
+      "sha256": "4e0de1f86b690a968c74317bcabef156fb5aa8d916b6fa1981120306c32c0ede"
+    },
+    {
+      "path": "docs/qa-full-source-r10/native-hooks.log",
+      "bytes": 249,
+      "sha256": "e717037ed7b32b2c1cedcca3c777c8e891bafe5604409829d6e8e6da460206dd"
+    },
+    {
+      "path": "docs/qa-full-source-r10/native-lighting.json",
+      "bytes": 2475,
+      "sha256": "24fa7d493ad1005569fc93c609ef0c11f72c30e7920fa3f33cd3544a75d1e400"
+    },
+    {
+      "path": "docs/qa-full-source-r10/package-check.json",
+      "bytes": 2138,
+      "sha256": "5e1d9c736a1da9fd2bfa4206baa65c81fac8c955c95e86d191228a005aa07a1f"
+    },
+    {
+      "path": "docs/qa-full-source-r10/render-checks.json",
+      "bytes": 914,
+      "sha256": "9f27165edc641bb9715e819bdb04cba6370f77f18871883548bb05284143c458"
+    },
+    {
+      "path": "docs/qa-full-source-r10/verification.json",
+      "bytes": 2170,
+      "sha256": "c5d675a47f963a38b734a4c82a34f97c6928510d2d70d2317eeffd8220e497dd"
+    },
+    {
+      "path": "docs/qa-r7-loading/backdrop-build.json",
+      "bytes": 10792,
+      "sha256": "0101b812ce367ee1a34f5201d8fdeded4b8f159ca8d925758da215e523bc735b"
+    },
+    {
+      "path": "docs/qa-sunlight-r10/lifecycle-checks.json",
+      "bytes": 468,
+      "sha256": "4e0de1f86b690a968c74317bcabef156fb5aa8d916b6fa1981120306c32c0ede"
+    },
+    {
+      "path": "docs/qa-sunlight-r10/native-checks.json",
+      "bytes": 2528,
+      "sha256": "ef87778a432fce0f5580844ce024ca8065f1cd5a0872f8eca785edd3d6d3b1c1"
+    },
+    {
+      "path": "docs/qa-sunlight-r10/recording-report.json",
+      "bytes": 456,
+      "sha256": "4fb104bd7e851bb44a60aa2f98bcd65d053692bbafd82678fd0f0fda29acb22c"
+    },
+    {
+      "path": "docs/qa-sunlight-r10/render-checks.json",
+      "bytes": 914,
+      "sha256": "9f27165edc641bb9715e819bdb04cba6370f77f18871883548bb05284143c458"
+    },
+    {
+      "path": "docs/qa-sunlight-r10/validation-summary.json",
+      "bytes": 1877,
+      "sha256": "4c8eea2ba754a95017bdd120cc52bb8d39d5be4fd2bf756ac248cff29ae31d7a"
+    },
+    {
+      "path": "docs/qa-sunlight-r11/installer-node.log",
+      "bytes": 1954,
+      "sha256": "da66eaa6c9421c67325176af0eb0aad67384d25e8834f8552b48fc7ddfc8d608"
+    },
+    {
+      "path": "docs/qa-sunlight-r11/lifecycle.json",
+      "bytes": 549,
+      "sha256": "4d957d34458d1a1b72ad899f3d33366cdf1f3165aba8d52739fc5d40fa591274"
+    },
+    {
+      "path": "docs/qa-sunlight-r11/native-checks.json",
+      "bytes": 1377,
+      "sha256": "f33cf1711bde88e4d5484822bcfda198dde933c7153ff2019647c59d9ba393a0"
+    },
+    {
+      "path": "docs/qa-sunlight-r11/native-clock.log",
+      "bytes": 444,
+      "sha256": "f2023591a04078dc94608334154e9a1695765b7e02a415997aa7f2b8993c9099"
+    },
+    {
+      "path": "docs/qa-sunlight-r11/package-check.json",
+      "bytes": 2138,
+      "sha256": "b04f39ea19324bb47ddc455195add3ebd2d90b4e3bf7137b2ac897b82a1b1924"
+    },
+    {
+      "path": "docs/qa-sunlight-r11/recording-report.json",
+      "bytes": 481,
+      "sha256": "cf2b89827155c35bfcf9f1a05d41cc63c5bf8c5a918bc43e9d3fefa9de000238"
+    },
+    {
+      "path": "docs/qa-sunlight-r11/render-checks.json",
+      "bytes": 1826,
+      "sha256": "16235a755fa14544698812d4afecbbd21e50a7612eb1641fa93ca9483135a9e3"
+    },
+    {
+      "path": "docs/qa-sunlight-r11/verification.json",
+      "bytes": 1573,
+      "sha256": "5b6052508ddafcfec8854ebe6ca18ebc0179fed76047be58dbdf07d98d8c82b6"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/loading_backdrop_r7.swf",
+      "bytes": 2865616,
+      "sha256": "506300783756edf929a41256306076d84f7b347eb11e547b434859f297d05223"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/loadingmenu.swf",
+      "bytes": 34091137,
+      "sha256": "c7255ee7c79751cb94d5b5e268e117fa97bac9f038eabdfdc4d0f31ff5d30454"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/startmenu.swf",
+      "bytes": 15989844,
+      "sha256": "957ca683107c81a414c650317b5a0dec531abfaeaf1380c8714312475d5d6906"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/loading_backdrop_r7.swf",
+      "bytes": 3118711,
+      "sha256": "c9803ccfca48365a7bb468354da8839a3997b17705733ded91df4ecfc4783684"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/loadingmenu.swf",
+      "bytes": 34091137,
+      "sha256": "c7255ee7c79751cb94d5b5e268e117fa97bac9f038eabdfdc4d0f31ff5d30454"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/startmenu.swf",
+      "bytes": 18381767,
+      "sha256": "afce8f7659ffdd6c59de3f0e7d5e851ae8f860143120e0f4f767cde815b63ff2"
+    },
+    {
+      "path": "native/GridInventory/src/main.cpp",
+      "bytes": 194463,
+      "sha256": "54f785d1037b06d2c691d844b0dad1eb3243e53111bed611717948f4e6c5be4c"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosLoadingBackdrop.cpp",
+      "bytes": 6701,
+      "sha256": "6df63bbfc6a2bdbd17feaa060c50f1e35d745daa3ed0b68f286c676181259ccb"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosMenuController.cpp",
+      "bytes": 20392,
+      "sha256": "6ec96bfae00ad104f29999141f1ee3f0e046cddabd981345c82134850d2c93c9"
+    },
+    {
+      "path": "native/GridInventory/src/ui/UIRoot.cpp",
+      "bytes": 346951,
+      "sha256": "4fb63c37eef32beaef56e1e1aad30815748bb8efa1ef7a46e3a43f0d1f663d78"
+    },
+    {
+      "path": "native/GridInventory/src/ui/UIRoot.h",
+      "bytes": 23396,
+      "sha256": "af513892433beedaf31c84a236b0d5d656f69052647011cdd31b2ef220c2f1d0"
+    },
+    {
+      "path": "runtime/00-Documentation/Docs/OuroborosUI/FIX62-R10-DYNAMIC-SUNLIGHT.txt",
+      "bytes": 3835,
+      "sha256": "b432c1548d1279798832f081d9b3032ce97e526aa22e1b0dbb2e0718ff8504c2"
+    },
+    {
+      "path": "runtime/00-Documentation/Docs/OuroborosUI/FIX62-R11-NATURAL-CANOPY-LIGHT.txt",
+      "bytes": 3664,
+      "sha256": "4cda977a406be4ca2d2b2bcfaaa07c93a60139ff305111e431544ec8dd90e392"
+    },
+    {
+      "path": "runtime/00-Documentation/Docs/OuroborosUI/FIX62-R7-BACKGROUND-BRIGHTNESS-HOTFIX.txt",
+      "bytes": 3835,
+      "sha256": "b432c1548d1279798832f081d9b3032ce97e526aa22e1b0dbb2e0718ff8504c2"
+    },
+    {
+      "path": "runtime/00-Documentation/Docs/OuroborosUI/FIX62-R7-CONTROLS-HOTFIX.txt",
+      "bytes": 2234,
+      "sha256": "443f50ffb317cd0d86d3d2633218d25988cc735bb066930d8426d25de237ee4a"
+    },
+    {
+      "path": "runtime/20-Main-Menu/Interface/startmenu.swf",
+      "bytes": 15342249,
+      "sha256": "9af82d5181e5778f42e25c4242ca6ff2f34bc075eb6b4f337da636b042aae817"
+    },
+    {
+      "path": "runtime/30-Loading-Menu/Interface/Ouroboros/loading_backdrop_r7.swf",
+      "bytes": 2989261,
+      "sha256": "7755ea7351b399707899583c97c7bfdb5f86126471919303501f334cffeb0ef3"
+    },
+    {
+      "path": "runtime/30-Loading-Menu/Interface/loadingmenu.swf",
+      "bytes": 35791198,
+      "sha256": "73c7543a050e60bc4028b62201fb68cfc2e30160380316fb994dd89ec967258e"
+    },
+    {
+      "path": "tests/capture-frame-light-r9.cjs",
+      "bytes": 5800,
+      "sha256": "7d87bf422b7835cd88ff9eb39b2ec4e2dcc824b0ac3f11137c0ea1e1d9d01294"
+    },
+    {
+      "path": "tests/capture-sunlight-r10.cjs",
+      "bytes": 2487,
+      "sha256": "96877bfffa4919669c7df645f9d42e23876f680a170bb7c8cc380f7de3e70487"
+    },
+    {
+      "path": "tests/capture-sunlight-r11.cjs",
+      "bytes": 2836,
+      "sha256": "990292be4100b7d1f5084152f4c73fab4b1be5a5f5c9abe8e1ea61a9c946c48a"
+    },
+    {
+      "path": "tests/check-sunlight-preview-lifecycle-r10.cjs",
+      "bytes": 5592,
+      "sha256": "969d300b175bcc11e79bba8dcd3043314a1005349fd4e79053d04861ba8f8124"
+    },
+    {
+      "path": "tests/check-sunlight-preview-lifecycle-r11.cjs",
+      "bytes": 6286,
+      "sha256": "6ae4edef583332b151391e820205e4cf9aafa3dc59649dede30f19460897cf69"
+    },
+    {
+      "path": "tests/check_dynamic_sunlight_r10.py",
+      "bytes": 8499,
+      "sha256": "daf46c6d7d31e89820af5eb13b8e27345f6bb4c8123d865ee48fc22db63e2f07"
+    },
+    {
+      "path": "tests/check_frame_light_animation_r9.py",
+      "bytes": 12268,
+      "sha256": "2f7ac36ebcdab9dc7b41b19d4bc1bf658b3028fe3d837e7ffb4a1872296710ee"
+    },
+    {
+      "path": "tests/check_inventory_r7.py",
+      "bytes": 13612,
+      "sha256": "d23da11d72b760b4dfb1eab0411640a7e3a465acd771e8917e5057543e26db27"
+    },
+    {
+      "path": "tests/check_loading_backdrop_r7.py",
+      "bytes": 13587,
+      "sha256": "182c5c303f26e72dda8b9c3198f0e17444bf6f278909c63c6658718e474a1208"
+    },
+    {
+      "path": "tests/check_loading_presentation_r9.py",
+      "bytes": 16946,
+      "sha256": "deae26fa9f1ff3504520fe8e8f81bd3058c7b7722c2bba3c8f292a52e075987d"
+    },
+    {
+      "path": "tests/check_loading_r7.py",
+      "bytes": 6036,
+      "sha256": "92a8083008efa6c3df7354c3786151d2fc649974d426c0f60b8fcf1a3793ca37"
+    },
+    {
+      "path": "tests/check_loading_sunlight_r11.py",
+      "bytes": 8272,
+      "sha256": "180ce328f6349e5dd63cced3ddc5d50e750ce26fd100bfbc6bf85100817b4075"
+    },
+    {
+      "path": "tests/preview-frame-light-r9.browser.cjs",
+      "bytes": 12247,
+      "sha256": "a5f889e6ea5d32c69a37366cf9fae5f578bc50eaca3d2dc96f7ccf25d503586b"
+    },
+    {
+      "path": "tests/preview-input-prompts-r8.browser.cjs",
+      "bytes": 7969,
+      "sha256": "29b84cc1babb5ffb1dcabe7cfaf2b714f4a89042014949afd0bf1e26150dd99c"
+    },
+    {
+      "path": "tests/preview-loading-brightness-r9.browser.cjs",
+      "bytes": 11282,
+      "sha256": "5906fd0b5240c550cd06e28836899f15259c7e99bd3b4ca58866762f68bb27e6"
+    },
+    {
+      "path": "tests/render-sunlight-r10.cjs",
+      "bytes": 3006,
+      "sha256": "e5dccaddce90dede097f7f3b7ffb5540475dc5af6f20e03274f6009f32a26042"
+    },
+    {
+      "path": "tests/render-sunlight-r11.cjs",
+      "bytes": 5192,
+      "sha256": "12fd2a7ca447291050c81f8d61d91cbe1d4aca483e0a35ef9d69507686693ab6"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "sourceFilesChangedDuringRender": [],
+  "results": [
+    {
+      "route": "inventory",
+      "png": "docs/qa-r85-render/static-inventory-r85.png",
+      "labelsTooWide": []
+    }
+  ],
+  "grid": {
+    "columns": 9,
+    "visibleRows": 17,
+    "cells": 153,
+    "scrolling": false
+  },
+  "packing": {
+    "totalCells": 153,
+    "lockedCells": 76,
+    "placedItems": 21,
+    "occupiedCells": 53,
+    "emptyUnlockedCells": 24,
+    "unplacedItems": [],
+    "itemsOverlapLockedCells": false
+  },
+  "viewportGeometryChecks": [
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "grid": [
+        110.687017887942,
+        106.052128091352,
+        282.249267651054,
+        533.137505563102
+      ],
+      "squareCells": true,
+      "allCellsInsideViewport": true,
+      "visibleCells": 153,
+      "scrolling": false
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "grid": [
+        166.030530646755,
+        159.07822289316002,
+        423.37390147695,
+        799.70625834535
+      ],
+      "squareCells": true,
+      "allCellsInsideViewport": true,
+      "visibleCells": 153,
+      "scrolling": false
+    },
+    {
+      "viewport": [
+        2560,
+        1440
+      ],
+      "grid": [
+        221.37403577560002,
+        212.10425618243,
+        564.49853530137,
+        1066.2750111248101
+      ],
+      "squareCells": true,
+      "allCellsInsideViewport": true,
+      "visibleCells": 153,
+      "scrolling": false
+    },
+    {
+      "viewport": [
+        3440,
+        1440
+      ],
+      "grid": [
+        661.37402051712,
+        212.10425618243,
+        564.49853530137,
+        1066.2750111248101
+      ],
+      "squareCells": true,
+      "allCellsInsideViewport": true,
+      "visibleCells": 153,
+      "scrolling": false
+    }
+  ],
+  "browserRendered": false,
+  "skyrimTested": false
+}

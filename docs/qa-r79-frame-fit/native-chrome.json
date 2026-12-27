@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "viewports": 7,
+  "commandsChecked": 32483,
+  "outerPiecesChecked": 266,
+  "braidRepeatPiecesChecked": 126,
+  "maximumBraidAspectResidual": 0.00158763,
+  "componentMappingsChecked": 252,
+  "worldOpeningProbes": 56,
+  "partyCompositionStates": 42,
+  "missingOrInvalidAtlasCases": 4,
+  "missingOrInvalidOuterCases": 4,
+  "oldSubstituteAssetRequests": 0,
+  "gpuRendered": false,
+  "skyrimTested": false
+}

@@ -1,0 +1,337 @@
+{
+  "status": "passed",
+  "sourceFrozen": true,
+  "completedUtc": "2026-11-13T23:20:41.649445+00:00",
+  "reference": "authoring/reference-approved/6807.png",
+  "geometryContract": "authoring/approved-inventory-layout-r79.json",
+  "tests": {
+    "command": "node --test tests/locked-slots-preview-r79.test.cjs tests/tooltip-character-r79.test.cjs tests/tooltip-reference-r74.test.cjs",
+    "passed": 15,
+    "failed": 0,
+    "log": "docs/qa-r79-locked-slots/preview-focused-tests.log",
+    "coverage": [
+      "Hover centers over approved character aperture at five viewport sizes for short and long cards",
+      "153 base and238 total cells independent of10 columns and16 visible rows",
+      "Padding238/239 cannot be focused; scripted recovery rows stay reachable",
+      "Locked capacity keeps 24 rows reachable until the final real slot is unlocked; fully unlocked content/held/recovery and follower behavior are preserved.",
+      "Quest/Keys popover returns saved main focus; player and holding guards retained",
+      "Short content reduces both dimensions; long content wraps and scrolls without type shrinking",
+      "Inventory-only hidden footer restores previous route styles",
+      "Source asset hashes, readiness/fallback and repeated layout lifecycle",
+      "All five proportional corner/crest crops stay inside card bounds; no divider pieces",
+      "Shipping grid enumeration creates exactly 85 locks at 153/238, 7 in the initial viewport, 85 at bottom scroll, and no locks in padding 238/239.",
+      "Shipping moveFocus traverses every locked cell, reveals lower rows, rejects invalid padding, and wheel scrolling clamps to rows 0\u20138."
+    ]
+  },
+  "syntaxChecks": {
+    "passed": 8,
+    "modules": [
+      "concept-tooltip-r63.js",
+      "concept-inventory-r62.js",
+      "reference-layout-r34.js",
+      "fix43-party.js",
+      "preview-core-r45.js",
+      "nordic-frame-r71.js",
+      "inventory-inspect-r57.js",
+      "concept-art-r62.js"
+    ],
+    "followUpRechecked": {
+      "passed": 3,
+      "commands": [
+        "node --check PC-Preview/concept-inventory-r62.js",
+        "node --check PC-Preview/reference-layout-r34.js",
+        "python -m py_compile authoring/render_static_inventory_r79.py"
+      ]
+    }
+  },
+  "builder": {
+    "script": "authoring/build_reference_tooltips_r63.py",
+    "revision": "R79",
+    "approvedSourcesVerified": 5,
+    "originalReferencesVerified": 5,
+    "shippingCopiesVerified": 10,
+    "activeNativeHeader": "native/GridInventory/src/ui/OuroborosSlimTooltipFrames79.h"
+  },
+  "htmlSync": {
+    "script": "authoring/sync_repair_r71.py",
+    "log": "docs/qa-r79-locked-slots/preview-sync.log",
+    "entries": [
+      {
+        "path": "PC-Preview/Ouroboros_Silver_Fix62_PC_Preview.html",
+        "sha256": "124096a8f066ceacc4e6ef188496a0dc2d0ae1e0da9306af0b79af65f2489d7d",
+        "embeddedModules": {
+          "book-cover-backgrounds.js": "edf4025b2cdb20a2a05346e25fa2757f9b0d5c89650cc48dda4ffb0b252cc19a",
+          "caustics-r37.js": "e710105172f6cf0629c2420b3eea0c259ff382ba1cb0e83373799bdedabccb04",
+          "concept-art-r62.js": "f689083d2d76a2c8051b2b4499b94f65023d5d010d2788860ac7f52980b108b8",
+          "concept-inventory-r62.css": "892862bab1c12d6a62aabd53b57c67205cd12971b60534fbac10dc1cb2b2e888",
+          "concept-inventory-r62.js": "430a009d15e485cf699d90d07d39327b76d20141f0c7b942614638cf218b635c",
+          "concept-system-r62.css": "f92bde7913b4e986b65f61c81e26536c414b6d247764b8edf1a8af22ea580d5e",
+          "concept-system-r62.js": "3d158c6f68c2478670b33814b72d51043581f5580f5d731313f0a3179e6a4e67",
+          "concept-tooltip-r63.css": "ceccae8664be109ef62952ade0e7d5d95d601a2b83abf5c689d3dc039cfe3bc1",
+          "concept-tooltip-r63.js": "cf671e761bec9ba0cf5a2209b1ea4158870db5f1cd68765984cf00e4a1ea26ad",
+          "concept-world-r62.css": "223e6ebee3f07b5a5071e9b5e877aefab07d9a3e5d11d96ce5499a7dc9131ba0",
+          "concept-world-r62.js": "819faaef8fa4bcfcac21e0bc72f354bcef3bc98dddc184628d93663bcf5247b5",
+          "edge-review-r64.js": "d517e32cfd2a923bd8a40e6a47c6b18583838680d5e424869a3c45581ed8f407",
+          "fix42-audio.js": "343caf5932eca37865ae76eb9d7cb308618a8e55cb2df3d1000c6b2f344840be",
+          "fix42-preview.js": "bcde64072e66962cf23eeb222c13ffba63201dcd4b32f01cb35276675fb7f7ef",
+          "fix42-quests.js": "249650f6f308e3d74e63ddec185f0085c552e2d84953e31acc7e20c8c6a6cdd5",
+          "fix42-repair.js": "63ba19a4a5d53f8b30e752edd61a9601cb26ffc8de2b86b796960313d37f5a8b",
+          "fix43-party.js": "72519cc9d315c71eb35d19b00dca914935ba6554ff4cf2d3e5dde0851dc35055",
+          "fix52-layout.js": "1ea5d338f438c4481af62a6e078f2bea0e9ad711b306904a7553b96afe22259e",
+          "fix61-magic.js": "8699237e18dd78962efcc6b6efcba706c50715c1cb12e56d6bdc48091aef4b3b",
+          "fix61-preview-launch.js": "ccf14848aa2e736a086516be81d528caf3dac8bb4014607e5a8d9e4b3d0dc964",
+          "fix62-fog-morph.js": "78e6084efb84db86ad29d91342c4fd8a26fdd8f66d40d9f8ca24bf9a4e1033b8",
+          "inventory-inspect-r57.js": "601d4cc11e1a635b5bc2f88c19eac47b8430b69696ea9775ac1a201e49a6c6ee",
+          "inventory-layout-r45.js": "6b7296de392230660aa16339ab1a23c0ba670095c5b6c026c035bad51353f2b3",
+          "inventory-restoration-r50.js": "ba9f9f20d5296525af2e6f7b1f517e4faf0e8de22ba0d220eece277229b95ab0",
+          "load-portal-r51.js": "94ba9915898a7575dd72a77be3bb023c8c4152fd07a5ad6c4131d1428d35055a",
+          "main-portal-r49.js": "7113514612f2cf9fe2d704a3d590a9a7f5ca018f5181dc655dc34531bf449542",
+          "nordic-frame-r71.js": "64d2914c4ad7b313743d5a4da15ad4e75546ad82090c38f6410a9fc1dc98a2c2",
+          "preview-core-r45.js": "5cc1560fe5b6df7c0f93750285e6cae562b3bb58df1b2ad41467c6b494fe9a07",
+          "reference-layout-r34.js": "e93a5befecd9c195b6b69462aecc424c50877936ac29e45a51d58b991457a856",
+          "reference-stats-r52.js": "ddde8beb7300bd9a221c13c91de2464672959ee142e48e7e2e10b174d4088336",
+          "stats-inventory-r52.js": "ed061d741c25a718a89bc481994ce97b472803c07892814371f3b5f0cbb59c71",
+          "title-screen-r17.js": "116749ce9dc8bc3fb40d364d41f131a5087771a45240ce9734e61fcbaa264786",
+          "unified-menu-r44.js": "098ac210bbebaca5e6da4ee60ae455854ea8b2c01dbb8028dccfb1c5e3bd9197"
+        },
+        "moduleCount": 33,
+        "sourceAndBodyMatch": true
+      },
+      {
+        "path": "PC-Preview/Ouroboros_Crimson_Fix62_PC_Preview.html",
+        "sha256": "14bb9475d5bb09f099d9c49d70a23e585128c2d5b13a64fb15dc99bf2a4b375e",
+        "embeddedModules": {
+          "book-cover-backgrounds.js": "edf4025b2cdb20a2a05346e25fa2757f9b0d5c89650cc48dda4ffb0b252cc19a",
+          "caustics-r37.js": "e710105172f6cf0629c2420b3eea0c259ff382ba1cb0e83373799bdedabccb04",
+          "concept-art-r62.js": "f689083d2d76a2c8051b2b4499b94f65023d5d010d2788860ac7f52980b108b8",
+          "concept-inventory-r62.css": "892862bab1c12d6a62aabd53b57c67205cd12971b60534fbac10dc1cb2b2e888",
+          "concept-inventory-r62.js": "430a009d15e485cf699d90d07d39327b76d20141f0c7b942614638cf218b635c",
+          "concept-system-r62.css": "f92bde7913b4e986b65f61c81e26536c414b6d247764b8edf1a8af22ea580d5e",
+          "concept-system-r62.js": "3d158c6f68c2478670b33814b72d51043581f5580f5d731313f0a3179e6a4e67",
+          "concept-tooltip-r63.css": "ceccae8664be109ef62952ade0e7d5d95d601a2b83abf5c689d3dc039cfe3bc1",
+          "concept-tooltip-r63.js": "cf671e761bec9ba0cf5a2209b1ea4158870db5f1cd68765984cf00e4a1ea26ad",
+          "concept-world-r62.css": "223e6ebee3f07b5a5071e9b5e877aefab07d9a3e5d11d96ce5499a7dc9131ba0",
+          "concept-world-r62.js": "819faaef8fa4bcfcac21e0bc72f354bcef3bc98dddc184628d93663bcf5247b5",
+          "edge-review-r64.js": "d517e32cfd2a923bd8a40e6a47c6b18583838680d5e424869a3c45581ed8f407",
+          "fix42-audio.js": "343caf5932eca37865ae76eb9d7cb308618a8e55cb2df3d1000c6b2f344840be",
+          "fix42-preview.js": "bcde64072e66962cf23eeb222c13ffba63201dcd4b32f01cb35276675fb7f7ef",
+          "fix42-quests.js": "249650f6f308e3d74e63ddec185f0085c552e2d84953e31acc7e20c8c6a6cdd5",
+          "fix42-repair.js": "63ba19a4a5d53f8b30e752edd61a9601cb26ffc8de2b86b796960313d37f5a8b",
+          "fix43-party.js": "72519cc9d315c71eb35d19b00dca914935ba6554ff4cf2d3e5dde0851dc35055",
+          "fix52-layout.js": "1ea5d338f438c4481af62a6e078f2bea0e9ad711b306904a7553b96afe22259e",
+          "fix61-magic.js": "8699237e18dd78962efcc6b6efcba706c50715c1cb12e56d6bdc48091aef4b3b",
+          "fix61-preview-launch.js": "ccf14848aa2e736a086516be81d528caf3dac8bb4014607e5a8d9e4b3d0dc964",
+          "fix62-fog-morph.js": "78e6084efb84db86ad29d91342c4fd8a26fdd8f66d40d9f8ca24bf9a4e1033b8",
+          "inventory-inspect-r57.js": "601d4cc11e1a635b5bc2f88c19eac47b8430b69696ea9775ac1a201e49a6c6ee",
+          "inventory-layout-r45.js": "6b7296de392230660aa16339ab1a23c0ba670095c5b6c026c035bad51353f2b3",
+          "inventory-restoration-r50.js": "ba9f9f20d5296525af2e6f7b1f517e4faf0e8de22ba0d220eece277229b95ab0",
+          "load-portal-r51.js": "94ba9915898a7575dd72a77be3bb023c8c4152fd07a5ad6c4131d1428d35055a",
+          "main-portal-r49.js": "7113514612f2cf9fe2d704a3d590a9a7f5ca018f5181dc655dc34531bf449542",
+          "nordic-frame-r71.js": "64d2914c4ad7b313743d5a4da15ad4e75546ad82090c38f6410a9fc1dc98a2c2",
+          "preview-core-r45.js": "5cc1560fe5b6df7c0f93750285e6cae562b3bb58df1b2ad41467c6b494fe9a07",
+          "reference-layout-r34.js": "e93a5befecd9c195b6b69462aecc424c50877936ac29e45a51d58b991457a856",
+          "reference-stats-r52.js": "ddde8beb7300bd9a221c13c91de2464672959ee142e48e7e2e10b174d4088336",
+          "stats-inventory-r52.js": "ed061d741c25a718a89bc481994ce97b472803c07892814371f3b5f0cbb59c71",
+          "title-screen-r17.js": "116749ce9dc8bc3fb40d364d41f131a5087771a45240ce9734e61fcbaa264786",
+          "unified-menu-r44.js": "098ac210bbebaca5e6da4ee60ae455854ea8b2c01dbb8028dccfb1c5e3bd9197"
+        },
+        "moduleCount": 33,
+        "sourceAndBodyMatch": true
+      }
+    ]
+  },
+  "staticEvidence": {
+    "browserRendered": false,
+    "skyrimTested": false,
+    "method": "Production preview SVG painters plus native portable text flow and placement; Inkscape rasterization; labelled fixture portraits and item text",
+    "visualReview": "Root inspected all three final PNGs: coherent approved three-column geometry, separate lower rails, compact centered hover, all five divider-free frames, readable content and clear final scroll lines. No unwanted footer or RESISTANCES caption.",
+    "sourceHashParity": [
+      {
+        "report": "docs/qa-r79/static-inventory-layout.json",
+        "sourceCount": 24,
+        "currentSourceHashesMatch": true,
+        "currentAssetHashesMatch": true,
+        "changed": []
+      },
+      {
+        "report": "docs/qa-r79/static-inventory-locked-bottom.json",
+        "sourceCount": 24,
+        "currentSourceHashesMatch": true,
+        "currentAssetHashesMatch": true,
+        "changed": []
+      },
+      {
+        "report": "docs/qa-r79/static-tooltip-content.json",
+        "sourceCount": 11,
+        "currentSourceHashesMatch": true,
+        "currentAssetHashesMatch": true,
+        "changed": []
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "docs/qa-r79/static-inventory-layout.png",
+        "sha256": "0e805a3981c2b01fa2ff39f35e379362ade31324dbcb3611df1b14ed0d77671f",
+        "bytes": 2415766
+      },
+      {
+        "path": "docs/qa-r79/static-inventory-layout.svg",
+        "sha256": "9280d3471653e97e08c84c121a2818b154c6174b5756aee26c988040e70e5e42",
+        "bytes": 28165381
+      },
+      {
+        "path": "docs/qa-r79/static-inventory-layout.json",
+        "sha256": "c4f2262709c890925b92cd6f0849111420b8e2cded54c093f876f65de794aa7c",
+        "bytes": 8308
+      },
+      {
+        "path": "docs/qa-r79/static-inventory-locked-bottom.png",
+        "sha256": "1a0451cd307676de10b45d116f796ddf8023043f59403b8edeb3e18712fa0a70",
+        "bytes": 2392826
+      },
+      {
+        "path": "docs/qa-r79/static-inventory-locked-bottom.svg",
+        "sha256": "88497e27a3a423e8fc731aa693578507029974ce9ec38662dd0dead5ea188946",
+        "bytes": 28197787
+      },
+      {
+        "path": "docs/qa-r79/static-inventory-locked-bottom.json",
+        "sha256": "4e4e3bd6a94783ddb268a18a656bf1fca0448f4a107be086ec7e1768018394b2",
+        "bytes": 9210
+      },
+      {
+        "path": "docs/qa-r79/static-tooltip-content.png",
+        "sha256": "edcc6bc849b9f99015cd6530a486eee11aaaf7b180b3ac76485d74e7f8a47123",
+        "bytes": 1141794
+      },
+      {
+        "path": "docs/qa-r79/static-tooltip-content.svg",
+        "sha256": "ad3677b9fb2e8a7d4ca70a7d787573a7e7fbd7409a954870d9c1bbedf6c88c7c",
+        "bytes": 7642066
+      },
+      {
+        "path": "docs/qa-r79/static-tooltip-content.json",
+        "sha256": "0494f8d92f00e184ba2bf08e48468088faa243edbd5f164210de26e84e5c1ea7",
+        "bytes": 8278
+      },
+      {
+        "path": "docs/qa-r79/static-tooltip-scroll-end.png",
+        "sha256": "3bc2dfad00e202e762f90d48428b4095c75bf237e8d03d61fa3792b80e4327d0",
+        "bytes": 1054202
+      },
+      {
+        "path": "docs/qa-r79/static-tooltip-scroll-end.svg",
+        "sha256": "629ade6b891f2de92b91bd80056df6f2b4e9c5aec048118cce085bb3e9e1847a",
+        "bytes": 7558275
+      }
+    ],
+    "lockedSlotVisualReview": "Root and preview agent inspected both final views. Initial 7 locks and bottom 85 locks are clear within cells and clear of the frame. Final 2 padding cells are unmarked. The conditional 3-unit rail uses actual updateRange geometry and existing low-opacity CSS colors. No tooltip, layout or footer regression observed."
+  },
+  "finalTooltipTiers": [
+    {
+      "tier": "common",
+      "asset": "r79/tooltips-slim/common.png",
+      "sha256": "3cf3b38c8c71f6422b6bbf89a06965d0fd8008714751c26d77a9ed65f0f7ce4b",
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "logicalSize": [
+        1536,
+        1152
+      ],
+      "shippingCopies": 2,
+      "internalDividers": false
+    },
+    {
+      "tier": "uncommon",
+      "asset": "r79/tooltips-slim/uncommon.png",
+      "sha256": "6d06c37c82e6473bcfae8427ca8030e04883c3aac15b66922e1540a53ef39c80",
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "logicalSize": [
+        1536,
+        1152
+      ],
+      "shippingCopies": 2,
+      "internalDividers": false
+    },
+    {
+      "tier": "rare",
+      "asset": "r79/tooltips-slim/rare.png",
+      "sha256": "f031e2155db6f3b26efaf2845bccc7a2a1d9ec1263db5ba2fb5bfdf9f9a9c5e3",
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "logicalSize": [
+        1536,
+        1152
+      ],
+      "shippingCopies": 2,
+      "internalDividers": false
+    },
+    {
+      "tier": "exquisite",
+      "asset": "r79/tooltips-slim/exquisite.png",
+      "sha256": "bc6ce6914ccdb74e54c7fa426ec1b2783555508257f93ef0c4bd425b836287a9",
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "logicalSize": [
+        1536,
+        1152
+      ],
+      "shippingCopies": 2,
+      "internalDividers": false
+    },
+    {
+      "tier": "gold",
+      "asset": "r79/tooltips-slim/gold.png",
+      "sha256": "3bc0254b1f8ae880eac5d37db6497d4b466e277c823a53bf5261c519a947dffe",
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "logicalSize": [
+        1536,
+        1152
+      ],
+      "shippingCopies": 2,
+      "internalDividers": false
+    }
+  ],
+  "inventory": {
+    "columns": 10,
+    "visibleRows": 16,
+    "baseCells": 153,
+    "totalCells": 238,
+    "logicalRows": 24,
+    "invalidPaddingIndices": [
+      238,
+      239
+    ],
+    "outerPlainFrameCornerScene": 32,
+    "gridPlainFrameCornerScene": 19,
+    "permanentFooterVisible": false,
+    "storageDefaultClosed": true,
+    "sideAccessAsset": "r60/field-book.png",
+    "identitySeparatedAboveStats": true,
+    "selectedPartyTabRaised": true,
+    "hoverModelReserved": false,
+    "captionResistancesVisible": false,
+    "lockedSlotsVisibleInitially": 7,
+    "lockedSlotsVisibleAtBottom": 85,
+    "remainingLockedCapacityCreatesOverflow": true,
+    "fullyUnlockedUsesContentHeldRecoveryExtent": true
+  },
+  "limits": [
+    "This source/static verification does not exercise a browser session or the Skyrim renderer.",
+    "Native Windows compilation and in-game verification remain with the project build gate."
+  ],
+  "previousEvidenceArchive": "docs/qa-r79-correction/before-locked-slot-fix",
+  "lockedSlotFollowUp": "docs/qa-r79-locked-slots/preview-summary.json"
+}

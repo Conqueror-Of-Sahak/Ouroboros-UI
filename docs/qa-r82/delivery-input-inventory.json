@@ -1,0 +1,40 @@
+{
+  "revision": 82,
+  "scope": "Read-only inventory of the final validated source package. Pending Windows DLL and game-asset extraction slots are declared but are not represented as completed binary files.",
+  "version": "R82 Approved Frame and Menu Layouts",
+  "declaredRequiredInputs": 772,
+  "declaredRequiredInputsPresent": 764,
+  "requiredInputsWithoutFiles": [
+    "Interface/Ouroboros/dragon_script.swf",
+    "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI.TTF",
+    "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI_BOLD.TTF",
+    "SKSE/Plugins/GridInventory.dll",
+    "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI.TTF",
+    "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI_BOLD.TTF",
+    "SKSE/Plugins/OuroborosDialogue.dll",
+    "SKSE/Plugins/OuroborosHUD.dll"
+  ],
+  "pendingWindowsBuildOrGameFontExtraction": [
+    "skse/plugins/gridinventory_fonts/skyrim_ui.ttf",
+    "skse/plugins/gridinventory_fonts/skyrim_ui_bold.ttf",
+    "skse/plugins/gridinventory.dll",
+    "interface/ouroboros/dragon_script.swf",
+    "skse/plugins/ouroboroshud.dll",
+    "prismaui/views/ouroboroshud/assets/skyrim_ui.ttf",
+    "prismaui/views/ouroboroshud/assets/skyrim_ui_bold.ttf",
+    "skse/plugins/ouroborosdialogue.dll"
+  ],
+  "mergedBaseEntriesIncludingPendingSlots": 1322,
+  "actualMergedBaseFiles": 1314,
+  "installerChoiceCounts": {
+    "layout": 2,
+    "character": 3,
+    "material": 2,
+    "camera": 2,
+    "time": 2,
+    "pose": 2,
+    "maintext": 6
+  },
+  "declaredInstallerCombinations": 576,
+  "finalSourcePackageGatePassed": true
+}

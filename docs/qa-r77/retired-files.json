@@ -1,0 +1,96 @@
+{
+  "removed": [
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r73/weathered-silver-frame.swf",
+      "sha256": "6cef4c6652930d733f0195c9e5f5883990edb240337868f85bcaa3613d4872b7",
+      "bytes": 269230
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r73/weathered-silver-frame.json",
+      "sha256": "18ed13656e61d28e52a2b16dbe474c820591fb5950f3908c4499eb17a1135f58",
+      "bytes": 6484
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r73/weathered-silver-frame.png",
+      "sha256": "23677aaa35489a1b872db6da3629bf540ccd6b9391c3359c5d7458ef5a23b43a",
+      "bytes": 290185
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r73/weathered-silver-frame.png",
+      "sha256": "23677aaa35489a1b872db6da3629bf540ccd6b9391c3359c5d7458ef5a23b43a",
+      "bytes": 290185
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r73/weathered-silver-frame.json",
+      "sha256": "18ed13656e61d28e52a2b16dbe474c820591fb5950f3908c4499eb17a1135f58",
+      "bytes": 6484
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r73/weathered-silver-frame.png",
+      "sha256": "23677aaa35489a1b872db6da3629bf540ccd6b9391c3359c5d7458ef5a23b43a",
+      "bytes": 290185
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/ornaments.png",
+      "sha256": "9a3a89995f78825473bcbb4ad392a584d2ad1aa042ecdd0f53f608448c1c97f3",
+      "bytes": 1636294
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r77/ornaments.png",
+      "sha256": "9a3a89995f78825473bcbb4ad392a584d2ad1aa042ecdd0f53f608448c1c97f3",
+      "bytes": 1636294
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r77/ornaments.png",
+      "sha256": "9a3a89995f78825473bcbb4ad392a584d2ad1aa042ecdd0f53f608448c1c97f3",
+      "bytes": 1636294
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/fog-off.png",
+      "sha256": "d04ffc12fd1e81547db76317683f6a154777589c910491edbd844866899dedee",
+      "bytes": 1343865
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/fog-black.png",
+      "sha256": "0f2688ce714eb4a52750e29dc975f8622405a538e94150f1ce0d6e27000a1c94",
+      "bytes": 1359141
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/fog-off.png",
+      "sha256": "cb81846fbaf5c1f3696b8134d603a5298df9814ff7c1a72b13bfd0ed0fbb3081",
+      "bytes": 1451236
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/fog-black.png",
+      "sha256": "9701964ca4ac45638636bb6d556c4ffe4b87814973436f98c4e8a93da3b07fd2",
+      "bytes": 1478858
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r77/frame-outer.png",
+      "sha256": "754b5986fd99a4d5d556546754ccf7c238821f9e7c6aafbe8a08e61442736df9",
+      "bytes": 417298
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r77/frame-message.png",
+      "sha256": "ba63be512f2616324e68e764eb8886583c6120ab5894b6d7f910d95b937484b4",
+      "bytes": 1066789
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r77/character-arch.png",
+      "sha256": "32a00f77c9eda6e811ea44119e04c67a2673d9fed6320248c48504179d7ec0ef",
+      "bytes": 1493800
+    },
+    {
+      "path": "installer/options/fog-black/SKSE/Plugins/OuroborosFog.ini",
+      "sha256": "8b2612d7003c77dd46ac61f8872ed9d73dc1c02bc06de25d11f6bc38ea275c5d",
+      "bytes": 31
+    },
+    {
+      "path": "installer/options/fog-off/SKSE/Plugins/OuroborosFog.ini",
+      "sha256": "c269c48b07765cdf9c271b97a642e2c6787556a18b1c7f3976adf0fc7f3e7d50",
+      "bytes": 31
+    }
+  ],
+  "bytes": 14672684,
+  "scope": "Only replaced frame family, unused generated atlas, redundant dialogue images and retired fog choices."
+}

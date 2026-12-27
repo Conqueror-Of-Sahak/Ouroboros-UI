@@ -1,0 +1,10 @@
+✔ R22 canopy buttons retain their lit art and use one owned frame (false) (15.614537ms)
+✔ R22 canopy buttons retain their lit art and use one owned frame (true) (6.128414ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 150.974585

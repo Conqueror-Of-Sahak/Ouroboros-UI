@@ -1,0 +1,11 @@
+test_all_runtime_owners_and_movies_are_checked (__main__.R81AssetGateTests.test_all_runtime_owners_and_movies_are_checked) ... ok
+test_altered_movie_of_same_size_fails (__main__.R81AssetGateTests.test_altered_movie_of_same_size_fails) ... ok
+test_dialogue_cannot_keep_a_different_leather (__main__.R81AssetGateTests.test_dialogue_cannot_keep_a_different_leather) ... ok
+test_missing_shared_movie_fails (__main__.R81AssetGateTests.test_missing_shared_movie_fails) ... ok
+test_omitting_dependency_from_hash_manifest_fails (__main__.R81AssetGateTests.test_omitting_dependency_from_hash_manifest_fails) ... ok
+test_renamed_retired_artwork_fails (__main__.R81AssetGateTests.test_renamed_retired_artwork_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.015s
+
+OK

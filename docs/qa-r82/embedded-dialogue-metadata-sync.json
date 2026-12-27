@@ -1,0 +1,34 @@
+{
+  "revision": 82,
+  "scope": "Only embedded.dialogue.js[book-cover-data.js] changes within the embedded JSON payload; all other payload bytes are preserved.",
+  "runtimeSource": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/book-cover-data.js",
+  "runtimeSha256": "38f71d8f7d05b48b65224f9bb94e6d3c30d67ed59897f879f27f06e73c6da8b8",
+  "editions": [
+    {
+      "edition": "Silver",
+      "before": {
+        "otherPayloadSha256": "32ad194d5b08409af495517244ab87aee4e554ca8001f31cb7bb653f317cf06e",
+        "scriptSha256": "2c8a2cdd09443bf6579f0fbf7d0519edab907a193660c408ecc2320188746e99"
+      },
+      "after": {
+        "otherPayloadSha256": "32ad194d5b08409af495517244ab87aee4e554ca8001f31cb7bb653f317cf06e",
+        "scriptSha256": "38f71d8f7d05b48b65224f9bb94e6d3c30d67ed59897f879f27f06e73c6da8b8"
+      },
+      "onlyTargetEmbeddedJsonStringChanged": true,
+      "embeddedScriptEqualsRuntime": true
+    },
+    {
+      "edition": "Crimson",
+      "before": {
+        "otherPayloadSha256": "c7323a1bfe71567ed1c86a4901bc684c68bfe04b6afd87afac0c839ef870e077",
+        "scriptSha256": "2c8a2cdd09443bf6579f0fbf7d0519edab907a193660c408ecc2320188746e99"
+      },
+      "after": {
+        "otherPayloadSha256": "c7323a1bfe71567ed1c86a4901bc684c68bfe04b6afd87afac0c839ef870e077",
+        "scriptSha256": "38f71d8f7d05b48b65224f9bb94e6d3c30d67ed59897f879f27f06e73c6da8b8"
+      },
+      "onlyTargetEmbeddedJsonStringChanged": true,
+      "embeddedScriptEqualsRuntime": true
+    }
+  ]
+}

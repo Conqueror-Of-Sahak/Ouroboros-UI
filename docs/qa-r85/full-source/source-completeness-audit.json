@@ -1,0 +1,72 @@
+{
+  "requiredRuntimePaths": 778,
+  "requiredRuntimePathsPresent": 770,
+  "missingRuntimePaths": [
+    "Interface/Ouroboros/dragon_script.swf",
+    "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI.TTF",
+    "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI_BOLD.TTF",
+    "SKSE/Plugins/GridInventory.dll",
+    "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI.TTF",
+    "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI_BOLD.TTF",
+    "SKSE/Plugins/OuroborosDialogue.dll",
+    "SKSE/Plugins/OuroborosHUD.dll"
+  ],
+  "knownGeneratedWindowsOutputs": [
+    "skse/plugins/gridinventory_fonts/skyrim_ui.ttf",
+    "skse/plugins/gridinventory_fonts/skyrim_ui_bold.ttf",
+    "skse/plugins/gridinventory.dll",
+    "interface/ouroboros/dragon_script.swf",
+    "skse/plugins/ouroboroshud.dll",
+    "prismaui/views/ouroboroshud/assets/skyrim_ui.ttf",
+    "prismaui/views/ouroboroshud/assets/skyrim_ui_bold.ttf",
+    "skse/plugins/ouroborosdialogue.dll"
+  ],
+  "unexpectedMissingRuntimePaths": [],
+  "entrypoints": {
+    "RUN-ME.bat": {
+      "exists": true,
+      "bytes": 1686
+    },
+    "BUILD-AIO.bat": {
+      "exists": true,
+      "bytes": 4701
+    },
+    "Build-AIO.ps1": {
+      "exists": true,
+      "bytes": 18962
+    },
+    "build-tools/FixedPackage.json": {
+      "exists": true,
+      "bytes": 107983
+    },
+    "build-tools/Assert-R81Assets.ps1": {
+      "exists": true,
+      "bytes": 6134
+    },
+    "PC-Preview/START.html": {
+      "exists": true,
+      "bytes": 3241
+    },
+    "native/GridInventory/CMakeLists.txt": {
+      "exists": true,
+      "bytes": 24888
+    },
+    "native/OuroborosHUD/CMakeLists.txt": {
+      "exists": true,
+      "bytes": 2008
+    },
+    "native/OuroborosDialogue/CMakeLists.txt": {
+      "exists": true,
+      "bytes": 1288
+    },
+    "installer/fomod/info.xml": {
+      "exists": true,
+      "bytes": 1020
+    },
+    "installer/fomod/ModuleConfig.xml": {
+      "exists": true,
+      "bytes": 39606
+    }
+  },
+  "generatedOutputsOnly": true
+}

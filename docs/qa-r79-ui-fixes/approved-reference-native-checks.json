@@ -1,0 +1,73 @@
+{
+  "revision": "R79 approved-reference restoration",
+  "status": "Historical reference-only frame gate, superseded by the supplied-frame correction",
+  "kind": "engine-free C++ draw-command recording fixture",
+  "fixture": "tests/approved-reference-chrome-r79.cpp",
+  "compileExit": 0,
+  "runExit": 0,
+  "command": "g++ -std=c++23 -O2 -UNDEBUG -Itests/fixtures/sculpted-imgui -Inative/GridInventory/src tests/approved-reference-chrome-r79.cpp -o /tmp/ouroboros-approved-reference-chrome-r79",
+  "viewports": [
+    [
+      1280,
+      720
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      2560,
+      1440
+    ],
+    [
+      3840,
+      2160
+    ],
+    [
+      3440,
+      1440
+    ],
+    [
+      1600,
+      1200
+    ],
+    [
+      1024,
+      768
+    ]
+  ],
+  "results": {
+    "passed": true,
+    "viewports": 7,
+    "commandsChecked": 34139,
+    "componentMappingsChecked": 259,
+    "worldOpeningProbes": 56,
+    "partyCompositionStates": 42,
+    "missingOrInvalidAtlasCases": 4,
+    "oldSubstituteAssetRequests": 0,
+    "gpuRendered": false,
+    "skyrimTested": false
+  },
+  "checks": [
+    "Actual ConceptInventory62 header included first; standard-library span/array includes compile.",
+    "Underlay, Shell, GridFrame, PartySlot, Party and Stats route only to the immutable reference atlas.",
+    "Every recorded vertex is finite and inside its viewport; source UVs are finite and inside atlas bounds.",
+    "Every production component maps source geometry into its assigned destination; all three shell components preserve the uniform reference mapping.",
+    "Plain ground samples a single neutral reference texel and leaves the true scalloped world opening transparent.",
+    "All five selected portrait states and the unselected composition retain attached lower edges.",
+    "Null draw pointer, missing atlas, zero width and mismatched source width/height produce no draw commands.",
+    "Atlas recovery restores drawing after failures."
+  ],
+  "supersedes": "docs/qa-r79/recovered-native-checks.json",
+  "limitations": [
+    "Records draw calls only; no GPU rasterization, native Windows plugin build, or Skyrim execution."
+  ],
+  "sha256": {
+    "tests/approved-reference-chrome-r79.cpp": "9d37e4dd76b2fcd5089476129d4d32f1d364a58dfc319009b571e6e57b8deee2",
+    "native/GridInventory/src/ui/OuroborosConceptInventory62.h": "d6e7a170ff23e4a301f4c8fee9309ec02ae797cc2d0152caed57e84d19d64ebb",
+    "native/GridInventory/src/ui/OuroborosApprovedReference79.h": "dbba23641312922a605cdc4d6cbc522177e7437760f5a9263799b3a45bd499ba",
+    "native/GridInventory/src/ui/OuroborosApprovedReferenceRenderer79.h": "04e2bcf14aa612193accb1e576a4d9686f1ace1ec1b3fcf13e9d3cefd268b2cb",
+    "native/GridInventory/src/ui/OuroborosInventoryLayout79.h": "afa4716858c31b21a4459a10beaa8ebfcc3af4952068035bf1f8f8f3d01e951c"
+  },
+  "supersededBy": "docs/qa-r79-frame-fit/native-chrome.json"
+}

@@ -1,0 +1,52 @@
+{
+  "revision": "R75",
+  "issue": 14,
+  "surface": "intro/title gate (not BookMenu)",
+  "sources": {
+    "main-world-r62.png": "312a25702e0bfd20b73b08b017afa92384c471cfe72ce29ee14d8b67fb784de7",
+    "main-plaque-clean-r62.png": "0fecd0fa8d75fb50f505862c52324b0b47fbfed1e1d060e8ffc4c8f617fe9983",
+    "black-leather-r62.png": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+    "01_Main_Menu_Load.png": "6b3c9564d4b71f5b7b250f37a7bca4560dd63533cd475c6910f9cbf4f8798230"
+  },
+  "composition": "New generated full-image background; original title/frame pixels with shared centered vector masks",
+  "title": [
+    67,
+    154,
+    296,
+    86
+  ],
+  "brand": [
+    101,
+    247,
+    230,
+    58
+  ],
+  "source_samples": [
+    [
+      35,
+      350,
+      250,
+      75.80645161290323
+    ],
+    [
+      35,
+      470,
+      240,
+      52.13483146067416
+    ]
+  ],
+  "outputs": [
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/portal_intro_r49.swf",
+      "sha256": "b5d4f9ec4a971e3217207c24f11e6d2f19e467552cc145fc7742a7232ab26706"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/intro_title_r70.swf",
+      "sha256": "bcc2913cd5fb37780039261825a6920380a534c6bda73dc96961cb0352de8c7f"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/intro_brand_r70.swf",
+      "sha256": "8a0da2dbb18b3b8a45eba298bbb718f67f48dc400e31b2c6388ddf3f6e0c5d1c"
+    }
+  ]
+}

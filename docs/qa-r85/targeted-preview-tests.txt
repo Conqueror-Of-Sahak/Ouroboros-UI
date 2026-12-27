@@ -1,0 +1,24 @@
+✔ the starting backpack has occupied top rows, an empty usable middle and the original locked lower cells (20.390164ms)
+✔ sorting preserves every carried item and does not spend the empty middle or change capacity (4.140671ms)
+✔ selection stays on a visible carried item and recovers when that item is removed (5.314536ms)
+✔ worn equipment and special storage are excluded from carried demand without deleting catalog entries (1.440903ms)
+✔ putting both spare armor sets back in the player bag retains honest overflow and all item records (1.450938ms)
+✔ companion armor still uses its explicit roster even when absent from the player starting bag (3.030719ms)
+✔ six native save rows retain the exact list, selected save and scroll position (2.303657ms)
+✔ six complete save rows leave stroke-inclusive footer clearance without shrinking type or captures (2.916844ms)
+✔ row metadata comes from the actual renderer entry or its explicit native item index (0.386415ms)
+✔ missing row thumbnail stays empty and recycled asynchronous captures cannot cross saves (1.189289ms)
+✔ selected-save details use native fields and preserve their original values (0.755484ms)
+✔ all six native ledger categories retain real records and additional entries remain reachable (2.693216ms)
+✔ equipping removes only that item instance; unequipping restores it and repacks the freed space (10.418559ms)
+✔ swapping equipment returns the previous item and removes the replacement exactly once (4.498242ms)
+✔ insufficient room rejects unequip or swap without losing equipment or the held item (3.377354ms)
+✔ follower inventory excludes worn units while preserving another identical spare (5.547143ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 142.05349

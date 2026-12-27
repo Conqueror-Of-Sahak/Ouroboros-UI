@@ -1,0 +1,14 @@
+PASS fixed ABI layout and maximums
+PASS only three slots and no repeated-request queue growth
+PASS pending metadata contains no fabricated image
+PASS only the exact claimed form and token can publish
+PASS metadata query and small buffers never partially write
+PASS replacement and cancellation reject old captures and copies
+PASS save/reset cannot reuse ready pixels or preceding-save tokens
+PASS failed models do not requeue each packet
+PASS leaving Backpack defers only the active matching request
+PASS pixel size bounds reject malformed inputs
+PASS bounded alpha-aware image preserves detail and aspect
+PASS ready readback cannot bypass its bounded deadline
+PASS concurrent requests, capture publication, reset and copy remain paired
+13 potion image checks passed

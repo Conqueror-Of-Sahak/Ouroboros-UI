@@ -1,0 +1,74 @@
+SUPPLIED AUDIO — FIX42 AUDIO REVISION
+
+Both Ouroboros Crimson and Ouroboros Silver include the sounds supplied in Sounds.rar:
+  Marble Crack.mp3 -> Sound/FX/OuroborosUI/Buttons/default.wav
+  Kold Glas.m4a    -> Sound/FX/OuroborosUI/Events/load_save.wav
+  Skyrim.m4a      -> Music/OuroborosUI/main_menu.wav
+Original files and their folder instructions are retained under authoring/audio-originals.
+The runtime WAVs are decoded 48 kHz stereo PCM16, with no trimming, gain change,
+normalization or fabricated silence. MP3/Opus encoder delay is handled by FFmpeg.
+
+BEHAVIOR
+Marble Crack is the default for instrumented native inventory buttons and
+main-menu, journal, dialogue, confirmation, quantity, text-entry and level-up
+controls. Optional per-button WAVs continue to override it. Hover and rejection
+sounds keep their existing behavior. Native Scaleform callbacks are forwarded,
+so their original click sounds can still be audible under the supplied click.
+
+Kold Glas plays once when SKSE announces an actual save-load operation, including
+Continue, loading from the journal, and quickloads. Opening a save list, selecting
+a row, cancelling a confirmation, a normal area transition and New Game do not
+trigger it. It is allowed to finish if a fast load completes before its end.
+
+Skyrim begins when the main-menu controls are visible, loaded and no longer
+animating, and the Ouroboros button artwork has loaded (or reported a load failure).
+It loops until the main menu closes or a save/New Game starts. Repeated ready
+notifications do not restart it. A failed load can rearm the same main-menu movie.
+The currently playing vanilla title music is paused only after the custom WAV
+has loaded and its voice has been prepared. The same still-current paused type
+is restored on leaving the menu or on playback failure; gameplay music and the
+global music volume are never overwritten. A changed music-manager type is not
+dereferenced through an old saved pointer.
+
+PLAYBACK
+GridInventory 0.1.8 owns one XAudio2.9 engine on a sleeping background worker:
+four bounded click voices, one load voice and one music voice. Clicks cannot
+cut off the load cue or background track. The UI thread does no file decoding.
+Startup preloads about 23.2 MiB of supplied PCM; cache, file sizes and cue queues
+are bounded. Music prepare/start work is generation-checked against menu/load
+transitions. No persistent game settings, ESP records or save data are added.
+Windows 10/11 and the updated DLL are required. The existing RUN-ME.bat builds
+it and checks its two new audio exports before creating the FOMOD ZIP.
+
+SETTINGS
+Data/SKSE/Plugins/OuroborosButtonSounds.ini:
+  [Sounds] Enabled=1, VolumePercent=100, LogMissing=0
+  [Loading] Enabled=1, VolumePercent=100
+  [Music] Enabled=1, VolumePercent=100, Loop=1
+Each setting is on its own line in the actual INI. Restart Skyrim after editing.
+Levels are 0-100 and also follow Skyrim's Windows volume-mixer entry; the game's
+internal Effects/Music sliders do not control this independent loose-WAV route.
+Loop=0 plays the main-menu file once and then restores the vanilla music type.
+
+PER-BUTTON OVERRIDES
+Keep the existing Buttons/main, inventory, journal and messages filenames.
+For example Buttons/inventory/pose.wav overrides Marble Crack for the star.
+Missing/invalid overrides use default.wav. Use PCM16 mono/stereo WAV, not a
+renamed MP3/M4A. Changes are loaded on the next Skyrim launch.
+
+PREVIEW
+Open PC-Preview/START.html, select either material, and click Enable supplied
+audio. Main menu starts Skyrim; its Load button only opens saves. Load selected,
+Continue and Test save-load sound audition Kold Glas. New Game does not. Clicks
+continue over the music/load cue. Mute supplied audio stops all supplied audio.
+These are browser simulations, not proof of native playback in Skyrim.
+
+VALIDATION
+See docs/qa42-audio. Production JavaScript/theme tests, portable C++ WAV and
+lifecycle tests, the two actual browser previews and 96 installer combinations
+were checked. Both material copies of ouroboros_theme.swf were rebuilt with MTASC.
+The native Windows DLL has NOT been compiled here; Skyrim has NOT been run.
+After RUN-ME.bat succeeds, verify the title starts after the menu fade, a click
+does not restart/cut it, opening/cancelling Load stays on the title track, an
+actual load plays Kold Glas once, and returning to the menu starts the title
+once. Check a quickload and New Game as well, with your existing sound mods.

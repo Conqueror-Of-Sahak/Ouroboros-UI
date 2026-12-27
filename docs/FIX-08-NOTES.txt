@@ -1,0 +1,12 @@
+UI FIX 08 - includes Fixes 06 and 07
+White text; Ouroboros font stays on dialogue and the main menu.
+Crimson selectors, save scrollbars, Enter/Tab caps and message-box frames.
+Rounded main-menu buttons; higher-resolution Ouroboros frames; fills inset inside borders.
+Red health, blue magicka and green stamina with faceted, worn-looking fills.
+Dialogue choice frame stays anchored while topics scroll.
+Loading container backgrounds removed; location alignment fix retained.
+Inventory cells are 25% smaller; item footprints and saved layouts are preserved.
+Two extra cells per permanent stamina level-up gain, capped at eight extra rows.
+The starting backpack has no wheel scroll. Earned rows enable bounded scrolling.
+Overflow pages keep existing/scripted excess items reachable without granting capacity.
+True Flasks NG files, widget, hotkeys and native API integration are retained.

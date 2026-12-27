@@ -1,0 +1,30 @@
+{
+  "revision": "R79",
+  "passed": true,
+  "cases": 189,
+  "captionDraws": 378,
+  "productionSource": "native/GridInventory/src/ui/OuroborosForged.h",
+  "sourceSha256": "cd503c3a1d36848853a88fb73b98a1adee9ad7370ee83576883de365c898f19f",
+  "helpersCompiled": [
+    "BoxText",
+    "Button",
+    "StorageHeadings"
+  ],
+  "previewAuthoredFontSize": 17.5,
+  "nativeFont": "UIRoot::ReferenceFont()",
+  "captions": [
+    "QUEST ITEMS",
+    "KEYS"
+  ],
+  "preserved": [
+    "button rectangles",
+    "button IDs",
+    "tooltips",
+    "selection wash",
+    "clicked return values"
+  ],
+  "gpuRendered": false,
+  "windowsPluginsCompiled": false,
+  "skyrimTested": false,
+  "output": "Production storage headings passed: 189 viewport/selection/click/hover cases, two live captions per case, shared reference font, centered clipped text, unchanged button rectangles/IDs/tooltips and selection wash."
+}

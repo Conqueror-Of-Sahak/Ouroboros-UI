@@ -1,0 +1,31 @@
+{
+  "source": "Existing Fix 30 artwork; no redesign or rescaling of layout",
+  "inputs_sha256": {
+    "hud-blood-depth-v20.png": "bb3b4f2f12322a8b8156a458c9496af0142426562116b4308d2cbb276d7a44c6",
+    "hud-energy-liquid-v20.png": "5505575780be3b7f1ea67f8e0b8ae6c4e69a1cf5bf0bba3e8537ec0519b55b01",
+    "hud-aged-metal-v20.png": "2e9f747bcd56573d77f7deb01979d9226f9c4d6570d6804be45df80b53acd207",
+    "hud-potion-shrine-v22.png": "daf28d602dd248e837eb54e82384e5b27c68c4bd4f960efe35da522a345c7a5d",
+    "hud-ouroboros-leaf-v22.png": "7342d9ffdfc219367f039d749a959486481357cb5f13cdc94d6e096b90f0ea23",
+    "hud-orb-rim-v22.png": "1197ab9c34741694770d53b17f500fc71b9a2630e7780aa0bc05b74e0ba7e8cf",
+    "hud-orb-cage-v20.png": "96c8144c4fc17328a9a92d1bbe54f89d8029be00c4171ad17eadd006891de508",
+    "hud-statue-orb-dragon-v25.png": "c0ee9e313fcabef6eb923d214b0a7e3b84d55ca2e10985245519da5d198fd3d6",
+    "hud-statue-orb-kawa-v25.png": "ef2ae56a8450e1bf8b33072287ae562069cf5f637a0eabdf3c42684d6a57e547",
+    "hud-statue-orb-paladin-v25.png": "3233e1d7fe1b437f3db054323276b18178e52a5c3dee9fcb72db49e66e031944"
+  },
+  "outputs_sha256": {
+    "hud-bars-frame-v31.png": "1bc9edbad1910233eadfd8dfa6e9f33e83b830cc66b3e596d5cb91f7eed577a3",
+    "hud-energy-blue-v31.png": "9bb2c967394ce2501ab48a74275e5690c52adcf6d72b14549256219121c93798",
+    "hud-energy-green-v31.png": "a3b51079e4b0adb895091d01dad2096b96ceb515750c85688a26620652ca01a8",
+    "hud-journal-bars-v31.png": "27299a72842f56505e58d031d65e6e522d2667f7e52ebb755963b16ffc2b2bc2",
+    "hud-journal-orb-v31.png": "34625dda29ab2ce6852c60d848f3f71f60f6ec389f2f7b0c90f800579ed0a335",
+    "hud-orb-fittings-v31.png": "693f5c1daf0cbe769b8d2a8dc4d069d4329a867f3b384f9a8bef4ee27e124d7f",
+    "hud-orb-metal-v31.png": "eea65aa9efb52161ad4f2c566290d94e264c3dc588af37191cdac3d0fb37cd9d",
+    "hud-statue-orb-dragon-compat-v31.png": "805c05086095025b2262081ff41c03d599f5a475bfe9fc5482a63dc97094a443",
+    "hud-statue-orb-kawa-compat-v31.png": "6a9f28da333a9e09b0c0ab780ced1b539a1bb106c76d928d5c213362176cb2aa",
+    "hud-statue-orb-paladin-compat-v31.png": "afb9403e95521ddb5ead87d45eb829058ddfa12b1ddb9dfa7387da32a0d368a8"
+  },
+  "max_texture_dimensions": [
+    2048,
+    1440
+  ]
+}

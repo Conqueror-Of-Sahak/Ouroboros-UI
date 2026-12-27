@@ -1,0 +1,31 @@
+OUROBOROS CRIMSON UI — FIX 33 APPROVED ARTWORK INTEGRATION
+
+Base: user-supplied full Fix33 split ZIP, verified with zip -s 0 conversion.
+This tree requires the original Windows RUN-ME.bat to compile native plugins.
+No Windows compilation or Skyrim runtime validation has been performed here.
+
+ARTWORK INTEGRATED
+- Independent Ouroboros Crimson and Ouroboros Silver approved original menu logo/frieze PNGs.
+- Main-menu authoring sprite 800 uses approved logo, removing old giant arch / duplicate SKYRIM.
+- Journal and pause surfaces use approved Norse carved artwork at alpha 51 (20% opacity); dialogue uses its existing material until reviewed.
+- Character/equipment sidebar uses approved portrait carving at alpha 51 without stretching.
+- Approved CONTINUE idle/pressed button textures included in both material options and untouched.
+- Locked grid frame alpha changed from 255 to 153; locked X motif and capacity unchanged.
+- Slow forward liquid motion harmonized for both layouts, enchantment and shout.
+- Current native queue/performance implementation from Fix33 preserved.
+- FOMOD theme labels Ouroboros Crimson and Ouroboros Silver (HUD+character independent).
+
+NOT CLAIMED SOLVED
+- The approved engraved button has not replaced every native main-menu control:
+  the four original buttons share one art symbol, so replacing that with the
+  word CONTINUE would incorrectly label NEW/LOAD/QUIT as CONTINUE. The textures
+  are supplied as individual verified art for a subsequent named-state mapping.
+- Pixel-perfect letter-cutout and hover/activation glow are not ready: the
+  earlier 26KB red prototype does not match the engraved source. Not installed.
+- The actual game controls, focus flash, scrolling and native-frame ownership
+  remain to be verified with the MO2-winning journal movies and gameplay.
+- Generated SWF previews and source-level checks cannot verify Skyrim behavior.
+
+IMPORTANT: Do not run build_materials.py or housing_materials.py to replace
+approved textures. Rebuilding the UI movies is safe using modified source,
+provided both material variants are rebuilt with their texture overrides.

@@ -1,0 +1,12 @@
+✔ Conservative per-slot rolls cannot reach a fifth affix, 13 points or three green-tier properties (4.090994ms)
+✔ Preview and native palettes and engraved corner segments agree (4.593932ms)
+✔ Both HTML entry points embed the current rarity renderer and keep pixel artwork at 2K (153.336681ms)
+✔ Rarity hooks cover player, equipment, companions, vendor and nested stored bags (4.922681ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 281.887443

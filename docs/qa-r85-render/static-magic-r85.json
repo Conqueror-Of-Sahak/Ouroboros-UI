@@ -1,0 +1,650 @@
+{
+  "mode": "magic",
+  "dimensions": [
+    2048,
+    1152
+  ],
+  "browserRendered": false,
+  "skyrimTested": false,
+  "sourceFunctions": [
+    "fix61-magic.js",
+    "selectCategory",
+    "draw",
+    "magic",
+    "approvedMagic80"
+  ],
+  "limitations": "Static source geometry with block/flex translation; no browser event/CSS engine, no native game. Original asset pixels intact. Interactive states, CSS pseudo-element effects, animation and live models are not executed. Legacy paint calls occur only in hidden owners or the separately drawn whole world fixture. Shipping TTF with DejaVu Sans fallback only for absent symbols. R85 reads the installed Liberation Serif regular/italic faces; Arial controller text uses local Liberation Sans. Text and box shadows remain omitted. Simple linear-gradient direction and round button backgrounds are represented.",
+  "sources": {
+    "PC-Preview/concept-inventory-r62.js": "73eaede61816e4d84eef3d3db5efcc1c8be267c311c08f0a26cb247efa1aa0c4",
+    "PC-Preview/concept-system-r62.css": "dffa6121282b48f1ca73d6dd7f9c8fa253c15bc98108d6051455d675ee8583b8",
+    "PC-Preview/concept-system-r62.js": "0e0398b1137b4b727b5165da1d6c5a8ed7e9b15450a90940e504e2eb892d6de9",
+    "PC-Preview/concept-world-r62.css": "487ba691523b1d6da0fd38fae2f4b6038f32d8d9e150cee5a08e391858178ac3",
+    "PC-Preview/concept-world-r62.js": "dedea55b20cdc384d6b77c7997f7b87e3afa0cbd1ebdc27010a914540c4d1e93",
+    "PC-Preview/fix61-magic.js": "3ad33739f8f7103bf05b45cb979486c6bb4508819832150b0d4bafa843b4f571",
+    "PC-Preview/nordic-frame-r71.js": "05d028a64c2fa7470d792b191acadf1a3c715dbb8e09c7dec64a95906a30e2d5",
+    "PC-Preview/original-assets-r81.js": "821d5e74c3a14ae193e98f1e2f39e727c168646ac4e10392b7f6c2e8e2f8e45f",
+    "PC-Preview/preview-core-r45.js": "c163404e610059e25e2f0945e40eeeb1cdf0b713c96d1f9574fd5529220b1c66",
+    "PC-Preview/reference-layout-r34.js": "2d2decff94e82032a34239d5d564435fa916e580adfcd6b8b6d5a3576420a859",
+    "authoring/approved-inventory-layout-r79.json": "302340fa789248efba163ca778bfc8c62b1708115b1765bdd478d2d53451ed14",
+    "authoring/original-assets-r81.json": "b2002c9d5cf9a5ed1024867f141b49156273e4ee5de0b8d279fada1c648eac9b",
+    "authoring/record_menu_contents_r82.cjs": "b2fbad623c72fd1c1d2993e9f1bb9c9f6a7c31e34ad20e25735909c568327fd9",
+    "authoring/record_source_layout_r82.cjs": "fb0302ceb13da78ef29a7fff82fa0c4720f06998e7318670d2d7e0f9cd2936ea",
+    "authoring/render_menu_contents_r82.py": "ca253baecf9c50d04643985d52ad288ce8f6a3ac477478f6832aafdbfa23ffdc",
+    "authoring/render_source_layout_r82.py": "f2a2a35e39edaccfbfae7cb885bb5d31b3cdb0a488ca92a89415d1e44ea350ed",
+    "authoring/shared-menu-layout-r79.json": "c853bb4fb81f43944f12a8fd7f3e5f2a0e927ed887363e297dcbf12ea57e8e46",
+    "authoring/source_dom_r82.cjs": "7327dee75385c7fbbeda299996f6ac4ad2cb8a6295e2450f6ba64389f9e770c2",
+    "authoring/render_menu_contents_r85.py": "1403723556532162163c492bb19d4c64c58962e424899b005ea254f21187aa24"
+  },
+  "assets": {
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/hall-world-r75.png": "ed8aadb2a489504ebb9a35fdd75aff63639cfde7a2947a4dea459739e483abd1",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-leather.png": "5ee9f913bf35500cd71a13f2690e1856ab2959e3afd66f8205bc49ca88e78ade",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-frame.png": "541562e02089bffd95a3d035991755489b4a0a125c0269733f4b3b3093f6d314",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/nordic-divider.png": "2d2bb753ae320c02085864817d7f11b632d4491df897f46ffc32762f82e0977a",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r80/magic-sigils.png": "7f8bddd3dccd5134fcdc972e4b5331eb9738ed20daa3c62c33d822727df367c2",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r60/sigil-magicka.png": "d2738449e7710bdecf81a78bd7f0531e70cc22e5c40fcbb0dfb68ce802d1f065",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r85/sculpted-divider.png": "13f0165488bff48f961e1d5539754956b33c3a44a500dfc415b9c3b522e26c91",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/banner.png": "3e137ddd7a2a0fe18e00a18a1f388b687493be3499c902a9e49b5a32db41ead1",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-inventory.png": "f15f5cb0c8fc11f8f9591465bdb4378a9becffe4b340cadab6f72872ba23a7ba",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-magic.png": "3cb4cf1ff1835213cea80894305ce219763d9c9d869b27cb634cbbe2a55dc941",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-perks.png": "1653dd3a1c9b05fd932070b0d09019702a93a84ba2cc54a3dcbf93dd60425ffa",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-map.png": "de37b418aef55d58d1deb7704ce54765c59ccc43b83568e29574a9f263e18bf1",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-journal.png": "7d8882e5f203700e464cf0a6a27c780a92b5b3524b5a95b0d941c25efc284347",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-system.png": "945866c18356d9381ee91e0bc3f03f095004b2126442820bc54ae17d437a46f5"
+  },
+  "textRecords": [
+    {
+      "text": "Schools",
+      "box": [
+        131.3684210526316,
+        122.18181818181819,
+        254.4688995215311,
+        30.866985645933013
+      ],
+      "size": 25.72248803827751,
+      "advance": 81.46291866028707,
+      "fits": true,
+      "sourceId": "magicSchools80",
+      "sourceClass": ""
+    },
+    {
+      "text": "Destruction",
+      "box": [
+        223.23444976076556,
+        200.26794258373207,
+        163.52153110047848,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 98.57879784688996,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Alteration",
+      "box": [
+        223.23444976076556,
+        259.52153110047846,
+        163.52153110047848,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 85.66193181818181,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Conjuration",
+      "box": [
+        223.23444976076556,
+        318.7751196172249,
+        163.52153110047848,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 100.94138755980862,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Illusion",
+      "box": [
+        223.23444976076556,
+        378.0287081339713,
+        163.52153110047848,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 64.5636961722488,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Restoration",
+      "box": [
+        223.23444976076556,
+        437.2822966507177,
+        163.52153110047848,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 97.41297846889952,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Shouts",
+      "box": [
+        223.23444976076556,
+        496.53588516746413,
+        163.52153110047848,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 57.537828947368425,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Powers",
+      "box": [
+        223.23444976076556,
+        555.7894736842105,
+        163.52153110047848,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 62.21142344497607,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Active Effects",
+      "box": [
+        223.23444976076556,
+        615.043062200957,
+        163.52153110047848,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 121.43092105263158,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "All",
+      "box": [
+        223.23444976076556,
+        674.2966507177035,
+        163.52153110047848,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 26.999551435406698,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Alteration",
+      "box": [
+        489.64593301435406,
+        122.18181818181819,
+        413.39712918660285,
+        30.866985645933013
+      ],
+      "size": 25.72248803827751,
+      "advance": 104.2840909090909,
+      "fits": true,
+      "sourceId": "magicListTitle84",
+      "sourceClass": ""
+    },
+    {
+      "text": " Favourites only",
+      "box": [
+        528.2296650717703,
+        188.32535885167462,
+        367.46411483253587,
+        24.252631578947366
+      ],
+      "size": 20.210526315789473,
+      "advance": 131.35855263157896,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "reference63-filter-label"
+    },
+    {
+      "text": "Oakflesh",
+      "box": [
+        494.2392344497608,
+        250.79425837320576,
+        266.41148325358853,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 76.27347488038278,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Novice",
+      "box": [
+        784.5358851674641,
+        254.4688995215311,
+        116.66985645933015,
+        22.04784688995215
+      ],
+      "size": 18.373205741626794,
+      "advance": 53.05622009569378,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "concept62-row-cost"
+    },
+    {
+      "text": "Candlelight",
+      "box": [
+        494.2392344497608,
+        309.5885167464115,
+        266.41148325358853,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 98.58911483253588,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Novice",
+      "box": [
+        784.5358851674641,
+        313.2631578947369,
+        116.66985645933015,
+        22.04784688995215
+      ],
+      "size": 18.373205741626794,
+      "advance": 53.05622009569378,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "concept62-row-cost"
+    },
+    {
+      "text": "Stoneflesh",
+      "box": [
+        494.2392344497608,
+        368.3827751196173,
+        266.41148325358853,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 89.20065789473685,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Apprentice",
+      "box": [
+        784.5358851674641,
+        372.05741626794264,
+        116.66985645933015,
+        22.04784688995215
+      ],
+      "size": 18.373205741626794,
+      "advance": 81.62081339712918,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "concept62-row-cost"
+    },
+    {
+      "text": "Magelight",
+      "box": [
+        494.2392344497608,
+        427.177033492823,
+        266.41148325358853,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 86.84838516746412,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Apprentice",
+      "box": [
+        784.5358851674641,
+        430.85167464114835,
+        116.66985645933015,
+        22.04784688995215
+      ],
+      "size": 18.373205741626794,
+      "advance": 81.62081339712918,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "concept62-row-cost"
+    },
+    {
+      "text": "Detect Life",
+      "box": [
+        494.2392344497608,
+        485.9712918660287,
+        266.41148325358853,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 95.60750598086123,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Adept",
+      "box": [
+        784.5358851674641,
+        489.64593301435406,
+        116.66985645933015,
+        22.04784688995215
+      ],
+      "size": 18.373205741626794,
+      "advance": 44.901315789473685,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "concept62-row-cost"
+    },
+    {
+      "text": "Telekinesis",
+      "box": [
+        494.2392344497608,
+        544.7655502392344,
+        266.41148325358853,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 96.22652511961724,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Adept",
+      "box": [
+        784.5358851674641,
+        548.4401913875598,
+        116.66985645933015,
+        22.04784688995215
+      ],
+      "size": 18.373205741626794,
+      "advance": 44.901315789473685,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "concept62-row-cost"
+    },
+    {
+      "text": "6 spells",
+      "box": [
+        483.21531100478467,
+        676.133971291866,
+        183.73205741626793,
+        24.252631578947366
+      ],
+      "size": 20.210526315789473,
+      "advance": 61.19407894736842,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Forgotten (0)",
+      "box": [
+        779.0239234449762,
+        673.377990430622,
+        128.61244019138755,
+        23.15023923444976
+      ],
+      "size": 19.291866028708135,
+      "advance": 102.3373205741627,
+      "fits": true,
+      "sourceId": "magic62-archive",
+      "sourceClass": "magic62-archive"
+    },
+    {
+      "text": "Oakflesh",
+      "box": [
+        1013.2822966507177,
+        122.18181818181819,
+        395.0239234449761,
+        30.866985645933013
+      ],
+      "size": 25.72248803827751,
+      "advance": 92.85466507177033,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Live spell preview",
+      "box": [
+        1134.1712745776017,
+        289.4377990430622,
+        133.9541015625,
+        27.0
+      ],
+      "size": 18.0,
+      "advance": 133.9541015625,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Available in Skyrim",
+      "box": [
+        1144.3792823901017,
+        323.4377990430622,
+        113.5380859375,
+        21.0
+      ],
+      "size": 14.0,
+      "advance": 113.5380859375,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "School",
+      "box": [
+        990.3157894736843,
+        463.92344497607655,
+        211.29186602870814,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 58.69333133971292,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Alteration",
+      "box": [
+        1192.421052631579,
+        463.92344497607655,
+        210.3732057416268,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 85.66193181818181,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Rank",
+      "box": [
+        990.3157894736843,
+        512.6124401913876,
+        211.29186602870814,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 44.600328947368425,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Novice",
+      "box": [
+        1192.421052631579,
+        512.6124401913876,
+        210.3732057416268,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 61.014653110047846,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Magicka cost",
+      "box": [
+        990.3157894736843,
+        561.3014354066986,
+        211.29186602870814,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 113.23923444976076,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "103",
+      "box": [
+        1192.421052631579,
+        561.3014354066986,
+        210.3732057416268,
+        25.355023923444975
+      ],
+      "size": 21.129186602870814,
+      "advance": 31.69377990430622,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Improves the caster\u2019s armor rating by 40 points for 60",
+      "box": [
+        971.9425837320574,
+        632.0382775119617,
+        463.92344497607655,
+        28.29473684210526
+      ],
+      "size": 20.210526315789473,
+      "advance": 437.22039473684197,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "seconds.",
+      "box": [
+        971.9425837320574,
+        660.333014354067,
+        463.92344497607655,
+        28.29473684210526
+      ],
+      "size": 20.210526315789473,
+      "advance": 69.03947368421053,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Equip left",
+      "box": [
+        555.4046052631579,
+        776.2679425837321,
+        72.96351674641149,
+        22.04784688995215
+      ],
+      "size": 18.373205741626794,
+      "advance": 72.96351674641149,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Equip right",
+      "box": [
+        698.1863038277512,
+        776.2679425837321,
+        83.18181818181819,
+        22.04784688995215
+      ],
+      "size": 18.373205741626794,
+      "advance": 83.18181818181819,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Favourite",
+      "box": [
+        851.1863038277512,
+        776.2679425837321,
+        70.41566985645932,
+        22.04784688995215
+      ],
+      "size": 18.373205741626794,
+      "advance": 70.41566985645932,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Actions",
+      "box": [
+        991.4201555023923,
+        776.2679425837321,
+        57.1561004784689,
+        22.04784688995215
+      ],
+      "size": 18.373205741626794,
+      "advance": 57.1561004784689,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    }
+  ],
+  "legacyPaintCalls": [
+    "03_Magic"
+  ],
+  "paintGeometry": [],
+  "revision": 85,
+  "fonts85": {
+    "regular": {
+      "file": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/ConceptSystemRoman-Regular.ttf",
+      "sha256": "058ea80864aef09a23f45cbec2bb5400bc3dfbdea01c3f10538a21fcb497fb74"
+    },
+    "italic": {
+      "file": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/ConceptSystemRoman-Italic.ttf",
+      "sha256": "0e3dea9f8d613e006ccfa62201f33e265d19167bd0907725c3e145368b04fc2e"
+    },
+    "control": {
+      "file": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+      "sha256": "bade59d822652f76e6941aa87b40a87c13d1cc70db98ededb5011127efafd1d3"
+    }
+  },
+  "pngSha256": "c07d72abf675d1085b7f7fa6fed26a703ff05182aed2a0c42f4c18b8410d8a54"
+}

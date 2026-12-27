@@ -1,0 +1,439 @@
+{
+  "passed": true,
+  "generatedUtc": "2026-11-13T23:11:51.043667+00:00",
+  "scope": "Focused native correction gates executed in this session against the approved 6807 inventory contract. This is not a full Windows DLL or game validation.",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "compilerOptions": [
+    "-std=c++23",
+    "-O2",
+    "-UNDEBUG",
+    "-Inative/GridInventory/src"
+  ],
+  "portableTargetCount": 12,
+  "portableTargets": [
+    {
+      "target": "OuroborosInventoryViewportTests",
+      "source": "native/GridInventory/tests/OuroborosInventoryViewportTests.cpp",
+      "passed": true,
+      "result": "7 initially visible and85 inspectable base locks;153 to238 ownership over23 stamina states;238 D-pad reachable cells; full-unlock conditional rail; held/recovery extent; invalid padding; preserved book/Quest/Keys focus",
+      "finalGeometryRecheck": true,
+      "testSha256": "e2e6cb87d5be0ce6291113a65f7028dc151a6f1efa9a92e645678dcdc458bfc5",
+      "lockedSlotsCorrectionRecheck": true
+    },
+    {
+      "target": "OuroborosProfileTests",
+      "source": "native/GridInventory/tests/OuroborosProfileTests.cpp",
+      "passed": true,
+      "result": "Viewport and owned/logical capacity separated; mixed packing and carry progression",
+      "finalGeometryRecheck": false,
+      "testSha256": "2574c9937fc4033145db8e43fb302351423efa2deb5faffc9b4775eaf9147ca9"
+    },
+    {
+      "target": "OuroborosCompanionNavigationTests",
+      "source": "native/GridInventory/tests/OuroborosCompanionNavigationTests.cpp",
+      "passed": true,
+      "result": "Active follower 10-column row scrolling across 650 cells; generic partner paging preserved",
+      "finalGeometryRecheck": false,
+      "testSha256": "401fbca0ab2976383ed9364c82c6e3c124528bd0797c93ff330d187d89d7bb73"
+    },
+    {
+      "target": "OuroborosLayoutTests",
+      "source": "native/GridInventory/tests/OuroborosLayoutTests.cpp",
+      "passed": true,
+      "result": "Independent literal reference6807 scene rectangles across 7 viewport shapes: left grid, central character, right stats, square cells and accessible storage",
+      "finalGeometryRecheck": true,
+      "testSha256": "f11621504694d055b757ba800a5619a51dea06d634768527ce84aa336eac4f09"
+    },
+    {
+      "target": "OuroborosCatalogueTests",
+      "source": "native/GridInventory/tests/OuroborosCatalogueTests.cpp",
+      "passed": true,
+      "result": "153/238 capacity independent of viewport while stamina and temporary capacity filters remain",
+      "finalGeometryRecheck": false,
+      "testSha256": "1ada9d8e8dd94c5aefdc3e24ef704e0064a53b25bae79f8051060776831740c0"
+    },
+    {
+      "target": "OuroborosCarrySlotsTests",
+      "source": "native/GridInventory/tests/OuroborosCarrySlotsTests.cpp",
+      "passed": true,
+      "result": "Carry expiry covers all 238 real cells",
+      "finalGeometryRecheck": false,
+      "testSha256": "f30419908f0c0765f1df6b36f39ffe2ac22f6d0fdfdaec2264f17d625679c756"
+    },
+    {
+      "target": "OuroborosPackingTests",
+      "source": "native/GridInventory/tests/OuroborosPackingTests.cpp",
+      "passed": true,
+      "result": "238 one-cell items fit 10x24 with two invalid padding cells; 469/500 general random packing trials and four viewport sizes",
+      "finalGeometryRecheck": false,
+      "testSha256": "446e3e40ac28f5533dd3f528534655b37e2e4d017bf7a2a0d5022241bdc81232"
+    },
+    {
+      "target": "OuroborosReferenceControlsTests",
+      "source": "native/GridInventory/tests/OuroborosReferenceControlsTests.cpp",
+      "passed": true,
+      "result": "Actual approved geometry, ten equipment targets, book/tab/tray transitions and preserved generic MoveAcross fixtures",
+      "finalGeometryRecheck": false,
+      "testSha256": "05f8e3621d9607aa62e3d808941bda2cdebcfb17da79d1d7226455186017065c"
+    },
+    {
+      "target": "OuroborosNavigationTests",
+      "source": "native/GridInventory/tests/OuroborosNavigationTests.cpp",
+      "passed": true,
+      "result": "Existing generic navigation rules preserved",
+      "finalGeometryRecheck": false,
+      "testSha256": "b57cfb2a46d6b13f44d69bedb1caefe7a6ad2f3d3bcbd483a1149b3b78686aba"
+    },
+    {
+      "target": "OuroborosPartyRulesTests",
+      "source": "native/GridInventory/tests/OuroborosPartyRulesTests.cpp",
+      "passed": true,
+      "result": "250 party inventory ownership and selection cases",
+      "finalGeometryRecheck": false,
+      "testSha256": "4028bc7b668e7499c06cfa6b7c7f6ea25c5e5c8e670208732626a79125789d61"
+    },
+    {
+      "target": "OuroborosCharacterRulesTests",
+      "source": "native/GridInventory/tests/OuroborosCharacterRulesTests.cpp",
+      "passed": true,
+      "result": "70 layout/visibility cases, literal approved model bounds, feet on base and unchanged control/portrait rules",
+      "finalGeometryRecheck": true,
+      "testSha256": "5f2826f482f7f8d2e627def0429bda13752b9f176cce5501de29d786b4bcba1a"
+    },
+    {
+      "target": "OuroborosTooltipContentTests",
+      "source": "tests/tooltip-content-r79.cpp",
+      "passed": true,
+      "result": "Intrinsic short/long sizing, complete titles, minimum text size, no empty sections or divider rules, long scrolling and 14 bounded central placements",
+      "finalGeometryRecheck": true,
+      "testSha256": "bff1a89070c3597a7dce1786d22e5a08e767f49a9c4236003836a93dc5e0927f"
+    }
+  ],
+  "productionFixtures": [
+    {
+      "name": "productionGrid",
+      "passed": true,
+      "fixture": "tests/inventory-runtime-contract-r79.py",
+      "fixtureSha256": "2a859d1331234c0544149652cfead000f946c053b60c7aa53dec6e12e04c2125",
+      "report": "docs/qa-r79-correction/inventory-runtime-contract.json",
+      "result": "Production Grid.cpp functions compiled: inspectable24-row locked capacity, conditional full-unlock rail, draggable/fractional row scroll, held/recovery extent, default-closed storage, popup layer/input ownership, and saved main focus passed.",
+      "lockedSlotsCorrectionRecheck": true
+    },
+    {
+      "name": "productionNavigation",
+      "passed": true,
+      "fixture": "tests/inventory-navigation-r79.py",
+      "fixtureSha256": "46eb9d26bf1fee4c5a767f7ad3fabac8c4597cd388c9529d56991bb4a17d5652",
+      "report": "docs/qa-r79-correction/inventory-navigation-contract.json",
+      "result": "42 inventory navigation cases:7 exact icon/hit targets, real aspect-correct assets, top-rounded material/rims, enabled selection, LB/RB hits and unchanged other-page header geometry passed.",
+      "cases": 42
+    },
+    {
+      "name": "productionPartyPortraits",
+      "passed": true,
+      "fixture": "tests/party-tabs-r79.py",
+      "fixtureSha256": "9494ca8d55f3f8f3bb5556f3a975722ea76ac5745ccb59dd5e071fa6f0077046",
+      "report": "docs/qa-r79-correction/party-tabs-contract.json",
+      "result": "168 live party cases: raised selected tab, all live portraits, uniform crop, top-only rounding, opaque images, photo-before-chrome, hover names, preserved selection/trigger gates passed.",
+      "cases": 168
+    },
+    {
+      "name": "productionStatsIdentity",
+      "passed": true,
+      "fixture": "tests/stats-identity-r79.py",
+      "fixtureSha256": "3deea74d54858e4210a36bdbcbdeffdc98540e3039642b6268743495dbdd6a64",
+      "report": "docs/qa-r79-correction/stats-identity-contract.json",
+      "result": "24 actual DrawIdentity cases: far-right live fields/icons, separate header, portrait fallback, clipped long name, preserved153 capacity, grouped gold, finite values and XP gating passed.",
+      "cases": 24
+    },
+    {
+      "name": "productionTooltip",
+      "passed": true,
+      "fixture": "tests/tooltip-native-r79.py",
+      "fixtureSha256": "33590f205f8d8c4d883da08ac03b20d1d46a191b2f449b8c5e1238dd13dee036",
+      "report": "docs/qa-r79-correction/tooltip-native-contract.json",
+      "result": "360 actual tooltip Prepare/Ground/Text/Paint cases: five tier assets, bounded source UVs, proportional corners, content sizing, clipped text, complete titles, no dividers, conditional scroll thumb, rounded ground, model details and missing-texture fallback passed.",
+      "cases": 360
+    },
+    {
+      "name": "productionLockedSlots",
+      "passed": true,
+      "fixture": "tests/locked-slots-native-r79.py",
+      "fixtureSha256": "b521823705554b2479c23ae98d6b2df90387db33da1965f20303cfbe1d01298e",
+      "report": "docs/qa-r79-correction/locked-slots-native.json",
+      "result": "414 production locked-art cases and 5520 production drop candidates passed:7 initial/85 inspectable locks,23 stamina progression states, unchanged atlas/raster/vector glyph paths,238 real cells, invalid padding, crossing-footprint rejection and recovery ownership.",
+      "paintCases": 414,
+      "dropCandidates": 5520,
+      "staminaStates": 23
+    }
+  ],
+  "additionalCompiledChecks": [
+    {
+      "name": "recovered-silver-r79",
+      "passed": true,
+      "source": "tests/recovered-silver-r79.cpp",
+      "drawCommands": 20664,
+      "viewports": 7,
+      "uploadSizes": 2,
+      "result": "Actual complete chrome header compiled; approved arch/base, stats/identity, normal/raised party, final 32-scene-pixel outer corners, continuous ground opening and missing art checked."
+    },
+    {
+      "name": "check_inventory_reflow",
+      "passed": true,
+      "source": "native/GridInventory/tests/check_inventory_reflow.py",
+      "result": "Actual PlaceItems compiled. Legacy12/17-column saved anchors:15-stack reflow,195 distinct cells, recovery and reopening passed."
+    }
+  ],
+  "sourceHashParity": {
+    "passed": true,
+    "checkedSources": 13,
+    "checkedReportEntries": 17,
+    "entries": [
+      {
+        "source": "native/GridInventory/src/ui/OuroborosInventoryViewport.h",
+        "report": "inventory-runtime-contract.json",
+        "testedSha256": "aa737c44fe7ababce948c0a600ffb2b5dcd3d685be2868f9f8e07e4f0ad15a15",
+        "currentSha256": "aa737c44fe7ababce948c0a600ffb2b5dcd3d685be2868f9f8e07e4f0ad15a15",
+        "matches": true
+      },
+      {
+        "source": "native/GridInventory/src/ui/OuroborosFocusModel.h",
+        "report": "inventory-runtime-contract.json",
+        "testedSha256": "515f81574698b13204ea1594366d78d5f695a3d9ce4afb69a43c3391bdabdeb7",
+        "currentSha256": "515f81574698b13204ea1594366d78d5f695a3d9ce4afb69a43c3391bdabdeb7",
+        "matches": true
+      },
+      {
+        "source": "native/GridInventory/src/ui/OuroborosProfile.h",
+        "report": "inventory-runtime-contract.json",
+        "testedSha256": "755fbcf7f934e6649d38c9849e36a9986b4bb13392b41a957fce7836f6810c84",
+        "currentSha256": "755fbcf7f934e6649d38c9849e36a9986b4bb13392b41a957fce7836f6810c84",
+        "matches": true
+      },
+      {
+        "source": "native/GridInventory/src/ui/Grid.cpp",
+        "report": "inventory-runtime-contract.json",
+        "testedSha256": "4f0fea816943d3dde18e274c0963b2afd8023d7db491591714a6b0552e69c4fd",
+        "currentSha256": "4f0fea816943d3dde18e274c0963b2afd8023d7db491591714a6b0552e69c4fd",
+        "matches": true
+      },
+      {
+        "source": "native/GridInventory/src/ui/OuroborosConceptNavigation62.h",
+        "report": "inventory-navigation-contract.json",
+        "testedSha256": "9f5f1d43bf61615f0b9cd46ba91269d418d0565c6da2f03013cc47ef3aea8ab4",
+        "currentSha256": "9f5f1d43bf61615f0b9cd46ba91269d418d0565c6da2f03013cc47ef3aea8ab4",
+        "matches": true
+      },
+      {
+        "source": "native/GridInventory/src/ui/OuroborosMenuTabs.cpp",
+        "report": "inventory-navigation-contract.json",
+        "testedSha256": "a02b92812a7645a0a6f66abf05482bcba3fa791c722e4227cf6e632dc6759df1",
+        "currentSha256": "a02b92812a7645a0a6f66abf05482bcba3fa791c722e4227cf6e632dc6759df1",
+        "matches": true
+      },
+      {
+        "source": "native/GridInventory/src/game/OuroborosParty.cpp",
+        "report": "party-tabs-contract.json",
+        "testedSha256": "75d18d0d5900f3651f70c8ca464ab58353a1d76570ce30a454c2db939cb6c326",
+        "currentSha256": "75d18d0d5900f3651f70c8ca464ab58353a1d76570ce30a454c2db939cb6c326",
+        "matches": true
+      },
+      {
+        "source": "native/GridInventory/src/game/OuroborosPortrait.cpp",
+        "report": "party-tabs-contract.json",
+        "testedSha256": "483885ff692238c676be3c45dc67539543371a9547f4dbcc11f8b0a12d17b7c5",
+        "currentSha256": "483885ff692238c676be3c45dc67539543371a9547f4dbcc11f8b0a12d17b7c5",
+        "matches": true
+      },
+      {
+        "source": "native/GridInventory/src/ui/OuroborosStatsPanel.cpp",
+        "report": "stats-identity-contract.json",
+        "testedSha256": "d94ab1d944c755632f00e54193f81f830d801f2de4e99ec07ad6d9ed4cb515eb",
+        "currentSha256": "d94ab1d944c755632f00e54193f81f830d801f2de4e99ec07ad6d9ed4cb515eb",
+        "matches": true
+      },
+      {
+        "source": "native/GridInventory/src/ui/OuroborosItemTooltip.cpp",
+        "report": "tooltip-native-contract.json",
+        "testedSha256": "988c1a081ed70302dcde90b3d37ba1c52c9daf3b1eb7ae1d9f287e16b7ac850c",
+        "currentSha256": "988c1a081ed70302dcde90b3d37ba1c52c9daf3b1eb7ae1d9f287e16b7ac850c",
+        "matches": true
+      },
+      {
+        "source": "native/GridInventory/src/ui/OuroborosSlimTooltipFrames79.h",
+        "report": "tooltip-native-contract.json",
+        "testedSha256": "6335c2f27532b6e661144b0e2e3d49fd7ae87f3282c1c11e155c380baecf9ed8",
+        "currentSha256": "6335c2f27532b6e661144b0e2e3d49fd7ae87f3282c1c11e155c380baecf9ed8",
+        "matches": true
+      },
+      {
+        "source": "native/GridInventory/src/ui/OuroborosTooltipContent79.h",
+        "report": "tooltip-native-contract.json",
+        "testedSha256": "db0281adde0fcbb82d9da2f85d65e2897ed8338b05464b27ca3c474e470e507a",
+        "currentSha256": "db0281adde0fcbb82d9da2f85d65e2897ed8338b05464b27ca3c474e470e507a",
+        "matches": true
+      },
+      {
+        "source": "native/GridInventory/src/ui/OuroborosTooltipLayout.h",
+        "report": "tooltip-native-contract.json",
+        "testedSha256": "6c5f004df81ce2d54a50011fa2f9dd532181b769318d5ae16cb589b6b3e631f6",
+        "currentSha256": "6c5f004df81ce2d54a50011fa2f9dd532181b769318d5ae16cb589b6b3e631f6",
+        "matches": true
+      },
+      {
+        "source": "native/GridInventory/src/ui/Grid.cpp",
+        "report": "locked-slots-native.json",
+        "testedSha256": "4f0fea816943d3dde18e274c0963b2afd8023d7db491591714a6b0552e69c4fd",
+        "currentSha256": "4f0fea816943d3dde18e274c0963b2afd8023d7db491591714a6b0552e69c4fd",
+        "matches": true
+      },
+      {
+        "source": "native/GridInventory/src/ui/OuroborosInventoryViewport.h",
+        "report": "locked-slots-native.json",
+        "testedSha256": "aa737c44fe7ababce948c0a600ffb2b5dcd3d685be2868f9f8e07e4f0ad15a15",
+        "currentSha256": "aa737c44fe7ababce948c0a600ffb2b5dcd3d685be2868f9f8e07e4f0ad15a15",
+        "matches": true
+      },
+      {
+        "source": "native/GridInventory/src/ui/OuroborosProfile.h",
+        "report": "locked-slots-native.json",
+        "testedSha256": "755fbcf7f934e6649d38c9849e36a9986b4bb13392b41a957fce7836f6810c84",
+        "currentSha256": "755fbcf7f934e6649d38c9849e36a9986b4bb13392b41a957fce7836f6810c84",
+        "matches": true
+      },
+      {
+        "source": "native/GridInventory/src/ui/OuroborosFocusModel.h",
+        "report": "locked-slots-native.json",
+        "testedSha256": "515f81574698b13204ea1594366d78d5f695a3d9ce4afb69a43c3391bdabdeb7",
+        "currentSha256": "515f81574698b13204ea1594366d78d5f695a3d9ce4afb69a43c3391bdabdeb7",
+        "matches": true
+      }
+    ]
+  },
+  "preservedActionHandlers": [
+    {
+      "function": "native/GridInventory/src/ui/OuroborosMenuTabs.cpp::void Select(",
+      "baselineSha256": "626e9394661ba9984f995a37cc38757301711411c413265c1a64bbf185a5727c",
+      "currentSha256": "626e9394661ba9984f995a37cc38757301711411c413265c1a64bbf185a5727c",
+      "unchanged": true
+    },
+    {
+      "function": "native/GridInventory/src/ui/OuroborosMenuTabs.cpp::void Step(",
+      "baselineSha256": "25e2f086fb1a2fd15fdfac329f074ea8e1a6454a88ba82e0f5628942ba6c8c7d",
+      "currentSha256": "25e2f086fb1a2fd15fdfac329f074ea8e1a6454a88ba82e0f5628942ba6c8c7d",
+      "unchanged": true
+    },
+    {
+      "function": "native/GridInventory/src/game/OuroborosParty.cpp::void Select(",
+      "baselineSha256": "9161511a1f7f2f6b01a915c3dbda092aab626fd161c7771d82c262baea1ef693",
+      "currentSha256": "9161511a1f7f2f6b01a915c3dbda092aab626fd161c7771d82c262baea1ef693",
+      "unchanged": true
+    },
+    {
+      "function": "native/GridInventory/src/game/OuroborosParty.cpp::void Step(",
+      "baselineSha256": "5bea63bbbdbe9a4108d275a82811ec5cf0d5a52d20cd2c78a9525a36b8860188",
+      "currentSha256": "5bea63bbbdbe9a4108d275a82811ec5cf0d5a52d20cd2c78a9525a36b8860188",
+      "unchanged": true
+    },
+    {
+      "function": "native/GridInventory/src/game/OuroborosPlayerView.cpp::bool OnThumbstick(",
+      "baselineSha256": "5216e65583f9adb119eb4a7ee4a6b7ae6e1519057c3c1dc9adf928f439c81f8c",
+      "currentSha256": "5216e65583f9adb119eb4a7ee4a6b7ae6e1519057c3c1dc9adf928f439c81f8c",
+      "unchanged": true
+    }
+  ],
+  "buildRegistration": {
+    "passed": true,
+    "headers": [
+      "OuroborosInventoryLayout79.h",
+      "OuroborosInventoryViewport.h",
+      "OuroborosRecoveredSilver79.h",
+      "OuroborosTooltipContent79.h",
+      "OuroborosSlimTooltipFrames79.h"
+    ],
+    "cmakeAndBuildAioTargets": [
+      "OuroborosInventoryViewportTests",
+      "OuroborosTooltipContentTests"
+    ]
+  },
+  "currentSourceSha256": {
+    "authoring/approved-inventory-layout-r79.json": "8e9fad6bf0344de2e8f99b7e8a29381d1ebe9702ecfd84ae70c624311d62f53d",
+    "native/GridInventory/CMakeLists.txt": "6ff04bc0ae4f98c63f68a07a1bbf9198951b256e093230a552a045d7da053efe",
+    "Build-AIO.ps1": "850385b8e6616ded1c7150dc829fed5508fbdd3c41067e811c5ce5086665b89b",
+    "native/GridInventory/src/ui/OuroborosLayout.h": "00262b64331c959e189018de5ac8dcf3933a16d660ae278a4fdb14eff82b8fdf",
+    "native/GridInventory/src/ui/OuroborosInventoryLayout79.h": "1a76a3d71b190dfaceb1bcef82e1f481130d8f4c2906c2786f125a25f226a71b",
+    "native/GridInventory/src/ui/OuroborosInventoryViewport.h": "aa737c44fe7ababce948c0a600ffb2b5dcd3d685be2868f9f8e07e4f0ad15a15",
+    "native/GridInventory/src/ui/OuroborosProfile.h": "755fbcf7f934e6649d38c9849e36a9986b4bb13392b41a957fce7836f6810c84",
+    "native/GridInventory/src/ui/OuroborosFocusModel.h": "515f81574698b13204ea1594366d78d5f695a3d9ce4afb69a43c3391bdabdeb7",
+    "native/GridInventory/src/game/OuroborosCharacterRules.h": "b02646ae933e187f3b62c3b89c28c3b545f86301c620c9edea459aeeceeb330a",
+    "native/GridInventory/src/game/OuroborosPlayerView.cpp": "155364a74ff289afe920508189537db5fde3eb7c40ab8c87d320be8e571f90a8",
+    "native/GridInventory/src/ui/OuroborosConceptInventory62.h": "93fbdc0e8d9bb9492c5caefcf3d265eb52d29f1808d4b85a5cd388b95134c25a",
+    "native/GridInventory/src/ui/OuroborosRecoveredSilver79.h": "200c5b989422e5a7a7e1bc2ae815636571e58f54f975237aa603c38345b61c14",
+    "native/GridInventory/src/ui/OuroborosStatsLayout.h": "5456cd2da795894b405defb26c6f7a4c76ce3b13f4176bf60ebf28008ab470c9",
+    "native/GridInventory/src/ui/OuroborosConceptNavigation62.h": "9f5f1d43bf61615f0b9cd46ba91269d418d0565c6da2f03013cc47ef3aea8ab4",
+    "native/GridInventory/src/ui/OuroborosMenuTabs.cpp": "a02b92812a7645a0a6f66abf05482bcba3fa791c722e4227cf6e632dc6759df1",
+    "native/GridInventory/src/ui/Grid.h": "9bd815f4d45c694c197b32a9a333cb81a9291d3dfb724133f2d4f2c528f256db",
+    "native/GridInventory/src/ui/Grid.cpp": "4f0fea816943d3dde18e274c0963b2afd8023d7db491591714a6b0552e69c4fd",
+    "native/GridInventory/src/game/OuroborosParty.cpp": "75d18d0d5900f3651f70c8ca464ab58353a1d76570ce30a454c2db939cb6c326",
+    "native/GridInventory/src/game/OuroborosPortrait.cpp": "483885ff692238c676be3c45dc67539543371a9547f4dbcc11f8b0a12d17b7c5",
+    "native/GridInventory/src/ui/OuroborosStatsPanel.cpp": "d94ab1d944c755632f00e54193f81f830d801f2de4e99ec07ad6d9ed4cb515eb",
+    "native/GridInventory/src/ui/OuroborosItemTooltip.cpp": "988c1a081ed70302dcde90b3d37ba1c52c9daf3b1eb7ae1d9f287e16b7ac850c",
+    "native/GridInventory/src/ui/OuroborosSlimTooltipFrames79.h": "6335c2f27532b6e661144b0e2e3d49fd7ae87f3282c1c11e155c380baecf9ed8",
+    "native/GridInventory/src/ui/OuroborosTooltipContent79.h": "db0281adde0fcbb82d9da2f85d65e2897ed8338b05464b27ca3c474e470e507a"
+  },
+  "intentionalContractChanges": [
+    "10 display columns and16 visible rows; save ownership remains153 to238 cells with24 logical rows and two invalid padding cells",
+    "Locked capacity remains inspectable through24 logical rows while owned<238. At238 owned, normal extent follows actual items; holding exposes unused owned space; recovery remains reachable.",
+    "Closed-by-default book access opens the existing6x3 Quest/Keys tray over the grid",
+    "Character/equipment occupy center; identity and stats occupy right; seven icon tabs and raised selected live party portrait follow reference6807",
+    "Tooltips measure live content, retain complete titles, scroll real overflow and contain no internal dividers"
+  ],
+  "limitations": {
+    "windowsDllBuilt": false,
+    "windowsCompilerValidated": false,
+    "gameTested": false,
+    "gpuRendered": false,
+    "explanation": "Linux GCC compiles the portable targets and real production function/header slices against recording adapters. This catches C++ API/signature integration and command geometry but does not validate CommonLib/D3D linkage, engine rendering, live saves or physical controller behavior in Skyrim. The existing Windows Build-AIO.ps1 build and in-game acceptance remain separate gates."
+  },
+  "optionalUnrelatedMatrixRerun": false,
+  "lockedSlotsCorrection": {
+    "passed": true,
+    "report": "docs/qa-r79-correction/locked-slots-native.json",
+    "behaviorSource": "native/GridInventory/src/ui/OuroborosInventoryViewport.h",
+    "runtimeCommentUpdate": "native/GridInventory/src/ui/Grid.cpp",
+    "initialVisibleLocks": 7,
+    "baseLockedCount": 85,
+    "paddingInvalid": true,
+    "capacityUnchanged": true,
+    "nativeArtworkUnchanged": true,
+    "unchangedArchivedFunctions": {
+      "bool OwnedCellAt(": {
+        "unchanged": true,
+        "sha256": "1cc5fd41cc27a0f7c74c00bac836fdbbe5d1a8dc83ea0796f269edda4068de3e"
+      },
+      "bool OwnedFootprint(": {
+        "unchanged": true,
+        "sha256": "44d9e77e99c5ef26cac082e00c2a4a61bc1052d7dca2dfb01fcff8b50b705af3"
+      },
+      "void DrawOuroborosLockedCell(": {
+        "unchanged": true,
+        "sha256": "8ba2981f1942f960cb5ab826f5f149a27625e9a38376a8908e93adb2ce06afa8"
+      },
+      "void ComputeDropCandidate(": {
+        "unchanged": true,
+        "sha256": "5c5528a81b821300275ed570b6307c7688f02a661d967750c7bf02c3a4c1f40f"
+      }
+    },
+    "reexecutedGates": [
+      "OuroborosInventoryViewportTests",
+      "tests/inventory-runtime-contract-r79.py",
+      "tests/locked-slots-native-r79.py"
+    ],
+    "unaffectedGatesNotReexecuted": true,
+    "sourceSnapshotsRefreshed": [
+      "authoring/approved-inventory-layout-r79.json",
+      "native/GridInventory/src/ui/OuroborosInventoryViewport.h",
+      "native/GridInventory/src/ui/Grid.cpp"
+    ]
+  }
+}

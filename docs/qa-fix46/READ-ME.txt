@@ -1,0 +1,18 @@
+FIX 46 VALIDATION
+
+The tests here cover the supplied source and both HTML material previews.
+They are not a claim that this revision has been compiled with MSVC or run in
+Skyrim. See validation-summary.json for the exact scope and limits.
+
+Windows follow-up: build through RUN-ME.bat. Verify right-stick rotation/tilt
+only on Inventory, reset via the indicator, pose above it, no texture outside
+the metal frame, player/follower switching, Journal/System custom font, and
+quest-started/completed announcements. Check both Crimson and Silver.
+
+The pinned vcpkg ImGui version is 1.92.8 (port 1), verified from that baseline.
+OuroborosBackdropTests.cpp executed 200 production-helper passes with address
+and undefined-behavior sanitizers. Leak detection was disabled due the
+sandbox process-inspection restriction. Windows DX11/Skyrim were not invoked.
+
+Native portrait timing remains 3 seconds after opening, every 5 player levels
+or 7 follower levels. Pose execution retains its existing state/unpaused gate.

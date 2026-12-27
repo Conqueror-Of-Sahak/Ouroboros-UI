@@ -1,0 +1,10 @@
+{
+  "command": [
+    "node",
+    "authoring/check_preview_sources_r82.cjs"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 0.696,
+  "stdoutLog": "docs/qa-r82/preview-checker.stdout.log",
+  "stderrLog": "docs/qa-r82/preview-checker.stderr.log"
+}

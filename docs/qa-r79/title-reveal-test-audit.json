@@ -1,0 +1,49 @@
+{
+  "revision": "R79",
+  "productionSourceChanged": false,
+  "baselineComparison": {
+    "authoring/theme/OuroborosTitleScreen.as": {
+      "r78Sha256": "485d586eb65869182ae04366e1ad9a75e4a6c44db432bf8163359ea55c497496",
+      "currentSha256": "485d586eb65869182ae04366e1ad9a75e4a6c44db432bf8163359ea55c497496",
+      "unchangedFromR78": true
+    },
+    "authoring/theme/OuroborosTitleCues.as": {
+      "r78Sha256": "89377f25ef88c834b42623f6dc406cba6ba170d568eecc190748786f06ecc7ba",
+      "currentSha256": "89377f25ef88c834b42623f6dc406cba6ba170d568eecc190748786f06ecc7ba",
+      "unchangedFromR78": true
+    },
+    "authoring/theme/OuroborosFogReveal.as": {
+      "r78Sha256": "73921fb211f72d51ea3dc37c964b2b47dc402275679af8529c1a8fa5863cc70d",
+      "currentSha256": "73921fb211f72d51ea3dc37c964b2b47dc402275679af8529c1a8fa5863cc70d",
+      "unchangedFromR78": true
+    },
+    "authoring/theme/OuroborosTitleArtwork75.as": {
+      "r78Sha256": "f100dc889ca1fb28c72e18f50305f56c1875a16f89ae9197767c43c144244a16",
+      "currentSha256": "f100dc889ca1fb28c72e18f50305f56c1875a16f89ae9197767c43c144244a16",
+      "unchangedFromR78": true
+    },
+    "tests/as2-title-harness-r17.cjs": {
+      "r78Sha256": "5a5173114b1094ae5a406f59b167dfb3a4588fde17001a6d6d7eee2a514722ac",
+      "currentSha256": "5a5173114b1094ae5a406f59b167dfb3a4588fde17001a6d6d7eee2a514722ac",
+      "unchangedFromR78": true
+    }
+  },
+  "oldTestSha256": "b1315f6ccb831442e1a4a4665f5edbc92d314dfc7a5bf28a9ee402dbfc305878",
+  "newTestSha256": "c920cc5651f18e65f60890c6f167e8137c610460117b5b506d2a97881525457e",
+  "staleAssertions": [
+    "letters.mask must exist during first paint",
+    "brand.mask must exist during reveal, and letters.mask must be literal null"
+  ],
+  "currentContract": "Existing R78 local opacity reveal without vector mist masks. Skyrim forms over 4 seconds, brand follows during 4.0\u20135.2 seconds, prompt appears at 6 seconds.",
+  "positiveCoverage": [
+    "Letters opacity is strictly between 0 and 100 during reveal and equals production cue progress.",
+    "Skyrim is fully opaque before the brand reveal.",
+    "Brand opacity is 15.625 at 4.3 seconds and 100 by 5.3 seconds.",
+    "Completed reveal releases its local-fade node; prompt remains hidden until its existing timing."
+  ],
+  "validation": {
+    "command": "node --test tests/title-screen-r17.test.cjs",
+    "passed": 13,
+    "failed": 0
+  }
+}

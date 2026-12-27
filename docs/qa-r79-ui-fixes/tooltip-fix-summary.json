@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "previewTests": 12,
+  "nativePaintCases": 360,
+  "syntaxChecked": [
+    "PC-Preview/inventory-inspect-r57.js",
+    "PC-Preview/concept-tooltip-r63.js"
+  ],
+  "changes": [
+    "hover close owns hidden/display; queued fits cannot reopen hidden cards",
+    "stale artwork callbacks invalidated on close and new selection",
+    "fact wrapper dividers removed",
+    "natural-width numeric column and whole-label wrapping/stacking",
+    "approved tier frames visible in compact hover and full details",
+    "native and preview ornament scale 0.28, dark backing 166/255, PNG bytes unchanged"
+  ],
+  "browserRendered": false,
+  "skyrimTested": false,
+  "sourceProof": "docs/qa-r79-ui-fixes/static-tooltip-content.png",
+  "nativeReport": "docs/qa-r79-ui-fixes/tooltip-native-contract.json",
+  "previewLog": "docs/qa-r79-ui-fixes/tooltip-tests.log"
+}

@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "release": "R74 2K Restored Tier Frames",
+  "nodeTestsPassed": 170,
+  "portableNativeTests": [
+    "OuroborosTooltipLayoutTests",
+    "OuroborosTooltipModelRulesTests"
+  ],
+  "maskCoverage": "all five tiers: no unbacked holes and no retired-footer masks on border metal",
+  "originalTierImages": "byte-identical to all five original references in both active owners",
+  "authoringIdempotent": true,
+  "inventoryCells": [
+    17,
+    14,
+    42.25
+  ],
+  "retained": "all R73 repairs, including frameless loading lore",
+  "browserRendered": false,
+  "nativeWindowsBuilt": false,
+  "skyrimTested": false
+}

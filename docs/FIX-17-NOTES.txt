@@ -1,0 +1,53 @@
+CRIMSON RELIC OUROBOROS - UI FIX 17
+Includes the complete Fix16 update and all earlier fixes.
+
+INVENTORY STATS
+Both horizontal stat ornaments now reach the actual side-frame rails, using
+the same Ouroboros vine and center leaf as the journal and magic dividers.
+The ornaments fit between the existing text rows. All stat values, colors
+and text positions are preserved.
+
+CLEARER LEVEL BARS
+Inventory, HUD/journal and loading-screen level bars now distinguish the
+filled portion with a brighter crimson pearl surface and a dark empty track.
+Original Ouroboros frames are retained. The HUD/journal meter has a 12px fill
+cavity within its original 320x20 frame. The loading bar restores a 12px cavity
+from the previous 7px, centered at the same position inside its existing mask.
+Both native inventory headers keep their exact frame and fill-cavity geometry.
+
+Every player XP bar also shows a centered live number (0 to 100) in the
+supplied Ouroboros Carolingia font, with ivory lettering and a dark outline.
+There is no percent symbol. The number uses the same XP progress as its bar
+and stays centered as the fill changes.
+
+All XP calculations, original loading ActionScript, and the loading bar's
+140 animated mask placements are preserved. Existing progress updates also
+refresh the number; the new text does not control XP or mask animation.
+
+LOCKED INVENTORY CELLS
+The previous flat black cells use the existing worn-metal texture, Ouroboros
+crimson equipment-style frames and recessed shading. Each cell is marked by
+a beveled metallic red X rather than the old tiny red diamond/dot.
+The X is vector geometry, with continuous arms and shared bevel edges, so it
+stays sharp as the UI scales. It introduces no new bitmap asset.
+
+Locked cells keep the same ownership checks and unlock at the same stamina
+thresholds. Capacity, packing, scrolling, selection and controls are unchanged.
+
+HELMET POSITION
+The native equipment layout already centers the helmet above the cuirass.
+The supplied HTML preview had put it in the left column. The preview now
+places it correctly above the cuirass; native slot IDs and positions are kept.
+
+BUILD AND INSTALL
+Extract into your existing build-kit folder on F:, replace matching files,
+and keep .build and its caches. Run RUN-ME.bat, then install the completed
+dist\Ouroboros_UI_AIO_v0.1_UI_Fix_17.zip as a new MO2 mod.
+Disable the previous Ouroboros UI AIO/fix mods; keep True Flasks NG enabled.
+The build kit itself is source/build inputs, not an installable mod archive.
+F: build/cache and D: temporary storage handling remain unchanged.
+
+The included SWF artwork is built. Native Windows DLL compilation and in-game
+testing remain required. RUN-ME performs the Windows build and validates the
+staged DLLs before producing the final AIO ZIP. Validation performed here is
+recorded separately in UI-FIX-17-VALIDATION.json.

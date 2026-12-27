@@ -1,0 +1,449 @@
+{
+  "route": "inventory",
+  "label": "Static source layout; sample data; not browser or Skyrim",
+  "browserRendered": false,
+  "skyrimTested": false,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "nativeFit": {
+    "factor": 1.14735474655,
+    "offset": [
+      0.811447143555,
+      1.89062261581
+    ]
+  },
+  "limitations": "Live actors, portraits, item models, XP animation and context-dependent footer content are omitted.",
+  "productionPainters": [
+    "OuroborosOriginal81.svg",
+    "OuroborosOriginal81.fitted",
+    "OuroborosNordicFrame71.outer",
+    "OuroborosLayout::FitInventory",
+    "surface",
+    "finish80",
+    "approvedChrome79",
+    "identity",
+    "lockedCell79",
+    "gridLines75",
+    "navigationLayout79"
+  ],
+  "sourceSha256": {
+    "authoring/record_source_layout_r81.cjs": "01551480011db65e56fd9c3307b8ae53e5045a8b17cea796151af075d8238eec",
+    "authoring/render_source_layout_r81.py": "dd82e4956a04274de5ca10227d1cec7a8a668eb66d56c2717e6c62ff55bbb6a3",
+    "PC-Preview/original-assets-r81.js": "e3c99db0d795e0ab37918ad7db948d2466671dabf88fc5df1382ce96f099c521",
+    "PC-Preview/nordic-frame-r71.js": "f406665d3b554e63b4678815fd0b4938c196a656de1c842eef0eda600a872114",
+    "PC-Preview/concept-inventory-r62.js": "ea63e73ae1ddfd096c05c83925d013f68290957f9c38fe11b9bbf3200e13af07",
+    "authoring/original-assets-r81.json": "8cca922e23b7a7d296de4890d035ab44325ba8350dd1ae7e5ffc06cbc0679266",
+    "authoring/approved-inventory-layout-r79.json": "f5d760a5da803d1c8be34ace516836aba33e002b7e54b48c4441904a577a851d",
+    "authoring/shared-menu-layout-r79.json": "ca2493dad8387cd819380ce0895a0d1b1a6854ab28e7dc8b0d78b2ade3779a15",
+    "native/GridInventory/src/ui/OuroborosLayout.h": "de4b22ff6876b3bbd473670485173d9a2dbc94e4b7d954d96b51f7c27f56ab1b",
+    "native/GridInventory/src/ui/OuroborosInventoryFit79.h": "414ee015beb3a5d77d767ff14e721bb0a78a1563be6b15c6a40bec21098acc43"
+  },
+  "assetSha256": {
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/menu-leather.png": "f665ed84eb1ea682e673799ffd0b3aadb9f205a9943a0cadf78bd24c602e04a0",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/menu-frame.png": "66aa847db3f296494af6a9dcadd4c5ec559defab559dc4550b393707b2bc3996",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/banner.png": "792259f5595c1a74600fd848be9bbb45c38011286233c5f1efedc14ffa62ae20",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/pedestal.png": "d9a056554ed2b48762540b8218f91439651f5643c14cba8e9898384a08bf767d",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/lock.png": "df4b282be0acd750712e9a95ddc75d8e5012cd4e59fe807618f50015cb624263",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/equipment-slot.png": "d2e397df22fa8f37ef0860ad5ebcb7a65b388ae77cf5172c3cacee97fbba99d6",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-book.png": "e6b3d07845f9cc324541b7c0a516aa51990d96fcab52c74f2f1734b36294d849",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/portrait-frame.png": "e4288761d81340599b12f2092a9ec7f7c356bf95543bd4ff23a82b3adfceff39",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/stat-frame.png": "921dc38ef64e6229e0f9c3487e8772a63d739cc8f42307da738b9f1e9cfcc7d2",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/resist-frame.png": "adb19d6a52eae998ffe8b667224c86f5780a9a8c6ea5fcd23ba85adee301c197",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/xp-frame.png": "9cc6097d67d152d4a5a8827f709f652b8a8ad7a4fecb1b0a36460d9edf4db24b",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r60/sigil-health.png": "873725612eac62776917c7e9c77010ebd7bf6854289d91463b8018db94bb60e9",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r60/sigil-magicka.png": "d2738449e7710bdecf81a78bd7f0531e70cc22e5c40fcbb0dfb68ce802d1f065",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r60/sigil-stamina.png": "3e2e421dd26aa1bda3e4b5384aa8140d5ad45b7477d389aba0d903ddd891bdb2",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r60/stat-armor.png": "812dac357829a1c61ca0d422b485975f2d0b88699e349315e25ae72c1db74eca",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r60/stat-damage.png": "66f3865657aa7fd1e1ebbe92d3ea60801369649394a3973f914fa753a4ff8e31",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r60/stat-carry.png": "e03d5a730fc4a8c252d01ce080e533c5e40e3088838dea346b65817415d80064",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r50/original-fire.png": "597abae4a4656e6049f682df06c561360f21d4353410ab110889882798ad3301",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r50/original-frost.png": "5cbca8e2965feb613664029db3f4bcec4cfb2bb85ced054ce92591e79ecb23dd",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r50/original-shock.png": "6993da51761d03994bf75db7283710a379f8e5d90c56702c00d7be474792bfbc",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r50/original-poison.png": "e722938aaf33d86244f6b1e902336c03d20b679348dcfa2eb60bee59941a9063",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/nordic-divider.png": "f47112182a9abab34959808f8921fe03a70cdd27e9f18979f9c14aac1e145d66",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-inventory.png": "54cd5176ab0eb009dc49b1f56f8fd0170a373aa8d0c62ebd8b887a0366ccbd42",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-magic.png": "265ca79d5f036eb811c17f6a82dafaf2f01fb7b7faee8a47f7c04723dcf1590f",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-perks.png": "ef46abfc8f7cf23db2b99cb13948c7b38e4c938c93c66ea61affcafb8e1ef8ee",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-map.png": "25d691aaf40b5a2c8efc2f3a9107797e13437b6e3d430fbc17d54499b3166ad8",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-journal.png": "bdd6753d33a4d56285b6fa3f83fcc47fafcf66ecc73cdf5407ec1156fc94c31d",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-system.png": "3527245e61ffe2a61ebd0c338d30aa6a31b6c7bfb06f26207b00894b63c49b22"
+  },
+  "sourcePixelsUnchanged": true,
+  "labelFit": [
+    {
+      "text": "HEALTH",
+      "rect": [
+        1125,
+        327,
+        139,
+        23
+      ],
+      "size": 14.0,
+      "advance": 63.3828125,
+      "fitsWidth": true
+    },
+    {
+      "text": "320",
+      "rect": [
+        1125,
+        351,
+        139,
+        26
+      ],
+      "size": 16.0,
+      "advance": 30.5390625,
+      "fitsWidth": true
+    },
+    {
+      "text": "MAGICKA",
+      "rect": [
+        1276,
+        327,
+        139,
+        23
+      ],
+      "size": 14.0,
+      "advance": 72.4404296875,
+      "fitsWidth": true
+    },
+    {
+      "text": "240",
+      "rect": [
+        1276,
+        351,
+        139,
+        26
+      ],
+      "size": 16.0,
+      "advance": 30.5390625,
+      "fitsWidth": true
+    },
+    {
+      "text": "STAMINA",
+      "rect": [
+        1427,
+        327,
+        139,
+        23
+      ],
+      "size": 14.0,
+      "advance": 71.2646484375,
+      "fitsWidth": true
+    },
+    {
+      "text": "100",
+      "rect": [
+        1427,
+        351,
+        139,
+        26
+      ],
+      "size": 16.0,
+      "advance": 30.5390625,
+      "fitsWidth": true
+    },
+    {
+      "text": "ARMOR",
+      "rect": [
+        1125,
+        455,
+        139,
+        23
+      ],
+      "size": 14.0,
+      "advance": 57.0048828125,
+      "fitsWidth": true
+    },
+    {
+      "text": "365",
+      "rect": [
+        1125,
+        479,
+        139,
+        26
+      ],
+      "size": 16.0,
+      "advance": 30.5390625,
+      "fitsWidth": true
+    },
+    {
+      "text": "DAMAGE",
+      "rect": [
+        1276,
+        455,
+        139,
+        23
+      ],
+      "size": 14.0,
+      "advance": 67.18359375,
+      "fitsWidth": true
+    },
+    {
+      "text": "74",
+      "rect": [
+        1276,
+        479,
+        139,
+        26
+      ],
+      "size": 16.0,
+      "advance": 20.359375,
+      "fitsWidth": true
+    },
+    {
+      "text": "CARRY SLOTS",
+      "rect": [
+        1427,
+        455,
+        139,
+        23
+      ],
+      "size": 14.0,
+      "advance": 104.890625,
+      "fitsWidth": true
+    },
+    {
+      "text": "18 / 77",
+      "rect": [
+        1427,
+        479,
+        139,
+        26
+      ],
+      "size": 16.0,
+      "advance": 56.28125,
+      "fitsWidth": true
+    },
+    {
+      "text": "FIRE",
+      "rect": [
+        1162,
+        585,
+        100,
+        26
+      ],
+      "size": 14.0,
+      "advance": 36.0048828125,
+      "fitsWidth": true
+    },
+    {
+      "text": "45%",
+      "rect": [
+        1267,
+        585,
+        66,
+        26
+      ],
+      "size": 16.0,
+      "advance": 35.5625,
+      "fitsWidth": true
+    },
+    {
+      "text": "FROST",
+      "rect": [
+        1395,
+        585,
+        100,
+        26
+      ],
+      "size": 14.0,
+      "advance": 50.6611328125,
+      "fitsWidth": true
+    },
+    {
+      "text": "30%",
+      "rect": [
+        1500,
+        585,
+        66,
+        26
+      ],
+      "size": 16.0,
+      "advance": 35.5625,
+      "fitsWidth": true
+    },
+    {
+      "text": "SHOCK",
+      "rect": [
+        1162,
+        630,
+        100,
+        26
+      ],
+      "size": 14.0,
+      "advance": 54.4482421875,
+      "fitsWidth": true
+    },
+    {
+      "text": "25%",
+      "rect": [
+        1267,
+        630,
+        66,
+        26
+      ],
+      "size": 16.0,
+      "advance": 35.5625,
+      "fitsWidth": true
+    },
+    {
+      "text": "POISON",
+      "rect": [
+        1395,
+        630,
+        100,
+        26
+      ],
+      "size": 14.0,
+      "advance": 59.74609375,
+      "fitsWidth": true
+    },
+    {
+      "text": "15%",
+      "rect": [
+        1500,
+        630,
+        66,
+        26
+      ],
+      "size": 16.0,
+      "advance": 35.5625,
+      "fitsWidth": true
+    },
+    {
+      "text": "Health Regen.",
+      "rect": [
+        1145,
+        688,
+        300,
+        29
+      ],
+      "size": 14.0,
+      "advance": 101.951171875,
+      "fitsWidth": true
+    },
+    {
+      "text": "1.2%",
+      "rect": [
+        1460,
+        688,
+        97,
+        29
+      ],
+      "size": 16.0,
+      "advance": 40.6484375,
+      "fitsWidth": true
+    },
+    {
+      "text": "Magicka Regen.",
+      "rect": [
+        1145,
+        722,
+        300,
+        29
+      ],
+      "size": 14.0,
+      "advance": 114.7822265625,
+      "fitsWidth": true
+    },
+    {
+      "text": "3.0%",
+      "rect": [
+        1460,
+        722,
+        97,
+        29
+      ],
+      "size": 16.0,
+      "advance": 40.6484375,
+      "fitsWidth": true
+    },
+    {
+      "text": "Stamina Regen.",
+      "rect": [
+        1145,
+        756,
+        300,
+        29
+      ],
+      "size": 14.0,
+      "advance": 112.669921875,
+      "fitsWidth": true
+    },
+    {
+      "text": "5.0%",
+      "rect": [
+        1460,
+        756,
+        97,
+        29
+      ],
+      "size": 16.0,
+      "advance": 40.6484375,
+      "fitsWidth": true
+    },
+    {
+      "text": "Septims",
+      "rect": [
+        1145,
+        808,
+        300,
+        29
+      ],
+      "size": 14.0,
+      "advance": 57.4013671875,
+      "fitsWidth": true
+    },
+    {
+      "text": "2,864",
+      "rect": [
+        1460,
+        808,
+        97,
+        29
+      ],
+      "size": 16.0,
+      "advance": 45.8046875,
+      "fitsWidth": true
+    },
+    {
+      "text": "DOVAHKIIN",
+      "rect": [
+        1270,
+        113,
+        304,
+        25
+      ],
+      "size": 18.0,
+      "advance": 114.3017578125,
+      "fitsWidth": true
+    },
+    {
+      "text": "XP 700 / 1000",
+      "rect": [
+        1270,
+        179,
+        304,
+        24
+      ],
+      "size": 14.0,
+      "advance": 99.8046875,
+      "fitsWidth": true
+    },
+    {
+      "text": "Nord \u00b7 Level 24",
+      "rect": [
+        1270,
+        145,
+        304,
+        24
+      ],
+      "size": 14.0,
+      "advance": 110.2021484375,
+      "fitsWidth": true
+    }
+  ],
+  "pngSha256": "10ac583d9c2aae437aa647dcebb846b057b879b26177b9553818a6f59b144c6e"
+}

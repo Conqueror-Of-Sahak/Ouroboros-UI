@@ -1,0 +1,29 @@
+PASS: clean source is a no-op
+Repaired 1 legacy installer files; restored 1 current paths.
+Original files preserved in: /tmp/ouroboros-upgrade-tests-7fdff1573f864f72841b964edf746a73/1a795ec7fb6241d0a6286364fe6eec48/build-recovery/legacy-installer-20261027-063713-778-04f8506b
+PASS: exact reported error, canonical global names, verified backup, repeat run
+Repaired 27 legacy installer files; restored 27 current paths.
+Original files preserved in: /tmp/ouroboros-upgrade-tests-7fdff1573f864f72841b964edf746a73/80b5d793cf84412b841819162eeea47d/build-recovery/legacy-installer-20261027-063714-955-0b8c0316
+PASS: all current text settings, including background INI and mixed-case aliases
+Repaired 1 legacy installer files; restored 1 current paths.
+Original files preserved in: /tmp/ouroboros-upgrade-tests-7fdff1573f864f72841b964edf746a73/b4d8f5f152b741dfae02b4ac15d3f11d/build-recovery/legacy-installer-20261027-063716-156-2ebc12f9
+PASS: main-menu poetry choice restores binary SWF, not Base64 text
+Repaired 2 legacy installer files; restored 0 current paths.
+Original files preserved in: /tmp/ouroboros-upgrade-tests-7fdff1573f864f72841b964edf746a73/fdbe82c4312e470099966d1bb8f2d57f/build-recovery/legacy-installer-20261027-063717-038-8c9b09ee
+PASS: duplicate aliases preserve the canonical option
+Repaired 1 legacy installer files; restored 1 current paths.
+Original files preserved in: /tmp/ouroboros-upgrade-tests-7fdff1573f864f72841b964edf746a73/aaf18815e4014149895d8abb05fafd0d/build-recovery/legacy-installer-20261027-063717-858-a3a176de
+PASS: missing material artwork restored only with an exact source hash
+PASS: stale missing artwork fails before any mutation
+Repaired 1 legacy installer files; restored 0 current paths.
+Original files preserved in: /tmp/ouroboros-upgrade-tests-7fdff1573f864f72841b964edf746a73/7f478a6b0c204c9db7689381efaae718/build-recovery/legacy-installer-20261027-063719-305-a8b89df6
+PASS: current material artwork wins over obsolete copies
+PASS: unknown legacy files are not silently accepted or removed
+Repaired 1 legacy installer files; restored 0 current paths.
+Original files preserved in: /tmp/ouroboros-upgrade-tests-7fdff1573f864f72841b964edf746a73/c16bfc03032e4c20a23ab751b7910c0f/build-recovery/legacy-installer-20261027-063720-388-415b2ce6
+PASS: canonical content validation remains strict
+Repaired 1 legacy installer files; restored 1 current paths.
+Original files preserved in: /tmp/ouroboros-upgrade-tests-7fdff1573f864f72841b964edf746a73/6aa5e4a3f13f4181878390d073c30977/build-recovery/legacy-installer-20261027-063720-856-22e14bb6
+PASS: build caches and runtime files remain untouched
+PASS: build entry point repairs before its first installer validation
+PASS: 12 legacy installer upgrade scenarios.

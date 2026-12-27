@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "scope": "Compiled actual Prepare, Ground, OrnamentScale, Text and Paint against actual Document/content/frame headers with draw recorders",
+  "sources": {
+    "native/GridInventory/src/ui/OuroborosItemTooltip.cpp": "2824a9a90ea82e4b241094f5b051b0321cd64f838ec77858435feb1c8f4e4ddd",
+    "native/GridInventory/src/ui/OuroborosSlimTooltipFrames79.h": "6335c2f27532b6e661144b0e2e3d49fd7ae87f3282c1c11e155c380baecf9ed8",
+    "native/GridInventory/src/ui/OuroborosTooltipContent79.h": "02cd0ca3ea0924f2825112cee30d4974666c644ca2efff3b041c71a6f5815a63",
+    "native/GridInventory/src/ui/OuroborosTooltipLayout.h": "6c5f004df81ce2d54a50011fa2f9dd532181b769318d5ae16cb589b6b3e631f6",
+    "native/GridInventory/src/ui/OuroborosTooltipStyle79.h": "4bd97d0ca14e7d90adb82eb84d9068767fda6a3433650b575f4b73060f46aaa7"
+  },
+  "output": "360 actual tooltip Prepare/Ground/Text/Paint cases: five tier assets, bounded source UVs, proportional corners, content sizing, clipped text, complete titles, no dividers, conditional scroll thumb, rounded ground, model details and missing-texture fallback passed.",
+  "gameTested": false,
+  "gpuRendered": false
+}

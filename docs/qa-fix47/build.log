@@ -1,0 +1,117 @@
+Baked 17 distinct labels and aligned letter-only glow masks in both materials.
+{"variant": "crimson", "categories": 11, "shape_records_checked": 44, "source_file_sha256": "c95fe7e6da6f90e2563f7bb6339d6a54a3730b7342ff7d6f84e71884454fc98f", "geometry_exact": true, "generic_arch_removed": true, "in_game_tested": false}
+Crimson compiled
+{"variant": "silver", "categories": 11, "shape_records_checked": 44, "source_file_sha256": "c95fe7e6da6f90e2563f7bb6339d6a54a3730b7342ff7d6f84e71884454fc98f", "geometry_exact": true, "generic_arch_removed": true, "in_game_tested": false}
+Silver compiled
+Ouroboros_Crimson_Fix42_PC_Preview.html: production runtimes, opaque choices and portrait toggle refreshed
+Ouroboros_Silver_Fix42_PC_Preview.html: production runtimes, opaque choices and portrait toggle refreshed
+{
+  "Crimson": {
+    "file": "startmenu.swf",
+    "sha256": "ea4dd8110d65968fb78ca4d89390c1a5a9c0445398722598777c0973e5a8ea63",
+    "replaced_symbols": [
+      669,
+      657,
+      667,
+      633,
+      634,
+      505,
+      800,
+      801,
+      554,
+      562,
+      687
+    ],
+    "removed_ribbon_bitmaps": [
+      802,
+      806,
+      807,
+      808,
+      809,
+      810
+    ],
+    "original_actionscript_unchanged": true,
+    "added_background_frame_drivers": 0,
+    "layout_matrix_updates": {
+      "531:66": 1,
+      "531:77": 1,
+      "531:81": 1,
+      "531:85": 1,
+      "531:87": 1,
+      "582:1": 1,
+      "582:2": 1,
+      "585:1": 1,
+      "585:2": 1,
+      "590:3": 1,
+      "590:4": 1,
+      "590:16": 1,
+      "590:73": 1,
+      "590:77": 10,
+      "590:96": 16,
+      "590:99": 19,
+      "590:150": 1,
+      "590:199": 52,
+      "590:200": 67,
+      "720:106": 1,
+      "720:110": 1,
+      "720:114": 1,
+      "720:116": 1,
+      "720:118": 1,
+      "720:119": 1
+    }
+  },
+  "Silver": {
+    "file": "startmenu.swf",
+    "sha256": "62b7a267c0e698f2ef8b1021f6140bebf546dee34b7c87e121615f37f2944277",
+    "replaced_symbols": [
+      669,
+      657,
+      667,
+      633,
+      634,
+      505,
+      800,
+      801,
+      554,
+      562,
+      687
+    ],
+    "removed_ribbon_bitmaps": [
+      802,
+      806,
+      807,
+      808,
+      809,
+      810
+    ],
+    "original_actionscript_unchanged": true,
+    "added_background_frame_drivers": 0,
+    "layout_matrix_updates": {
+      "531:66": 1,
+      "531:77": 1,
+      "531:81": 1,
+      "531:85": 1,
+      "531:87": 1,
+      "582:1": 1,
+      "582:2": 1,
+      "585:1": 1,
+      "585:2": 1,
+      "590:3": 1,
+      "590:4": 1,
+      "590:16": 1,
+      "590:73": 1,
+      "590:77": 10,
+      "590:96": 16,
+      "590:99": 19,
+      "590:150": 1,
+      "590:199": 52,
+      "590:200": 67,
+      "720:106": 1,
+      "720:110": 1,
+      "720:114": 1,
+      "720:116": 1,
+      "720:118": 1,
+      "720:119": 1
+    }
+  }
+}

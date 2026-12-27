@@ -1,0 +1,322 @@
+{
+  "label": "Static source check of short and long tooltip content",
+  "browserRendered": false,
+  "skyrimTested": false,
+  "actualSourceFunctions": [
+    "OuroborosTooltipContent79::Fit",
+    "OuroborosTooltipLayout::PlaceOverCharacter",
+    "compactShell79",
+    "framePieces79"
+  ],
+  "font": "Shipping ConceptRoman-Regular.ttf glyph outlines and advances",
+  "fontSha256": "107244956e9962b9e96faccdc551825e0ae0898ae13737133e1b921a2fd35ffa",
+  "sourceSha256": {
+    "authoring/render_static_tooltips_r79.py": "cf301e22d9cf4c6db6e908c39fb208a6ddbe4b74b1ca367ed333ec98679d9775",
+    "authoring/reference-tooltips-r63.json": "b83f4d6f0bfc4a4a1b110d65b24c075ea676aee59cd135f11b53f7d5e171f4b5",
+    "authoring/slim-tooltip-frames-r79.json": "58338f9338ba348740e891c91934ca8dfae3ebc7d5baccf8773ed788a4742949",
+    "PC-Preview/concept-tooltip-r63.js": "bc6de954be5ab6be253682a7c94c9b634f09411ccfc577a71fe529eade0c7e4c",
+    "PC-Preview/concept-tooltip-r63.css": "bc263d26a23bfbf4d6021bab933403df41708829153b954d6a1b23cbd9d73abd",
+    "native/GridInventory/src/ui/OuroborosTooltipContent79.h": "02cd0ca3ea0924f2825112cee30d4974666c644ca2efff3b041c71a6f5815a63",
+    "native/GridInventory/src/ui/OuroborosTooltipLayout.h": "6c5f004df81ce2d54a50011fa2f9dd532181b769318d5ae16cb589b6b3e631f6",
+    "native/GridInventory/src/ui/OuroborosItemTooltip.cpp": "2824a9a90ea82e4b241094f5b051b0321cd64f838ec77858435feb1c8f4e4ddd",
+    "native/GridInventory/src/ui/OuroborosSlimTooltipFrames79.h": "6335c2f27532b6e661144b0e2e3d49fd7ae87f3282c1c11e155c380baecf9ed8",
+    "native/GridInventory/src/ui/OuroborosTooltipStyle79.h": "4bd97d0ca14e7d90adb82eb84d9068767fda6a3433650b575f4b73060f46aaa7",
+    "native/GridInventory/src/ui/OuroborosLayout.h": "00262b64331c959e189018de5ac8dcf3933a16d660ae278a4fdb14eff82b8fdf",
+    "native/GridInventory/src/ui/OuroborosInventoryLayout79.h": "1a76a3d71b190dfaceb1bcef82e1f481130d8f4c2906c2786f125a25f226a71b"
+  },
+  "assetSha256": {
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/black-leather-r62.png": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+    "PC-Preview/preview-assets/r79/tooltips-slim/common.png": "3cf3b38c8c71f6422b6bbf89a06965d0fd8008714751c26d77a9ed65f0f7ce4b",
+    "PC-Preview/preview-assets/r79/tooltips-slim/uncommon.png": "6d06c37c82e6473bcfae8427ca8030e04883c3aac15b66922e1540a53ef39c80",
+    "PC-Preview/preview-assets/r79/tooltips-slim/rare.png": "f031e2155db6f3b26efaf2845bccc7a2a1d9ec1263db5ba2fb5bfdf9f9a9c5e3",
+    "PC-Preview/preview-assets/r79/tooltips-slim/exquisite.png": "bc6ce6914ccdb74e54c7fa426ec1b2783555508257f93ef0c4bd425b836287a9",
+    "PC-Preview/preview-assets/r79/tooltips-slim/gold.png": "3bc0254b1f8ae880eac5d37db6497d4b466e277c823a53bf5261c519a947dffe"
+  },
+  "sourcesChangedDuringRender": [],
+  "cards": [
+    {
+      "tier": 0,
+      "mode": 0,
+      "outer": [
+        0,
+        0,
+        144.8200836,
+        129.6847534
+      ],
+      "placed": [
+        901.968689,
+        579.0037842,
+        144.8200836,
+        129.6847534
+      ],
+      "body": [
+        25.23299789,
+        25.23299789,
+        87.52909088,
+        79.21875763
+      ],
+      "contentHeight": 79.21875,
+      "maxScroll": 0,
+      "titleSize": 17.54999924,
+      "bodySize": 14.62499905,
+      "padding": 25.23299789,
+      "rules": 0
+    },
+    {
+      "tier": 0,
+      "mode": 1,
+      "outer": [
+        0,
+        0,
+        284.7550049,
+        591.5005493
+      ],
+      "placed": [
+        832.0012207,
+        348.0958557,
+        284.7550049,
+        591.5005493
+      ],
+      "body": [
+        25.23299789,
+        25.23299789,
+        227.4640045,
+        541.0345459
+      ],
+      "contentHeight": 783.656189,
+      "maxScroll": 242.6216431,
+      "titleSize": 17.54999924,
+      "bodySize": 14.62499905,
+      "padding": 25.23299789,
+      "rules": 0
+    },
+    {
+      "tier": 1,
+      "mode": 0,
+      "outer": [
+        0,
+        0,
+        157.9240875,
+        142.7887421
+      ],
+      "placed": [
+        895.416687,
+        572.4517822,
+        157.9240875,
+        142.7887421
+      ],
+      "body": [
+        31.78499794,
+        31.78499794,
+        87.52909851,
+        79.21875
+      ],
+      "contentHeight": 79.21875,
+      "maxScroll": 0,
+      "titleSize": 17.54999924,
+      "bodySize": 14.62499905,
+      "padding": 31.78499794,
+      "rules": 0
+    },
+    {
+      "tier": 1,
+      "mode": 1,
+      "outer": [
+        0,
+        0,
+        284.7550049,
+        591.5005493
+      ],
+      "placed": [
+        832.0012207,
+        348.0958557,
+        284.7550049,
+        591.5005493
+      ],
+      "body": [
+        31.78499794,
+        31.78499794,
+        214.3600159,
+        527.930542
+      ],
+      "contentHeight": 801.937439,
+      "maxScroll": 274.006897,
+      "titleSize": 17.54999924,
+      "bodySize": 14.62499905,
+      "padding": 31.78499794,
+      "rules": 0
+    },
+    {
+      "tier": 2,
+      "mode": 0,
+      "outer": [
+        0,
+        0,
+        176.4880829,
+        161.3527527
+      ],
+      "placed": [
+        886.1347046,
+        563.1697388,
+        176.4880829,
+        161.3527527
+      ],
+      "body": [
+        41.06699753,
+        41.06699753,
+        87.52909088,
+        79.21875763
+      ],
+      "contentHeight": 79.21875,
+      "maxScroll": 0,
+      "titleSize": 17.54999924,
+      "bodySize": 14.62499905,
+      "padding": 41.06699753,
+      "rules": 0
+    },
+    {
+      "tier": 2,
+      "mode": 1,
+      "outer": [
+        0,
+        0,
+        284.7550049,
+        591.5005493
+      ],
+      "placed": [
+        832.0012207,
+        348.0958557,
+        284.7550049,
+        591.5005493
+      ],
+      "body": [
+        41.06699753,
+        41.06699753,
+        195.7960052,
+        509.3665466
+      ],
+      "contentHeight": 856.781189,
+      "maxScroll": 347.4146423,
+      "titleSize": 17.54999924,
+      "bodySize": 14.62499905,
+      "padding": 41.06699753,
+      "rules": 0
+    },
+    {
+      "tier": 3,
+      "mode": 0,
+      "outer": [
+        0,
+        0,
+        152.4640808,
+        137.3287506
+      ],
+      "placed": [
+        898.1467285,
+        575.1817627,
+        152.4640808,
+        137.3287506
+      ],
+      "body": [
+        29.0549984,
+        29.0549984,
+        87.52908325,
+        79.21875
+      ],
+      "contentHeight": 79.21875,
+      "maxScroll": 0,
+      "titleSize": 17.54999924,
+      "bodySize": 14.62499905,
+      "padding": 29.0549984,
+      "rules": 0
+    },
+    {
+      "tier": 3,
+      "mode": 1,
+      "outer": [
+        0,
+        0,
+        284.7550049,
+        591.5005493
+      ],
+      "placed": [
+        832.0012207,
+        348.0958557,
+        284.7550049,
+        591.5005493
+      ],
+      "body": [
+        29.0549984,
+        29.0549984,
+        219.8200073,
+        533.390564
+      ],
+      "contentHeight": 801.937439,
+      "maxScroll": 268.546875,
+      "titleSize": 17.54999924,
+      "bodySize": 14.62499905,
+      "padding": 29.0549984,
+      "rules": 0
+    },
+    {
+      "tier": 4,
+      "mode": 0,
+      "outer": [
+        0,
+        0,
+        163.9300842,
+        148.7947388
+      ],
+      "placed": [
+        892.4136963,
+        569.4487305,
+        163.9300842,
+        148.7947388
+      ],
+      "body": [
+        34.7879982,
+        34.7879982,
+        87.52909088,
+        79.21874237
+      ],
+      "contentHeight": 79.21875,
+      "maxScroll": 7.629394531e-06,
+      "titleSize": 17.54999924,
+      "bodySize": 14.62499905,
+      "padding": 34.7879982,
+      "rules": 0
+    },
+    {
+      "tier": 4,
+      "mode": 1,
+      "outer": [
+        0,
+        0,
+        284.7550049,
+        591.5005493
+      ],
+      "placed": [
+        832.0012207,
+        348.0958557,
+        284.7550049,
+        591.5005493
+      ],
+      "body": [
+        34.7879982,
+        34.7879982,
+        208.3540192,
+        521.9245605
+      ],
+      "contentHeight": 801.937439,
+      "maxScroll": 280.0128784,
+      "titleSize": 17.54999924,
+      "bodySize": 14.62499905,
+      "padding": 34.7879982,
+      "rules": 0
+    }
+  ],
+  "pngSha256": "7ec0d89533e56bac599f4f88bf5464b64bace15c9c513d79f27d118617f15925",
+  "svgSha256": "13a98b53d73caad62434360d1511fae96ee5270656dd63335024d2116f09245f",
+  "scrollEndPngSha256": "d4458c0d69ab74be122e8225497f5663c9584c56cd6acfd98a353c06ec8b7bf7",
+  "scrollEndSvgSha256": "a4cd71af565024f73869275384b83c027ae9f65aaaffb27a889fb3d4b3c44820"
+}

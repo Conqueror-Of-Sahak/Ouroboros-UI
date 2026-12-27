@@ -1,0 +1,28 @@
+FIX37 / controls-idles-1
+
+Current changes:
+- Corrected male/female pose icons for both materials: sword over shoulder,
+  colored spell in the opposite palm. Native button starts an actual idle.
+- Start/Esc -> Journal; Back/I -> Inventory; gameplay B/Tween blocked.
+- Six tabs, retaining all four original pages and adding vanilla Skill Tree
+  and Map. Native menu transitions wait for the previous screen to close.
+- Thin navigation strip at the screen top while those native menus are open.
+- Loading emblem: smooth 360-frame loop at the original 30 fps, 12 seconds
+  per turn. All other SWF root tags match the earlier Fix37 overlay.
+- Installer previews, source build launcher and installation guide updated.
+- New inventory/skill_tree.wav and inventory/map.wav sound slots.
+
+Current verification:
+FIX37-BROWSER-QA.json: current two-material / eight-scene preview tests.
+FIX37-CPP-QA.json: four current portable C++ suites, including navigation.
+FIX37-SPINNER-QA.json: both compiled loading timelines and preservation check.
+FIX37-FOMOD-TESTS.txt: 17 bounded installer merge/rejection tests.
+FIX37-WEBVIEW-TESTS.txt: 16 FOMOD option JavaScript tests.
+FIX37-PACKAGE-VALIDATION.json: current source inputs and 192 option merges.
+FIX37-PREVIEW-PACKAGE-QA.json: landing page, 15 installer images and WAV audition.
+FIX37-POSE-ART-PROVENANCE.json: generated PNG sources and hashes.
+
+Other historical menu/HUD reports are retained from the earlier release.
+No report asserts that the current native DLLs compiled on Windows or ran
+inside Skyrim. Those two checks remain necessary. The HTML's center figure
+and random-idle selection demonstrate UI behavior, not engine animation.

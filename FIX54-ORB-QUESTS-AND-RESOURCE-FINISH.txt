@@ -1,0 +1,47 @@
+OUROBOROS UI - FIX 54 - ORB QUEST PLACEMENT / CALMER RESOURCE GLOW
+
+CHANGES
+The Orb layout automatically raises the stock CNO quest list from 42% to 30%
+of the screen height. At 1080p this moves it up by 129.6px, into the space left
+when the potion housing sits beside the Orb. Crystal Bars keep their existing
+quest position. Explicit custom CNO positions and CNO's fades, ordering,
+visibility and callbacks remain intact.
+
+The installer's HUD layout choice also supplies a tiny passive Scaleform
+settings movie. It contains one layout variable and no artwork, callbacks or
+timer. This keeps the native quest list in step with the selected web HUD;
+Silver/Crimson material and Dragon/Paladin/Kawa artwork choices are independent.
+If that optional settings file cannot load, the existing Bars position is used.
+
+Magicka and Stamina glow is halved in both HUD layouts. Both moving emissive
+layers and the luminous channel highlight are reduced by 50%. The underlying
+liquid body, blue/green identity, animation, resource values and Health remain.
+
+All four Orb arc terminals now use the original detailed carved-metal fittings
+at 125% uniform size, replacing the plain capsule overlays. The material follows
+Silver or Crimson. Original PNGs and liquid geometry are preserved; the end caps
+do not stretch or move with the resource fill. Both complete previews include
+the production HUD changes and layout-dependent quest-list position.
+
+The strict installer also now declares three already-shipped Silver font/title
+files that were missing from its payload list. Their bytes are unchanged.
+
+INSTALL / BUILD
+Extract the Fix53-to-Fix54 source update into the parent of the complete Fix53
+source folder, allowing matching files to be replaced. Alternatively extract
+all three current full-source ZIPs together into a fresh folder.
+Run RUN-ME.bat. Reinstall dist\Ouroboros_UI_PC_FOMOD.zip in MO2 and select Orb
+for the raised quest list. Restart Skyrim after changing the HUD layout.
+No CNO INI overwrite and no new native C++ changes are introduced.
+
+VALIDATION
+218 controller, HUD and installer JavaScript checks pass. Installer Python
+checks pass (19 run, 2 PowerShell-dependent checks skipped). The real source
+payload resolves successfully for all 480 installer combinations.
+Browser checks cover 36 material/layout/figure/viewport combinations, rounded
+arc continuity and half-strength glow draw calls are checked directly, and
+all 22 journal emblem cards / 12 Stats category states retain the Fix53 layout.
+See docs/qa-fix54/validation-summary.json for the recorded scope.
+
+The revised theme SWFs are compiled. Skyrim and the Windows build were not run
+here; final in-game rendering still needs a local check.

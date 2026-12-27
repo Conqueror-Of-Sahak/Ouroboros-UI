@@ -1,0 +1,37 @@
+OUROBOROS CRIMSON / OUROBOROS SILVER UI — RECOVERED FIX33 + APPROVED OVERLAY
+
+The full original Fix33 split ZIP (.z01-.z10 + .zip) has been CRC-recovered.
+The supplied approved-artwork integration overlay has been merged into its
+source/runtime/installer trees, retaining all original source and functionality.
+
+IMPORTANT: This is a full SOURCE/BUILD KIT, NOT a ready-to-install MO2 mod.
+The current source kit does not contain freshly compiled OuroborosHUD.dll or
+OuroborosDialogue.dll. The Windows build is required before the FOMOD can
+be installed and tested. Do NOT install this ZIP as an MO2 mod.
+
+BUILD:
+1. Extract to F:\Ouroboros-Fix33 on Windows (Skyrim AE 1.6.1170).
+2. Preserve/restore game font binaries from your own original Fix33 kit and
+   installed Skyrim where required. Font files are intentionally not distributed
+   in this generated archive.
+3. Run RUN-ME.bat to compile all native plugins and package the finished
+   distribution ZIP in dist/.
+4. Install that finished FOMOD ZIP through MO2; disable old conflicting fixes.
+
+PREVIEW:
+- A separate self-contained eight-scene .html is provided in the chat.
+- This source kit also contains the original authoring preview/assets tree.
+- The self-contained preview is an offline simulation, not in-game proof.
+
+LIMITATIONS:
+- Native DLLs were not cross-compiled or tested on Windows here.
+- Actual FPS changes, HUD flashes, scrolling, gamepad events and installed
+  SWF/material parity require in-game verification.
+- The approved CONTINUE asset is included, but the common native button sprite
+  prevents safe per-label replacement without an additional state/asset map.
+- The prototype engraved-letter cutout and button glow are NOT production ready.
+
+Evidence of current changes is in Integration_Manifest.json and
+APPROVED-ARTWORK-INTEGRATION.txt. Node menu tests and Python installer tests pass.
+
+Generated on 2026-10-23.

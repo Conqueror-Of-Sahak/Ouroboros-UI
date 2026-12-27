@@ -1,0 +1,470 @@
+{
+  "decoded": 58,
+  "errors": [],
+  "files": [
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/banner.png",
+      "dimensions": [
+        793,
+        1983
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/banner.png",
+      "dimensions": [
+        793,
+        1983
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/equipment-slot.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/equipment-slot.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/lock.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/lock.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/menu-frame.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/menu-frame.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/menu-leather.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/menu-leather.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/nordic-divider.png",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/nordic-divider.png",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/pedestal.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/pedestal.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/portrait-frame.png",
+      "dimensions": [
+        1263,
+        1246
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/portrait-frame.png",
+      "dimensions": [
+        1263,
+        1246
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-book.png",
+      "dimensions": [
+        930,
+        1691
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-book.png",
+      "dimensions": [
+        930,
+        1691
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-brotherhood.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-brotherhood.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-civilwar.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-civilwar.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-college.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-college.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-companions.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-companions.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-daedric.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-daedric.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-dawnguard.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-dawnguard.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-dragonborn.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-dragonborn.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-main.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-main.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-side.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-side.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-thieves.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-thieves.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/resist-frame.png",
+      "dimensions": [
+        2132,
+        738
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/resist-frame.png",
+      "dimensions": [
+        2132,
+        738
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/stat-frame.png",
+      "dimensions": [
+        1457,
+        1080
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/stat-frame.png",
+      "dimensions": [
+        1457,
+        1080
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-inventory.png",
+      "dimensions": [
+        1419,
+        1108
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-inventory.png",
+      "dimensions": [
+        1419,
+        1108
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-journal.png",
+      "dimensions": [
+        1419,
+        1108
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-journal.png",
+      "dimensions": [
+        1419,
+        1108
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-magic.png",
+      "dimensions": [
+        1419,
+        1108
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-magic.png",
+      "dimensions": [
+        1419,
+        1108
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-map.png",
+      "dimensions": [
+        1419,
+        1108
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-map.png",
+      "dimensions": [
+        1419,
+        1108
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-perks.png",
+      "dimensions": [
+        1419,
+        1108
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-perks.png",
+      "dimensions": [
+        1419,
+        1108
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-system.png",
+      "dimensions": [
+        1419,
+        1108
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-system.png",
+      "dimensions": [
+        1419,
+        1108
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tooltip-ink.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tooltip-ink.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/xp-frame.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/xp-frame.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGBA"
+    }
+  ]
+}

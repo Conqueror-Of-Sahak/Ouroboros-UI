@@ -1,0 +1,31 @@
+{
+  "revision": 73,
+  "currentNodeTestsPassed": 165,
+  "nativeFrameGeometryPassed": true,
+  "nativeControllerChecksPassed": true,
+  "worldMasksAndNavBridgePassed": true,
+  "mainLoadVisibilityAndContourPassed": true,
+  "pauseFooterAndRouteTeardownPassed": true,
+  "loadingLoreFramelessAndWiderPassed": true,
+  "dialogueAndPreviewSynchronizationPassed": true,
+  "causticReceiverPixelParityPassed": true,
+  "sourceReferencesUnmodified": true,
+  "rasterMaxEdge": 2560,
+  "sharedSilverAtlasSize": [
+    2048,
+    2048
+  ],
+  "inventory": {
+    "columns": 17,
+    "rows": 14,
+    "cellSourcePixels": 42.25
+  },
+  "compiledAS2Adapters": 3,
+  "previewEditionsChecked": 2,
+  "parsedEmbeddedScripts": 176,
+  "requiredRuntimeInputs": 687,
+  "nativeWindowsBuilt": false,
+  "browserRendered": false,
+  "skyrimTested": false,
+  "historicalSuites": "12 failures in older bookcover/loading42/43 suites were reproduced unchanged on the R72 baseline; current production-path regression checks pass."
+}

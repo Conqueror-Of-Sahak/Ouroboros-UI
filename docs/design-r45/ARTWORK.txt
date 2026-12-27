@@ -1,0 +1,8 @@
+Ouroboros R45 artwork
+The seven menu emblems use original high-fantasy motifs. Inventory carries a broken bronze blade. Magic cradles a violet flame. Perk Tree uses a silver tree, Map a rolled chart, Journal a quill-bound book, General Stats a star-tipped balance and System a hammer and cog.
+
+The loose RGBA PNGs in runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink are the production textures. All three material options inherit these files. The sixteen R45 textures include the seven emblems, shoulder and cape, three column pieces and four character-surround pieces. The additional R44 shared atlas contains the stat and elemental icons, portrait emblem, arches and thin metal frame used alongside them.
+
+Edit the three full-resolution masters in authoring/material-source/r45. The rectangles in regions.json use source pixels and exclusive right/bottom bounds. Each entry records the runtime texture, dimensions and SHA-256. Run python authoring/build_assets_r45.py to regenerate them with Pillow. Keep each emblem inside its reserved rectangle with aspect-preserving contain. Empty equipment art is deliberately quieter than an occupied unit. Menu art is immediately visible in a desktop preview from the full source.
+
+The figure surround uses a fixed-aspect crown and sill with tiled uprights. The silver column uses a capital, a repeating shaft and a foot. In the native renderer it appears only between adjacent visible portraits, and at the two internal seams in each row of stat arches. The layout metadata and C++ renderer in the full source give exact placements. menu-emblems.png displays the shipping pixels at artwork and navigation sizes.

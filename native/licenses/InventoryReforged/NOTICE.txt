@@ -1,0 +1,25 @@
+Inventory Reforged character display attribution
+
+Upstream: Inventory Reforged 1.5.0, by LayMovi
+https://www.nexusmods.com/skyrimspecialedition/mods/195826
+Source supplied in Inventory Reforged 1.5.0, released 2026-10-23.
+Licence: GPL-3.0 (as stated in the upstream source/readme.txt).
+
+Ouroboros UI adapts only the actor-copy helpers, flattened-bone repair,
+standing pose data, size measurement and menu-camera placement technique.
+Changed 2026-10-25: integrated into GridInventory.dll; removed gameplay-camera
+ownership; added Inventory-only gating, RAII source/scene restoration, bounded
+appearance refresh and Ouroboros portrait capture. The native destructor is
+retained for non-counted bone allocations instead of leaking them.
+
+Corresponding modified source is included under native/GridInventory/src/game:
+OuroborosCharacterCopy.*, OuroborosCharacterSize.*, OuroborosCharacterScene.*,
+OuroborosCharacterRules.h and OuroborosStandingPose.h.
+The integration is in OuroborosPlayerView.*, UIRoot.cpp and main.cpp.
+
+No InventoryReforged DLL, ESP, Scaleform movie, MCM, item sorting, outfit or
+other inventory features are installed by Ouroboros. Inventory Reforged is not
+a runtime dependency. Skyrim, SKSE and Ouroboros's existing requirements remain.
+Keep this credit and GPL licence with redistributed builds and provide the
+corresponding source under GPL-3.0. CommonLib's exceptions remain in its own
+licence folder and are not expanded to cover unrelated code.

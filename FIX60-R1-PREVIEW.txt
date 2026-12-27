@@ -1,0 +1,36 @@
+OUROBOROS FIX60 R1 — PREVIEW DELIVERY REPAIR
+
+The previous source update contained the new main menu, but its preview opened
+on Inventory, retained Fix42 filenames and required separate scripts/assets.
+Its main-menu browser checks navigated straight to that screen and did not
+test the initial launch experience. There was no direct current preview file.
+
+This revision:
+- Opens the complete preview on Main Menu, with New Game focused and
+  "The road ahead calls to you" visible immediately.
+- Gives Silver and Crimson current Fix60 R1 filenames and a corrected START page.
+- Waits for the main-menu modules and launch script before dismissing startup;
+  a missing script produces an explicit extraction error.
+- Packages the complete preview with every required asset, script and audio file.
+- Adds a separate self-contained Main Menu HTML with both materials, all six
+  text presets, save-list and confirmation simulations. It identifies its scope
+  clearly; the other seven scenes remain in the complete preview ZIP.
+
+PREVIEW
+Extract the complete preview ZIP into a fresh folder, then open START.html.
+No source merge or RUN-ME.bat is needed to view it.
+Alternatively open the single Main Menu HTML directly.
+
+REPRODUCE
+python authoring/repair_preview60.py --output <delivery-folder>
+
+VALIDATION
+See docs/qa-fix60-r1/report.json for browser results against the delivered
+standalone HTML and a fresh extraction of the actual complete preview ZIP.
+The standalone check exercises both materials, three PC resolutions, all six
+text choices, save browsing and confirmation controls without external files.
+The complete check verifies first-load behavior and navigation across all
+eight scenes in both materials, without missing requests or script errors.
+
+Game/runtime files, original art and fonts are unchanged from Fix60.
+This is a preview-delivery revision, not a new in-game/FPS validation.

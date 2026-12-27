@@ -1,0 +1,45 @@
+OUROBOROS UI - FIX 52 - FITTED ART AND SIMPLER JOURNAL
+
+CURRENT CHANGES
+- Quest-emblem book borders are 40% brighter in the HUD and journal.
+  The original leather, text, and eleven questline emblems keep their finish.
+  Active selection borders retain the previous four-times RGB boost.
+- The Journal tab no longer draws the large right-hand quest-details box.
+  The smaller quest-title plaque and all quest information remain.
+- General Stats has one persistent box around its left category list.
+- Flexible journal wells, dialogue/message frames, prompt plaques, dividers,
+  scroll spines and XP artwork use uniformly scaled pieces and clipped repeats.
+  Native stat/magic arches, narrow plaques, legacy frame edges, progress rails,
+  fill grain and stat icons also preserve their source proportions.
+- Both full Silver and Crimson previews use the corresponding fitted art.
+  The original source PNGs are unchanged. Already proportional frames remain.
+- Ironbound typography, the 40% title/button/tab enlargement, centered quest
+  titles, muted main frieze, moving mist, small loading animation, and existing
+  control/quest-tracking behavior are preserved.
+
+INSTALL / BUILD
+With the complete Fix51 source kit, extract the Fix51-to-Fix52 source-update
+ZIP into the same parent folder, allowing it to replace matching source files.
+Or extract all three current full-source ZIPs together into a fresh folder.
+Run RUN-ME.bat, then install the resulting dist\Ouroboros_UI_PC_FOMOD.zip in MO2.
+This update includes native C++ changes, so the inventory DLL must be rebuilt.
+The source downloads are not prebuilt SKSE plugins.
+
+PREVIEW
+Open PC-Preview/START.html. Both materials retain all eight scenes. Inspect
+Journal and General Stats through the pause tabs, and Magic through Inventory.
+
+VALIDATION
+131 controller/installer checks and 26 engine-free native checks pass.
+The native crop tests check 10,920 rectangles over 64 width/height combinations.
+The whole raster C++ translation unit compiles against real ImGui 1.92.8 headers.
+Both eight-scene previews pass font and animation checks. Focused browser
+checks cover three viewport sizes, journal/stats frame counts, crop proportions,
+all 22 quest category transitions, selections, and menu actions. Both material
+SWFs compile with MTASC; all 44 original emblem contour records per material
+remain byte-exact. Loading art replacement is idempotent and preserves all
+other installed loading tags, including the current animation and fonts.
+See docs/qa-fix52/validation-summary.json.
+
+The Windows SKSE build and Skyrim were not run here. RUN-ME.bat builds the DLLs
+on Windows; actual game rendering and performance still require in-game checks.

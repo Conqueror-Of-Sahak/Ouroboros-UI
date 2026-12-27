@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "tests/fomod.test.py",
+    "-v"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 0.288,
+  "stdoutLog": "docs/qa-r82/fomod-python.stdout.log",
+  "stderrLog": "docs/qa-r82/fomod-python.stderr.log"
+}

@@ -1,0 +1,486 @@
+{
+  "revision": 73,
+  "sourceAtlas": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r73/weathered-silver-frame.png",
+  "sourceAtlasSha256": "23d94e809f6b71037a5effa7f2cc4ab0a5cbb0a3f9f1c853b056dbb0bfe63792",
+  "alphaOnly": true,
+  "loreReceiver": false,
+  "receiverGeometry": "R73 shared pieces; c=min(corner,w*.22,h*.48), t=min(8,c*.16), join=.82*c",
+  "receivers": [
+    {
+      "kind": "level",
+      "frameKey": "loadingLevel",
+      "frameRect": [
+        36,
+        48,
+        414,
+        76
+      ],
+      "size": [
+        414,
+        76
+      ],
+      "geometry": {
+        "corner": 25,
+        "thickness": 4.0,
+        "join": 20.5,
+        "railSpan": 128.0
+      },
+      "pieces": [
+        {
+          "tile": "H",
+          "sourceRect": [
+            0,
+            288,
+            1024.0,
+            32
+          ],
+          "rect": [
+            20.5,
+            0,
+            128.0,
+            4.0
+          ]
+        },
+        {
+          "tile": "H",
+          "sourceRect": [
+            0,
+            288,
+            1024.0,
+            32
+          ],
+          "rect": [
+            148.5,
+            0,
+            128.0,
+            4.0
+          ]
+        },
+        {
+          "tile": "H",
+          "sourceRect": [
+            0,
+            288,
+            936.0,
+            32
+          ],
+          "rect": [
+            276.5,
+            0,
+            117.0,
+            4.0
+          ]
+        },
+        {
+          "tile": "H",
+          "sourceRect": [
+            0,
+            288,
+            1024.0,
+            32
+          ],
+          "rect": [
+            20.5,
+            72.0,
+            128.0,
+            4.0
+          ]
+        },
+        {
+          "tile": "H",
+          "sourceRect": [
+            0,
+            288,
+            1024.0,
+            32
+          ],
+          "rect": [
+            148.5,
+            72.0,
+            128.0,
+            4.0
+          ]
+        },
+        {
+          "tile": "H",
+          "sourceRect": [
+            0,
+            288,
+            936.0,
+            32
+          ],
+          "rect": [
+            276.5,
+            72.0,
+            117.0,
+            4.0
+          ]
+        },
+        {
+          "tile": "V",
+          "sourceRect": [
+            1104,
+            0,
+            32,
+            280.0
+          ],
+          "rect": [
+            0,
+            20.5,
+            4.0,
+            35.0
+          ]
+        },
+        {
+          "tile": "V",
+          "sourceRect": [
+            1104,
+            0,
+            32,
+            280.0
+          ],
+          "rect": [
+            410.0,
+            20.5,
+            4.0,
+            35.0
+          ]
+        },
+        {
+          "tile": "TL",
+          "sourceRect": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "rect": [
+            0,
+            0,
+            25,
+            25
+          ]
+        },
+        {
+          "tile": "TR",
+          "sourceRect": [
+            272,
+            0,
+            256,
+            256
+          ],
+          "rect": [
+            389,
+            0,
+            25,
+            25
+          ]
+        },
+        {
+          "tile": "BL",
+          "sourceRect": [
+            544,
+            0,
+            256,
+            256
+          ],
+          "rect": [
+            0,
+            51,
+            25,
+            25
+          ]
+        },
+        {
+          "tile": "BR",
+          "sourceRect": [
+            816,
+            0,
+            256,
+            256
+          ],
+          "rect": [
+            389,
+            51,
+            25,
+            25
+          ]
+        }
+      ],
+      "png": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r70-water/level.png",
+      "pngSha256": "27ac3d772523f121ecd1bc7df928e6738c9ba4a3a95acda37a8ea69a26f53303",
+      "nonzeroAlphaPixels": 4292,
+      "transparentFraction": 0.8635901347571828,
+      "alphaBounds": [
+        0,
+        0,
+        414,
+        76
+      ],
+      "swf": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_level_r70.swf",
+      "swfSha256": "838a95d48bcd4d65dcc665edc5f28331c80a6269d2265f8c16fc4319d400cdce",
+      "tiles": 46,
+      "embeddedBitmaps": [
+        [
+          414,
+          76
+        ]
+      ]
+    },
+    {
+      "kind": "location",
+      "frameKey": "loadingLocation",
+      "frameRect": [
+        1143,
+        47,
+        489,
+        69
+      ],
+      "size": [
+        489,
+        69
+      ],
+      "geometry": {
+        "corner": 25,
+        "thickness": 4.0,
+        "join": 20.5,
+        "railSpan": 128.0
+      },
+      "pieces": [
+        {
+          "tile": "H",
+          "sourceRect": [
+            0,
+            288,
+            1024.0,
+            32
+          ],
+          "rect": [
+            20.5,
+            0,
+            128.0,
+            4.0
+          ]
+        },
+        {
+          "tile": "H",
+          "sourceRect": [
+            0,
+            288,
+            1024.0,
+            32
+          ],
+          "rect": [
+            148.5,
+            0,
+            128.0,
+            4.0
+          ]
+        },
+        {
+          "tile": "H",
+          "sourceRect": [
+            0,
+            288,
+            1024.0,
+            32
+          ],
+          "rect": [
+            276.5,
+            0,
+            128.0,
+            4.0
+          ]
+        },
+        {
+          "tile": "H",
+          "sourceRect": [
+            0,
+            288,
+            512.0,
+            32
+          ],
+          "rect": [
+            404.5,
+            0,
+            64.0,
+            4.0
+          ]
+        },
+        {
+          "tile": "H",
+          "sourceRect": [
+            0,
+            288,
+            1024.0,
+            32
+          ],
+          "rect": [
+            20.5,
+            65.0,
+            128.0,
+            4.0
+          ]
+        },
+        {
+          "tile": "H",
+          "sourceRect": [
+            0,
+            288,
+            1024.0,
+            32
+          ],
+          "rect": [
+            148.5,
+            65.0,
+            128.0,
+            4.0
+          ]
+        },
+        {
+          "tile": "H",
+          "sourceRect": [
+            0,
+            288,
+            1024.0,
+            32
+          ],
+          "rect": [
+            276.5,
+            65.0,
+            128.0,
+            4.0
+          ]
+        },
+        {
+          "tile": "H",
+          "sourceRect": [
+            0,
+            288,
+            512.0,
+            32
+          ],
+          "rect": [
+            404.5,
+            65.0,
+            64.0,
+            4.0
+          ]
+        },
+        {
+          "tile": "V",
+          "sourceRect": [
+            1104,
+            0,
+            32,
+            224.0
+          ],
+          "rect": [
+            0,
+            20.5,
+            4.0,
+            28.0
+          ]
+        },
+        {
+          "tile": "V",
+          "sourceRect": [
+            1104,
+            0,
+            32,
+            224.0
+          ],
+          "rect": [
+            485.0,
+            20.5,
+            4.0,
+            28.0
+          ]
+        },
+        {
+          "tile": "TL",
+          "sourceRect": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "rect": [
+            0,
+            0,
+            25,
+            25
+          ]
+        },
+        {
+          "tile": "TR",
+          "sourceRect": [
+            272,
+            0,
+            256,
+            256
+          ],
+          "rect": [
+            464,
+            0,
+            25,
+            25
+          ]
+        },
+        {
+          "tile": "BL",
+          "sourceRect": [
+            544,
+            0,
+            256,
+            256
+          ],
+          "rect": [
+            0,
+            44,
+            25,
+            25
+          ]
+        },
+        {
+          "tile": "BR",
+          "sourceRect": [
+            816,
+            0,
+            256,
+            256
+          ],
+          "rect": [
+            464,
+            44,
+            25,
+            25
+          ]
+        }
+      ],
+      "png": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r70-water/location.png",
+      "pngSha256": "1cb22728ce27ecbf1b2343eb6b1afabd812ab4355421b41f34cb9c0944e1203b",
+      "nonzeroAlphaPixels": 4836,
+      "transparentFraction": 0.8566728905485907,
+      "alphaBounds": [
+        0,
+        0,
+        489,
+        69
+      ],
+      "swf": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_location_r70.swf",
+      "swfSha256": "948be979ef6c84589c28c66832d40f7837e28063489c54b65336bb2537dda61f",
+      "tiles": 55,
+      "embeddedBitmaps": [
+        [
+          489,
+          69
+        ]
+      ]
+    }
+  ],
+  "retiredAssetPaths": [
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r70-water/tip.png",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_tip_r70.swf"
+  ]
+}

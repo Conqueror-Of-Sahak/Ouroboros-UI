@@ -1,0 +1,6 @@
+PASS: empty-root default binding: build-tools/Apply-SC4-Update.ps1
+PASS: empty-root default binding: build-tools/Validate-SourceInputs.ps1
+PASS: empty-root default binding: tests/Test-LegacyInstaller.ps1
+PASS: empty-root default binding: tests/Test-VcpkgManifests.ps1
+PASS: empty-root default binding: Build-AIO.ps1
+Original error reproduced; all five repaired parameter blocks bind without script-path variables.

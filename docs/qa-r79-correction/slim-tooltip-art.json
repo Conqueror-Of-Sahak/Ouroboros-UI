@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "checkedAtUTC": "2026-11-13T22:36:38.610736+00:00",
+  "status": "complete",
+  "generatedWith": "built-in image_gen image editing",
+  "manifest": "authoring/slim-tooltip-frames-r79.json",
+  "sourcePixelsEditedAfterGeneration": false,
+  "finalTierCount": 5,
+  "visualInspection": "All five final images compared with their original rarity artwork. Corner motif families, gem counts and rarity colors retained. The frames were redrawn by imagegen and are not pixel-identical to originals.",
+  "thicknessMeasurement": "Median alpha-weighted equivalent opaque pixels across top, left and bottom straight rails, using identical original/final physical image coordinates. Top-left corner mass uses total alpha in[40,30,310,280]. These are measurements, not requested percentages.",
+  "targetReduction": [
+    0.3,
+    0.35
+  ],
+  "targetUniformlyReached": false,
+  "qualification": "All five are slimmer. Final divider-removal edits changed thickness unevenly; measured reductions below are authoritative.",
+  "tiers": {
+    "common": {
+      "asset": "r79/tooltips-slim/common.png",
+      "authoringAsset": "authoring/approved-silver-r79/tooltips-slim/common.png",
+      "sha256": "3cf3b38c8c71f6422b6bbf89a06965d0fd8008714751c26d77a9ed65f0f7ce4b",
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "frameBounds": [
+        84,
+        128,
+        1281,
+        798
+      ],
+      "innerContourVertices": 30,
+      "sourceRectUVBoundsValid": true,
+      "shippingByteParity": true,
+      "generatedOutputByteParity": true,
+      "originalApprovedAsset": "authoring/approved-silver-r79/tooltips/common.png",
+      "originalApprovedSha256": "8a8179b5691ee15439d7642266748c48ac7807abf1c98d03f10d6adf10dfa09c",
+      "originalApprovedHashPreserved": true,
+      "visualIdentity": {
+        "gems": 0,
+        "colour": "neutral silver",
+        "corners": "angular triquetra knots"
+      },
+      "visibleInternalDividers": false,
+      "interiorAlphaMaximum": 1,
+      "originalThickness": {
+        "top": 27.4627,
+        "left": 26.3353,
+        "bottom": 27.4549,
+        "topLeftCornerMass": 15639.8275
+      },
+      "finalThickness": {
+        "top": 20.8118,
+        "left": 19.4412,
+        "bottom": 17.9235,
+        "topLeftCornerMass": 11183.6196
+      },
+      "reductionFraction": {
+        "top": 0.242182,
+        "left": 0.261782,
+        "bottom": 0.347165,
+        "topLeftCornerMass": 0.284927
+      },
+      "meanStraightRailReduction": 0.28371,
+      "originalR63Reference": {
+        "asset": "authoring/reference-tooltips-r63/common.png",
+        "sha256": "31e2d58d5190091d9fa67baa9378665d656804a23b89dc8d4efe14fd086b26e6",
+        "present": true,
+        "hashPreserved": true
+      }
+    },
+    "uncommon": {
+      "asset": "r79/tooltips-slim/uncommon.png",
+      "authoringAsset": "authoring/approved-silver-r79/tooltips-slim/uncommon.png",
+      "sha256": "6d06c37c82e6473bcfae8427ca8030e04883c3aac15b66922e1540a53ef39c80",
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "frameBounds": [
+        91,
+        93,
+        1266,
+        880
+      ],
+      "innerContourVertices": 34,
+      "sourceRectUVBoundsValid": true,
+      "shippingByteParity": true,
+      "generatedOutputByteParity": true,
+      "originalApprovedAsset": "authoring/approved-silver-r79/tooltips/uncommon.png",
+      "originalApprovedSha256": "74ce474b8a1508521a4f151c7d6873480ccdbc26a9e89c479e84391ce529c8a4",
+      "originalApprovedHashPreserved": true,
+      "visualIdentity": {
+        "gems": 2,
+        "colour": "green",
+        "corners": "swept interlaced knots; two top gems; outer top/bottom center knots"
+      },
+      "visibleInternalDividers": false,
+      "interiorAlphaMaximum": 1,
+      "originalThickness": {
+        "top": 32.351,
+        "left": 28.8627,
+        "bottom": 31.4039,
+        "topLeftCornerMass": 19507.898
+      },
+      "finalThickness": {
+        "top": 23.2333,
+        "left": 21.1686,
+        "bottom": 19.3922,
+        "topLeftCornerMass": 14637.7725
+      },
+      "reductionFraction": {
+        "top": 0.281835,
+        "left": 0.266576,
+        "bottom": 0.382493,
+        "topLeftCornerMass": 0.249649
+      },
+      "meanStraightRailReduction": 0.310301,
+      "originalR63Reference": {
+        "asset": "authoring/reference-tooltips-r63/uncommon.png",
+        "sha256": "365b4e949f7980f99fd5ccdbdb81043cfb04018a47fafcf5fa3c5b9967255a39",
+        "present": true,
+        "hashPreserved": true
+      }
+    },
+    "rare": {
+      "asset": "r79/tooltips-slim/rare.png",
+      "authoringAsset": "authoring/approved-silver-r79/tooltips-slim/rare.png",
+      "sha256": "f031e2155db6f3b26efaf2845bccc7a2a1d9ec1263db5ba2fb5bfdf9f9a9c5e3",
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "frameBounds": [
+        67,
+        41,
+        1315,
+        962
+      ],
+      "innerContourVertices": 28,
+      "sourceRectUVBoundsValid": true,
+      "shippingByteParity": true,
+      "generatedOutputByteParity": true,
+      "originalApprovedAsset": "authoring/approved-silver-r79/tooltips/rare.png",
+      "originalApprovedSha256": "0dd82cfc726cc415376d3822f6caffe23b6a134d7c4bc3ecbb9cc13c6390fa15",
+      "originalApprovedHashPreserved": true,
+      "visualIdentity": {
+        "gems": 2,
+        "colour": "blue",
+        "corners": "stepped braided corners; two top gems; engraved horizontal rails"
+      },
+      "visibleInternalDividers": false,
+      "interiorAlphaMaximum": 2,
+      "originalThickness": {
+        "top": 44.0353,
+        "left": 33.5137,
+        "bottom": 38.6471,
+        "topLeftCornerMass": 29838.4627
+      },
+      "finalThickness": {
+        "top": 36.8,
+        "left": 24.6176,
+        "bottom": 28.6412,
+        "topLeftCornerMass": 26042.6784
+      },
+      "reductionFraction": {
+        "top": 0.164307,
+        "left": 0.265446,
+        "bottom": 0.258904,
+        "topLeftCornerMass": 0.127211
+      },
+      "meanStraightRailReduction": 0.229552,
+      "originalR63Reference": {
+        "asset": "authoring/reference-tooltips-r63/rare.png",
+        "sha256": "fb31740ace9d1255ead26dd14dadfee1a8b8390d0e50ed232f855dfba4527718",
+        "present": true,
+        "hashPreserved": true
+      }
+    },
+    "exquisite": {
+      "asset": "r79/tooltips-slim/exquisite.png",
+      "authoringAsset": "authoring/approved-silver-r79/tooltips-slim/exquisite.png",
+      "sha256": "bc6ce6914ccdb74e54c7fa426ec1b2783555508257f93ef0c4bd425b836287a9",
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "frameBounds": [
+        107,
+        53,
+        1233,
+        929
+      ],
+      "innerContourVertices": 35,
+      "sourceRectUVBoundsValid": true,
+      "shippingByteParity": true,
+      "generatedOutputByteParity": true,
+      "originalApprovedAsset": "authoring/approved-silver-r79/tooltips/exquisite.png",
+      "originalApprovedSha256": "9b2d0c40360cc07ab519058475b94082130000dcdd9340daf9536f8f73f1467c",
+      "originalApprovedHashPreserved": true,
+      "visualIdentity": {
+        "gems": 4,
+        "colour": "purple",
+        "corners": "clipped interlaced corners; four gems"
+      },
+      "visibleInternalDividers": false,
+      "interiorAlphaMaximum": 1,
+      "originalThickness": {
+        "top": 48.6588,
+        "left": 46.0137,
+        "bottom": 49.7569,
+        "topLeftCornerMass": 25442.6863
+      },
+      "finalThickness": {
+        "top": 28.8627,
+        "left": 26.451,
+        "bottom": 27.2667,
+        "topLeftCornerMass": 16991.1569
+      },
+      "reductionFraction": {
+        "top": 0.406834,
+        "left": 0.42515,
+        "bottom": 0.452002,
+        "topLeftCornerMass": 0.332179
+      },
+      "meanStraightRailReduction": 0.427995,
+      "originalR63Reference": {
+        "asset": "authoring/reference-tooltips-r63/exquisite.png",
+        "sha256": "15b061135d02458089dc9ba8c681f31fcd16edcc272993c632621e632f1595f7",
+        "present": true,
+        "hashPreserved": true
+      }
+    },
+    "gold": {
+      "asset": "r79/tooltips-slim/gold.png",
+      "authoringAsset": "authoring/approved-silver-r79/tooltips-slim/gold.png",
+      "sha256": "3bc0254b1f8ae880eac5d37db6497d4b466e277c823a53bf5261c519a947dffe",
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "frameBounds": [
+        89,
+        38,
+        1270,
+        946
+      ],
+      "innerContourVertices": 32,
+      "sourceRectUVBoundsValid": true,
+      "shippingByteParity": true,
+      "generatedOutputByteParity": true,
+      "originalApprovedAsset": "authoring/approved-silver-r79/tooltips/gold.png",
+      "originalApprovedSha256": "e5cb24b232ecceca4803d9e1fb16e637a6e8ef4370495094c049d8d5e9d9cfff",
+      "originalApprovedHashPreserved": true,
+      "visualIdentity": {
+        "gems": 4,
+        "colour": "amber gold",
+        "corners": "pointed interlaced silver leaf corners; four gems; gold inlay"
+      },
+      "visibleInternalDividers": false,
+      "interiorAlphaMaximum": 1,
+      "originalThickness": {
+        "top": 34.4706,
+        "left": 35.5294,
+        "bottom": 35.3627,
+        "topLeftCornerMass": 24511.5333
+      },
+      "finalThickness": {
+        "top": 29.6843,
+        "left": 28.6098,
+        "bottom": 29.3882,
+        "topLeftCornerMass": 21316.3451
+      },
+      "reductionFraction": {
+        "top": 0.138851,
+        "left": 0.194757,
+        "bottom": 0.168949,
+        "topLeftCornerMass": 0.130354
+      },
+      "meanStraightRailReduction": 0.167519,
+      "originalR63Reference": {
+        "asset": "authoring/reference-tooltips-r63/gold.png",
+        "sha256": "9e0a3676b441528d73b7243f1706cd4896d134e8cc8e92a411ffa536ee2db4d5",
+        "present": true,
+        "hashPreserved": true
+      }
+    }
+  },
+  "runtimeFiles": [
+    "common.png",
+    "exquisite.png",
+    "gold.png",
+    "rare.png",
+    "uncommon.png"
+  ],
+  "previewFiles": [
+    "common.png",
+    "exquisite.png",
+    "gold.png",
+    "rare.png",
+    "uncommon.png"
+  ],
+  "intermediatesInRuntime": false,
+  "intermediateArchive": "authoring/approved-silver-r79/tooltips-slim/intermediates"
+}

@@ -1,0 +1,11 @@
+{
+  "baseline": "R78 combined source",
+  "protectedScope": [
+    "native/OuroborosHUD/",
+    "runtime/41-Ouroboros-HUD/"
+  ],
+  "filesChecked": 175,
+  "changed": [],
+  "allBytesUnchanged": true,
+  "visualRuntimeTest": false
+}

@@ -1,0 +1,51 @@
+FIX42 — IMPLEMENTATION AND TEST SCOPE
+
+Native integration
+- Magic revision: see FIX42-MAGIC.txt and qa42-magic. This supersedes the older
+  five-main-tab layout. Original dragon font is extracted by RUN-ME from the
+  base-game archive; no generated glyphs are used in the mod.
+- Audio revision: see FIX42-AUDIO.txt and qa42-audio for supplied files,
+  independent playback, lifecycle handling and the current audio test results.
+- GridInventory 0.1.8: native stats, exact nine-slot equipment layout, extra-slot
+  popup, asynchronous portrait readback and fixed-size SPRT cosave record.
+- OuroborosHUD 0.4.17: camera transform sampled on the existing game-task
+  lane; clamped motion sent in the existing JSON payload.
+- HUD liquid-core.js: 17-node height field, fixed 1/120 second substeps,
+  eight-substep maximum and 33 ms render cadence. Zero-mean displacement,
+  capped amplitude, stale-input expiry and no new interop requests.
+- Runtime and native HUD web assets are mirrored byte for byte.
+- New icons/endcaps are code-authored; endcap surface pixels come from the
+  existing material textures. Existing housing art is sliced for the arches.
+- Generated sample portrait is preview-only; no generated panel is baked into
+  the runtime UI. Actor values and equipment remain live native controls.
+
+Checks in docs/qa42
+- all-js-tests.txt: current production HUD, dialogue, theme and FOMOD tests.
+- native-rules.json: engine-free C++ rules, including timing, level milestones,
+  crop bounds, nine nonoverlapping slot bounds, camera force and resets.
+- browser.json: both material panels and production liquid runtime.
+- controls/browser.json: historical five-tab baseline, shortcuts, hints and
+  multiple desktop resolutions. These are browser checks only.
+- FIXED-PACKAGE-VALIDATION.json in docs: all 96 resolved installer selections.
+
+In-game acceptance after RUN-ME.bat succeeds
+1. Install the newly built Fix42 FOMOD in MO2 with Full-body player view.
+2. Open inventory for three seconds: confirm face and both shoulders, correct
+   race/armor, no UI in portrait, no scrollbar or equipment overlap.
+3. Reopen at the same level: portrait stays. At the next multiple of five,
+   leave inventory open three seconds: portrait refreshes. Save/load confirms
+   persistence. Close before three seconds: no capture. Check paused and live.
+4. In each HUD layout, pan, walk and stop: small internal slosh, stable frame,
+   finite values, no continued shaking. Check depleted, zero and full pools.
+5. Magicka/Stamina orb liquid remains toward the lower end as it drains.
+6. Check nine main slots, + other equipment, both rings, all loadouts and all
+   four main tabs and four Magic tabs with mouse and controller. Confirm portrait with your camera,
+   body/skeleton and graphics/upscaler mods, and check the actual game font.
+
+Limits
+No Windows DLL has been compiled in this Linux session. No Skyrim execution,
+GPU readback profiling or final native font/camera fitting is claimed. The
+fixed-size capture supports common RGBA8, BGRA8 and RGB10A2 render targets;
+unsupported formats retain the old portrait. This revision stores the latest
+portrait only. Five-level milestones are character levels, not elapsed time.
+The complete source archive is CRC checked and includes a SHA-256 file manifest.

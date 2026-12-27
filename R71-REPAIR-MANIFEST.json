@@ -1,0 +1,3307 @@
+{
+  "revision": "R79",
+  "status": "Weathered-silver implementation; Windows native build and game rendering remain pending",
+  "baseline": "Complete R79 source set, or complete R75/R76/R77/R78 with cumulative R79 update",
+  "previewInputs": [
+    "PC-Preview/book-cover-backgrounds.js",
+    "PC-Preview/caustics-r37.js",
+    "PC-Preview/compass-r30.js",
+    "PC-Preview/concept-art-r62.css",
+    "PC-Preview/concept-art-r62.js",
+    "PC-Preview/concept-inventory-r62.css",
+    "PC-Preview/concept-inventory-r62.js",
+    "PC-Preview/concept-system-r62.css",
+    "PC-Preview/concept-system-r62.js",
+    "PC-Preview/concept-tooltip-r63.css",
+    "PC-Preview/concept-tooltip-r63.js",
+    "PC-Preview/concept-world-r62.css",
+    "PC-Preview/concept-world-r62.js",
+    "PC-Preview/edge-review-r64.js",
+    "PC-Preview/fix42-audio.js",
+    "PC-Preview/fix42-preview.js",
+    "PC-Preview/fix42-quests.js",
+    "PC-Preview/fix42-repair.js",
+    "PC-Preview/fix43-party.js",
+    "PC-Preview/fix52-layout.js",
+    "PC-Preview/fix61-magic.js",
+    "PC-Preview/fix61-preview-launch.js",
+    "PC-Preview/fix62-fog-morph.js",
+    "PC-Preview/inventory-inspect-r57.js",
+    "PC-Preview/inventory-layout-r45.js",
+    "PC-Preview/inventory-restoration-r50.js",
+    "PC-Preview/load-portal-r51.js",
+    "PC-Preview/loot-frames.js",
+    "PC-Preview/main-portal-r49.js",
+    "PC-Preview/nordic-frame-r71.js",
+    "PC-Preview/preview-core-r45.js",
+    "PC-Preview/reference-layout-r34.js",
+    "PC-Preview/reference-stats-r52.js",
+    "PC-Preview/stats-inventory-r52.js",
+    "PC-Preview/title-screen-r17.js",
+    "PC-Preview/unified-menu-r44.js",
+    "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/hud-reveal.js",
+    "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/book-cover-data.js",
+    "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/book-cover-speech.js",
+    "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/modern-dialogue.css"
+  ],
+  "windowsNativeBuild": false,
+  "skyrimVerified": false,
+  "browserRendered": false,
+  "changedFiles": [
+    {
+      "path": "BUILD-AIO.bat",
+      "bytes": 4675,
+      "sha256": "8ce9278544cd3ec7e5513beb698c94ec89bc7fb73e1d6df5968e84164b89e678",
+      "previousSha256": "9532bbf41bb268e2cba5b35fde4e42a89c10701c7b1dfd45a7bc395fce52d326"
+    },
+    {
+      "path": "Build-AIO.ps1",
+      "bytes": 18520,
+      "sha256": "850385b8e6616ded1c7150dc829fed5508fbdd3c41067e811c5ce5086665b89b",
+      "previousSha256": "62ca99033582ae4c9f753e8ae8f17c34ac2a851363988eaa20bdd4d42ca9464b"
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Crimson_Fix62_PC_Preview.html",
+      "bytes": 9216275,
+      "sha256": "f2a37d490229482f821b5670fe48826afa2ddd1d5144b3b1de63f53112672adc",
+      "previousSha256": "ff335560e7562674abe97a8076ba7227ec0eeac481aff22f075686d939d53131"
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Silver_Fix62_PC_Preview.html",
+      "bytes": 9654496,
+      "sha256": "9682a8e8b94485db6c6c0b0b5b5a45fc2d0aed06fdb617262860c14bfb106fce",
+      "previousSha256": "9160b23cfc54e432de003527d68b79f2f4f0d42da3114f0b62d0beaf0821db3e"
+    },
+    {
+      "path": "PC-Preview/START.html",
+      "bytes": 3103,
+      "sha256": "8bbcb0d60b40093deffc26fa5b1eb6e5298d305e4f65f5cb5d8d2740d30f8623",
+      "previousSha256": "dff3080d103b9173f57e7f5c5894dc28444ef27b5bd1c51002426ba098db42b2"
+    },
+    {
+      "path": "PC-Preview/compass-r30.js",
+      "sha256": "e851762fc7ef8945602f5b0c15e8b61bf92497a1f5df2d495cec061475f7cbd1",
+      "bytes": 2757,
+      "previousSha256": "1f4c63bdd857c77bd5e71d23673b7a70d084ed3b0f1b3ccb4c35a75488f247ba"
+    },
+    {
+      "path": "PC-Preview/concept-art-r62.css",
+      "sha256": "92927615a6ce4ff3956302536557a31c6b57b3ae464b14cede46bf1c22db37d9",
+      "bytes": 6800,
+      "previousSha256": "505ce7490b3bb5269ea0f3db5013421bb1e7edeeac35dac243be33267d1f55fa"
+    },
+    {
+      "path": "PC-Preview/concept-art-r62.js",
+      "bytes": 59473,
+      "sha256": "6c0a0e75664bf865331e724fdcaa6d54ed6cb7b499b4d55dc5b075616711b468",
+      "previousSha256": "29058aa328ba3bae459699a5524ef9d53fc3ab6ecec61b45fcec58f400fd3929"
+    },
+    {
+      "path": "PC-Preview/concept-inventory-r62.css",
+      "sha256": "9bd326596d04c314a7021c672dc7e2a9f7c1305b8ccbd6b1b3c6f44702327d14",
+      "bytes": 27381,
+      "previousSha256": "892862bab1c12d6a62aabd53b57c67205cd12971b60534fbac10dc1cb2b2e888"
+    },
+    {
+      "path": "PC-Preview/concept-inventory-r62.js",
+      "bytes": 804138,
+      "sha256": "7fb649b8b53d6220606f6c573a2a733ba2b8664d4af2969ccbf5ec9f7a12481f",
+      "previousSha256": "c8c459ec297f4aea8ebe57d74b22c7a23daaf602783810b140566c04f26c2fe1"
+    },
+    {
+      "path": "PC-Preview/concept-system-r62.css",
+      "sha256": "3a2b1d733561b5b57fb8407e71c1b1c649584f4db95905e3d7fd72fd8f6bd50a",
+      "bytes": 72021,
+      "previousSha256": "f92bde7913b4e986b65f61c81e26536c414b6d247764b8edf1a8af22ea580d5e"
+    },
+    {
+      "path": "PC-Preview/concept-system-r62.js",
+      "bytes": 275828,
+      "sha256": "0e7b71cf7ae8191c82cb8d82a50458c0db9f6786047159c69edef592ba14d27b",
+      "previousSha256": "bc98a3d578ce22ea97bc38176f3d290a1ccb40049c71e08fabf6d76ef5a6a21f"
+    },
+    {
+      "path": "PC-Preview/concept-tooltip-r63.css",
+      "sha256": "768f523b49148a961961d358388bb3203771d420fd252c0c6d397d0ecff73166",
+      "bytes": 15111,
+      "previousSha256": "ceccae8664be109ef62952ade0e7d5d95d601a2b83abf5c689d3dc039cfe3bc1"
+    },
+    {
+      "path": "PC-Preview/concept-tooltip-r63.js",
+      "bytes": 48407,
+      "sha256": "ddee823f70668624b2c8e6605f345bed9a63b78b4c36e31104a26e7d34cbc8e5",
+      "previousSha256": "0b3ff9a4d52c5b18fd353ae0d1073257ebafcdf313e66e51d7f06f082f122c55"
+    },
+    {
+      "path": "PC-Preview/concept-world-r62.css",
+      "sha256": "ae91c1e658be50b17f87af95f320e1eb84ea3cae9b42605cc1b064ffba788643",
+      "bytes": 15360,
+      "previousSha256": "223e6ebee3f07b5a5071e9b5e877aefab07d9a3e5d11d96ce5499a7dc9131ba0"
+    },
+    {
+      "path": "PC-Preview/concept-world-r62.js",
+      "sha256": "949aab602c1c47289bd2dd366db351bbb56dc9cf9e5b8671d0d045494398f592",
+      "bytes": 109811,
+      "previousSha256": "819faaef8fa4bcfcac21e0bc72f354bcef3bc98dddc184628d93663bcf5247b5"
+    },
+    {
+      "path": "PC-Preview/fix42-quests.js",
+      "sha256": "d67a2dd4358fa665bdf7d036198a9cc234a89cae69767e4ed7622dcb37a2149b",
+      "bytes": 7937,
+      "previousSha256": "249650f6f308e3d74e63ddec185f0085c552e2d84953e31acc7e20c8c6a6cdd5"
+    },
+    {
+      "path": "PC-Preview/fix43-party.js",
+      "sha256": "0aef64d20b2a5d80e0d396a04c18e20f573755833a30a330548d2bed08b4d498",
+      "bytes": 13354,
+      "previousSha256": "72519cc9d315c71eb35d19b00dca914935ba6554ff4cf2d3e5dde0851dc35055"
+    },
+    {
+      "path": "PC-Preview/fix62-fog-morph.js",
+      "sha256": "06146ba5f2a2d34a992bbeb8736cb536f991544325eec978e822afcb8dff0e1a",
+      "bytes": 38669,
+      "previousSha256": "78e6084efb84db86ad29d91342c4fd8a26fdd8f66d40d9f8ca24bf9a4e1033b8"
+    },
+    {
+      "path": "PC-Preview/inventory-inspect-r57.js",
+      "sha256": "56094236e70d0f7d363a2c6ff9177db502e65296133b0abd4f51947f22899f5a",
+      "bytes": 19217,
+      "previousSha256": "601d4cc11e1a635b5bc2f88c19eac47b8430b69696ea9775ac1a201e49a6c6ee"
+    },
+    {
+      "path": "PC-Preview/loot-frames.js",
+      "sha256": "3ec044137dc59443dcfafd9c5f93094796392f2e7b1d7d69aa9f36540d6dfc8b",
+      "bytes": 7809,
+      "previousSha256": "160c8ae1a40912667cb7e0f823453474574e8f6170af72ffde9caf2697cc75c0"
+    },
+    {
+      "path": "PC-Preview/menu-interiors-r46.js",
+      "sha256": "3dbfd34f51d123042a1045ce0ad0562a84bed941fe5b9064cf1e6430e612544b",
+      "bytes": 6094,
+      "previousSha256": "421702e49d24e2349c1067de5a7587159ff5717e5655c94527aa3e144a65d43a"
+    },
+    {
+      "path": "PC-Preview/nordic-frame-r71.js",
+      "bytes": 347407,
+      "sha256": "f0332215c0558594c6a97e3c86025082c0544a930977538bcf9b75f76f2e5329",
+      "previousSha256": "001158f9cbbad1d492fb3dcd9facda7fab88a95a847f1fea7fe7bf742a9eea40"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r67/tooltips/common.png",
+      "bytes": 718541,
+      "sha256": "8a8179b5691ee15439d7642266748c48ac7807abf1c98d03f10d6adf10dfa09c",
+      "previousSha256": "31e2d58d5190091d9fa67baa9378665d656804a23b89dc8d4efe14fd086b26e6"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r67/tooltips/exquisite.png",
+      "bytes": 835774,
+      "sha256": "9b2d0c40360cc07ab519058475b94082130000dcdd9340daf9536f8f73f1467c",
+      "previousSha256": "15b061135d02458089dc9ba8c681f31fcd16edcc272993c632621e632f1595f7"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r67/tooltips/gold.png",
+      "bytes": 842277,
+      "sha256": "e5cb24b232ecceca4803d9e1fb16e637a6e8ef4370495094c049d8d5e9d9cfff",
+      "previousSha256": "9e0a3676b441528d73b7243f1706cd4896d134e8cc8e92a411ffa536ee2db4d5"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r67/tooltips/rare.png",
+      "bytes": 914437,
+      "sha256": "0dd82cfc726cc415376d3822f6caffe23b6a134d7c4bc3ecbb9cc13c6390fa15",
+      "previousSha256": "fb31740ace9d1255ead26dd14dadfee1a8b8390d0e50ed232f855dfba4527718"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r67/tooltips/uncommon.png",
+      "bytes": 743487,
+      "sha256": "74ce474b8a1508521a4f151c7d6873480ccdbc26a9e89c479e84391ce529c8a4",
+      "previousSha256": "365b4e949f7980f99fd5ccdbdb81043cfb04018a47fafcf5fa3c5b9967255a39"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r79/approved-inventory-reference.png",
+      "sha256": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+      "bytes": 3495122,
+      "previousSha256": null
+    },
+    {
+      "path": "PC-Preview/preview-assets/r79/approved-outer-frame.png",
+      "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+      "bytes": 1303020,
+      "previousSha256": null
+    },
+    {
+      "path": "PC-Preview/preview-assets/r79/tooltips-gem/common.png",
+      "sha256": "8a8179b5691ee15439d7642266748c48ac7807abf1c98d03f10d6adf10dfa09c",
+      "bytes": 718541,
+      "previousSha256": null
+    },
+    {
+      "path": "PC-Preview/preview-assets/r79/tooltips-gem/gold.png",
+      "sha256": "e5cb24b232ecceca4803d9e1fb16e637a6e8ef4370495094c049d8d5e9d9cfff",
+      "bytes": 842277,
+      "previousSha256": null
+    },
+    {
+      "path": "PC-Preview/preview-assets/r79/tooltips-gem/rare.png",
+      "sha256": "0dd82cfc726cc415376d3822f6caffe23b6a134d7c4bc3ecbb9cc13c6390fa15",
+      "bytes": 914437,
+      "previousSha256": null
+    },
+    {
+      "path": "PC-Preview/preview-assets/r79/tooltips-gem/uncommon.png",
+      "sha256": "74ce474b8a1508521a4f151c7d6873480ccdbc26a9e89c479e84391ce529c8a4",
+      "bytes": 743487,
+      "previousSha256": null
+    },
+    {
+      "path": "PC-Preview/preview-core-r45.js",
+      "sha256": "4564e0148b658877dbf348ee6c8993dccc0e26af46a0976175fa111e13bbe5a1",
+      "bytes": 54309,
+      "previousSha256": "5cc1560fe5b6df7c0f93750285e6cae562b3bb58df1b2ad41467c6b494fe9a07"
+    },
+    {
+      "path": "PC-Preview/reference-layout-r34.js",
+      "sha256": "6986a702582c86464966e7df4aaec4f0695d829bd6a1ac7d15ac53db8eb4b5a9",
+      "bytes": 78927,
+      "previousSha256": "e93a5befecd9c195b6b69462aecc424c50877936ac29e45a51d58b991457a856"
+    },
+    {
+      "path": "PC-Preview/unified-menu-r44.js",
+      "sha256": "930adc066cba7fdccbf4f41bec9f076095f0389c5c883e0c86ebb29c4014e971",
+      "bytes": 18691,
+      "previousSha256": "098ac210bbebaca5e6da4ee60ae455854ea8b2c01dbb8028dccfb1c5e3bd9197"
+    },
+    {
+      "path": "README-R79.txt",
+      "bytes": 4395,
+      "sha256": "302ecba869af67dbaa4e365490c222cc5aaad3d46196cc6d9c6a694a0622733f",
+      "previousSha256": null
+    },
+    {
+      "path": "README.md",
+      "bytes": 3024,
+      "sha256": "8b438aca1279286bcad1d1d58d221b899d57d87825e2bde5aca6f538d1f3b74d",
+      "previousSha256": "6a8c0360ecc5fed7fc88c12d514110c53b09c94667f6ed166644286ddf3f29cf"
+    },
+    {
+      "path": "RUN-ME.bat",
+      "bytes": 1616,
+      "sha256": "fb42803f9a4d3be58d20af7dd0d93ca3fbbea6e03c3c85c1f6bbbd9dbfd60b55",
+      "previousSha256": "11611b23a66a721b225c8404c6e7974458dacc8e288e50f14da4beeb1eb0043c"
+    },
+    {
+      "path": "START-HERE.txt",
+      "bytes": 728,
+      "sha256": "e18cdfefa12ce519af1efb04728c3e401b9b813f8a92c7c2dc37a93617c08fc1",
+      "previousSha256": "3220f430294044349c8fd5ca3fc176bf82feb00246b2a4abf506a7f172386b66"
+    },
+    {
+      "path": "authoring/approved-inventory-layout-r79.json",
+      "sha256": "055f4005c2480a907441b9055bc08c9b6260e501eec1af2ff77c0b69ecf0395a",
+      "bytes": 33541,
+      "previousSha256": "8e9fad6bf0344de2e8f99b7e8a29381d1ebe9702ecfd84ae70c624311d62f53d"
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79.json",
+      "sha256": "1e5b23abd885b7332a238f5208fad64b36da63de8df1cd51e757a61a9b03208c",
+      "bytes": 707852,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/CardArmor.json",
+      "sha256": "dc23c35a4a29755ecef2b40692a80172081c41c5ccd01c09b1b6afd2747b7101",
+      "bytes": 1284,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/CardCarry.json",
+      "sha256": "a205b457aa851dbf5308cb40c45e7137be47d283207281d60ac74cf6400dbff4",
+      "bytes": 1284,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/CardDamage.json",
+      "sha256": "20d89c8c1b8e49fd20a48ebb4e8d0309942efef2a0a0431e99542a425ee6e957",
+      "bytes": 1285,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/CardFire.json",
+      "sha256": "b43b581a1e65b4b1df5ecd5ea97af4fe42f0d00823c559fe06ea1a6dfa377028",
+      "bytes": 3096,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/CardFrost.json",
+      "sha256": "f6e2054131f8b766bd19c5de8d9a41e9a38c1e0d83cb154cefcf4a90e5f44544",
+      "bytes": 3097,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/CardHealth.json",
+      "sha256": "0b7c9a2e6657a59b1b8a9d267154ad606bc29d930ac4bd2a716731aa2da67d99",
+      "bytes": 1473,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/CardMagicka.json",
+      "sha256": "8d394c2410ac2ec8307765e313280fc60fd70fd5c7c960320fbc7cb7b977c097",
+      "bytes": 1349,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/CardPoison.json",
+      "sha256": "0bf04ad38d1cdc3b90ef0e5b309b929d822054a34e0c589d773fdcd16ae67495",
+      "bytes": 3098,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/CardShock.json",
+      "sha256": "52899f6df10543e8cd5dd500cac8ec1a6e511976467fa04c96513f24eb11512d",
+      "bytes": 3097,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/CardStamina.json",
+      "sha256": "1329467e92bbe570a63a9cca2cbceaf68471c436681fad740fdddc1f9c6c428d",
+      "bytes": 1474,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/GlyphArmor.json",
+      "sha256": "6df9e6aa1a3992aff814efc61c71da91e5fb9c7504c3bf23f1bde176a9eb0fa3",
+      "bytes": 684,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/GlyphCarry.json",
+      "sha256": "111868cbfb53aa2003073630df95446cde6e70d1a3c6a471074be586098d82d1",
+      "bytes": 684,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/GlyphDamage.json",
+      "sha256": "67ab4d1d0039692fc1898b4e4892c85aaf81079dc531fbb90591baa97e909453",
+      "bytes": 660,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/GlyphFire.json",
+      "sha256": "928c087fb66a1d75e48ec5caa703c39e5d457094b855105d626cc1f58de03ff6",
+      "bytes": 2914,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/GlyphFrost.json",
+      "sha256": "9c7e4d1a3fb469da4169fa6541fe22e700f77bd4274b6908d29d67650c70b4a7",
+      "bytes": 2916,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/GlyphHealth.json",
+      "sha256": "bc397f5c86a02c3ff449186620226df3ec1732cc0f419cff2f427270faee6ff6",
+      "bytes": 686,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/GlyphMagicka.json",
+      "sha256": "d0421111443baa95f77f49148e7fb3e0f1cb6ecac6e602cdeac2234ba133f308",
+      "bytes": 687,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/GlyphPoison.json",
+      "sha256": "a53000c279fed2e1d305965e3ffa3b1d71e7ec36c3070742e8de36a6c114a3d2",
+      "bytes": 2918,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/GlyphShock.json",
+      "sha256": "768f3a8900f922fcebf65c0eb7e58ad58648e9076f22d542d09af82bf9a54f6f",
+      "bytes": 2916,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/GlyphStamina.json",
+      "sha256": "dcbf1a8979bd300faeba25d81eae920fa8a3efbb72491e12949ea8c91f41a01d",
+      "bytes": 688,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/IdentityPortrait.json",
+      "sha256": "bb37103ca495651edd21fc460b4e9a04f52df77e73550bd5424ffb5d5bd2e39f",
+      "bytes": 1923,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/IdentityXP.json",
+      "sha256": "8c7a8119c249894fddf1b1cb973e8d036f591f4db39e7972bffcdfc9ca8ae605",
+      "bytes": 1258,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/Stats.json",
+      "sha256": "dfe4a97022787d89af9a947abf20eb64fa1091dd23c7582d3cc35089442e9054",
+      "bytes": 23280,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/equipmentArch.json",
+      "sha256": "f97e474718bf19e90c00c69acde0bc1b58d089ebb5922b96ab35893990ba2f26",
+      "bytes": 16428,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/equipmentBase.json",
+      "sha256": "fa93b852809eb8e298e6ec9d0d94a73a00967f296656d950de5b90ffcc0b4ed1",
+      "bytes": 4404,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/grid.json",
+      "sha256": "974578663f9e7869d9da5dec2ace226a22d265ae0b3fa04de5a376fb992fce59",
+      "bytes": 2064,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/outer.json",
+      "sha256": "54d620c2d7af0f64538db0adeb385ffe2b0d8cb6939a8a75fcb4b5b24b188c3c",
+      "bytes": 2582,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/party0.json",
+      "sha256": "66d84e19257c2ad395ab61e5059cffd2c78fcc7c3b58276cee4717626124064c",
+      "bytes": 2190,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/party1.json",
+      "sha256": "0b0b8459727401bf6444a15d021d9db6b7090a9b2876faf9fa7748195ea424f5",
+      "bytes": 2104,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/party2.json",
+      "sha256": "0214e4af259357855c15340a4b316071a775af9c8a165826e25ccef4e5754146",
+      "bytes": 2104,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/party3.json",
+      "sha256": "4dff5f843d406112df89a42617e50350543c353c1c35f15c50a52729868991a1",
+      "bytes": 2104,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/party4.json",
+      "sha256": "b1ffdb6bbbfc507c1bcdfb270bb67f24149c1ef2b997c894b6506fb15eba0b6d",
+      "bytes": 2104,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/tab0.json",
+      "sha256": "1b967b0cd3d2b3b9a8551bf60b1e9e8a1800541b95fbbc750ee564fbab2e1b99",
+      "bytes": 1225,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/tab1.json",
+      "sha256": "0d49235ac5221d4f1b839fba30ee83eb61445984f453f45afddeceeaf17c1b8c",
+      "bytes": 1135,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/tab2.json",
+      "sha256": "7290034c403c44dfed719d3cf15ae5727c451cc5227fa8de25665e04956265dd",
+      "bytes": 1139,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/tab3.json",
+      "sha256": "bb9bb36e7671635d2a788c409e76fb07a1e208873f018b30a5704ed51d570dda",
+      "bytes": 1139,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/tab4.json",
+      "sha256": "f238929bf40fba0d519c9451920536ad0797fe8b65930f183467f1d775ebc692",
+      "bytes": 1139,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/tab5.json",
+      "sha256": "b6ac658459110c5ab236b4a86433bb15182ba2c782978b33cfd8e75258b72600",
+      "bytes": 1139,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/tab6.json",
+      "sha256": "fa1b148c2f71b22cb34b9036ec243117b278573ac277f2b366de4eb420173ce6",
+      "bytes": 1135,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/tooltip.json",
+      "sha256": "a9d6d4973873c265ff200f8ece1558c5fa2eda9bb80c00993c598a75074d213f",
+      "bytes": 1956,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-reference-chrome-r79/underlay.json",
+      "sha256": "da4b0d076c800aabf1982f827d6664984e426ce9a67385deaace7baa7e31fdac",
+      "bytes": 3672,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/approved-outer-frame.png",
+      "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+      "bytes": 1303020,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/frame-inner.png",
+      "bytes": 1721119,
+      "sha256": "64be7d8e3a1f49c6d5e15caa7b684e7ae767e86ade390900ae58ff8c3fdf64f4",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/frame-outer.png",
+      "bytes": 1051797,
+      "sha256": "d56abbe7f5ccfc62f02727ca83329af8587cd023efdc8c1ace239cdb982bad01",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/hud-bars-frame-v31.png",
+      "bytes": 603811,
+      "sha256": "3158b3e7fc8bf89e8b2a8c3c9e7c1553b6ff78f88aaf06d7cfd180ff8727bb13",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/hud-journal-bars-v31.png",
+      "bytes": 302233,
+      "sha256": "b2ca22f616ff7c5cf738031017a0aa1fd62f24c4ae413978399bab97e7b03c32",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/hud-journal-orb-v31.png",
+      "bytes": 1417256,
+      "sha256": "e31405e34b0fcdcaacb984d4b2c908e7d87b0c4660532f89f0a82028ac6dc1ca",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/hud-orb-metal-v31.png",
+      "bytes": 586039,
+      "sha256": "784c5c41d3d29090dde3e3d427b02710fd2e4ff7fc5fc292990945b3884c6d62",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/hud-potion-shrine-v22.png",
+      "bytes": 2864058,
+      "sha256": "ef9820ae416bf21d360999ae2e28f0515f16848b4a1aca1b4f268bd2b197448a",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/main-load-chrome-reference.png",
+      "bytes": 2145706,
+      "sha256": "a63f3d40e955cfa39a0547d95085cee43ad5ff54e2de5dc5575a9f433bad69dc",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/main-plaque.png",
+      "bytes": 799522,
+      "sha256": "7b7d943afc2360616547ff7c5442bdf5514d578ae9faa944680d1c13d420fc26",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/tooltips-gem/common.png",
+      "sha256": "8a8179b5691ee15439d7642266748c48ac7807abf1c98d03f10d6adf10dfa09c",
+      "bytes": 718541,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/tooltips-gem/gold.png",
+      "sha256": "e5cb24b232ecceca4803d9e1fb16e637a6e8ef4370495094c049d8d5e9d9cfff",
+      "bytes": 842277,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/tooltips-gem/rare.png",
+      "sha256": "0dd82cfc726cc415376d3822f6caffe23b6a134d7c4bc3ecbb9cc13c6390fa15",
+      "bytes": 914437,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/tooltips-gem/uncommon.png",
+      "sha256": "74ce474b8a1508521a4f151c7d6873480ccdbc26a9e89c479e84391ce529c8a4",
+      "bytes": 743487,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/tooltips/common.png",
+      "bytes": 718541,
+      "sha256": "8a8179b5691ee15439d7642266748c48ac7807abf1c98d03f10d6adf10dfa09c",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/tooltips/exquisite.png",
+      "bytes": 835774,
+      "sha256": "9b2d0c40360cc07ab519058475b94082130000dcdd9340daf9536f8f73f1467c",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/tooltips/gold.png",
+      "bytes": 842277,
+      "sha256": "e5cb24b232ecceca4803d9e1fb16e637a6e8ef4370495094c049d8d5e9d9cfff",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/tooltips/rare.png",
+      "bytes": 914437,
+      "sha256": "0dd82cfc726cc415376d3822f6caffe23b6a134d7c4bc3ecbb9cc13c6390fa15",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/approved-silver-r79/tooltips/uncommon.png",
+      "bytes": 743487,
+      "sha256": "74ce474b8a1508521a4f151c7d6873480ccdbc26a9e89c479e84391ce529c8a4",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/build_approved_inventory_layout_r79.py",
+      "sha256": "6123a556baf9eab793df725840781681fc5f42173da4c39e30d49facd2d1f4a3",
+      "bytes": 6850,
+      "previousSha256": "6738bc1e3b4f6a36be24ae5f4cbd388a06ec83f7911535f1472250e415bef9a3"
+    },
+    {
+      "path": "authoring/build_approved_reference_chrome_r79.py",
+      "sha256": "ea2775cd5ceefb8ae26304a4017a43f36eaf39688533a45187edd89a99274dbc",
+      "bytes": 5783,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/build_chrome_r77.py",
+      "bytes": 8608,
+      "sha256": "af2c5da4c4ef5d4804bb7dfec0bd4afb3c0333e1a669e40191617706e56be8c7",
+      "previousSha256": "4709c818fc891948aa52c6f61c5db76a5a4d09bcc59c911ffbf46017f961837f"
+    },
+    {
+      "path": "authoring/build_compass_r70.py",
+      "sha256": "2ce956a728f404074d356e80adb2dc8091a8516acf80cc7c68436fa7472a9d7c",
+      "bytes": 1793,
+      "previousSha256": "5f4f437690698022e2fbca0aa2399f0e035bd7a4dabc0c8b61d1d85014ecf783"
+    },
+    {
+      "path": "authoring/build_concept_inventory_r62.py",
+      "sha256": "f672ee4d1afb816da579e140d33e996883a903a4d318836c53c5d2e75be7d546",
+      "bytes": 26435,
+      "previousSha256": "f423c2cce3f7e45972d9ca58f8bc56f1176aed8bf8d69e182bfc9618ed33e198"
+    },
+    {
+      "path": "authoring/build_gem_tooltips_r79.py",
+      "sha256": "4d9c8e1787cf5fd3dcad63f65f1fba5198624e792cd1a8b83c6afbacd8b3a550",
+      "bytes": 11498,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/build_inventory_fit_r79.py",
+      "sha256": "05ed42f099efcfb5b13ccc707fa37b181cd2fda3a42195436d2ca2994e63e80c",
+      "bytes": 2106,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/build_outer_frame_r79.py",
+      "sha256": "3d536d43fb4bc00fd37a188b71f6bad656299dcc662e6fa84d99c1a8c18b9dfe",
+      "bytes": 11049,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/build_reference_tooltips_r63.py",
+      "bytes": 27108,
+      "sha256": "42b9c66365901d0571b368fba63064fd506210a6e13186974de7fc74dd087821",
+      "previousSha256": "bacb451eb2540154457211dc805c2d3907fc73c657cb0772ec3fe73b084e09da"
+    },
+    {
+      "path": "authoring/build_repair_r71.py",
+      "bytes": 4427,
+      "sha256": "584c270cc1ec9a24ed107dd9c5b521c9db9ed359ad23aac7276d9a341955f199",
+      "previousSha256": "3c4ebce16a85e6eb9e74e50ae18472e245c98d6ad5e5d26fc302c530d1e93f7d"
+    },
+    {
+      "path": "authoring/build_restoration_r78.py",
+      "sha256": "d69c30d896c4fab819c6144406d42dbc103ea200241416116fe11568dac37f01",
+      "bytes": 9187,
+      "previousSha256": "9968b65d52c79940beb517df470912da0b336dfc3fad1c1ef27ccf0ac3a55449"
+    },
+    {
+      "path": "authoring/build_shared_menu_layout_r79.py",
+      "sha256": "ed10cd70d20f754f57329354e16402cce831e84f04c1e6cf30270d31dfccaf84",
+      "bytes": 2316,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/build_silver_assets_r79.py",
+      "bytes": 1642,
+      "sha256": "46641eb3b82f6caf5a0ca0e8a5dc88826e85a9409757769ab5850a00e1abdef0",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/build_ui_consistency_r79.py",
+      "sha256": "458046b7bdfb5a20457d212ecd6aed35241a7635837ca9a095a91647cb75e86e",
+      "bytes": 3491,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/concept-inventory-r62.json",
+      "sha256": "6557fcf8aced559c37545ede4f4384d09c73f5e848a14fef74582c232592ad3e",
+      "bytes": 1309179,
+      "previousSha256": "85784ca2a6725755a9954e5d027b89269ec3a4f78d4170bc9895435e1bd4c6f9"
+    },
+    {
+      "path": "authoring/enforce_2k_r79.py",
+      "bytes": 2356,
+      "sha256": "13478970239b7503595c689634dff425937ff49d5c08d217cf637c74cbddd2f3",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/gem-tooltip-frames-r79.json",
+      "sha256": "fcc499b9a1005ee61850827003b59cf8e7f43ea7fe54234f900f4632956c4c0c",
+      "bytes": 79531,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/inventory-fit-r79.json",
+      "sha256": "8de29a1abed4740824bfe18ef91d559ecf38ad677dc2e91dfb4b02d6b5bd7786",
+      "bytes": 589,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/loading-review-r79.json",
+      "sha256": "51f382d4826876e9e7943116d7f1f84eb025969e638bea32bdb5186073a41229",
+      "bytes": 1044,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/material-source/texture-metrics.json",
+      "bytes": 8536,
+      "sha256": "1a70bc3b246290ba830fc18dd3c9e09ced6004170956cade69f6d482d6cf7ca8",
+      "previousSha256": "6605b72bec4b725c87b866c2da6a9a7b0332246cfde7f1ac296fc8af3386bf57"
+    },
+    {
+      "path": "authoring/nordic-frame-r71.json",
+      "sha256": "38e7de66e40c4bcd8caa1739c4754f1c46c9c444a1d1bca47aefdd7de2ed9503",
+      "bytes": 45533,
+      "previousSha256": "3248a7908e0a0f93f6e00ccd10b6e2f76546219ebee137bf08f0ff07a9d96f94"
+    },
+    {
+      "path": "authoring/nordic_frame_r71.py",
+      "sha256": "ab5153fba5501179dcb8488fc48d806477e14b3f782dcab412e380a1591c4402",
+      "bytes": 8773,
+      "previousSha256": "f314490ffddc260206eb2330b59a3963c5911c32e6939ca3695fb10e3d0fe912"
+    },
+    {
+      "path": "authoring/outer-frame-r79.json",
+      "sha256": "cc1516b1658fd738b9032b2c4d19934fbe4d9d8050fa1a4005c85f8396b59b66",
+      "bytes": 202791,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/record_loading_review_r79.cjs",
+      "sha256": "ff671f6842798275e776cf24869a2da90d3827f2c902e953df222b28a137a71f",
+      "bytes": 1914,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/record_menu_review_r79.cjs",
+      "sha256": "dacd49795b7608384cc13968d40c573628d9b72b98eb9bea99613ed79c0b4fca",
+      "bytes": 3849,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/recovered-silver-r79.json",
+      "bytes": 488770,
+      "sha256": "7359172f7fcb836d6715a84f3da9151031ec085bdb14eb016085572835d9575a",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/reference-tooltips-r63.json",
+      "bytes": 384949,
+      "sha256": "b83f4d6f0bfc4a4a1b110d65b24c075ea676aee59cd135f11b53f7d5e171f4b5",
+      "previousSha256": "3b44b6ce0aa73a59aa832f8b41828b466762976309f95ec01465eea2773409bc"
+    },
+    {
+      "path": "authoring/render_loading_review_r79.py",
+      "sha256": "e208c7bbd1ef3bd03f90f4739e3b3c660bb31fd55370b9b459b1bf23e0dfc0fc",
+      "bytes": 9599,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/render_menu_review_r79.py",
+      "sha256": "40688b357cccb592fc8c9744878fdb5fbe5ee4790f65e500ce71962fd32574a8",
+      "bytes": 5372,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/render_static_inventory_r79.py",
+      "bytes": 33249,
+      "sha256": "ba5cd773c87d50dd386ccf68e5ff88a803e8f1e7f84d4dc5307f3209996d7428",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/render_static_main_r79.py",
+      "bytes": 16648,
+      "sha256": "da66bb25012ce19bb3e34ff762aa19bad69a5f1201331fb4af4fc8c6c0b0983c",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/render_static_tooltips_r79.py",
+      "sha256": "10758f51389c06604713146be2e67175472fe1000d576b659564364f953777f6",
+      "bytes": 18085,
+      "previousSha256": "0a33ca63645f089a64627084492a5c9bda7e1e0fd3623eaa972bce92687dec0a"
+    },
+    {
+      "path": "authoring/retarget_approved_inventory_r79.py",
+      "sha256": "c5050f459c7b71741ececa2e2014adf7d1a8678056486a26fdb921839f6c4a9a",
+      "bytes": 15416,
+      "previousSha256": "68d1ffb59e9e6a53e4d6f594745d4304ebc2c4d25ae25e78a6c63ede59a9a48e"
+    },
+    {
+      "path": "authoring/shared-frame-r79.json",
+      "bytes": 6316,
+      "sha256": "b9029145d8f6e343519f08e71d1f82f3999694d16cb447505840772272e5e40b",
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/shared-menu-layout-r79.json",
+      "sha256": "50e44b60eaf86615f909e406e72560ae739585906382d98e5baafedc19e737d0",
+      "bytes": 1232,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/slim_stats_rails_r79.py",
+      "sha256": "7b30cd32200b6442d308619fca23d60aa538bd67566e9a6e7bfd6c9779c31b89",
+      "bytes": 2872,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/sync_repair_r71.py",
+      "bytes": 5958,
+      "sha256": "5a8beeb5e911f26dfda22d9effc3f3206b62943d8ee0f50d839cfcf38ab178d7",
+      "previousSha256": "d3644551422f8ddb4c97f2dc6508ab2fc171ba8f1e0ccbfb77c6f3414fa7f760"
+    },
+    {
+      "path": "authoring/theme/OuroborosBookCoverLoading.as",
+      "sha256": "16179dd8c43a460a8ca2a35f668bc882b867215b6711586e2d279078549e6a89",
+      "bytes": 1467,
+      "previousSha256": "06700129fb93a3fbd14518523eecc49a9d46f9919b658d478104ac2563beaf8c"
+    },
+    {
+      "path": "authoring/theme/OuroborosBookSpread79.as",
+      "sha256": "3831e22c90705bb6dbed2be3a85c772863d5c6679dd379ac920dcb2690237366",
+      "bytes": 1732,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/theme/OuroborosConceptBackdrop62.as",
+      "sha256": "33a1094d7cb2218942e022838e23ba95ec96a572cc9d46bca2841ec10ca0bd00",
+      "bytes": 1275,
+      "previousSha256": "89a1b976e087e68a0eb2005738dd401d6728705513f5b2d980fab5f4fb6e7d9e"
+    },
+    {
+      "path": "authoring/theme/OuroborosConceptSystem62.as",
+      "sha256": "576119f01d8e1a7d934636f5b68ed6f5d1c9b1fd40a7b93b24ac9076c9a3f965",
+      "bytes": 31213,
+      "previousSha256": "7056aba852d9f9a50dc1aa085ec76c846650e5ca6beb0267cd80c6d29fbe2353"
+    },
+    {
+      "path": "authoring/theme/OuroborosConceptWorld62.as",
+      "sha256": "3f10d27923769c181b6536ba9ec806d992c9400218698f447f7dfc023e9b7e6c",
+      "bytes": 19180,
+      "previousSha256": "68eb292a0d345a5163f78846f19ee97a58a6681ed8af825de48c31d0d28072c5"
+    },
+    {
+      "path": "authoring/theme/OuroborosFogReveal.as",
+      "sha256": "c17e6a5691912d42d99bd3a904699114ee4cc9e0379a9787247de1fc8542ffdf",
+      "bytes": 32714,
+      "previousSha256": "73921fb211f72d51ea3dc37c964b2b47dc402275679af8529c1a8fa5863cc70d"
+    },
+    {
+      "path": "authoring/theme/OuroborosLoadingLayout61.as",
+      "sha256": "cd8a5c359dfa7c9463854205abfdc1591217be245de158e2b98b806cbf170b66",
+      "bytes": 11795,
+      "previousSha256": "4302ba5f515e0d0db7c2bc34d6e24e1828e012ee87483d3b28d15a0505d479bb"
+    },
+    {
+      "path": "authoring/theme/OuroborosMainLayout61.as",
+      "bytes": 30729,
+      "sha256": "cc7643a2099d9e64d3cf261bc71b83b9d227830aa68bdbfeeebf624ed69fe52d",
+      "previousSha256": "5265f6b71a535dbe1a21067a9caf84dc513c00d600fa073e2df81025f74d4643"
+    },
+    {
+      "path": "authoring/theme/OuroborosMainMenu.as",
+      "bytes": 18309,
+      "sha256": "42ff1ea1c258fbbf608fee20b9d46e6394d5ac081dd673a2594821b67d4de4fd",
+      "previousSha256": "13b6c47db567fe21dc0815155d7545fd5d4d6fe6267c06a41bb459691afd7042"
+    },
+    {
+      "path": "authoring/theme/OuroborosNordicFrame71.as",
+      "sha256": "13cf1997db22813d0186596968085b92123dbf05e5f243c5aaf257d284f18a77",
+      "bytes": 15444,
+      "previousSha256": "4c45db9ae2e4e1a398d8535b72bce162d9a3018159c0cc0b06a12d51f08c9323"
+    },
+    {
+      "path": "authoring/theme/OuroborosOuterFrame79.as",
+      "sha256": "83819ae573e49fe150efa70dff3d6fb8eaa527d7c5c4b40acb5ebf7d53d8313e",
+      "bytes": 7093,
+      "previousSha256": null
+    },
+    {
+      "path": "authoring/theme/OuroborosQuestTracking.as",
+      "sha256": "85c948470783781badfedc1d617e1454d5092469710a2d14198623c95b1c6f92",
+      "bytes": 12354,
+      "previousSha256": "9294665d355e4f3903422d5619018345aa6ce83aa15cf69c619c042b7e0d03bc"
+    },
+    {
+      "path": "authoring/theme/OuroborosSharedMenuLayout79.as",
+      "sha256": "a8ef3640de7c7bac7ac18efa1bf82049165af227621c3de5afd06075950e1d19",
+      "bytes": 3064,
+      "previousSha256": null
+    },
+    {
+      "path": "build-tools/FixedPackage.json",
+      "bytes": 116183,
+      "sha256": "b265ced7846547680de1ea5d899c0563c7384ddc168b413b9f30b45515d8b33d",
+      "previousSha256": "b7e335b6b6cc9abdc231286a5fa12b902a8500fec994583d2b297b133b9493cf"
+    },
+    {
+      "path": "build-tools/finalize_r79_loading.py",
+      "sha256": "04f54551bb645eec0b61de0c2c18e2682e8b8e4fcebbdbc5dad2aadb78cb6fbd",
+      "bytes": 12955,
+      "previousSha256": null
+    },
+    {
+      "path": "build-tools/finalize_r79_reviewed.py",
+      "sha256": "e238cb32b011ef729e7068a259c3f632ff9bb682ad8def7e70580780f1b39c3b",
+      "bytes": 11466,
+      "previousSha256": null
+    },
+    {
+      "path": "build-tools/finalize_r79_seamless.py",
+      "sha256": "c4b1150243046f70cc7ef5582fc311f939f6db9e9a488cfbff18e32a125beed4",
+      "bytes": 9914,
+      "previousSha256": null
+    },
+    {
+      "path": "build-tools/pack_r79_correction.py",
+      "bytes": 8771,
+      "sha256": "3ef21fe5fe9423edfc652688c9e3aaa49afc1fdae757a41b2d8cc48364d4ca06",
+      "previousSha256": "a6feca7f671e3be705e2995b1fb8e85c4abdad47229b76aa60bfd4159995b4f1"
+    },
+    {
+      "path": "docs/PRISMAUI-R79-ARCHITECTURE.md",
+      "sha256": "901af6189e05280b7b4d088ffc9d0c220f3076c88f36c27099150613b6b05dd3",
+      "bytes": 11651,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r71/delivery-check.json",
+      "bytes": 719,
+      "sha256": "9ad624ed44224a8e52de008a927d4422083f59a07bc4f6a122c7d1bfadc08c91",
+      "previousSha256": "9e5c5a37173defdb063a0f9a67f7bfa2303c0e267b05a2f0eb042f2b876d8d6e"
+    },
+    {
+      "path": "docs/qa-r71/preview-sync.json",
+      "bytes": 2728,
+      "sha256": "0464164d75bc5baeb1d24f2ada9f34ff19c346eff397e301e4014b656b841f60",
+      "previousSha256": "ce881d19ebfe6927c9812837e70dbafb74ee987ff408efaecb05efaff5bc3d45"
+    },
+    {
+      "path": "docs/qa-r71/scaleform-build.json",
+      "bytes": 17995,
+      "sha256": "1e623aebcfc3edbf0a028ada715c553e357f0c40d4a366476c4b278424a6fac0",
+      "previousSha256": "877265c69047947ef2ed80a11790fdb1f6284fcb50dce71fa226b8d74d29fcc5"
+    },
+    {
+      "path": "docs/qa-r72/compact-validation.json",
+      "bytes": 668,
+      "sha256": "c46f04978499a8e800b2a45058ba0993e7af466d4eb5f8b044d8ef86e472e929",
+      "previousSha256": "67ed92cbfe202130eb318496920b1abb24ab87af157c265d5df6cc456776510b"
+    },
+    {
+      "path": "docs/qa-r79-2k/before-2k/BUILD-VALIDATION.md",
+      "bytes": 2800,
+      "sha256": "b73a764fda074b1afd645b963502a69582daff5a62bdc354af3765a59b1b3cca",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-2k/before-2k/scaleform-build.json",
+      "bytes": 19584,
+      "sha256": "484b89d43574e5e2cca75a7ed55e027ed140cd3ab845009cecdfa949b49c0b5d",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-2k/before-2k/texture-policy.json",
+      "bytes": 508,
+      "sha256": "6e29d424d96c1135f0cb4b9893e057de6a191332b536f42803e5a75de1e6258e",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-2k/before-2k/verification.json",
+      "bytes": 11672,
+      "sha256": "e13253d5254c26cc08aea0953397bb830a2b354a5d9f1429c95e4a51827b5728",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-2k/preview-fixture-tests.log",
+      "bytes": 1702,
+      "sha256": "590fdc4cc067bb806cca175e1e87e5cd4bc063974f14c1f11a08ad5036aa3f04",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-2k/recovered-silver.log",
+      "bytes": 278,
+      "sha256": "9c23a5f45d09c1931d8c1d151fa672a6d4fb6abaee6712e880211ac74a05c55c",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-2k/scaleform-contract.log",
+      "bytes": 90,
+      "sha256": "49d0313cb7eb46cb3b567da1942d658221998d286ab2613aea526cb6542efb7d",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-2k/texture-audit.json",
+      "bytes": 5489,
+      "sha256": "f953e88713983888a87b4717245828fa69f6d57d211ec56d005e2dde1f54c746",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-2k/texture-audit.log",
+      "bytes": 87,
+      "sha256": "e45caf49bec3577ad9fcae7c07f2f118fa37aaa1fd03d57ddd301cac26c24d05",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-2k/texture-metrics.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-correction/inventory-runtime-contract.json",
+      "sha256": "e894f5897866404a3564eb149e1fc71bca44473dd498bfc8825c7ddfd77ca1e5",
+      "bytes": 1259,
+      "previousSha256": "9355ffaab0c915b28d28bec6dd194403bac47b4b3f3891da17b2f2ef300ee88e"
+    },
+    {
+      "path": "docs/qa-r79-correction/locked-slots-native.json",
+      "sha256": "af99f7a91f1ac5539516e1338b86d08828a6eb66ef118baa7e6b3dbc46d3a4c6",
+      "bytes": 1770,
+      "previousSha256": "b88078109a829f188351e27d25c589bbb696af75d55f0aba21b61f091644ce18"
+    },
+    {
+      "path": "docs/qa-r79-correction/stats-identity-contract.json",
+      "sha256": "32fbba2a553f74f6567a07931e874f1baba825d65a6816130e0adda7dc647f3e",
+      "bytes": 617,
+      "previousSha256": "9922bf5652ba76774831fc79b84c54fd12b092955fdaea06b72fda8ff064dd8f"
+    },
+    {
+      "path": "docs/qa-r79-correction/tooltip-native-contract.json",
+      "sha256": "b507e6bb3cdccf3dc95b1d0b8db879e6ba698c10daca8c9f63e19c28008387fc",
+      "bytes": 1160,
+      "previousSha256": "70905501a8b00282154a8d4110d01bf77d0c622bfcb707cc6d47f3e246fd1f94"
+    },
+    {
+      "path": "docs/qa-r79-frame-fit/before-BUILD-VALIDATION.md",
+      "sha256": "7fc9f30e221909d577dd78fedad21b136ae335b83727d63c5aecb1a0bddb2949",
+      "bytes": 904,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-frame-fit/before-verification.json",
+      "sha256": "6ff47c2810678f7d8293f855dcc82607e855b0c43384229592499196625d25e3",
+      "bytes": 4796,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-frame-fit/current-gates.json",
+      "sha256": "2e53bf02cb23e1f73dd671234d57d806c4c8f1d63c2b57d00c523a460342f208",
+      "bytes": 1185,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-frame-fit/frame-design.json",
+      "sha256": "c9805f9d7b69dd67a99e9862300362fccd7c72046a375f0757e87f7e46810832",
+      "bytes": 1202,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-frame-fit/integration-tests.log",
+      "sha256": "3224e0df3dccd7eb8e26885b6770f824929f3a60a3fc1c55d747e1f321d4091c",
+      "bytes": 11233,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-frame-fit/inventory-render.log",
+      "sha256": "c7254f07c46526eb859c4e093021f5ed12975a440a94a273c755c4d6d24e3c32",
+      "bytes": 335,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-frame-fit/native-chrome.json",
+      "sha256": "ecb64657984a4469473d24d76fdb7046c55a4029936f0f01dae6dd025388bf44",
+      "bytes": 424,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-frame-fit/preservation.json",
+      "sha256": "e4db8ede14a88201630e5c8247c45983b3b440f033044920e8617d809d0d5f68",
+      "bytes": 799,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-frame-fit/preview-sync.log",
+      "sha256": "c1de152d6d558c4c8c63517b36cadd961ca25bb80b5cbd154491e3b0fd4e6891",
+      "bytes": 2798,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-frame-fit/static-proof.json",
+      "sha256": "16636c5a059460246ffe14180907c9ebddbda748eb793b2b691879b358def09f",
+      "bytes": 328,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-frame-fit/tooltip-hover-scale.json",
+      "sha256": "e86211aa2d6e9203cc34eadaf25cc8031d20a6e9123a7bc74b43cc4c4c016f67",
+      "bytes": 1610,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-frame-fit/tooltip-render.log",
+      "sha256": "18f095fc514568a2f9ce989bb07553eba63a16f1693741e56496a9f27bf43fae",
+      "bytes": 298,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-gem-tooltip/art-geometry.json",
+      "sha256": "d13c7a2d9a99118909ada89b567ff352e769294bc156922585867564e6cb2be0",
+      "bytes": 1631,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-gem-tooltip/grid-key-input-contract.json",
+      "sha256": "cacfd29cdcf6ca51107ee99b3c7d40dac779744c34ff313eca96319b52668d86",
+      "bytes": 1031,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-gem-tooltip/static-tooltip-content.json",
+      "sha256": "b66bc38822703277c97788f76cd19955401eedff2a25d7d07844a0e0c23da9a0",
+      "bytes": 50922,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-gem-tooltip/static-tooltip-content.png",
+      "sha256": "34e6210a803679bd3ce95c2c50249460d2a655af35a5d4f8299347215fa50aea",
+      "bytes": 423246,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-gem-tooltip/static-tooltip-content.svg",
+      "sha256": "d0b04f21a38bde1de082f8ae8c03c7317c875c3454c39672494b82c6f41e08c5",
+      "bytes": 9896911,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-gem-tooltip/static-tooltip-scroll-end.png",
+      "sha256": "87278de32467bf5c5d847314d368b6f88a270d567d5c7dfedf3e3dec96271f58",
+      "bytes": 245313,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-gem-tooltip/static-tooltip-scroll-end.svg",
+      "sha256": "385e3dbc638a9729774a56233a399b430c324d0b5133ef0e3e0dbc2fb4e35be4",
+      "bytes": 9568020,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-gem-tooltip/tooltip-native-contract.json",
+      "sha256": "6236b568d46ab35ae3e1a93b7aaaa45cb9f3ede2d7c4272b05d25ac7d15e90be",
+      "bytes": 1219,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/caustics-tests.log",
+      "sha256": "6b43eec9dc251afafe489a1390e18e3d831416c50869cd8f56768d62ddec2ad7",
+      "bytes": 1534,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/integration-tests.log",
+      "sha256": "8a292877461ec929f0cec2132d1df5e1a4f253e6c5b1b20124ab9198ed8161a1",
+      "bytes": 15916,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/legacy-r39-harness-tests.log",
+      "sha256": "1187f5d7af68efe2b3dc49d614138e8aabc54711a834683ac499e2fd712c6099",
+      "bytes": 3527,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/loading-review-tests.log",
+      "sha256": "ec1e7d6d3020d82a21b15b5fa5872d6b27fe2d5be95d851e126fa668708fa473",
+      "bytes": 573,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/native-compass.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/portable-checks.json",
+      "sha256": "609fd48d7cacd79000be97848b86c75a60f66b27dd811ae37a8ed9242b1d7a3b",
+      "bytes": 1155,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/preservation.json",
+      "sha256": "8bb366a1cc5ea2d5052c210cbb4d20c6485d33db42734b4d3a0bba548dd8f3c0",
+      "bytes": 3834,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/static-dialogue-loading-review.json",
+      "sha256": "f90dcacfd53f5556ccfa85b2d601bfd41701bd44aedb3866d1253857a6ff6b10",
+      "bytes": 1953,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/static-dialogue-loading-review.png",
+      "sha256": "a1d46ebfd2a60163418b0013c65d993b80e04b0db12ac25e9d3f75748b325876",
+      "bytes": 668843,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/static-hud-loading-review.json",
+      "sha256": "e351a9245bcb32fc9dcc37743f7c05537e216e0cde61c8f1aa87629e9a71a981",
+      "bytes": 1800,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/static-hud-loading-review.png",
+      "sha256": "611c3b7747f6f3d89f4778ab24e1ae0535247407f57c1bbc602fa3343c941ca5",
+      "bytes": 79203,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/static-loading-loading-review.json",
+      "sha256": "1739c939612a11ae80099bdb572ae37bc2822f20534c81870d111b8e67a293c2",
+      "bytes": 2113,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/static-loading-loading-review.png",
+      "sha256": "a14f4322182a10598d62cbe475b54d8904fbc4b1fa60690be6d1c3f74e62550f",
+      "bytes": 2408832,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/static-main-load-loading-review.json",
+      "sha256": "013ca9168422951dea13d82c257c650cd6f9fa86fb55b17da45557713cbf6c64",
+      "bytes": 2269,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/static-main-load-loading-review.png",
+      "sha256": "5a811f0115e3d06f628d2b394a51be876c8ab943d93ebb10075c483753caace6",
+      "bytes": 3065838,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/static-message-loading-review.json",
+      "sha256": "e97bf936d6d35f26b7d9b5a6f0b60b0cf0d446f0fef4d97f5781d4bab64b16d0",
+      "bytes": 2101,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-loading/static-message-loading-review.png",
+      "sha256": "297b55cb30982d3f097262448ef47920bfff7ff832f3bea3a9000b828ef0eca1",
+      "bytes": 3401095,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-menu-fixes/inventory-visible-fit.json",
+      "sha256": "fba3c4719ee49837b857196edf867217c2f622ea954727c3f322aad78815d1c1",
+      "bytes": 1989,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-menu-fixes/native-navigation.json",
+      "sha256": "b47b4e8826f1a03ea1566fc7527f35484ad4c29d6cc0824c124159261c727881",
+      "bytes": 1825,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-menu-fixes/shared-menu-geometry.svg",
+      "sha256": "ad8e5d0115609566425bfca1f010cc3a1ab99d36eb73f8d53ede25be243c7fac",
+      "bytes": 12942,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-menu-fixes/shared-menu-layout.json",
+      "sha256": "e9a98d20996a9070aa454737ce92219996dadaf208b5d143d886bfa70f818964",
+      "bytes": 72715,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-no-scroll/native-unit-tests.json",
+      "sha256": "aa9e851b864ff7d3f5e0f5bbe970c8ac6958c09ddd457585b1bfa0e2b8025cd3",
+      "bytes": 2946,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-no-scroll/packing.json",
+      "sha256": "0ba7b267fae785ecf55afc357761e2e34e2820e40f36eabea3e7a84f0055346c",
+      "bytes": 792,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-outer-frame/background-seal-alpha.json",
+      "sha256": "1c634e0eb9272fd364822a4314a4bd1c28699d213582753df9985f692b1ef556",
+      "bytes": 3098,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-reference-tooltip/static-tooltip-content.json",
+      "sha256": "ecdfa8b752301cd20416137d74ba747a149d4cd1c00ed995cbaf6cd0c305c1dd",
+      "bytes": 8491,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-reference-tooltip/static-tooltip-content.png",
+      "sha256": "5eb1491f59e0eb7a68d5538621c81c43717e6d9050a217b888aeb246ab20afd2",
+      "bytes": 408457,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-reference-tooltip/static-tooltip-content.svg",
+      "sha256": "e14f3017fdbd2a95542f83b3df8088b762cee04fc6a310267eb4352ac687023e",
+      "bytes": 5421014,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-reference-tooltip/static-tooltip-scroll-end.png",
+      "sha256": "ae15755126dda39beb7267b66ae222078f0b8fb7ae8083acf01c5fc9800cb521",
+      "bytes": 213735,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-reference-tooltip/static-tooltip-scroll-end.svg",
+      "sha256": "e3ffb86f7f108cad6758edc14b6d310a9a6e08ec731b9c07d3ef367397bd4d34",
+      "bytes": 5341300,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-reference-tooltip/tooltip-native-contract.json",
+      "sha256": "0b10cd3adabb5da6808945445982909dffed30034322c76f925bd8526724a8ed",
+      "bytes": 1177,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-reviewed-tooltips/static-tooltip-content.json",
+      "sha256": "b1570311cc634ed4e48c43fbdd3d19265e41be7c93357116e7737edcc359a301",
+      "bytes": 50958,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-reviewed-tooltips/static-tooltip-content.png",
+      "sha256": "ac2ea922ad351e2a1412d238939e0a07ead99fcb8979f7278af75d13b579c399",
+      "bytes": 345238,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-reviewed-tooltips/static-tooltip-scroll-end.png",
+      "sha256": "3195ec203b5f8969d2d94bd023d59e2b1f74c4678db59f2c027c3b4106d32d7f",
+      "bytes": 228501,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-reviewed/fog-native-review.json",
+      "sha256": "113f14125a1995a3c07a1a9265c0f812d8b60e1931cc7bd6882c651d922f24cf",
+      "bytes": 375,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-reviewed/fog-native-review.log",
+      "sha256": "9067ddd324233b1cc6a7feaf08305f3706704dd6d86fec8c96e63b8b767427df",
+      "bytes": 267,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-reviewed/menu-review-tests.log",
+      "sha256": "bfd8feabfbc9d06c8d96a49f74a633cccde565c931e9c1805253fca33b43af57",
+      "bytes": 1035,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-reviewed/portrait-fixture-review.json",
+      "sha256": "bdc06e7c04e859359265c6945e62d56dbe0c1899b871500907085174a73906ac",
+      "bytes": 278,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-reviewed/portrait-fixture-review.log",
+      "sha256": "775aa53268f44a782cd0458ddc291784a8447ba2145aa6610f8f9161c197f38d",
+      "bytes": 170,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-reviewed/preservation.json",
+      "sha256": "892bce74600f402c3887053e9c0357fb41b5e160bf26f6ade0383e960ee822a6",
+      "bytes": 123,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-seamless/integration-tests.log",
+      "sha256": "aa77ae10328d18cc81429bc08cb97320cc9023236b2ab10b2b714085d46baa3b",
+      "bytes": 14823,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-seamless/preservation.json",
+      "sha256": "d5f31e2f6c93bf704c837cb955ea063d131ec559300463e4e5b460f3e6f1949b",
+      "bytes": 161,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-seamless/preview-sync.log",
+      "sha256": "dec9ce4a9fb0067b8306fda7ee16fc26d90fcf502ebdde9d407235df74db32a9",
+      "bytes": 2798,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-seamless/scaleform-rebuild.log",
+      "sha256": "f656543d729fc6ab8ca02952f468cbe5a39f8ba7dd3a34cc9123907fc9dae0ab",
+      "bytes": 17879,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-seamless/tooltip-preview.log",
+      "sha256": "a0a6040a8ef5a55024b0f0210dcc7bca5878793dfef3b4266f03bf7dc0bb5c6c",
+      "bytes": 286,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-seamless/updated-art-tests.log",
+      "sha256": "2a544b1f66eba22ac3eba1f2a1eb85c9ac72817e6cd582061c58af157b07205d",
+      "bytes": 3122,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-seamless/vanilla-map.json",
+      "sha256": "bb64fea0d8d26fdf29890cf9f7f904575465efe7346e55e94c6947f3e4539368",
+      "bytes": 2396,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-shared-shell/scaleform-implementation.json",
+      "sha256": "aa12d6183aea42c1109eb50f7c0f553dad85fec6325ccf2a6b1b6cbe58db719a",
+      "bytes": 1262,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-shared-shell/scaleform-shared-menu.json",
+      "sha256": "142d8d35fdf3750a02a0d67ea90b744b1b5f41337fdf4de8c281e3dc220d130e",
+      "bytes": 634,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/approved-reference-frames.json",
+      "sha256": "869d742097085a741460bfcc8fd34c0db394c0b97b2966628c850a8f9d08f135",
+      "bytes": 3069,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/approved-reference-native-checks.json",
+      "sha256": "82195eb1eb413322ac99a3ba31dc83de195be9745badd559b33b078cda28727f",
+      "bytes": 2884,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/approved-stats-mask-proof.png",
+      "sha256": "623860ce774ac4efabd45e23ebe34e03c9ed8046141260b66eb969c4226dd9dd",
+      "bytes": 918938,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/approved-stats-mask-proof.svg",
+      "sha256": "7fe6de4e0d0119c074ac719b032e59c7b731f618d68c8824d602da920d121a70",
+      "bytes": 4674476,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/before-ui-fixes/BUILD-VALIDATION.md",
+      "sha256": "8f6f4a55a4d2cafa1d1219af84946f5605b8aa139a97a8c5583ddf0501dfa17e",
+      "bytes": 3240,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/before-ui-fixes/scaleform-build.json",
+      "sha256": "7c958e0d1aa691bb5399d4ddae40708e2cbd7a8bdd38f4f0e3ade6042d65fa33",
+      "bytes": 20130,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/before-ui-fixes/verification.json",
+      "sha256": "6aa572fcbaf2dde0da513bee890f4ff0ca661291174a5ef2e768a2ea4fb34f17",
+      "bytes": 3392,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/combined-preview-tests.log",
+      "sha256": "e738e8fb025475f6fdc40f5faec8c41be369b246179e877fa0036d98cb7278f2",
+      "bytes": 4157,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/exact-outer-frame-r79.json",
+      "sha256": "1d26a6c57676f3424be6811e6c037c2eec616db793f9c6ef912f75b187fdb218",
+      "bytes": 2849,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/frames-scroll.json",
+      "sha256": "58250eef603075fe68b488f97ef7c7e02a2b69101c9544866d08d5002ee8d397",
+      "bytes": 2134,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/loot-tests.log",
+      "sha256": "09376337249225aba4c7ee11534aca2e1924d935e746da006877d4e1f1fd9d56",
+      "bytes": 511,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/navigation-owner.json",
+      "sha256": "fa9edef2eb3436e030991fe105c1b813ac0ac2cfe51955b1e5ea05ddd1a0ce6b",
+      "bytes": 365,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/preservation.json",
+      "sha256": "030615a8e2fdc28c67eef0d61cb9b60c76a43f02cc55ee502e4a9f063ebc2e08",
+      "bytes": 516,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/preview-sync.log",
+      "sha256": "d5ef4fe72cc823956f48472d7fef5e66a22913327c460d998e07d99d387536cd",
+      "bytes": 2798,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/recovered-silver.log",
+      "sha256": "9c23a5f45d09c1931d8c1d151fa672a6d4fb6abaee6712e880211ac74a05c55c",
+      "bytes": 278,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/reference-integration-tests.log",
+      "sha256": "2f873a0cf13044a8beeb310481f16be7228cf824e601f60a3873e8e1573f1c45",
+      "bytes": 4681,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/scaleform-build.json",
+      "sha256": "4f3e87ba0550a76843d30333d17e8354d64699ce9cf1cbe54ccaa8d8b602575a",
+      "bytes": 18602,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/scaleform-outer-frame.json",
+      "sha256": "9e720608506420a8ad92e86fcd3fd8b97738a0e20cbbbb1cbf344c407a109afd",
+      "bytes": 1848,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-fixed-cells.json",
+      "sha256": "28754c7848b77b382e71ad0f53903791596700aac00f2dd2fe21b1a142255598",
+      "bytes": 25765,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-fixed-cells.png",
+      "sha256": "4a45385b21005ce5eace6c9309b4ac15e2e0e9add022dc71e9ec04f792fbd4fc",
+      "bytes": 3146361,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-fixed-storage.json",
+      "sha256": "dd5b6acfce0a2a1937b7b5892bd6751c2f8e0e1910b3a6e623f39db16aa20909",
+      "bytes": 40532,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-fixed-storage.png",
+      "sha256": "77b15e0c6200e3875a0f61e376387217450050a7bcb0bbdbe1330b76ebdaca3d",
+      "bytes": 3577814,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-frame-fit.json",
+      "sha256": "fc498852a0f637b3234e620a7af3857e06658372ed86495b8c99c634b4905384",
+      "bytes": 17757,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-frame-fit.png",
+      "sha256": "740d2d263615f6be3662157568500a0e4e02074d719c15978be706d57bbca54e",
+      "bytes": 3616336,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-frame-fit.svg",
+      "sha256": "14f31b9a37229ee6d12242a914f6ce2182cb4cde99657c13e729eabfa39e998c",
+      "bytes": 23024170,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-layout.json",
+      "sha256": "1e8923e7e91ed84f1d76ce392ea1022822d4c557d61d3fe7ed5a4909eb5695aa",
+      "bytes": 12262,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-layout.png",
+      "sha256": "bd89f07768ff6159991136562e620bd0848b5d9040ff55edaa7f98002b423bfe",
+      "bytes": 2417170,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-layout.svg",
+      "sha256": "c1a333deb817dc92f49b75be3957d010dc8f2d1e3901a67d25aa9c880a07c831",
+      "bytes": 25657331,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-paged.json",
+      "sha256": "6c75b9ea0b62263878fff972cefae7d5c3fa9c9a7c83027c07452a05b28faee5",
+      "bytes": 25732,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-paged.png",
+      "sha256": "e51ca19c5e93fd988de1af3ffd825127fdb14daeb8618db039e456a74837a442",
+      "bytes": 3213619,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-paged.svg",
+      "sha256": "a963fc476d94adc19850c04adac4ae0bbf2fd3377776422a26417ef47502a1ea",
+      "bytes": 20400159,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-reference-restored.json",
+      "sha256": "0fc5b6e58ee11bd21f44bc12ed6224a7d885f4ca044f5c8a1968bc7e8f518573",
+      "bytes": 16913,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-reference-restored.png",
+      "sha256": "6f6ac4605fabfae8dddbb2cd7f6cd5f417628014b86ca6f0e0cc5cde038620ed",
+      "bytes": 3680516,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-reference-restored.svg",
+      "sha256": "2646894ec9a0dd8e55c23e48b7d04d931a4797209283179522f00106a228ae64",
+      "bytes": 21264789,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-reviewed.json",
+      "sha256": "170796a475421f09456fbe08162789bd3843f4043216a8b377e2e97aef8061bb",
+      "bytes": 26971,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-reviewed.png",
+      "sha256": "88fb706003fa12de917b900954a4ae71efa758c93f431a414e707d1837173883",
+      "bytes": 3903782,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-storage-pages.json",
+      "sha256": "01f7d1e2c9a186f570221351df5769112552b5d7c8dce8cadc279afa19c56d15",
+      "bytes": 46019,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-storage-pages.png",
+      "sha256": "ea8136d539942e13eed980c639793f06da52b5fb54f32028621b4dc3851513c2",
+      "bytes": 3680012,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-storage-pages.svg",
+      "sha256": "975fca28f2459a2ca25c0ae40bf6681696a3d94160ec89dcbc7a727b061bcf0c",
+      "bytes": 26413971,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-journal-reviewed.json",
+      "sha256": "da387694440e06a208918cd79a0b2f7da707adba0c5a04abb2e7135fa8769b73",
+      "bytes": 2291,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-journal-reviewed.png",
+      "sha256": "7aa9ccc71a93405f33a54196a4f6c362306939c8501ed06d9932de77e507d923",
+      "bytes": 1308017,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-stats-reviewed.json",
+      "sha256": "ee30be50a4d74c22fd91c1a6c1b3f234ab8b8543962bb146ea1a85cb04b52997",
+      "bytes": 2289,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-stats-reviewed.png",
+      "sha256": "903356b4aca698923240cf94068ec77b36e5aea7cccf998f02d170318d017f46",
+      "bytes": 1320625,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-system-reviewed.json",
+      "sha256": "ac21b3f31af58c04615535191e0afc733558f0721ef99327c71254e707271468",
+      "bytes": 2290,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-system-reviewed.png",
+      "sha256": "a743a4155c455591608a88949fcebbe75a89fe44f140bbf217b9ca1eddb61f73",
+      "bytes": 1282410,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-tooltip-content.json",
+      "sha256": "6593ee10f9f448006c56238894ad4059f2dbbfaad1afa02e43e637ea1996d0bb",
+      "bytes": 8413,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-tooltip-content.png",
+      "sha256": "7ec0d89533e56bac599f4f88bf5464b64bace15c9c513d79f27d118617f15925",
+      "bytes": 1364753,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-tooltip-content.svg",
+      "sha256": "13a98b53d73caad62434360d1511fae96ee5270656dd63335024d2116f09245f",
+      "bytes": 7657195,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-tooltip-scroll-end.png",
+      "sha256": "d4458c0d69ab74be122e8225497f5663c9584c56cd6acfd98a353c06ec8b7bf7",
+      "bytes": 1193027,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-tooltip-scroll-end.svg",
+      "sha256": "a4cd71af565024f73869275384b83c027ae9f65aaaffb27a889fb3d4b3c44820",
+      "bytes": 7564719,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/stats-identity.log",
+      "sha256": "84edffd1aac4882c34215aaaa0d520e1c1ce53b6bbd73119c071a46ed0ac47c8",
+      "bytes": 187,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/texture-audit.log",
+      "sha256": "e45caf49bec3577ad9fcae7c07f2f118fa37aaa1fd03d57ddd301cac26c24d05",
+      "bytes": 87,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/tooltip-fix-summary.json",
+      "sha256": "40cc86f592049c72d6b72ed1b31e66b30f028e344b15eb34432bf89fb5ccab47",
+      "bytes": 863,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/tooltip-native-contract.json",
+      "sha256": "b507e6bb3cdccf3dc95b1d0b8db879e6ba698c10daca8c9f63e19c28008387fc",
+      "bytes": 1160,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/tooltip-tests.log",
+      "sha256": "536d62cef3e4ed0bc9f1b12bc9c1ee557c2b372e48dcee8a2680544e0afe8106",
+      "bytes": 1419,
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/BUILD-VALIDATION.md",
+      "bytes": 322,
+      "sha256": "28adb142a9ef758165a592ea70adf06149eb5eef37f685f9af5d3b5f7f8e4f41",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/OuroborosBackdropTests.compile.log",
+      "bytes": 357,
+      "sha256": "63f671731c5b7bce8acdaa2c944447d30a9e38bce7144ee9fc621ab1c38d89c9",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/OuroborosJournalShaderTests.compile.log",
+      "bytes": 258,
+      "sha256": "9cd8e9884c07be7602e4990f3d73b4d1366f2107d4713b6bf47dab74aa5622fc",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/builder-frontend-tests.log",
+      "bytes": 17111,
+      "sha256": "2b8a04b8e990b6d1d94acebb8a71ab173391021c3bcec0d13b27e7f4d121a84f",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/compact-assets.log",
+      "bytes": 668,
+      "sha256": "c46f04978499a8e800b2a45058ba0993e7af466d4eb5f8b044d8ef86e472e929",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/compact-validation.json",
+      "bytes": 668,
+      "sha256": "c46f04978499a8e800b2a45058ba0993e7af466d4eb5f8b044d8ef86e472e929",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/delivery-check.json",
+      "bytes": 719,
+      "sha256": "9ad624ed44224a8e52de008a927d4422083f59a07bc4f6a122c7d1bfadc08c91",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/delivery-check.log",
+      "bytes": 719,
+      "sha256": "9ad624ed44224a8e52de008a927d4422083f59a07bc4f6a122c7d1bfadc08c91",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/frame-library-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/frame-node-tests.log",
+      "bytes": 723,
+      "sha256": "2b40e3f39aa8d9c139f4b364887cfd8183de532ffb1b98a9078ea2eb643a9400",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/hud-preservation.json",
+      "bytes": 226,
+      "sha256": "bad633352eaa2ed2d6212724ace2c01791b68ae3ebb2a0d571f7eb317a18d903",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/installer-python-tests.log",
+      "bytes": 136,
+      "sha256": "59711f66de15cb460f85018dae882fd4ac5b8066d47530e98b605776cbe5859d",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/main-copy-check.log",
+      "bytes": 98,
+      "sha256": "d0bbd3fb4fcf80c9cbf5ce59bf4ce44bb927e9e40a6269d0b33dc8c4a94c4755",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/main-load-check.log",
+      "bytes": 282,
+      "sha256": "c45753e7c1a3d659f363319182888ecd64168b114b4ce4dc10761d724a0e1865",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/main-load-chrome-check.json",
+      "bytes": 990,
+      "sha256": "d2d1d21193013e96ab0f6abaf9e9589f1d0b9cd30fa114114c202d744835b163",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/main-load-chrome.png",
+      "bytes": 241992,
+      "sha256": "e704a5c2873691f56707f21597daabac7c1d25c1accff913435b6b4e0bc2d1bc",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/main-load-chrome.svg",
+      "bytes": 4144,
+      "sha256": "e143264a6594847258b2dd2bd362b6bac15c5f72df5ec56d51804370b056a35c",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/native-builder-checks.json",
+      "bytes": 4467,
+      "sha256": "2aeb79ac3bef1f4471a86b90f157b5060cfcbd00fc98dabae2a6331d5255abaf",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/native-gate.log",
+      "bytes": 1491,
+      "sha256": "1d884460a575f70533c65fb336a563121ac982dc0ff59e946fd55cc0d19f5d50",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/package-check.json",
+      "bytes": 2584,
+      "sha256": "604e55e598f0101bcf2bde12c1e8ad58ee307e1f3a6c677e65ac1ca08739a10f",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/perk-vitals-check.json",
+      "bytes": 1116,
+      "sha256": "45dbfa94db95cebee25150b595c6540d2016e4021cd9dc2cddf288673518df88",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/preview-sync.log",
+      "bytes": 2692,
+      "sha256": "7268c356a6a19d31a4418eecb01d35d3bfea7d0f66c33fae9f3031d01c2fd123",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/recovered-inventory-assets.json",
+      "bytes": 5094,
+      "sha256": "ce8921174364e0f1c47e830ea365470e969e0166e66e9cc7eb26a7605d5379da",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/recovered-native-checks.json",
+      "bytes": 1754,
+      "sha256": "36aeb8ec684083506b8fff39cffd6f4bfe6a7ae4d2ec00d0ae502b5a10f80d72",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/scaleform-build.json",
+      "bytes": 18293,
+      "sha256": "648fd935aa728a60da66556728d60ba9d628cee87d300b98193b8ad8a8fb534d",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/scaleform-build.log",
+      "bytes": 17641,
+      "sha256": "18164b50f4b56a06429f0571e26c9765837cf83b37b05023a113a92edd3693c2",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/scaleform-frame-contract.json",
+      "bytes": 2609,
+      "sha256": "1cb83e02b4ada3ec6d41c5d7235d6410628ddbe43aa1b450224f43f080b323cb",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/scaleform-silver-contract.json",
+      "bytes": 2229,
+      "sha256": "ee2d70c49b1fdb33603219f0f1ef5fd11d45a9caa432363537c927c39d0250c0",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/scaleform-silver-contract.log",
+      "bytes": 146,
+      "sha256": "7a18f600e43cb13e9a94d0fbe7b79545856e8605281494feb3f0a2a59fc14c76",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/silver-assets-build.log",
+      "bytes": 654,
+      "sha256": "dedba1d5bdc74c825c5cd41b677b946e73c301cf36d37d329aab8b01f7f476a7",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/static-inventory-layout.json",
+      "bytes": 8308,
+      "sha256": "c4f2262709c890925b92cd6f0849111420b8e2cded54c093f876f65de794aa7c",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/static-inventory-layout.png",
+      "bytes": 2415766,
+      "sha256": "0e805a3981c2b01fa2ff39f35e379362ade31324dbcb3611df1b14ed0d77671f",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/static-inventory-layout.svg",
+      "bytes": 28165381,
+      "sha256": "9280d3471653e97e08c84c121a2818b154c6174b5756aee26c988040e70e5e42",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/static-main-layout.json",
+      "bytes": 4735,
+      "sha256": "523991bfa54fad3ca1bdf0fe1d1f354a0b1aa58ab639a517246062189cf2c72c",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/static-main-load-layout.png",
+      "bytes": 3719674,
+      "sha256": "c127640f5794578fe64b259aa511d0d4f146c6b58bb3c57facb2e505c9fbfa3a",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/static-main-load-layout.svg",
+      "bytes": 15773105,
+      "sha256": "274172cfe202c1ba2ee5045ef7d8c13d93c691836a76a1fc43e0ce2a4431095f",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/static-main-menu-layout.png",
+      "bytes": 4050392,
+      "sha256": "c8541ba948bddf7d17307781badb9341e1602e6d5a01bcd503a1fffcd5a62477",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/static-main-menu-layout.svg",
+      "bytes": 12869970,
+      "sha256": "71203f4a5fabde1831049dbbf4ea219428e7784ecaf1ec280a4c482349998223",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/storage-heading-check.json",
+      "bytes": 889,
+      "sha256": "211f784529c0f82eb1863396130942b8fbb0a01669c531df35179e9c5ebafbf5",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/targeted-node-tests.log",
+      "bytes": 1284,
+      "sha256": "8713ef7ee2bd1c70e4af832cca2ba6920f9075a4bbe2634dd1bc31e7c6058796",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/texture-policy.json",
+      "bytes": 523,
+      "sha256": "14ad0c384a4f7d45abe3b861e25e003a25baff763ad4b23229f5bb7111ef1489",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/title-reveal-test-audit.json",
+      "bytes": 2403,
+      "sha256": "59e11068b163c76480febd707ca920324eb3bbe24c324e3c8f39bc12b2fb5d36",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/tooltip-artwork-check.json",
+      "bytes": 2807,
+      "sha256": "b361c0e2c56185840b69fc2a686fc8415865f91c6f17266276f9d40ecb7583e2",
+      "previousSha256": null
+    },
+    {
+      "path": "docs/qa-r79/verification.json",
+      "bytes": 4838,
+      "sha256": "db57972da4f024f1c7ff6fe9b9ba5d2aa04da1aaed861b70296fcd76e6cd0c0a",
+      "previousSha256": null
+    },
+    {
+      "path": "installer/fomod/ModuleConfig.xml",
+      "bytes": 60585,
+      "sha256": "41d30328871693fb3f8a755db1cdda684101cb5a17fa2ae7aedde4b670d53257",
+      "previousSha256": "4fa6b241e5d08b6dcc3d2f87935f3aa3c50566df2dbfc7c121c20bdb93fa63ce"
+    },
+    {
+      "path": "installer/fomod/info.xml",
+      "bytes": 1062,
+      "sha256": "48efc465760d76ad3469eec9b1b6142e8f8fa1484c04c665e0395b3e134d9296",
+      "previousSha256": "386036281339651e320a7c147affadf57b983cbec6fa64be19a6b4901cf62b12"
+    },
+    {
+      "path": "installer/options/material-crimson/Interface/Ouroboros/compass_left_r30.swf",
+      "sha256": "5fb8171aee0aece9a286e0b99bf9aaf49f56f83bc8fe9af6deb258d32fd039cd",
+      "bytes": 1067421,
+      "previousSha256": "b7eea47a3fab1c062dcee937b0c74a02d9e6cd3826604da138f4a07d6aa7721a"
+    },
+    {
+      "path": "installer/options/material-crimson/Interface/Ouroboros/compass_rail_r30.swf",
+      "sha256": "9a522b9199e47956b6417f3ec17b3c90c638defd8b5cea46a7c67858b84998aa",
+      "bytes": 1067426,
+      "previousSha256": "df590fb5186ae766ae44539fae208ac54461cc9d2974f9b9936edd2e417dc2ac"
+    },
+    {
+      "path": "installer/options/material-crimson/Interface/Ouroboros/compass_right_r30.swf",
+      "sha256": "0fe0438b75acefa4850abc47aea8ff7bf17754bf3b13983cea33d882ec3c7c76",
+      "bytes": 1067423,
+      "previousSha256": "594b4cb72a3be36004c795a570b3df06f748b967c12b984e34ef269ba2e892e8"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/compass_left_r30.swf",
+      "sha256": "5fb8171aee0aece9a286e0b99bf9aaf49f56f83bc8fe9af6deb258d32fd039cd",
+      "bytes": 1067421,
+      "previousSha256": "27de2db2ba2162c7c5ef3574be46990dd1c968364dac3a14590ab329e592ad55"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/compass_rail_r30.swf",
+      "sha256": "9a522b9199e47956b6417f3ec17b3c90c638defd8b5cea46a7c67858b84998aa",
+      "bytes": 1067426,
+      "previousSha256": "e7d3c52d2d341b9ad090c96d9a0b93085dafe92008b73355e2540bbe26d99491"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/compass_right_r30.swf",
+      "sha256": "0fe0438b75acefa4850abc47aea8ff7bf17754bf3b13983cea33d882ec3c7c76",
+      "bytes": 1067423,
+      "previousSha256": "7bb024acc46a44bdb011dd26f97b6ac9409c40dfde27583fd496ce521e874968"
+    },
+    {
+      "path": "native/GridInventory/CMakeLists.txt",
+      "sha256": "1796983482701a794db843b6a1f18227d095a350bb4ccafa221389eca6fb0485",
+      "bytes": 24475,
+      "previousSha256": "6ff04bc0ae4f98c63f68a07a1bbf9198951b256e093230a552a045d7da053efe"
+    },
+    {
+      "path": "native/GridInventory/src/game/OuroborosParty.cpp",
+      "bytes": 23971,
+      "sha256": "64b620f1caa4076e218c356883141e9975ee6bdf4433713a7926cddecc3a327b",
+      "previousSha256": "f0d7f67a6a51910249d464960099d9cb969b3d65c33caf8111b0d02b303191a1"
+    },
+    {
+      "path": "native/GridInventory/src/game/OuroborosParty.h",
+      "sha256": "e735b180c277133bc226ef4952ecf999729574008d681c59dc534dc10a4fc9ff",
+      "bytes": 1639,
+      "previousSha256": "864b8968ae1cdb64e93a311fa8741bfdcd3c1a891a134009fa4d027a036f62c5"
+    },
+    {
+      "path": "native/GridInventory/src/game/OuroborosPartyRules.h",
+      "sha256": "4a3afe48744f5d3cac5bb14e4a03546e3b61b28d563d21596b85cb80e88c66b0",
+      "bytes": 2752,
+      "previousSha256": "28b261983e7579027c18edd48994235e18026d9d144c01efc68d1fdc722a7ba3"
+    },
+    {
+      "path": "native/GridInventory/src/game/OuroborosPortrait.cpp",
+      "sha256": "1a3a66602a37ec70accddafd172520ef6c205273c6fa844bfa39efb4d86e0137",
+      "bytes": 13465,
+      "previousSha256": "483885ff692238c676be3c45dc67539543371a9547f4dbcc11f8b0a12d17b7c5"
+    },
+    {
+      "path": "native/GridInventory/src/game/OuroborosPortrait.h",
+      "sha256": "551aea9f0b4560cdb876cddd6ec0a17b8173c205b0cba0dfa3c35a18eee5cb38",
+      "bytes": 1066,
+      "previousSha256": "fe7386362f54b5cd89110156cee0e0e7ad88da68471775903ee59aaa1a2dda32"
+    },
+    {
+      "path": "native/GridInventory/src/game/OuroborosPortraitGeometry79.h",
+      "sha256": "eabe2c45b19fb7c2f1a622397797234ff973951868dcc2a5ad408d0d4074be05",
+      "bytes": 2286,
+      "previousSha256": null
+    },
+    {
+      "path": "native/GridInventory/src/ui/Grid.cpp",
+      "bytes": 1091295,
+      "sha256": "58f25e33ec6773e3a5a8894cce0f98eedf45fc94c53df0df01d87addf9c51edb",
+      "previousSha256": "3a69c51bf4880f40a660e40ac718d3b79be74e2b17fecc863acde95a3503bd34"
+    },
+    {
+      "path": "native/GridInventory/src/ui/Grid.h",
+      "sha256": "a27885b23bb0261a7f1dbcaa4deca05fa26f1bdf211650cc390e867a8fa5fb83",
+      "bytes": 77325,
+      "previousSha256": "9bd815f4d45c694c197b32a9a333cb81a9291d3dfb724133f2d4f2c528f256db"
+    },
+    {
+      "path": "native/GridInventory/src/ui/GridMenu.cpp",
+      "sha256": "1189c10b504a8d312f9e77f3f3b133a8e503f386aa3cbf8c97f2226f68e05387",
+      "bytes": 29388,
+      "previousSha256": "9d6cd9028d0124009960910c165159b3656d2f3978494a12e984f3eaf910ecca"
+    },
+    {
+      "path": "native/GridInventory/src/ui/GridSortPacking.h",
+      "sha256": "6b3338273b5f943507a03974b126a9600ea910f6a740f6acd79b057b11443b00",
+      "bytes": 3594,
+      "previousSha256": "e124ade0a06a04e1315c22b1f2af2ff1ff8518dc7714fb6bc548b0c0b81b1e32"
+    },
+    {
+      "path": "native/GridInventory/src/ui/LootBarter.cpp",
+      "sha256": "805eea45b01f9bb0010f22bf8369d89d7d008e981ee9a55f1513840bba98501a",
+      "bytes": 413039,
+      "previousSha256": "f0acef0614dd96d6b984fb4b5c0465419bcdf8e580072ff2606a12484077d1bb"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosApprovedReference79.h",
+      "sha256": "82dba95585b8fc81ebe2be495a4a374689d3c1ae96c61ece6b1787024eb40109",
+      "bytes": 249678,
+      "previousSha256": null
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosApprovedReferenceRenderer79.h",
+      "sha256": "c9fe80544219e1b796525c32859def980b683d762922bb20c43c0fefc8ce593c",
+      "bytes": 3651,
+      "previousSha256": null
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosConceptInventory62.h",
+      "bytes": 11053,
+      "sha256": "5409741374871cd33794ec94735da2f02a4dd9e149571415959a644b8588f5b1",
+      "previousSha256": "71beb2cf1ed1a38b8b02ba329d6c3cffc2d9d42d57f31cbe19486c2bc9fefc97"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosConceptNavigation62.h",
+      "sha256": "4a5595b8de8f30d97706b5231a4a639fbd0889bbaf0eea0fc48fb092ad5f4556",
+      "bytes": 5854,
+      "previousSha256": "9f5f1d43bf61615f0b9cd46ba91269d418d0565c6da2f03013cc47ef3aea8ab4"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosConceptWorld62.h",
+      "sha256": "f0ae7e27025a3757f2ed0eb239e950e373a46a29ed3f3e2761cdc225546d1c7e",
+      "bytes": 13571,
+      "previousSha256": "a5be4880efe4093f4342e1aaad09cbe694ea1c06aff5f79f56c34b77ff02e650"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosContainerFocus62.h",
+      "sha256": "f044115c8818dfbffda446e2507dd70876d951b01ed55d1842e071f626487cbd",
+      "bytes": 1833,
+      "previousSha256": "546ca0675903324f1bd6fbe23e85d9e19fb57f64bd5132b2cfc01765d953752a"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosFocusModel.h",
+      "sha256": "edd88fb81e4aac7f010561a0c425a166dfa57bbb062d997c4b6e074b57d6e01e",
+      "bytes": 6653,
+      "previousSha256": "515f81574698b13204ea1594366d78d5f695a3d9ce4afb69a43c3391bdabdeb7"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosForged.h",
+      "bytes": 7890,
+      "sha256": "cd503c3a1d36848853a88fb73b98a1adee9ad7370ee83576883de365c898f19f",
+      "previousSha256": "1d7d26795ed660a4d15fb4ae9378a722e8148fb697d0928b7b338a674678d10b"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosGemTooltipFrames79.h",
+      "sha256": "a994f6bbf89d03000e406732133486948c35891a911c41ecaf3770edab730822",
+      "bytes": 28327,
+      "previousSha256": null
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosInventoryFit79.h",
+      "sha256": "d9333cb9f5da791c455fa23aa4e4db6a8577499521cb2cb53572c70fab68c67f",
+      "bytes": 800,
+      "previousSha256": null
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosInventoryLayout79.h",
+      "sha256": "0f8145e16970a7c989657cff368c6bc4a311216fb679801b8269ada21ef38535",
+      "bytes": 8448,
+      "previousSha256": "1a76a3d71b190dfaceb1bcef82e1f481130d8f4c2906c2786f125a25f226a71b"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosInventoryViewport.h",
+      "sha256": "503ee65cfb28635db513be08f97b2311176ef1ec7db8a9a7c889465d715b3b7d",
+      "bytes": 4578,
+      "previousSha256": "aa737c44fe7ababce948c0a600ffb2b5dcd3d685be2868f9f8e07e4f0ad15a15"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosItemTooltip.cpp",
+      "bytes": 15871,
+      "sha256": "e454a270e9fa9bc0ff55d9de0795fab8f3aa2779f337f28e475f28403072a756",
+      "previousSha256": "66b2d5b876705eae27cf2ed3808c4478a03e11eb11d340cbf067eb71e497aa2a"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosLayout.h",
+      "bytes": 11106,
+      "sha256": "de4b22ff6876b3bbd473670485173d9a2dbc94e4b7d954d96b51f7c27f56ab1b",
+      "previousSha256": "32628d96bc71ae1128b6959b7a2ef7588c8306cf204701dca1263963ff6a7eeb"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosLoadingBackdrop.cpp",
+      "sha256": "e3ac8ad70f2e62e099469e15bc81d2ef83aca7cd8dbe3c3ccb1297618644eac9",
+      "bytes": 11952,
+      "previousSha256": "ea0418369a005bff0e807df8aa506c53f0540fe2a37deae073f7c8d00a21cd70"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosLootFrames.h",
+      "sha256": "154289bf0c488e8acfbbb4726cb3d6020b70339da14ecb619a7380eb3b595660",
+      "bytes": 5177,
+      "previousSha256": "df2baee3039fba85831043dbbb8f4201f89157dec0046affa5d2a149ea1150ab"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosMapContainment79.h",
+      "sha256": "6b66ba0085cc248985b48bbc9e7e49174f73889a9c6ff49663c1dc87c2dfae91",
+      "bytes": 1178,
+      "previousSha256": null
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosMenuController.cpp",
+      "sha256": "24031505390381524dae3fa2873c468f63c6869da81f0d90c916b0b2d6a51881",
+      "bytes": 36380,
+      "previousSha256": "391e2cfba89fc0eee2d4ee68b99cfe478ff71d083cefa1945347d1edb98bcddd"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosMenuTabs.cpp",
+      "sha256": "702614e0dc01c73b43e219603f38581544eabb49c1ad5d85834a2574d4f8a38c",
+      "bytes": 7528,
+      "previousSha256": "a02b92812a7645a0a6f66abf05482bcba3fa791c722e4227cf6e632dc6759df1"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosNavigationRules.h",
+      "sha256": "14c62a1107c661a40015c9520dfba61cccb7632067efd2d05e49ef646204b2a2",
+      "bytes": 5717,
+      "previousSha256": "affdbcaf288b787041c72358ca298ef6c76ea56d089ba01584a59f95c05d3ca4"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosNordicFrame71.h",
+      "bytes": 3002,
+      "sha256": "454d5818383ab5f6766c60f5bfb1ddff36bf85664c60471a8cc49a29606aab9c",
+      "previousSha256": "7b6b50be0bf3a4b996ee4da75749edc9875c999147b1e0705bc33fc7a1c6fb44"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosOuterFrame79.h",
+      "sha256": "bb44742bca690cf110ff95917ded3142aa4cc476f990bb475541da7c493a137c",
+      "bytes": 86881,
+      "previousSha256": null
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosPages.cpp",
+      "sha256": "1af1820db9505a8dafdafef950f26c8d9f54d4c7d6718839a3fb522e99978797",
+      "bytes": 119182,
+      "previousSha256": "fd0cfea384763f0553d4d6a890ca1a10e982bbf443592719d064aadfb27cbd8d"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosPerkViewR66.inl",
+      "bytes": 20400,
+      "sha256": "b22804c4bc88ff1048feed35fb4dafd9455799a8d81e8b0bb3eacaf490a454ef",
+      "previousSha256": "a972a3432920589466c3b61b867dbb79161ef80669b589238dd784f2bc93e468"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosProfile.h",
+      "sha256": "74c2499a82c1fbecf23edbd5f70ef9528c69036bfdd2055166bd388d924e7c11",
+      "bytes": 5259,
+      "previousSha256": "755fbcf7f934e6649d38c9849e36a9986b4bb13392b41a957fce7836f6810c84"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosRecoveredSilver79.h",
+      "bytes": 126118,
+      "sha256": "1fe9c630ad9262afb73c1afe30909f45a344cca069d9735c56ac4e005507349a",
+      "previousSha256": null
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosSharedMenuLayout79.h",
+      "sha256": "580ebf1d82fa91242e0cc9ce355d76449416bf688fa03b252bb6b831a3218049",
+      "bytes": 1847,
+      "previousSha256": null
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosStatsPanel.cpp",
+      "sha256": "16ee358194be7478078a01bf35b03519d8038b83bd7fc90e3b31924943010450",
+      "bytes": 15875,
+      "previousSha256": "d94ab1d944c755632f00e54193f81f830d801f2de4e99ec07ad6d9ed4cb515eb"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosTextureMetrics.h",
+      "bytes": 11700,
+      "sha256": "9ad33f8c6612b8548d250ebe21475883d26551bf617895b4d14a902ea88c25ec",
+      "previousSha256": "37912b5dbb58c03ec59242104fed1429cd9bb3d9f3352c5e45b402ac499cab36"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosTooltipArt.h",
+      "sha256": "714fc05a2ebe4a55864a4a2d07355d5d73e044e089421aac7d37cac497918a66",
+      "bytes": 638,
+      "previousSha256": "f24eb5544f0330e9276d1d1ad39459bf8712ce4a8001aa191973ac8ca68863d2"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosTooltipContent79.h",
+      "sha256": "fccc6635129e1c3364653a109a2d7a7537aa929f1df1be823d9c10715d200646",
+      "bytes": 10833,
+      "previousSha256": "db0281adde0fcbb82d9da2f85d65e2897ed8338b05464b27ca3c474e470e507a"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosTooltipLayout.h",
+      "bytes": 18249,
+      "sha256": "6c5f004df81ce2d54a50011fa2f9dd532181b769318d5ae16cb589b6b3e631f6",
+      "previousSha256": "324933dfc98bcfa9e593c4672b30fce89e117e381753d72ba9a4a3ff0f9268dc"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosTooltipReference63.h",
+      "bytes": 225618,
+      "sha256": "b982747f9b6d27e2bdb48867c61f88461c8860271f939604579edeef1a49ee73",
+      "previousSha256": "9d0e12f6f5ef286486d0c872bcd7c2a66e9dc6142a7a81b3affaa8f240cf30d6"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosTooltipStyle79.h",
+      "sha256": "e2f78a6222bed813c89e99ad0d04d8afbc8537173366318ada5d96f43ee31f8f",
+      "bytes": 638,
+      "previousSha256": null
+    },
+    {
+      "path": "native/GridInventory/src/ui/UIRoot.cpp",
+      "sha256": "e18a00b83769362530b98e198acdf6aa4db4fd3cf6032cae77843825f931e6fd",
+      "bytes": 393483,
+      "previousSha256": "7e332e5d48d9055a1a11e839e2a830c0fdab1b7eb7996066dd27d99e6123ec2e"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosBookCoverFitTests.cpp",
+      "sha256": "1b45b7713d6bde26c43eab1adde69c43e661f3b1fec821e6c9ab881017abb7c8",
+      "bytes": 12332,
+      "previousSha256": "880b056c2a994a4911fefdb1b314eb92f65475372ec10c4cd1c27cc434f5ae4c"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosCatalogueTests.cpp",
+      "sha256": "664c96710759a701a2cd303237be8b9215d416c64c7acbf1d9ddf23f34fc03c1",
+      "bytes": 1570,
+      "previousSha256": "1ada9d8e8dd94c5aefdc3e24ef704e0064a53b25bae79f8051060776831740c0"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosCharacterRulesTests.cpp",
+      "sha256": "f8ac7ce373fe11220e6415c1400a86f74982501d80cfd62a45eafe8b8a4260d8",
+      "bytes": 3691,
+      "previousSha256": "5f2826f482f7f8d2e627def0429bda13752b9f176cce5501de29d786b4bcba1a"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosCompanionNavigationTests.cpp",
+      "sha256": "ce5468c4d301ba9f90eeaf3b630a7383b3dd886f55f5532ba4fe04884bd9f079",
+      "bytes": 1669,
+      "previousSha256": "401fbca0ab2976383ed9364c82c6e3c124528bd0797c93ff330d187d89d7bb73"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosInventoryViewportTests.cpp",
+      "sha256": "b6a798654460ba1e81f172c9101ec3dd36c64ebc37e29ee259a54ade9bc4ab31",
+      "bytes": 1834,
+      "previousSha256": "e2e6cb87d5be0ce6291113a65f7028dc151a6f1efa9a92e645678dcdc458bfc5"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosLayoutTests.cpp",
+      "sha256": "06645d0f9a71c265db4846666c36f5a222ab34e83b0aa8e51fbf3b147f6c7a39",
+      "bytes": 9160,
+      "previousSha256": "f11621504694d055b757ba800a5619a51dea06d634768527ce84aa336eac4f09"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosLootTests.cpp",
+      "sha256": "7bee1ca80ea1f048d0bea1fa2ee3203d47d9d53eeb52afac58d07ffb8473b3a1",
+      "bytes": 6273,
+      "previousSha256": "23546d1d4d8475b670c0465223848c44d5d30cd0b460add3e4ceac8352cdf71a"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosMagicRulesTests.cpp",
+      "sha256": "4f9ded7abf07403c85fa25abadea90c4ac5e5e985831a97c961b81dad6340cd8",
+      "bytes": 4314,
+      "previousSha256": "8fca5a8275796899b5e5792668f02a8149f5e7d5b6b12d4e7d3c35e3200af6be"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosNavigationTests.cpp",
+      "sha256": "65fec3951a9f780e6c88a7f598abaff7b12759b91f28772131b658b0966505fc",
+      "bytes": 11406,
+      "previousSha256": "b57cfb2a46d6b13f44d69bedb1caefe7a6ad2f3d3bcbd483a1149b3b78686aba"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosNordicFrameTests.cpp",
+      "bytes": 4154,
+      "sha256": "c618980ff8ce8099de2a68c95539c6af6f5f9177387687c0f3016dce5f8693ba",
+      "previousSha256": "1568314e7c7019a71647ac0dbb90643720bd90a80b65ac742a799e9f96947b35"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosPackingTests.cpp",
+      "sha256": "76fb773dfae3dbbfac05ad73b81661fd99859dd62e91ef807cb847456858c76f",
+      "bytes": 4474,
+      "previousSha256": "446e3e40ac28f5533dd3f528534655b37e2e4d017bf7a2a0d5022241bdc81232"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosPartyRulesTests.cpp",
+      "sha256": "f9d53ec12de64b63f591838be9e8cff965b1ea06a34777d1dd13273313668e28",
+      "bytes": 1486,
+      "previousSha256": "4028bc7b668e7499c06cfa6b7c7f6ea25c5e5c8e670208732626a79125789d61"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosProfileTests.cpp",
+      "sha256": "ef69c40e1d5519a95049dab467aaa12f58e92c47c04a2ddc94dbe487734a1782",
+      "bytes": 7584,
+      "previousSha256": "2574c9937fc4033145db8e43fb302351423efa2deb5faffc9b4775eaf9147ca9"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosReferenceControlsTests.cpp",
+      "sha256": "068b12cb6da1afe4f18da794f3a33a553ef4b2603cc5b79e7679511b03856306",
+      "bytes": 6869,
+      "previousSha256": "05f8e3621d9607aa62e3d808941bda2cdebcfb17da79d1d7226455186017065c"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosTextureMetricsTests.cpp",
+      "bytes": 8148,
+      "sha256": "aee30b9e9ea305d3a4b062436506f60f2f253cf3a5335de9ab7ef6e60b0896e1",
+      "previousSha256": "75d933a1443fab254ca8c8e5086df7b84dd42074944c15d3caba07987f3e8ad7"
+    },
+    {
+      "path": "native/OuroborosHUD/src/NativeCompassRules.h",
+      "sha256": "ee0b7eff95a88a61e1f155454d442e451d5398813fcab770ad26681d78c23c0e",
+      "bytes": 3678,
+      "previousSha256": "f12b8ff3391140ee17a790e7e5e04a0c220c6de181eabc10ef510acc40374351"
+    },
+    {
+      "path": "native/OuroborosHUD/src/main.cpp",
+      "sha256": "b9e684600f5c234f5f309322b24b27051c54d1be41df3a53b762800e2b62dfc4",
+      "bytes": 81000,
+      "previousSha256": "6d7d502eb33c3413f84985965dcdcc2680127c4c2cf467b957e1d060c883e202"
+    },
+    {
+      "path": "native/OuroborosHUD/tests/native_compass.cpp",
+      "sha256": "df91c9a2d5aa195de1cc3f288f8d253a56dd0d1785c73709c7aae50173b0ccff",
+      "bytes": 4018,
+      "previousSha256": "71db4c43913b774589597f4e7d12fd7ced57e53db6b44c6d7f989b46d336ab78"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r67/tooltips/common.png",
+      "bytes": 718541,
+      "sha256": "8a8179b5691ee15439d7642266748c48ac7807abf1c98d03f10d6adf10dfa09c",
+      "previousSha256": "31e2d58d5190091d9fa67baa9378665d656804a23b89dc8d4efe14fd086b26e6"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r67/tooltips/exquisite.png",
+      "bytes": 835774,
+      "sha256": "9b2d0c40360cc07ab519058475b94082130000dcdd9340daf9536f8f73f1467c",
+      "previousSha256": "15b061135d02458089dc9ba8c681f31fcd16edcc272993c632621e632f1595f7"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r67/tooltips/gold.png",
+      "bytes": 842277,
+      "sha256": "e5cb24b232ecceca4803d9e1fb16e637a6e8ef4370495094c049d8d5e9d9cfff",
+      "previousSha256": "9e0a3676b441528d73b7243f1706cd4896d134e8cc8e92a411ffa536ee2db4d5"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r67/tooltips/rare.png",
+      "bytes": 914437,
+      "sha256": "0dd82cfc726cc415376d3822f6caffe23b6a134d7c4bc3ecbb9cc13c6390fa15",
+      "previousSha256": "fb31740ace9d1255ead26dd14dadfee1a8b8390d0e50ed232f855dfba4527718"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r67/tooltips/uncommon.png",
+      "bytes": 743487,
+      "sha256": "74ce474b8a1508521a4f151c7d6873480ccdbc26a9e89c479e84391ce529c8a4",
+      "previousSha256": "365b4e949f7980f99fd5ccdbdb81043cfb04018a47fafcf5fa3c5b9967255a39"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r77/frame-inner.png",
+      "bytes": 1721119,
+      "sha256": "64be7d8e3a1f49c6d5e15caa7b684e7ae767e86ade390900ae58ff8c3fdf64f4",
+      "previousSha256": "4521f0a7fd6e8a8216f485997aa2b10bd3d081e9e34b3b8ddc2022f1b517f7e2"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r77/frame-message.png",
+      "bytes": 1051797,
+      "sha256": "d56abbe7f5ccfc62f02727ca83329af8587cd023efdc8c1ace239cdb982bad01",
+      "previousSha256": "ba63be512f2616324e68e764eb8886583c6120ab5894b6d7f910d95b937484b4"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r77/frame-outer.png",
+      "bytes": 1051797,
+      "sha256": "d56abbe7f5ccfc62f02727ca83329af8587cd023efdc8c1ace239cdb982bad01",
+      "previousSha256": "754b5986fd99a4d5d556546754ccf7c238821f9e7c6aafbe8a08e61442736df9"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/approved-inventory-reference.png",
+      "sha256": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+      "bytes": 3495122,
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/approved-outer-frame.png",
+      "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+      "bytes": 1303020,
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/divider.png",
+      "bytes": 327195,
+      "sha256": "fce172c8aad45913be9582b76ec24aeb1cea01ac4628d81f13bd0a1a6a338194",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/equipment-arch.png",
+      "bytes": 986535,
+      "sha256": "b8aba9b4ea1b310feb56dd23675c4bee6c971b77369f2fb05a0fcd11da75872a",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/main-plaque.png",
+      "bytes": 799522,
+      "sha256": "7b7d943afc2360616547ff7c5442bdf5514d578ae9faa944680d1c13d420fc26",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/message-frame.png",
+      "bytes": 1051797,
+      "sha256": "d56abbe7f5ccfc62f02727ca83329af8587cd023efdc8c1ace239cdb982bad01",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/party.png",
+      "bytes": 980469,
+      "sha256": "45eb7cf866050a1778991fa82fce2fddb68dc8e5b22e0d6552de265157774532",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/perk-vitals-frame.png",
+      "bytes": 603811,
+      "sha256": "3158b3e7fc8bf89e8b2a8c3c9e7c1553b6ff78f88aaf06d7cfd180ff8727bb13",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/stats.png",
+      "bytes": 1957373,
+      "sha256": "ddb6adfdc5808466b5574422bb6114831420ab7ee616be0920073b181f301880",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/tooltips-gem/common.png",
+      "sha256": "8a8179b5691ee15439d7642266748c48ac7807abf1c98d03f10d6adf10dfa09c",
+      "bytes": 718541,
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/tooltips-gem/gold.png",
+      "sha256": "e5cb24b232ecceca4803d9e1fb16e637a6e8ef4370495094c049d8d5e9d9cfff",
+      "bytes": 842277,
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/tooltips-gem/rare.png",
+      "sha256": "0dd82cfc726cc415376d3822f6caffe23b6a134d7c4bc3ecbb9cc13c6390fa15",
+      "bytes": 914437,
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/tooltips-gem/uncommon.png",
+      "sha256": "74ce474b8a1508521a4f151c7d6873480ccdbc26a9e89c479e84391ce529c8a4",
+      "bytes": 743487,
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book_cover_loading.swf",
+      "bytes": 29000,
+      "sha256": "a3c21fef9099d3eef9324c1d1c01288c45a5750b349f4af3f32452b5fa07859b",
+      "previousSha256": "3efe4f1fcb4b3d113e0ea916058a44f54b2736212014199dc2438ced40f38930"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/compass_left_r30.swf",
+      "sha256": "5fb8171aee0aece9a286e0b99bf9aaf49f56f83bc8fe9af6deb258d32fd039cd",
+      "bytes": 1067421,
+      "previousSha256": "763a130e6505ccc435c1a29a458c81ae212174969bab2b35a782436c13d1f6aa"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/compass_rail_r30.swf",
+      "sha256": "9a522b9199e47956b6417f3ec17b3c90c638defd8b5cea46a7c67858b84998aa",
+      "bytes": 1067426,
+      "previousSha256": "18e85273582283d1cbb45e84adc7d3a8ff88de9d82c2e9d2cb95004452996323"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/compass_right_r30.swf",
+      "sha256": "0fe0438b75acefa4850abc47aea8ff7bf17754bf3b13983cea33d882ec3c7c76",
+      "bytes": 1067423,
+      "previousSha256": "71324e35bb1362b7f7ec05c7b6c44d17cbdeb7e274aacdfc34101a7f8b107f07"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/loading-world-r79.png",
+      "sha256": "dd417e1965b84ed45f1a93486d585f7e4f67bd5d86341ce42241eb6090d437f2",
+      "bytes": 2132982,
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/silver-main-load-r79.swf",
+      "bytes": 2870071,
+      "sha256": "cadaf97117ea0249430206bb1ba58ddaa7b043fd4be6c32f6192142182429b74",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/silver-main-plaque-r79.swf",
+      "bytes": 847271,
+      "sha256": "34776867f0f33932227e39a151e1e598dcc73a4fbd1f4b6d20874332bf29eb68",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/silver-main-underline-r79.swf",
+      "bytes": 293430,
+      "sha256": "4d8621b4ea70c3f5aa6fec14199f2aeeaf2da357331fd272b5e0366a0302f8c7",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf",
+      "bytes": 205180,
+      "sha256": "d75610a2f812b8478730b7a7a3136cbf4ac076ce136950decf86ea40290d65cf",
+      "previousSha256": "ebf39bae90609500acc88702c44c1c918605cf6634aeb0b448cb048f59f957d5"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png",
+      "bytes": 1721119,
+      "sha256": "64be7d8e3a1f49c6d5e15caa7b684e7ae767e86ade390900ae58ff8c3fdf64f4",
+      "previousSha256": "4521f0a7fd6e8a8216f485997aa2b10bd3d081e9e34b3b8ddc2022f1b517f7e2"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-message.png",
+      "bytes": 1051797,
+      "sha256": "d56abbe7f5ccfc62f02727ca83329af8587cd023efdc8c1ace239cdb982bad01",
+      "previousSha256": "ba63be512f2616324e68e764eb8886583c6120ab5894b6d7f910d95b937484b4"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-outer.png",
+      "bytes": 1051797,
+      "sha256": "d56abbe7f5ccfc62f02727ca83329af8587cd023efdc8c1ace239cdb982bad01",
+      "previousSha256": "754b5986fd99a4d5d556546754ccf7c238821f9e7c6aafbe8a08e61442736df9"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/metal-library.swf",
+      "bytes": 3987327,
+      "sha256": "53b1499da42cbc21dab1aa70be10702b3a6cd68a9686d3d60c9a21bd404ca12c",
+      "previousSha256": "c225f6680ce938bbc3b2c62ead88da56ed48c154dc6bbea5c654a0d34d69c3a7"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/approved-inventory-reference.png",
+      "sha256": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+      "bytes": 3495122,
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/approved-outer-frame.png",
+      "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+      "bytes": 1303020,
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/divider.png",
+      "bytes": 327195,
+      "sha256": "fce172c8aad45913be9582b76ec24aeb1cea01ac4628d81f13bd0a1a6a338194",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/equipment-arch.png",
+      "bytes": 986535,
+      "sha256": "b8aba9b4ea1b310feb56dd23675c4bee6c971b77369f2fb05a0fcd11da75872a",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/main-load-chrome.png",
+      "bytes": 2145706,
+      "sha256": "a63f3d40e955cfa39a0547d95085cee43ad5ff54e2de5dc5575a9f433bad69dc",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/main-plaque.png",
+      "bytes": 799522,
+      "sha256": "7b7d943afc2360616547ff7c5442bdf5514d578ae9faa944680d1c13d420fc26",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/message-frame.png",
+      "bytes": 1051797,
+      "sha256": "d56abbe7f5ccfc62f02727ca83329af8587cd023efdc8c1ace239cdb982bad01",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/party.png",
+      "bytes": 980469,
+      "sha256": "45eb7cf866050a1778991fa82fce2fddb68dc8e5b22e0d6552de265157774532",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/stats.png",
+      "bytes": 1957373,
+      "sha256": "ddb6adfdc5808466b5574422bb6114831420ab7ee616be0920073b181f301880",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r77/frame-inner.png",
+      "bytes": 1721119,
+      "sha256": "64be7d8e3a1f49c6d5e15caa7b684e7ae767e86ade390900ae58ff8c3fdf64f4",
+      "previousSha256": "4521f0a7fd6e8a8216f485997aa2b10bd3d081e9e34b3b8ddc2022f1b517f7e2"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r77/frame-message.png",
+      "bytes": 1051797,
+      "sha256": "d56abbe7f5ccfc62f02727ca83329af8587cd023efdc8c1ace239cdb982bad01",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r77/frame-outer.png",
+      "bytes": 1051797,
+      "sha256": "d56abbe7f5ccfc62f02727ca83329af8587cd023efdc8c1ace239cdb982bad01",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/approved-outer-frame.png",
+      "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+      "bytes": 1303020,
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/divider.png",
+      "bytes": 327195,
+      "sha256": "fce172c8aad45913be9582b76ec24aeb1cea01ac4628d81f13bd0a1a6a338194",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/equipment-arch.png",
+      "bytes": 986535,
+      "sha256": "b8aba9b4ea1b310feb56dd23675c4bee6c971b77369f2fb05a0fcd11da75872a",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/main-plaque.png",
+      "bytes": 799522,
+      "sha256": "7b7d943afc2360616547ff7c5442bdf5514d578ae9faa944680d1c13d420fc26",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/message-frame.png",
+      "bytes": 1051797,
+      "sha256": "d56abbe7f5ccfc62f02727ca83329af8587cd023efdc8c1ace239cdb982bad01",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/party.png",
+      "bytes": 980469,
+      "sha256": "45eb7cf866050a1778991fa82fce2fddb68dc8e5b22e0d6552de265157774532",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/stats.png",
+      "bytes": 1957373,
+      "sha256": "ddb6adfdc5808466b5574422bb6114831420ab7ee616be0920073b181f301880",
+      "previousSha256": null
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/book-cover-speech.js",
+      "bytes": 4205,
+      "sha256": "f84b5b4915a0a5bba8a879feeeda10e1cfe1526fccdcda0af699c96d7f9a2a22",
+      "previousSha256": "cfdc477f955c7745f5d0fdeae298f3e14524879b0e8007bfe29642d67b45398d"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/modern-dialogue.css",
+      "sha256": "2ea083f13ea28330c814bdc16ffe871043d92fe5fdf0041aa28347e38eb4e474",
+      "bytes": 3638,
+      "previousSha256": "363728abde37b01973a3e1259646121bc30eb6c9431b2ccc405ee9d7044311e0"
+    },
+    {
+      "path": "tests/approved-reference-chrome-r79.cpp",
+      "sha256": "a66ddb34439df632216dbe838fc46bb4aa5718db07de26045d84e85c03408d5d",
+      "bytes": 16270,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/check_fog_morph_flow.py",
+      "sha256": "2df88777af23dcd8ca4331193eb5669ee509d9d360127ed7297eb10ccec4607b",
+      "bytes": 19686,
+      "previousSha256": "7553c6a9b4277bdf487391b55730eef245fa50b425dbaf29fd26d27d89a9ad74"
+    },
+    {
+      "path": "tests/compact-assets-r72.py",
+      "bytes": 4566,
+      "sha256": "86d60f1b647e5cc10c015a77000bfdd330e2bcb19cbbff0eb501193e97ff253a",
+      "previousSha256": "8953b59ef92539f7a866b6499ed934f849516e1d1eb2c75ff5ab37bea4f1c9dd"
+    },
+    {
+      "path": "tests/fixtures/sculpted-imgui/imgui.h",
+      "sha256": "6d4e357a705bf8fd298adaabe3a02edd6061da808818009ba08b5d998730aed0",
+      "bytes": 1375,
+      "previousSha256": "6122f3f7b2fa4778b5696492a89a44e51d6aa2537b7f355431e6de6270d3d5d1"
+    },
+    {
+      "path": "tests/gem-tooltip-art-r79.py",
+      "sha256": "9bee6813a0c9caa0cf485eea89233c73f6c2ad6a2c16163fedbe3eeda844b748",
+      "bytes": 6083,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/grid-frame-r79.test.cjs",
+      "sha256": "6cd5865c686969691eff34d01e78c9a137308dc6b641f7041e41ff4db1e0152c",
+      "bytes": 2284,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/grid-key-input-r79.py",
+      "sha256": "6bd50157fe0159741ecd993b8bff2324aff4207aac1a49c244598ce47f539c22",
+      "bytes": 10811,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/grid-pages-r79.test.cjs",
+      "sha256": "92495faba45f578043ce6ef37e64a6a1b345f77ec844bdf90e6d96dfc8f81a93",
+      "bytes": 3457,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/inventory-fit-r79.py",
+      "sha256": "2e7547d51faa7a5e71e42a6727f7ae81accb42bdb753a04b349b04280f42a311",
+      "bytes": 5869,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/inventory-navigation-r79.py",
+      "sha256": "82bf7b06e3a48b7ed3c26b497de08355d6263ea50f56e189ffc1d6b918dd2a9d",
+      "bytes": 15357,
+      "previousSha256": "46eb9d26bf1fee4c5a767f7ad3fabac8c4597cd388c9529d56991bb4a17d5652"
+    },
+    {
+      "path": "tests/inventory-packing-pages-r79.py",
+      "sha256": "ef417c068c1f4cd0fdf3d8d149970d0b484689549669f2ed5a6ca6d248db223e",
+      "bytes": 4376,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/inventory-runtime-contract-r79.py",
+      "sha256": "ad303c5ae58b2f6a44c6496452cbaf9e38501b663e4254615fa534734c6b0cc6",
+      "bytes": 13613,
+      "previousSha256": "2a859d1331234c0544149652cfead000f946c053b60c7aa53dec6e12e04c2125"
+    },
+    {
+      "path": "tests/loading-review-r79.test.cjs",
+      "sha256": "f56e8fa13849b4923f283c6cc6be3ae2584d094e3add9f72154487620825a577",
+      "bytes": 4941,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/locked-slots-native-r79.py",
+      "sha256": "4828cd012e96febd533194d5e360b1441e195df0aea3f7d742399e8e0215753c",
+      "bytes": 9409,
+      "previousSha256": "b521823705554b2479c23ae98d6b2df90387db33da1965f20303cfbe1d01298e"
+    },
+    {
+      "path": "tests/locked-slots-preview-r79.test.cjs",
+      "sha256": "d4d419770ab85873aec56abcb85eda15c331aee3903eb7c0f87d84a6c1c3c4a1",
+      "bytes": 6408,
+      "previousSha256": "c3f8e0988a939906e1f72019d1b0a2c49f752c0c749853f9c6961662d9f63f48"
+    },
+    {
+      "path": "tests/main_load_r73.cjs",
+      "bytes": 5907,
+      "sha256": "036e145293e9e0badae0b5519942ae18dad75ed217aa2237c7bc58a2a1a9a920",
+      "previousSha256": "36333e9aa0f73ffaf4ee2129920d650cda617b6bd0bb31f7ee3860fa1dddac40"
+    },
+    {
+      "path": "tests/menu-review-r79.test.cjs",
+      "sha256": "d1b650220c896cc665e25e423ae16c00a0f24bf317ec37887a467caf406e7ebf",
+      "bytes": 4590,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/nordic-frame-r71.test.cjs",
+      "bytes": 7171,
+      "sha256": "0f57f13ab7d978c92bd58fc8e0d625eb0d52f1c35aec965d8a7576a8beb31420",
+      "previousSha256": "eba5cf30367bc048caae3ccd747061a731c764869cf75a01afec7694735e4caa"
+    },
+    {
+      "path": "tests/outer-background-seal-r79.py",
+      "sha256": "dbdeb3de9c02bf602106c2138d6be2d8e44783d4063dbae9e9fa55b3c0881538",
+      "bytes": 6695,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/party-reference-masks-r79.py",
+      "sha256": "8e56f8835f51b8d8e72e933207de253fd651305899742d1ab410f6fb4eb04cef",
+      "bytes": 5365,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/perk-vitals-r79.py",
+      "bytes": 6951,
+      "sha256": "b0defe444b1893a3c63f9b5f94a9751044a871515488a174c7e88b7d4507c7d1",
+      "previousSha256": null
+    },
+    {
+      "path": "tests/portrait-geometry-r79.py",
+      "sha256": "c758ffb12a6290297f6387de424ac3900e9b37aafe2e7042a3ed56efa49e8862",
+      "bytes": 4948,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/portrait-routing-r79.test.cjs",
+      "sha256": "94cfe68983504e454c23ffa138cd8ce3e0b58258f659caac82d00c62153ea815",
+      "bytes": 2568,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/recovered-silver-r79.cpp",
+      "bytes": 8781,
+      "sha256": "d23289bade3447a206c608a5c57bcea854ac10407f41914a2e6a005f757b814f",
+      "previousSha256": null
+    },
+    {
+      "path": "tests/scaleform-frame-contract-r79.py",
+      "bytes": 3445,
+      "sha256": "e99ffba6357cb6658d8de451c45e2122c5631f0c33938c74d952be0fe7f9c360",
+      "previousSha256": null
+    },
+    {
+      "path": "tests/scaleform-outer-frame-r79.py",
+      "sha256": "fe66412a104d17b11e50cd3668a3a2be38ab84994659c7cd2b744579a42a5004",
+      "bytes": 2797,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/scaleform-outer-tiles-r79.cjs",
+      "sha256": "d5a6a863b7d4649bb761a6537e157e19661afc9a1827b7a04db8d6472cb5c484",
+      "bytes": 6284,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/scaleform-shared-menu-r79.cjs",
+      "sha256": "2a018fceaee3fae87b5c1feb0fbab1f1771f212196a932580761cfbbbca46730",
+      "bytes": 8368,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/scaleform-silver-contract-r79.py",
+      "bytes": 3282,
+      "sha256": "bf27d5d9b9c91d9d0382c3f297cda62250112f948cf908d3fcf2bfeb4b37a494",
+      "previousSha256": null
+    },
+    {
+      "path": "tests/sculpted-restoration-r78.cpp",
+      "bytes": 2195,
+      "sha256": "a6ebe89bdeffaade312ec1c0f7468b88110c47e6a6c118755687bb59c56d9272",
+      "previousSha256": "74966e6b66e8dd68cd4b403a6a02e650741f0f78da17f092c9b4a1db2e792cc9"
+    },
+    {
+      "path": "tests/shared-menu-frame-r79.cpp",
+      "sha256": "eea205cfc31b3a9f72dc0322c388c50a018758715670750d9d85de0adab4cd05",
+      "bytes": 2002,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/shared-menu-layout-r79.py",
+      "sha256": "c70424b26ec8ccc93b4a66c971377663eb94f75edb5dea17cad2257a5734d894",
+      "bytes": 9034,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/shared-navigation-owner-r79.py",
+      "sha256": "0f45f70100d5ffe4d4f6fd56e14e61a7e1f6dce8b4971c5e307a13972136bd23",
+      "bytes": 3424,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/shared-navigation-r79.test.cjs",
+      "sha256": "64a49a65166fe38a221d56c1f91e326a194bcf35f9be56bed349e0c513723619",
+      "bytes": 11096,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/special-storage-stats.test.cjs",
+      "sha256": "04211874c4b1fe7cd582eef3aaf84be5dca81c04866c9e003e6e04f8619f327b",
+      "bytes": 9795,
+      "previousSha256": "5bde6949a74bc080972442ab9f006e5730592e9f4802786b4afbc8281eae0461"
+    },
+    {
+      "path": "tests/stats-identity-r79.py",
+      "sha256": "85344c641f5860fbf3b7a06f3f9c6085359122562a46f273898aefa63a5ee9d2",
+      "bytes": 9835,
+      "previousSha256": "3deea74d54858e4210a36bdbcbdeffdc98540e3039642b6268743495dbdd6a64"
+    },
+    {
+      "path": "tests/storage-headings-r79.py",
+      "bytes": 7687,
+      "sha256": "c1b07d6ed53c8d2e4ee6bcdc84d9b7eebe415c9c8629dd3199cd7b40a18346eb",
+      "previousSha256": null
+    },
+    {
+      "path": "tests/system-scrollbar-r79.test.cjs",
+      "sha256": "89a29822e62ef8693896082743d09961aad04f384db932150fcdd8b5783c3be9",
+      "bytes": 3583,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/texture-2k-r79.py",
+      "bytes": 4941,
+      "sha256": "da77bab59ed7e97891769ccb52a40ddef9c1e28d62d910612661db03ef354ac7",
+      "previousSha256": null
+    },
+    {
+      "path": "tests/title-screen-r17.test.cjs",
+      "bytes": 8772,
+      "sha256": "c920cc5651f18e65f60890c6f167e8137c610460117b5b506d2a97881525457e",
+      "previousSha256": "b1315f6ccb831442e1a4a4665f5edbc92d314dfc7a5bf28a9ee402dbfc305878"
+    },
+    {
+      "path": "tests/tooltip-character-r79.cpp",
+      "bytes": 3274,
+      "sha256": "4c6d702e471ce85db739b7f415589cb2bfc126e9dc21d59974141f0ae11dfbd5",
+      "previousSha256": null
+    },
+    {
+      "path": "tests/tooltip-character-r79.test.cjs",
+      "bytes": 10064,
+      "sha256": "808fdb6d404b4143cc12cc4563d6d9387d236ce26250c09b05098e17c1da7326",
+      "previousSha256": null
+    },
+    {
+      "path": "tests/tooltip-content-r79.cpp",
+      "sha256": "14ede0001d2b66ccd2e876cc3ed7b76bd8949a6c494c1f06859a924bbce7dd8e",
+      "bytes": 9412,
+      "previousSha256": "bff1a89070c3597a7dce1786d22e5a08e767f49a9c4236003836a93dc5e0927f"
+    },
+    {
+      "path": "tests/tooltip-hover-scale-r79.py",
+      "sha256": "4f187fe14decb4b0d5cebf45677602dc29fb45f0627a893a48c7fc3535447cf2",
+      "bytes": 6693,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/tooltip-lifecycle-r79.test.cjs",
+      "sha256": "883a4cdd7f027ae45fb82d53a95a0479221c831d236aba9acec6c9e1a311eb0f",
+      "bytes": 14988,
+      "previousSha256": null
+    },
+    {
+      "path": "tests/tooltip-native-r79.py",
+      "sha256": "1c8c6239a4210f9d95d0aa467840b2bcee32cbb41ad3e9a3d58ac3060323968c",
+      "bytes": 14463,
+      "previousSha256": "33590f205f8d8c4d883da08ac03b20d1d46a191b2f449b8c5e1238dd13dee036"
+    },
+    {
+      "path": "tests/tooltip-reference-r74.test.cjs",
+      "bytes": 7078,
+      "sha256": "9b76733a928c7bc0c5b99057150aa72fc597b0dbb6522d35d3640876600bd01a",
+      "previousSha256": "47d5471e9268d6c958b32bd527e5346223ce11cc236ca1f9686fe4b2dfcc2574"
+    },
+    {
+      "path": "tests/tooltip_masks_r74.py",
+      "bytes": 5837,
+      "sha256": "1f57bec84f881ba44e5248ac715e6672b7067fc90cf27954a441dde17a0a3ff4",
+      "previousSha256": "db1d7b79e478e31290f17d77e9c6f5f1162bdc633a3d8836bae24b3c2299622d"
+    },
+    {
+      "path": "tests/unified-r44.test.cjs",
+      "sha256": "ed90855e4f257a8121af8048a1e10b07b6ec37d3aeb0dc9bd110e18c9d1dbb65",
+      "bytes": 5180,
+      "previousSha256": "69831d6e268144e6cbd91cfd13909a9c7eb33f10181a4276967511f7908da934"
+    },
+    {
+      "path": "tests/vanilla-map-r79.py",
+      "sha256": "52b9c8ca7743fbc0dcc563d777b0df926a262e5af676d63ef5c3e9faa6336c54",
+      "bytes": 6897,
+      "previousSha256": null
+    }
+  ],
+  "retiredFiles": [
+    {
+      "path": "installer/fomod/images/fix62/crimson/fog-black.png",
+      "bytes": 1359141,
+      "sha256": "0f2688ce714eb4a52750e29dc975f8622405a538e94150f1ce0d6e27000a1c94"
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/fog-off.png",
+      "bytes": 1343865,
+      "sha256": "d04ffc12fd1e81547db76317683f6a154777589c910491edbd844866899dedee"
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/fog-black.png",
+      "bytes": 1478858,
+      "sha256": "9701964ca4ac45638636bb6d556c4ffe4b87814973436f98c4e8a93da3b07fd2"
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/fog-off.png",
+      "bytes": 1451236,
+      "sha256": "cb81846fbaf5c1f3696b8134d603a5298df9814ff7c1a72b13bfd0ed0fbb3081"
+    },
+    {
+      "path": "installer/options/fog-black/SKSE/Plugins/OuroborosFog.ini",
+      "bytes": 31,
+      "sha256": "8b2612d7003c77dd46ac61f8872ed9d73dc1c02bc06de25d11f6bc38ea275c5d"
+    },
+    {
+      "path": "installer/options/fog-off/SKSE/Plugins/OuroborosFog.ini",
+      "bytes": 31,
+      "sha256": "c269c48b07765cdf9c271b97a642e2c6787556a18b1c7f3976adf0fc7f3e7d50"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r73/weathered-silver-frame.json",
+      "bytes": 6484,
+      "sha256": "18ed13656e61d28e52a2b16dbe474c820591fb5950f3908c4499eb17a1135f58"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r73/weathered-silver-frame.png",
+      "bytes": 290185,
+      "sha256": "23677aaa35489a1b872db6da3629bf540ccd6b9391c3359c5d7458ef5a23b43a"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r73/weathered-silver-frame.json",
+      "bytes": 6484,
+      "sha256": "18ed13656e61d28e52a2b16dbe474c820591fb5950f3908c4499eb17a1135f58"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r73/weathered-silver-frame.png",
+      "bytes": 290185,
+      "sha256": "23677aaa35489a1b872db6da3629bf540ccd6b9391c3359c5d7458ef5a23b43a"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r73/weathered-silver-frame.swf",
+      "bytes": 269230,
+      "sha256": "6cef4c6652930d733f0195c9e5f5883990edb240337868f85bcaa3613d4872b7"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r73/weathered-silver-frame.png",
+      "bytes": 290185,
+      "sha256": "23677aaa35489a1b872db6da3629bf540ccd6b9391c3359c5d7458ef5a23b43a"
+    }
+  ],
+  "sourceRasterImagesModified": true,
+  "runtimeTierImagesRestoredFromOriginals": false,
+  "newBackgroundsGenerated": 0,
+  "rasterRepetition": false,
+  "sourceArtUnmodified": false,
+  "sourceArchive": "Ouroboros_UI_R79_Weathered_Silver_Update.zip",
+  "runtimeTierImagesFromApprovedR79Assets": true,
+  "hashScope": "Current R79 cumulative changed files; original comparison hashes retained, all-2K additions compared with corrected R79. Self-referential release ledgers excluded.",
+  "materialRepainted": false,
+  "all2KFollowup": "Approved shared frame downsampled once; other artwork and layout retained. Current physical ceiling is 2560.",
+  "approvedReferenceRestoration": [
+    "Original approved braided roof, bevelled equipment sockets and stone pedestal restored",
+    "Original pointed stats arches, resistance pills, portrait lattice and pointed XP rail restored",
+    "Original seven sculpted tab rims and icons shared across every route",
+    "Rounded braided tooltip restored, centered uppercase title, aligned live label/value columns",
+    "Original party portrait frames restored while keeping actual live portraits",
+    "Stat text repositioned inside original panels; RESISTANCES heading restored",
+    "Permanent action block removed from character pedestal; guarded bindings retained",
+    "Earlier tooltip lifecycle, scrollbar, selection, route and portrait fixes retained"
+  ],
+  "artworkRepaintedThisFollowup": false,
+  "outerFrameFitCorrection": [
+    "Exact user-supplied 2048x1152 weathered silver outer frame; pixels unchanged",
+    "Menu backgrounds clipped beneath the measured frame contour, including rounded corners",
+    "Inventory fits visible artwork rather than padded stage; uniform enlargement and1%screen gutters",
+    "Grid, portraits, text, navigation and input targets share one proportional inventory fit",
+    "Inventory hover tooltip text, border and content spacing track the enlarged character panel",
+    "Whole braid repeats preserve the supplied rail pattern without flattened loops; original corner transitions retained",
+    "Previously restored inner arch, stats, party, tab icons and tooltip design preserved"
+  ],
+  "seamlessMenuCorrection": [
+    "Seven stationary tabs and one supplied outer frame across tabbed menus",
+    "153 slots:77 initially usable and76 padlocked; original cell dimensions preserved by removing rows",
+    "No inventory pages, scrolling or content-driven scaling; excess records retained and counted until free space is available",
+    "Original Ouroboros snake for the player party tile; right face clipped beneath its actual portrait aperture",
+    "Four unchanged supplied gemmed tooltip PNGs, slimmer proportional frames, one divider beneath the title",
+    "Content-sized cards, readable wrapping, no empty rows, bounded content scrolling, hover over the character and Full Details model retained",
+    "Real Skyrim map visible through the shared aperture; original footer retained; covered map areas reject complete mouse/gamepad-A press pairs",
+    "Offline map preview explicitly labels the native-game surface; no fictional terrain or travel actions"
+  ],
+  "reviewedMenus": [
+    "General Stats moved under System; six top tabs, with System selected while browsing stats",
+    "Journal renamed Quests; two-page quest book with native quest records and objectives",
+    "Selected tab rises; all tab icons and portrait photos keep their original proportions",
+    "153 slots in 17 columns by 9 rows,77 usable and76 padlocked; original cell dimensions and viewport scale unchanged",
+    "Distorted grid ornament removed; outer inventory frame ends22 authored units below the final row",
+    "Compact inventory character sheet, consistent labels/values and18/16-unit tooltip hierarchy",
+    "System and General Stats use independent proportional panel frames",
+    "Content changes exclude stationary navigation, metal frames, book paper and background art from transition targets"
+  ],
+  "loadingMessageReview": [
+    "Dark imagegen landscape under the unchanged native MistMenu model and existing animated caustics",
+    "Loading model remains left; level/XP upper left, location upper right, lore right and spinner lower right",
+    "Normal and adaptive confirmations use the agreed weathered silver triquetra frame and slim selection flourish",
+    "Main crescent is uniformly inset with no mismatched clipping mask; long save titles wrap at a readable fixed size",
+    "Offline dialogue tavern backdrop removed; speech, portrait and reply frames have readable proportional corners",
+    "Quest tracker uses consistent readable Roman type without decorative tails or a filled backdrop",
+    "Compass uses a slim weathered silver rail and proportional knot terminals without the old box/bevel",
+    "Changed-content transitions exclude stationary frames, background, main plaque, water and standing controls",
+    "Prior 153-slot fixed grid, Quests tab, System > General Stats and proportional portrait changes retained"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "revision": "R79",
+  "version": "R79 \u2014 restored approved reference design",
+  "passed": true,
+  "utc": "2026-11-14T01:44:43.045637+00:00",
+  "scope": "Source implementation and static production-function fixtures. No Windows build, browser, GPU or Skyrim validation claimed.",
+  "reference": {
+    "path": "authoring/reference-approved/20_inventory_tooltip.png",
+    "sha256": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+    "physicalPixels": [
+      1585,
+      992
+    ],
+    "sourceUnmodified": true,
+    "standaloneHighResolutionArtRecovered": false,
+    "note": "Geometry masks sample the actual original reference. No upscale is represented as new detail. Two boot-obscured pedestal patches use adjacent visible stone."
+  },
+  "gates": {
+    "nativeNavigation": {
+      "passed": true,
+      "report": "docs/qa-r79-menu-fixes/native-navigation.json"
+    },
+    "tooltip": {
+      "passed": true,
+      "report": "docs/qa-r79-reference-tooltip/tooltip-native-contract.json"
+    },
+    "stats": {
+      "passed": true,
+      "report": "docs/qa-r79-correction/stats-identity-contract.json"
+    },
+    "chrome": {
+      "passed": true,
+      "report": "docs/qa-r79-ui-fixes/approved-reference-native-checks.json"
+    },
+    "frames": {
+      "passed": true,
+      "report": "docs/qa-r79-ui-fixes/approved-reference-frames.json"
+    },
+    "scaleform": {
+      "passed": true,
+      "report": "docs/qa-r79-ui-fixes/scaleform-build.json"
+    },
+    "navigationOwnership": {
+      "passed": true,
+      "report": "docs/qa-r79-ui-fixes/navigation-owner.json"
+    },
+    "textureLimit": {
+      "passed": true,
+      "report": "docs/qa-r79-2k/texture-audit.json"
+    },
+    "preview": {
+      "passed": true,
+      "tests": 43,
+      "log": "docs/qa-r79-ui-fixes/reference-integration-tests.log",
+      "browserRendered": false
+    },
+    "artworkPreservation": {
+      "passed": true,
+      "report": "docs/qa-r79-ui-fixes/preservation.json"
+    }
+  },
+  "changes": [
+    "Original approved braided roof, bevelled equipment sockets and stone pedestal restored",
+    "Original pointed stats arches, resistance pills, portrait lattice and pointed XP rail restored",
+    "Original seven sculpted tab rims and icons shared across every route",
+    "Rounded braided tooltip restored, centered uppercase title, aligned live label/value columns",
+    "Original party portrait frames restored while keeping actual live portraits",
+    "Stat text repositioned inside original panels; RESISTANCES heading restored",
+    "Permanent action block removed from character pedestal; guarded bindings retained",
+    "Earlier tooltip lifecycle, scrollbar, selection, route and portrait fixes retained"
+  ],
+  "behavior": {
+    "visibleGrid": [
+      10,
+      16
+    ],
+    "logicalRows": 24,
+    "baseCapacity": 153,
+    "maximumCapacity": 238,
+    "invalidPaddingCells": 2,
+    "conditionalRowScrolling": true,
+    "statsOnRight": true,
+    "identityAboveStats": true,
+    "tooltipContentSized": true,
+    "internalTooltipDividers": false,
+    "hoverReservesModelSpace": false,
+    "fullDetailsKeepsLiveModel": true,
+    "textShrinksForLongContent": false,
+    "initialVisibleLocks": 7,
+    "totalInitialLocks": 85,
+    "bottomVisibleLocks": 85,
+    "lockedCapacityKeeps24RowsReachable": true,
+    "lockedCellsInspectableButNotPlaceable": true,
+    "fullyUnlockedExtent": "max(viewport, actual items/recovery); held item exposes owned capacity",
+    "followerExtentUnchanged": true,
+    "nativeLockArtworkUnchanged": true,
+    "sharedSevenIconTabs": true,
+    "hoverUsesOriginalBraidedFrame": true,
+    "tooltipTitleRule": true,
+    "tooltipFactRowDividers": false,
+    "permanentInventoryFooter": false,
+    "allTexturesAtMost2560": true
+  },
+  "historicalEvidence": {
+    "report": "docs/qa-r79-ui-fixes/before-ui-fixes/verification.json",
+    "qualification": "Older checks are historical only; they do not establish this restored design was rendered in game."
+  },
+  "sourceRenderProofs": [
+    "docs/qa-r79-reference-tooltip/static-tooltip-content.png",
+    "docs/qa-r79-reference-tooltip/static-tooltip-scroll-end.png",
+    "docs/qa-r79-ui-fixes/static-inventory-reference-restored.png"
+  ],
+  "windowsNativeBuilt": false,
+  "browserRendered": false,
+  "gpuRendered": false,
+  "skyrimTested": false,
+  "remainingGates": [
+    "Windows DLL build and game-font extraction through RUN-ME.bat",
+    "Browser review of Silver and Crimson",
+    "Skyrim visual/live-data/input/performance review"
+  ],
+  "externalArchiveValidation": {
+    "report": "Ouroboros_UI_R79_Package_Checks.json",
+    "scope": "The packager writes CRC and per-entry SHA256 evidence after building the final archives. Archive results are kept outside the source tree to avoid self-referential hashes."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "proof": "docs/qa-r79-ui-fixes/static-inventory-frame-fit.json",
+  "sourcesUnchangedDuringRender": true,
+  "exactSuppliedFrameSampled": true,
+  "nativeFitUsed": true,
+  "productionBackgroundPainterUsed": true,
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "browserRendered": false,
+  "skyrimTested": false
+}

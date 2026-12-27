@@ -1,0 +1,11 @@
+{
+  "command": [
+    "node",
+    "--test",
+    "tests/fomod.test.cjs"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 0.322,
+  "stdoutLog": "docs/qa-r82/fomod-javascript.stdout.log",
+  "stderrLog": "docs/qa-r82/fomod-javascript.stderr.log"
+}

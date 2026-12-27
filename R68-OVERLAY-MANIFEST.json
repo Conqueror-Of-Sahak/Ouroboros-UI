@@ -1,0 +1,114 @@
+{
+  "release": "R68-source-overlay",
+  "base": "R64 cumulative + R67.1",
+  "version_identity": "R67 Magic and Tooltip Usability",
+  "files": [
+    {
+      "path": "README-R68-MAGIC-SCHOOL-FLOW.md",
+      "bytes": 2893,
+      "sha256": "2f7d8725ba5b7c05d3603874f9d63354ccd6e20fab3da317f5c0b9d2654e843a"
+    },
+    {
+      "path": "build-tools/FixedPackage.json",
+      "bytes": 120600,
+      "sha256": "1ac84aab04b5636131759a70d6febb98353218b4b65257b4008c91cb74ce1b3a"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosPages.h",
+      "bytes": 1471,
+      "sha256": "6c771da3fe70c03e7bbc07411b59ea344f0141c21213a0a53a8a1815220fa80e"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosPages.cpp",
+      "bytes": 118458,
+      "sha256": "814bc4d726851527b4f3ca2f68e333b6d3a5914892e2a8b712a7d12156b59321"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosMenuTabs.cpp",
+      "bytes": 11829,
+      "sha256": "6475ae1ecc6174cfb5115a6da4dd9e7587be068bd7d891ece5271ba994e12cd5"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosMagicCategories.h",
+      "bytes": 1334,
+      "sha256": "88274e3d03b2d3d41b1aba214e9c05b7b1f1b288edc33f0c6b01629125b86ac1"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosMagicFocusR68.h",
+      "bytes": 520,
+      "sha256": "a1313a641bcb6fe2ccc31301bc52e4af9304beb6b4ebd37b278b0b840d79f075"
+    },
+    {
+      "path": "native/GridInventory/src/ui/UIRoot.cpp",
+      "bytes": 391344,
+      "sha256": "0f5faa27be1d8eb5737cbd86a35cb60d4d31466c954b38c7ca722a678cffcfb2"
+    },
+    {
+      "path": "native/GridInventory/src/ui/GridMenu.cpp",
+      "bytes": 28797,
+      "sha256": "9d6cd9028d0124009960910c165159b3656d2f3978494a12e984f3eaf910ecca"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosSpellPreview.cpp",
+      "bytes": 9073,
+      "sha256": "ab65419651ccb08722ec4df7a11818c3a7ab6d3517b6e7442173cbc4f8a01654"
+    },
+    {
+      "path": "native/GridInventory/src/game/OuroborosPlayerView.cpp",
+      "bytes": 9935,
+      "sha256": "006b69796e5dfc7c455d3cce2e29bb894c3f18d76fa21fc9a4a956d490389144"
+    },
+    {
+      "path": "PC-Preview/fix61-magic.js",
+      "bytes": 41236,
+      "sha256": "63b32996ea7e2bfddc4a628a25569916d30a05956461e10410bff004852d8dbc"
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Silver_Fix62_PC_Preview.html",
+      "bytes": 8764100,
+      "sha256": "7e94fb23e1bec79939a8141eccdd4fa9f17ca1a4a7d48ffde0e63d365c3fcabd"
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Crimson_Fix62_PC_Preview.html",
+      "bytes": 8323686,
+      "sha256": "8ce07562e924fb7b0decbfb64807605816553710fbbad1db7805ebd5ca752ebc"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r68/rock-platform.png",
+      "bytes": 171872,
+      "sha256": "5ac180b3921753ccfbc789414a91df139f5de402316d6c1a1832277a69243ae2"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r68/rock-platform.png",
+      "bytes": 171872,
+      "sha256": "5ac180b3921753ccfbc789414a91df139f5de402316d6c1a1832277a69243ae2"
+    },
+    {
+      "path": "authoring/r68/rock-platform.png",
+      "bytes": 171872,
+      "sha256": "5ac180b3921753ccfbc789414a91df139f5de402316d6c1a1832277a69243ae2"
+    },
+    {
+      "path": "tests/magic_focus_r68.cpp",
+      "bytes": 811,
+      "sha256": "955560db3d637bd343925f227b71edc8c8f423b49bf3b48b87b2a14028266aba"
+    },
+    {
+      "path": "tests/qa_r68_magic_back_and_pedestal.py",
+      "bytes": 4770,
+      "sha256": "3f27012e878610610a809a71d8269a3a5d1711a6c0f4a0eb2e7b826f0d04b35a"
+    },
+    {
+      "path": "tests/painted_tabs61.cpp",
+      "bytes": 4396,
+      "sha256": "2a59f0c0ef395e53d2cce1964aef3122bd8292897d6f4094bd0537f212c19858"
+    },
+    {
+      "path": "docs/qa-r68/structural.json",
+      "bytes": 1504,
+      "sha256": "d1468a58b712fde526fdd7e4c848bf275dee85057d493a147eb8bd85d885e061"
+    }
+  ],
+  "windows_compiled": false,
+  "skyrim_tested": false
+}

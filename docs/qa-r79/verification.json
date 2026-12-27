@@ -1,0 +1,141 @@
+{
+  "revision": "R79",
+  "version": "R79 loading, message and HUD review",
+  "passed": true,
+  "utc": "2026-11-14T11:00:17.572305+00:00",
+  "scope": "Source fixtures, portable native compass rules, compiled Scaleform and labelled static source layouts. No live browser, GPU or Skyrim rendering claim.",
+  "changes": [
+    "Dark imagegen landscape under the unchanged native MistMenu model and existing animated caustics",
+    "Loading model remains left; level/XP upper left, location upper right, lore right and spinner lower right",
+    "Normal and adaptive confirmations use the agreed weathered silver triquetra frame and slim selection flourish",
+    "Main crescent is uniformly inset with no mismatched clipping mask; long save titles wrap at a readable fixed size",
+    "Offline dialogue tavern backdrop removed; speech, portrait and reply frames have readable proportional corners",
+    "Quest tracker uses consistent readable Roman type without decorative tails or a filled backdrop",
+    "Compass uses a slim weathered silver rail and proportional knot terminals without the old box/bevel",
+    "Changed-content transitions exclude stationary frames, background, main plaque, water and standing controls",
+    "Prior 153-slot fixed grid, Quests tab, System > General Stats and proportional portrait changes retained"
+  ],
+  "loading": {
+    "revision": 79,
+    "background": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/loading-world-r79.png",
+    "backgroundSha256": "dd417e1965b84ed45f1a93486d585f7e4f67bd5d86341ce42241eb6090d437f2",
+    "generated": true,
+    "generator": "built-in imagegen",
+    "generatedPixels": [
+      1672,
+      941
+    ],
+    "maximumDisplayTarget": [
+      2560,
+      1440
+    ],
+    "backgroundFit": "uniform contain; no pixel resampling",
+    "renderOrder": [
+      "dark generated landscape",
+      "existing reflected-water caustics",
+      "native MistMenu 3D model",
+      "live loading labels/lore/spinner"
+    ],
+    "modelOwnerUnchanged": true,
+    "causticTimingUnchanged": true,
+    "loreTitle": [
+      914,
+      506,
+      660,
+      44
+    ],
+    "loreBody": [
+      914,
+      566,
+      660,
+      180
+    ],
+    "loreBodyFont": 24,
+    "messageCornerUnits": 64,
+    "dialogueCornerUnits": 36,
+    "portraitCornerUnits": 32,
+    "mainPlaqueInset": 12,
+    "mainPlaqueScale": 0.9744952178533475,
+    "transitionScope": "changed content only; background, frames and standing controls persist"
+  },
+  "behavior": {
+    "visibleGrid": [
+      17,
+      9
+    ],
+    "totalCells": 153,
+    "baseCapacity": 77,
+    "initialPadlocks": 76,
+    "cellSize": 36.60172294117647,
+    "cellSizeUnchanged": true,
+    "paging": false,
+    "gridScrolling": false,
+    "statsRoute": "System > General Stats",
+    "topTabs": [
+      "Inventory",
+      "Magic",
+      "Perk Tree",
+      "Map",
+      "Quests",
+      "System"
+    ],
+    "causticsPreserved": true,
+    "transitionScope": "changing content; stationary frames and standing controls excluded"
+  },
+  "javascriptTests": 67,
+  "causticsTests": 6,
+  "portableNativeCompassPassed": true,
+  "compiledScaleformAdapters": 3,
+  "evidence": {
+    "javascript": "docs/qa-r79-loading/integration-tests.log",
+    "caustics": "docs/qa-r79-loading/caustics-tests.log",
+    "native": "docs/qa-r79-loading/portable-checks.json",
+    "compiled": "docs/qa-r71/scaleform-build.json",
+    "preservation": "docs/qa-r79-loading/preservation.json"
+  },
+  "sourceRenderProofs": [
+    "docs/qa-r79-loading/static-loading-loading-review.png",
+    "docs/qa-r79-loading/static-message-loading-review.png",
+    "docs/qa-r79-loading/static-dialogue-loading-review.png",
+    "docs/qa-r79-loading/static-hud-loading-review.png",
+    "docs/qa-r79-loading/static-main-load-loading-review.png"
+  ],
+  "unchangedPriorRasters": 1972,
+  "unchangedOtherHudFiles": 172,
+  "historicalHarnessNote": "The superseded R39 caustic harness omits MaterialMain/Intro/Loading clips and fails during fixture construction. The current R40/R70 harness passes all six lighting/receiver tests with unchanged production sources. Its failure log is retained as legacy-r39-harness-tests.log.",
+  "windowsNativeBuilt": false,
+  "browserRendered": false,
+  "gpuRendered": false,
+  "skyrimTested": false,
+  "browserLimitation": "Local launch unavailable; cloud browser local-file policy blocked access. No bypass attempted.",
+  "remainingGates": [
+    "Build native DLLs and extract game fonts with RUN-ME.bat on Windows",
+    "Verify actual 3D model, caustic lighting, menu transitions, dialog callbacks and gamepad focus in Skyrim",
+    "Static proof renders use sample text, sample thumbnails and a 2D model fixture; they are not preview screenshots"
+  ],
+  "archiveValidation": "Packager checks every ZIP CRC and source-entry SHA256 and enforces a 512 MiB per-file limit.",
+  "previewAssetCleanup": {
+    "task": "R79 preview-only unused image cleanup",
+    "scope": "PC-Preview image files; live UI, styles, scripts, native sources, runtime assets, controls and behavior unchanged",
+    "imageFilesBefore": 823,
+    "imageFilesRemoved": 145,
+    "imageFilesRetained": 678,
+    "removedBytes": 99565721,
+    "formatsRemoved": {
+      ".png": 140,
+      ".svg": 4,
+      ".jpg": 1
+    },
+    "allPreexistingRetainedFilesHashIdentical": true,
+    "preexistingRetainedFileCount": 4919,
+    "codeChanged": false,
+    "runtimeChanged": false,
+    "styleChanged": false,
+    "dependencyCheck": "All preview entry HTML pages, their embedded code, referenced JS/CSS/JSON, referenced SVG content and external authoring code were inspected. No image with a live reference was removed. One legacy authoring input remains because unchanged source still uses it.",
+    "browserTested": false,
+    "skyrimTested": false,
+    "conceptImageInstalled": false
+  },
+  "latestChangeScope": "Preview image removal only; all previously existing application source, CSS, runtime binaries and live artwork are byte-identical. No new visual implementation is claimed.",
+  "latestVisualEvidence": "Generated inventory concept delivered separately. It is not a preview screenshot and has not been installed."
+}

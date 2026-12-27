@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "scope": "Production source recorder; no GPU/browser/game execution",
+  "output": "PASS: production capture ordering, page/category scopes, live navigation/mist, unchanged category frames, changing frame capture, Journal curve and synchronous paper pass, full exits, hitch, first-frame clock, rapid retarget, resize, GPU failure and zero idle passes"
+}

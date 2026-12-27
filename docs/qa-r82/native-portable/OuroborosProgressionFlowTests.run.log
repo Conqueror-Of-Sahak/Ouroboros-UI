@@ -1,0 +1,3 @@
+Production flow: choose each attribute, award point, request custom Perk Tree, preserve transactional perk awards passed
+Hidden chooser, duplicate clicks, queued cancellation, failed advance, reopen and stacked levels passed
+Perk and level-up cues fire once after success, never after cancellation, refusal or duplicate claims passed

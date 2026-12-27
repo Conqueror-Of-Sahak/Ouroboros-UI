@@ -1,0 +1,88 @@
+FIX 62 — CONTINUOUS MENU FOG AND CLEAR TAB SELECTION
+
+The existing menu frames, text and item artwork dissolve into pale wisps and
+reform into the destination. The transition lasts two seconds by default, with
+smooth acceleration/deceleration and gentler distortion. The destination starts
+forming before the source disperses. Opening starts with visible menu-shaped
+wisps. A slow frame no longer discards the outgoing menu. Rapid changes retain
+one outgoing source and settle on the last selected destination.
+
+FIXED NAVIGATION AND VISIBLE SELECTION
+Both tab rows stay at the top, outside the full-menu fog distortion. Hit areas,
+button positions, widths and spacing stay fixed on hover and selection. Only the
+selected icon pops out by 8 percent over 220 ms, around its fixed water contact.
+Its brighter label frame remains visible; hovering another tab does not move
+neighbours or make that tab the selected destination.
+Only the selected tab in each visible row animates two painted ripple layers
+and rising, fading mist, on a six-second cycle. The original loading-water painting is
+used. Unselected pools stay still. The original icon PNGs and their proportions
+are preserved, with enough headroom for the pop-out at the top of the screen.
+The water and icon base fade together; the lettering is never masked.
+
+RISING PAINTED MIST
+Both selected tab rows and the loading indicator use the original painted mist
+plumes. Each plume emerges from its place in the water, rises vertically and
+thins out until invisible before restarting. Two overlapping six-second cycles
+keep the effect flowing. There is no sideways translation or stretched artwork.
+The fixed pool, raised hand/sword, expanding rings and downward ripple trails
+are retained. Both compiled loading-menu skins and the preview use this motion.
+
+LOWER TAB FILL
+All eight Magic category labels have the existing book material behind their
+carved frames, using the same background-transparency setting as the panels.
+Frame pieces are fitted without stretching; the material is inset inside them.
+The preview previously drew only the transparent frame image for these labels.
+Native category plaques already used the material; that behaviour is retained.
+
+MAIN MENU LOAD
+Continue, New Game, Load and Quit stay in the compact vertical column when
+browsing saves or settings. The save/settings panel is fitted uniformly to its
+right, including its native controls, masks and screenshot. The root-level
+Delete prompt follows the same fit and remains inside the footer. Both material
+SWFs and the live controller are rebuilt. Native actions, disabled rows,
+confirmation routing and all six FOMOD poetry choices remain intact.
+
+SETTINGS AND COST
+InventoryFogMorphMs=2000 and TabFogMorphMs=2000 are in [Animation] of
+Data/SKSE/Plugins/OuroborosMenuControls.ini. The supported duration range is
+0-5000 ms; 0 disables that transition. Restart after changing the settings.
+Data/SKSE/Plugins/OuroborosTabMotion.ini has [Tabs] AnimateSelected=1. Set it to
+0 to stop ongoing selected-water motion while keeping the selected appearance.
+The renderer uses cached full-resolution GPU surfaces with no CPU readback.
+There are no full-menu fog passes or new surface allocations once settled.
+Selected mist reuses the water texture with 40 small feathered patches per
+selected tab. It adds no texture, blur pass or full-screen render target.
+Unselected tabs do not animate.
+The pointer and navigation stay sharp and input remains live during transitions.
+
+TRY THE PREVIEW
+After applying the combined update, open PC-Preview/START.html and choose either
+material. Inventory and Magic show the content morph and selected-tab motion.
+Open Main menu, then Load, to check the persistent vertical navigation.
+Reduced-motion browser preferences stop the fog/water/pop animation but retain
+the selected icon's enlarged appearance and its bright frame.
+
+UPDATE THE EXISTING SOURCE KIT
+Extract the combined update directly into the existing Fix61 source folder
+containing RUN-ME.bat; replace matching files. This also updates that folder if
+it already received the earlier Fix62/spell-manager patch. Run RUN-ME.bat and
+install dist/Ouroboros_UI_PC_FOMOD.zip with MO2 after SUCCESS.
+This is a cumulative source update, not a precompiled SKSE DLL. Keep the existing
+artwork and build cache. Do not merge it into the separate Fix63 branch.
+
+VERIFICATION AND LIMITS
+Browser interaction/layout checks cover both materials, all eight Magic
+categories, four screen sizes, selected motion, stable tab geometry, continuous
+fog, Load and the independent spell manager. Portable C++ checks cover contact
+placement, selection easing, ripple timing and overlapping fog coverage.
+Production fog-flow tests with typed D3D stubs check capture order, first-frame
+timing, hitches, rapid retarget, fixed navigation/pointer, resize, GPU failure
+fallback and zero idle passes. The actual renderer passes a syntax check with
+real ImGui headers. SWF checks cover all 184 changed placement keyframes and
+preserve their non-matrix bytes, including native input callbacks and opacity.
+These checks do not execute HLSL or replace a Windows build/in-game test. The
+linked Windows DLL, live Skyrim appearance and FPS are not verified here.
+Skyrim's separately rendered 3D models, native Map and Skill Tree content are
+not captured by the ImGui fog pass. Their custom tab bar remains available.
+See docs/qa-fix62-menu-repair/validation-summary.json for recorded results.
+See docs/qa-fix62-rising-mist/validation-summary.json for the later mist checks.

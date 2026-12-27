@@ -1,0 +1,844 @@
+{
+  "schema": "R53 asset audit v1",
+  "baseline": "R52",
+  "audited": 2973,
+  "categories": {
+    "Other project art": 25,
+    "Referenced browser artwork": 815,
+    "Unreachable content-addressed preview export": 157,
+    "Named browser resource or fallback": 15,
+    "Source, build or test input": 466,
+    "Approved visual reference or QA fixture": 15,
+    "Superseded pose comparison outside the installer and preview": 8,
+    "Installer choice or installer art": 676,
+    "Engine, material, configuration or fallback resource": 796
+  },
+  "assets": {
+    "PC-Preview/preview-assets/0217c13224fb132ed44b0723.png": {
+      "sha256": "0217c13224fb132ed44b072378088ab5c386e000c87897ecb9f759ee72a7c887",
+      "bytes": 81326,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/03e4087a9cbd5f9ba88a91c4.png": {
+      "sha256": "03e4087a9cbd5f9ba88a91c47b32585c262bc9ba5442781be0b02c85f2dcef37",
+      "bytes": 69308,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/044075544a618bbd35dc41cc.png": {
+      "sha256": "044075544a618bbd35dc41ccc44445fc82e6af6ee1b01c4bb7a44d54a2819579",
+      "bytes": 83054,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/0484f9eb9e6a4d26d80a7b17.png": {
+      "sha256": "0484f9eb9e6a4d26d80a7b170bfbfa8fbc382a63a0b58ca92f8f47c14b0f2835",
+      "bytes": 81057,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/0ac4bb4831b752456ceed7c8.svg": {
+      "sha256": "0ac4bb4831b752456ceed7c891a1d42eb99baa107c42b8f2ac539ebe208eb374",
+      "bytes": 148343,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/10afdf6db586146891ff7b38.png": {
+      "sha256": "10afdf6db586146891ff7b3880d00a384c507e16b2e08ace4bacd49a5786ef6c",
+      "bytes": 64821,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/10b79907259fad28b0dd4f90.svg": {
+      "sha256": "10b79907259fad28b0dd4f90f194b54400be1f7035140d1656eceafc30ce681d",
+      "bytes": 145973,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/10d8a57e05175e1c25efe194.png": {
+      "sha256": "10d8a57e05175e1c25efe194198dd01fa59c200ec3e49120157f33f200d4b0a8",
+      "bytes": 78883,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/12bc5d21903b4503e2a0d053.svg": {
+      "sha256": "12bc5d21903b4503e2a0d0537839c00ee6ed0b90a6c8ae6342ec016806c8d03e",
+      "bytes": 389672,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/1456a8cc569589fae474bd63.png": {
+      "sha256": "1456a8cc569589fae474bd6397c30a41833aa26dd9b008a31f032f604d9294ee",
+      "bytes": 11546,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/1736161e75a32cbd69badaaa.svg": {
+      "sha256": "1736161e75a32cbd69badaaa7e579e7d42d086ef4fc16ea6b9cbb8590ff4e24d",
+      "bytes": 398570,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/18bcb9160b28193ae7b67ba6.png": {
+      "sha256": "18bcb9160b28193ae7b67ba6a8a83b5c17151efb4bfca9ac3ed0121e10de9fa6",
+      "bytes": 6599,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/194ee30ddc35498f40c5db2d.png": {
+      "sha256": "194ee30ddc35498f40c5db2de643086486c808523ed02174b1657dab82d530f7",
+      "bytes": 11633,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/1b59f67388074b9d73c31d4f.png": {
+      "sha256": "1b59f67388074b9d73c31d4fa2c8e0899ee84768516eabe0afaacc08068faf15",
+      "bytes": 80244,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/1b705f5228640f91a8f01930.svg": {
+      "sha256": "1b705f5228640f91a8f01930ad7dd73f63d0f2876782052212bdf07d58fffbb2",
+      "bytes": 1719178,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/1d5f562005d85f8ae5fa1d05.svg": {
+      "sha256": "1d5f562005d85f8ae5fa1d050a845303a1c04d655a1a1617c5e90ee98961bc04",
+      "bytes": 342773,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/1dfec6175d2e25664db5f555.png": {
+      "sha256": "1dfec6175d2e25664db5f5558b2dea069ddf89ab782334b1739eb987bd41c28e",
+      "bytes": 12779,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/2198d3064045b33c6772fafa.png": {
+      "sha256": "2198d3064045b33c6772fafaa57492a7cd0978d0f800d4462b1f41bda3ceb92c",
+      "bytes": 78381,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/22c79a64f35963d617647297.png": {
+      "sha256": "22c79a64f35963d617647297165dd322cc1b777f0af3906716293a755eb31695",
+      "bytes": 6724,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/253bb7f00aa29926e47ec511.png": {
+      "sha256": "253bb7f00aa29926e47ec5114d3200de7fcca362a9b872a949aea6e9f7015654",
+      "bytes": 74036,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/28a7b22d72ce95054bad7e90.png": {
+      "sha256": "28a7b22d72ce95054bad7e9035a4c304e1359163dffb9cd6134127540b13662a",
+      "bytes": 66984,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/2ade903f7b0fcb9cbe5dd577.svg": {
+      "sha256": "2ade903f7b0fcb9cbe5dd5777658ac872d2132a42cff2567fa971c30933d5af9",
+      "bytes": 391382,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/2fbb5ca5bc8c343cf1f98fd7.png": {
+      "sha256": "2fbb5ca5bc8c343cf1f98fd716946df92a0443f58ca2ac1f85c944a8ce36c76b",
+      "bytes": 72497,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/350a1ada621637a86297ecc1.png": {
+      "sha256": "350a1ada621637a86297ecc14b1ce2c14d16563dde7cef03bc35bc8d76ac2e74",
+      "bytes": 65651,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/353bce715202e78666590c26.png": {
+      "sha256": "353bce715202e78666590c266da0ea40926275522a8ecebabe32e120b99d89ae",
+      "bytes": 7466,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/3764b9cbf04d98a9c2c161f0.svg": {
+      "sha256": "3764b9cbf04d98a9c2c161f0a517b43b0c09c61fc5440d5b3f80f874a624ead0",
+      "bytes": 138029,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/380541bf936b77b2d933e8ee.svg": {
+      "sha256": "380541bf936b77b2d933e8eea458f155fbcb866174de08e775ec666d6888e84d",
+      "bytes": 131157,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/3adf932ff685ffdd0034461f.svg": {
+      "sha256": "3adf932ff685ffdd0034461f0b7b686c152dd585e359dd564614400159dd524e",
+      "bytes": 947329,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/3ca29376e6448377f1480d5b.png": {
+      "sha256": "3ca29376e6448377f1480d5b2a2c638ff154a7b1c1e3f39a0f6a1298a0e9d10e",
+      "bytes": 67395,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/3cd37e2dcbcc6e54281a2e86.svg": {
+      "sha256": "3cd37e2dcbcc6e54281a2e86b71172c193283f1f9ff1e078b30b6f3ce58d1570",
+      "bytes": 1421992,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/3d2a7a918a45fa29d33e2fe6.png": {
+      "sha256": "3d2a7a918a45fa29d33e2fe6d7e6f8cee7779e162aa48607e5852784ae7cd07b",
+      "bytes": 71576,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/3f4a89167064a609dfb919e8.png": {
+      "sha256": "3f4a89167064a609dfb919e8d44b8ec2fe29702892d58e820a65435cf7d6d28f",
+      "bytes": 70920,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/40d9a45b86dc763bee930429.png": {
+      "sha256": "40d9a45b86dc763bee930429a46a678f1d715c98ba698a2dfe6f3f5b10b4427c",
+      "bytes": 11629,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/41470259553b9cce1066ee2d.png": {
+      "sha256": "41470259553b9cce1066ee2d985c64a515551d7b3618283d61b510d20c597c9d",
+      "bytes": 7775,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/4479dedc80663e93f0678144.png": {
+      "sha256": "4479dedc80663e93f0678144b55229d16ba1f6edf6c4e2ab6f276c2b961f9fa5",
+      "bytes": 68430,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/4688c96489b6a3d54438b64e.svg": {
+      "sha256": "4688c96489b6a3d54438b64e14225859b17a26381d89f20383d7b4361f6d7fb3",
+      "bytes": 423616,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/490b0f8bde62084ee5199152.svg": {
+      "sha256": "490b0f8bde62084ee51991528a20fb804f97148cdbf1a012f2133e31f6a08034",
+      "bytes": 490959,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/4a480e799d2a413718f29dc2.png": {
+      "sha256": "4a480e799d2a413718f29dc24dff7815cf746a404c9304e056c6a2cd9d28a572",
+      "bytes": 72132,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/4d4ede9cb06fee89faad1c34.png": {
+      "sha256": "4d4ede9cb06fee89faad1c34c576a3e5bef1d5eb8af2b366641c70da16f4cff0",
+      "bytes": 64850,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/4d93ad53300e4c4ceb353acd.svg": {
+      "sha256": "4d93ad53300e4c4ceb353acd240ed2abeadc94f033e42f16ba0eca034d2eba41",
+      "bytes": 1128665,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/4dab6ab23459c6ea4839944c.svg": {
+      "sha256": "4dab6ab23459c6ea4839944cc8ea37c83e617b21a7142b06e683e31e401a111e",
+      "bytes": 490359,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/5112652a3c4a013eb72d6e02.png": {
+      "sha256": "5112652a3c4a013eb72d6e029dfac406434a3f5169330b5d492adb98acfdc264",
+      "bytes": 66960,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/51ea2c49df12ca0a7ac2634d.png": {
+      "sha256": "51ea2c49df12ca0a7ac2634d1cee278774c3f1df1c873def666cf398ff8478f7",
+      "bytes": 8579,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/55b252e3a1e15edcf6e112e5.png": {
+      "sha256": "55b252e3a1e15edcf6e112e56015b1fdb9f04f72ca18ee0a7a55f33b86cade3e",
+      "bytes": 71560,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/569e5620142aedf2040f5d3d.svg": {
+      "sha256": "569e5620142aedf2040f5d3da8e4e239b34113dd2c1febd49d90d6d61b00d3c4",
+      "bytes": 387424,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/5773e39246f3b674135bda87.png": {
+      "sha256": "5773e39246f3b674135bda8730199a851296e6cd2a86ca4924bc910530c3c1f2",
+      "bytes": 8575,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/59fc7b62c9058e9cb5218e0f.svg": {
+      "sha256": "59fc7b62c9058e9cb5218e0f30e78aaab613a414ed9820add4f80a36f2121083",
+      "bytes": 130063,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/5c6c0842c44859b8974747ee.png": {
+      "sha256": "5c6c0842c44859b8974747ee40972079a48f4278ab6a0e6b96bf68bdc1af177a",
+      "bytes": 73264,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/6034b14457c3ce024f97de58.png": {
+      "sha256": "6034b14457c3ce024f97de587b9758db91a9f60fe3fdc7eaca82523940cbb7f2",
+      "bytes": 74927,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/60668f4cabad103574d91843.png": {
+      "sha256": "60668f4cabad103574d9184380361023f64f62a88d77100faaa92d61d5d21ebd",
+      "bytes": 78921,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/63f2a7f4294234ebf79c65fc.svg": {
+      "sha256": "63f2a7f4294234ebf79c65fcb030f3b8a2761edf84b03a1d548e22f8cb0fa0be",
+      "bytes": 399986,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/64162d4806ba3af5d046ed34.png": {
+      "sha256": "64162d4806ba3af5d046ed34a8e17939200d405546612a24882f12e06cdbcd62",
+      "bytes": 8350,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/64ab01b8aae2926deefdcbd0.png": {
+      "sha256": "64ab01b8aae2926deefdcbd00c24c1d6a4db95593834d846d338452a4f2c5150",
+      "bytes": 6303,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/660a21a69655a21b0fb0d305.png": {
+      "sha256": "660a21a69655a21b0fb0d3053aa735fb1a8d9c9acf91965586da47a2c91ac4e1",
+      "bytes": 7749,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/687118b1781efbac544e947b.png": {
+      "sha256": "687118b1781efbac544e947bba1e6d471bb759c625e78ec7c4a42ff82dfa8cb4",
+      "bytes": 73244,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/69ddb2259ca89e0cb4cbb0b2.png": {
+      "sha256": "69ddb2259ca89e0cb4cbb0b296b777062b79d075ee5cd58e7a7db609107a0b59",
+      "bytes": 71795,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/6a97eb586e50bb20afc20aeb.png": {
+      "sha256": "6a97eb586e50bb20afc20aeb7243ee3494c763933837c931620424e35275dd1f",
+      "bytes": 8183,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/6c61c212d9b6e94120a7f84c.svg": {
+      "sha256": "6c61c212d9b6e94120a7f84c0f3d5712c9c5fb690ac2442479b1ad8c7f6586e3",
+      "bytes": 1131103,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/6cf7e11351085c5a4aa456f0.png": {
+      "sha256": "6cf7e11351085c5a4aa456f06619d9a89e54e2a999f291f5111cd483c3a3e3e6",
+      "bytes": 74119,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/6d193fc4c61dff2fc3f10070.png": {
+      "sha256": "6d193fc4c61dff2fc3f10070e20ee5efc852c9aa4aa69a63362856d71c4d6682",
+      "bytes": 9494,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/6d51694d46da0edb66ae19f4.svg": {
+      "sha256": "6d51694d46da0edb66ae19f4cea8b2694b0d81a15991b1f9d6b7878ca9d8c7ee",
+      "bytes": 339671,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/706d9aa2f12e9a05a12e3dac.png": {
+      "sha256": "706d9aa2f12e9a05a12e3dacb8688f3b89683cd4eec1984a78606a4d076a6e4d",
+      "bytes": 5967,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/7121cecf0c3aa85d9a8ea4e4.svg": {
+      "sha256": "7121cecf0c3aa85d9a8ea4e45749f990559e58630cb08387efc77910a65a9a52",
+      "bytes": 146927,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/7324548501e9658f5fe26ef0.png": {
+      "sha256": "7324548501e9658f5fe26ef080c7f1db4b4d775372a7b86212c34cd26c8a583b",
+      "bytes": 64441,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/74b72a48f04c08eeb3a86a5e.svg": {
+      "sha256": "74b72a48f04c08eeb3a86a5e8316d2184849f31cbd5ebb8a4e55ea4e258bc0e8",
+      "bytes": 1128097,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/7b39f5e5405c64f1bf312ac3.png": {
+      "sha256": "7b39f5e5405c64f1bf312ac3813a1f4d35a947704faf05d7ce5e4a627d805fcb",
+      "bytes": 66365,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/7e14eab60eb50c5c75f0172b.png": {
+      "sha256": "7e14eab60eb50c5c75f0172bfc587bfb375f85552dafc4bb2fb8ba791d3877db",
+      "bytes": 12216,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/7e38fabca2bdc89445c39b6d.png": {
+      "sha256": "7e38fabca2bdc89445c39b6d30fa21fe1be6310c78b6d430f4ff15f724c8af0a",
+      "bytes": 69873,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/7ef0d9b5a50067e9571955c0.png": {
+      "sha256": "7ef0d9b5a50067e9571955c057b43fa325244c931ef0de2f9565871373501009",
+      "bytes": 6586,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/817525fd477b536646a331db.png": {
+      "sha256": "817525fd477b536646a331db6e23590a781ae58d20297aa84502f509b7867dec",
+      "bytes": 9483,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/819136ccc8e2de51b5ab26b4.svg": {
+      "sha256": "819136ccc8e2de51b5ab26b48f56150d7cd9f08eac13bbec22f5f31a633aeffe",
+      "bytes": 373594,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/827539516b54b1bfdbd9dfb9.png": {
+      "sha256": "827539516b54b1bfdbd9dfb9a0b4ad583dce3e81d9806f15e207cd4bc3e8ee1a",
+      "bytes": 10198,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/86cf7f3b6c26372fa2ff2d47.png": {
+      "sha256": "86cf7f3b6c26372fa2ff2d47447f0e106ae31d8e4fbe1027afebbff1cded7c04",
+      "bytes": 69323,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/86d5a5e05cf20ce0c3ee69ff.png": {
+      "sha256": "86d5a5e05cf20ce0c3ee69ffe044e6bcdedf791893bb2680046207e9a862c2cd",
+      "bytes": 65363,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/8885bf4777a9daa58811a6f4.png": {
+      "sha256": "8885bf4777a9daa58811a6f4dca6e3b202ed0db0e9149d53125c5949415fa3cb",
+      "bytes": 71166,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/8c26969d67b19a5ce23fb709.png": {
+      "sha256": "8c26969d67b19a5ce23fb709de07721d19aae5a90de817e316b0126caf61e62a",
+      "bytes": 79449,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/8c9d1fe6f6d49b26488d0041.svg": {
+      "sha256": "8c9d1fe6f6d49b26488d00418b6d9b0e3e733da0958c74180ebec6e1f60aa6da",
+      "bytes": 492849,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/8ddcaaace81244707a1c9a8a.png": {
+      "sha256": "8ddcaaace81244707a1c9a8ae64db2c77fc5231a85f8c573a278d6b67948168b",
+      "bytes": 80205,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/8e938b786095699055e9fe68.svg": {
+      "sha256": "8e938b786095699055e9fe689795b46724925d4eb542e260eaaf2d457a32ff05",
+      "bytes": 139739,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/8ea2a7a218da2fc151dc9b8f.svg": {
+      "sha256": "8ea2a7a218da2fc151dc9b8fbc6b165364a88a2daa66447de8fa09a0a4882889",
+      "bytes": 1130382,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/8feca108d1a60dc8dce26f46.png": {
+      "sha256": "8feca108d1a60dc8dce26f46b532c8506d429b285ca93cd125a34d5da39df6a9",
+      "bytes": 76645,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/903c9e625ce7b8136a1c6955.svg": {
+      "sha256": "903c9e625ce7b8136a1c6955bb3e824e359dfea2e1c51878c0bfa1504d994350",
+      "bytes": 130553,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/9102d28dd60bd28148ff5bac.png": {
+      "sha256": "9102d28dd60bd28148ff5bac3112c051b70a54509aeaeb230ecc6658cc55637e",
+      "bytes": 82047,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/91745ab86c8bc7401433a3c5.png": {
+      "sha256": "91745ab86c8bc7401433a3c5a09a263b6ff483c496c7a358d3e4ee17cfc8c469",
+      "bytes": 74047,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/91800209943b53ca9fa81520.png": {
+      "sha256": "91800209943b53ca9fa8152002cc7caccfbe79b801040fdbd3c16801c219de2f",
+      "bytes": 68986,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/92f1385e9e0093174b8438a2.png": {
+      "sha256": "92f1385e9e0093174b8438a253e28efb656bf64627d8f0b975d0f095303e8f82",
+      "bytes": 9585,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/94959fbca03b8b458c0605ff.png": {
+      "sha256": "94959fbca03b8b458c0605ff809f2092960365b69748b24aa51771716e86e9d2",
+      "bytes": 70669,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/950e0677be88d221aa383dc9.png": {
+      "sha256": "950e0677be88d221aa383dc970819ccc0e90bfdd6da0fd4ce4ab8d6860ff1155",
+      "bytes": 7637,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/970139d33915e42b35c114ae.png": {
+      "sha256": "970139d33915e42b35c114ae69d8c4e5e4677705db0e2dcf72f93f03403497fb",
+      "bytes": 73938,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/97a0adc4c9ec061d1348e8c4.svg": {
+      "sha256": "97a0adc4c9ec061d1348e8c41ac3338267852fcee1dc658787d876dc08fff032",
+      "bytes": 149597,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/97c56c286acc324a256a3a17.png": {
+      "sha256": "97c56c286acc324a256a3a17f77d43838e96e04ced5b06b06159fba38dedacab",
+      "bytes": 74851,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/99225ee5d79b60bc2c86ae2b.png": {
+      "sha256": "99225ee5d79b60bc2c86ae2bb786b791d2e761a676ce48d5d02b4e2b28ac4899",
+      "bytes": 71071,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/996dc5118bfb1af1ab164936.svg": {
+      "sha256": "996dc5118bfb1af1ab164936372ac21bb2894563326fd1f247e1ca7a6ccd5a4d",
+      "bytes": 381706,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/99996716fe39e9d3563e5c34.png": {
+      "sha256": "99996716fe39e9d3563e5c3494ba55638317fe580f29b578ab170b4ecd7a506e",
+      "bytes": 11493,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/9b592cb5cc62d7ae39438f04.png": {
+      "sha256": "9b592cb5cc62d7ae39438f047b0a92ab66503c3c3189daba7a8a93b530718241",
+      "bytes": 8238,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/9e8e5af08c0a87d962a1d99d.png": {
+      "sha256": "9e8e5af08c0a87d962a1d99dfb58fa976003b91a8de7d7b526cc31a77cd31125",
+      "bytes": 78995,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/a0887a49bc5edb7869ef18ca.png": {
+      "sha256": "a0887a49bc5edb7869ef18ca661d5315d656ad164b978b086b44fbdcf845f05f",
+      "bytes": 70658,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/a28e2da1d31bcac583c1b647.png": {
+      "sha256": "a28e2da1d31bcac583c1b6475c8a79409d0cd9c710165b0ad5ce7fc854820dfa",
+      "bytes": 6309,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/a50084d21973fca573d57bca.png": {
+      "sha256": "a50084d21973fca573d57bca24f2edf587cf64d3c750a3071702833c18af9aaa",
+      "bytes": 12163,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/a54659a39eafc67c0491c496.png": {
+      "sha256": "a54659a39eafc67c0491c496ed3187591db41348c9f65a21f8177cff4423d71c",
+      "bytes": 8331,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/a65d540530f29a6d255c006b.png": {
+      "sha256": "a65d540530f29a6d255c006b7a7569ce292f41e9ddeac3cc9f533df07471892c",
+      "bytes": 74839,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/a854be3ed5bd6e32f6bd78f6.png": {
+      "sha256": "a854be3ed5bd6e32f6bd78f69e2705e85c9261fd1d2cbb1bcdba1d75546fe83a",
+      "bytes": 6746,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/ab9bc1aae9869a0915c8790c.png": {
+      "sha256": "ab9bc1aae9869a0915c8790cf5eecd91f8aa810b0c841b50301028562ccc2f93",
+      "bytes": 12715,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/ad94741777a65c58584e6265.svg": {
+      "sha256": "ad94741777a65c58584e6265c05ffbbbec0ecd94c427936da488476e14dcec27",
+      "bytes": 2507556,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/af3e97d956d85b7809d89bbe.png": {
+      "sha256": "af3e97d956d85b7809d89bbe1c63dd98aa99f0d8c74a8ecd6bb1fbbabc2fc28c",
+      "bytes": 9571,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/b372f443a35206a5700ad8d8.svg": {
+      "sha256": "b372f443a35206a5700ad8d80eab6c00636b9ba0b24ff89c26c214797ec1ddff",
+      "bytes": 947913,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/b3de18eb7178365ff374fca1.png": {
+      "sha256": "b3de18eb7178365ff374fca18bf7eda98a6365239eca335aa3217b719bf23d9f",
+      "bytes": 71961,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/b5b1983d75ca6c79d9dc3e83.png": {
+      "sha256": "b5b1983d75ca6c79d9dc3e833a3333939b2ea2168f7655a55b5a5200ea078698",
+      "bytes": 65625,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/b5d0e5d7b51a4173ea9dd718.svg": {
+      "sha256": "b5d0e5d7b51a4173ea9dd7185ab3b1ee135662672c2566ce41aa0fc2ef8f9442",
+      "bytes": 340295,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/b96b31e415e8cc0e61c56bcc.png": {
+      "sha256": "b96b31e415e8cc0e61c56bcc96494b9c7ad36dcfd0926555c98ac595187ef7bc",
+      "bytes": 82248,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/bcf67cd7444e9f43bba29e4a.png": {
+      "sha256": "bcf67cd7444e9f43bba29e4a9d8d21212ba6a9e94179d2b31217a439bc43e8a2",
+      "bytes": 68400,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/bfff4ddab7d1667e5d072a25.png": {
+      "sha256": "bfff4ddab7d1667e5d072a25a6a08fa816d0c30bbfb199c15edf1a1619805fc5",
+      "bytes": 70409,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/c3013dfc2cf93aaf5861dea1.png": {
+      "sha256": "c3013dfc2cf93aaf5861dea1319916d5c0a160a7a04d4bcbeb7b24769fd6e6d2",
+      "bytes": 66611,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/c454c9435f1d3fc8704dcd9e.png": {
+      "sha256": "c454c9435f1d3fc8704dcd9e9f78643736e907407e5debe8b4fb6938087e6514",
+      "bytes": 7468,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/c4b441a5d641d9db3a079a98.svg": {
+      "sha256": "c4b441a5d641d9db3a079a982ead05e146c47bc1bf5d36b4c466539c3d202b2a",
+      "bytes": 340895,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/c58bf20a07197b4cd35bbf83.png": {
+      "sha256": "c58bf20a07197b4cd35bbf83a0d1fd95cdb47711e3d6f93708718dbb4d9b80f2",
+      "bytes": 65585,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/c8e26cb38894147b86d426bc.svg": {
+      "sha256": "c8e26cb38894147b86d426bc532db464b72eeda543acd4ee98ef1080fdc7e310",
+      "bytes": 914475,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/ca25bdfed8bc93912e74fdfe.png": {
+      "sha256": "ca25bdfed8bc93912e74fdfe46fd6d9c578eb5acb236c0cf86b37e4c3784e98f",
+      "bytes": 77548,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/ca5b0eb9829007f9b6fc3c26.svg": {
+      "sha256": "ca5b0eb9829007f9b6fc3c26bec5becefce81d9eca84c93b0faa99128db64bf0",
+      "bytes": 382196,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/cb6fb350703b7d159a297750.png": {
+      "sha256": "cb6fb350703b7d159a297750974f47df08d5d74f8cba22be3453dfde43c494e2",
+      "bytes": 70198,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/cbdb08184295fc08b3cb07a4.svg": {
+      "sha256": "cbdb08184295fc08b3cb07a4fc5f51805263a81df36a8cf5d7f810ee58c2b449",
+      "bytes": 912025,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/cf1c2ae8583b96942ed80a63.png": {
+      "sha256": "cf1c2ae8583b96942ed80a63631dd2e5a4d48f6eb22a27cad1d85d3229b4899c",
+      "bytes": 7632,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/cfeef7d1d58318d57f29e07c.png": {
+      "sha256": "cfeef7d1d58318d57f29e07c309e3b0efb04dd71354d747e37dabad65e6c67b9",
+      "bytes": 10196,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/d085a922f64ef0e5ab94f2b7.png": {
+      "sha256": "d085a922f64ef0e5ab94f2b744b14c8ea37f3f3b416c9dd1d2d0c578dd944a3e",
+      "bytes": 68940,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/d16b20a3d80f61768378acd1.png": {
+      "sha256": "d16b20a3d80f61768378acd1dfb4c09631b05335dcba3c2139a5eed06154df45",
+      "bytes": 74833,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/d677edd864440db37c987d79.png": {
+      "sha256": "d677edd864440db37c987d79deb4061fb3666d858b30c44cfa94c7cdf53169dd",
+      "bytes": 78190,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/d6b88b8a8c00b0e99dca0fb3.png": {
+      "sha256": "d6b88b8a8c00b0e99dca0fb390c08437c32e69274f4e44b9178f7c6892c8c77b",
+      "bytes": 77408,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/d73ed3943ca2102267c4445f.png": {
+      "sha256": "d73ed3943ca2102267c4445fa27153c6f95d9a4dec9b28ea3ea516a78665bfb7",
+      "bytes": 72865,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/d7f88c5762b9427224440510.png": {
+      "sha256": "d7f88c5762b9427224440510cde269b6d5f7b43504901cab5b8a07bac168709f",
+      "bytes": 74109,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/d86ac2def17cad5c88f45626.png": {
+      "sha256": "d86ac2def17cad5c88f456265006d998978e9da2eff90277abeb263e194f4c41",
+      "bytes": 78061,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/dac4d70b206c3769cebb8acd.png": {
+      "sha256": "dac4d70b206c3769cebb8acd6638d2ad9f9f1ea46ae07c27be26d260f90484fb",
+      "bytes": 10810,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/dbe8adc835a11bc6c3d66538.png": {
+      "sha256": "dbe8adc835a11bc6c3d66538885ef11c47f205aeb0248f69d5363a39e9ae669c",
+      "bytes": 69870,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/dd5cbf7fd2240dae884cb954.svg": {
+      "sha256": "dd5cbf7fd2240dae884cb9544832196f80de6166c5336efdc748162a5853bf20",
+      "bytes": 1129249,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/df605d79f644f172b84d54a1.png": {
+      "sha256": "df605d79f644f172b84d54a112c87019581a0ab7184d5a26b7e7af96ccb1a43c",
+      "bytes": 71016,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/e3907d30143dd9efd9dba36e.png": {
+      "sha256": "e3907d30143dd9efd9dba36efae30b4282807be25feca5af0f36e624ee3b6bc4",
+      "bytes": 66169,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/e4cdf5093430bbecc896731e.png": {
+      "sha256": "e4cdf5093430bbecc896731e7ddc9687944e4d23a29b8e03d3e2ffc13582415b",
+      "bytes": 75681,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/e64cdd101832e4ced74408c1.svg": {
+      "sha256": "e64cdd101832e4ced74408c16e66d61c04f756be17fe9a222a096d9254d2e0ea",
+      "bytes": 342012,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/e7760f13529d230930d79d7d.svg": {
+      "sha256": "e7760f13529d230930d79d7dbd911cdc2e8e3464ea33a8c977a7c48251b8a68f",
+      "bytes": 382800,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/e818376898a9e426f9df8f3f.svg": {
+      "sha256": "e818376898a9e426f9df8f3f2052ac53bb54cb6380033658abcde40a57d55589",
+      "bytes": 135781,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/e880e289f3aa5a8936937bc8.svg": {
+      "sha256": "e880e289f3aa5a8936937bc8b6a04d1860308af2d597ac877a2c866d341d6603",
+      "bytes": 121951,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/e8fc4b163dc2efe33a23eaa8.svg": {
+      "sha256": "e8fc4b163dc2efe33a23eaa8e86030db7b2b62662ded869f8624c35168875410",
+      "bytes": 949779,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/e9de9fedd9a8f4ba54b196ff.svg": {
+      "sha256": "e9de9fedd9a8f4ba54b196ff98f13e0ed0e3655031fedba0b491529a25f799e1",
+      "bytes": 912609,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/eba29c996b5a1cb3d25a150b.png": {
+      "sha256": "eba29c996b5a1cb3d25a150b9043983fac9f92aa32596c219f86df29b8a6fe9f",
+      "bytes": 65172,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/f399f763bd91acb8742c7b0b.png": {
+      "sha256": "f399f763bd91acb8742c7b0b3dd5a73e395a66762e26b61506c76f79fb7ca39e",
+      "bytes": 79861,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/f4841e18895698f96ad0798d.png": {
+      "sha256": "f4841e18895698f96ad0798db123688df59f706617e2369477c35f48706c6e9c",
+      "bytes": 66128,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/f55ff5618ef641de80894bac.png": {
+      "sha256": "f55ff5618ef641de80894bacc8e844172a0bca03f6405b6f486c9424b266d39d",
+      "bytes": 80009,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/f59a6d0e0e957b12b1731311.svg": {
+      "sha256": "f59a6d0e0e957b12b17313111f72ceb98b9541f3cffb90007e4b239f3731ac37",
+      "bytes": 397616,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/f731ccaaff4b6e820aef5062.svg": {
+      "sha256": "f731ccaaff4b6e820aef5062074bee373a6d3ca986cdec47b5fcef028af96b5d",
+      "bytes": 401240,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/f9967f51737fbcefd201a54c.png": {
+      "sha256": "f9967f51737fbcefd201a54cc806df6243b11d3fee70bcf43ce896bab431d1e9",
+      "bytes": 69883,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/f9a90be84ad8a80f5927f387.png": {
+      "sha256": "f9a90be84ad8a80f5927f387075f2a2297a293d2a7534987b7ac97f38b76890c",
+      "bytes": 66127,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/f9ac85a2db1d2e2f17af9f69.png": {
+      "sha256": "f9ac85a2db1d2e2f17af9f697970715995fcedce2948e5cff41f979af042c076",
+      "bytes": 79085,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/faf9a25a0d13c3b064947b98.png": {
+      "sha256": "faf9a25a0d13c3b064947b989704bae8496c5c5cbce11041a95605cb1bae99c4",
+      "bytes": 10809,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/fdd3d0b1c5eee26f376b1a00.png": {
+      "sha256": "fdd3d0b1c5eee26f376b1a008b62d9ddfd0eea09438cc5f82fee02afb4f0f329",
+      "bytes": 5957,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/ultra-r12/3cd37e2dcbcc6e54281a2e86.svg": {
+      "sha256": "9d9b49a25b1a720e2023c91406a4e1c620e0d78c072b1bdcccff140479e6fc85",
+      "bytes": 1221057,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/ultra-r12/4d93ad53300e4c4ceb353acd.svg": {
+      "sha256": "eda132e3378af9613045e08eefc1f83db5201aa74337266e8e3dac91ea2363b6",
+      "bytes": 1225893,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/ultra-r12/6c61c212d9b6e94120a7f84c.svg": {
+      "sha256": "c9d71ddd6842d4206fbef42c27497ef8c98450046b588325c0b868065bda494b",
+      "bytes": 1228331,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "PC-Preview/preview-assets/ultra-r12/dd5cbf7fd2240dae884cb954.svg": {
+      "sha256": "48d938cd4cff294c03bb690fbee0eab9e29bece29cc7550a66458b5492ee9571",
+      "bytes": 1226477,
+      "reason": "Unreachable content-addressed preview export"
+    },
+    "docs/previous-packaging/retired-pose-art/fix37-crimson_female.png": {
+      "sha256": "675074fd74243e8af415fb2859a8c3a5365ddd5b2a16b68d33f1b762f14adc0b",
+      "bytes": 1674055,
+      "reason": "Superseded pose comparison outside the installer and preview"
+    },
+    "docs/previous-packaging/retired-pose-art/fix37-crimson_male.png": {
+      "sha256": "ea7100cef70d048356951a75511791e46b2e8459abb75c88ad91433f878010b3",
+      "bytes": 1862558,
+      "reason": "Superseded pose comparison outside the installer and preview"
+    },
+    "docs/previous-packaging/retired-pose-art/fix37-hand-spell-crimson_female.png": {
+      "sha256": "4e908f4f1dc58aa5fe58cabe8e0f1706139e6af0ec2e838654bc1d3520899149",
+      "bytes": 1237925,
+      "reason": "Superseded pose comparison outside the installer and preview"
+    },
+    "docs/previous-packaging/retired-pose-art/fix37-hand-spell-crimson_male.png": {
+      "sha256": "4c5c6d52508f5d99c51de0383d542bca1dfa0a0d1f2d098c597bfcb50b5a56cb",
+      "bytes": 1457320,
+      "reason": "Superseded pose comparison outside the installer and preview"
+    },
+    "docs/previous-packaging/retired-pose-art/fix37-hand-spell-silver_female.png": {
+      "sha256": "265a443c9553ce32ecd4b60c5fc059a5e0d90960a576aadc645fbaf647a01413",
+      "bytes": 1377354,
+      "reason": "Superseded pose comparison outside the installer and preview"
+    },
+    "docs/previous-packaging/retired-pose-art/fix37-hand-spell-silver_male.png": {
+      "sha256": "1c6d7dc28894dfa0ca4c50513423b8c4ff76f54c90f31cfbdd0a5fef64f9e858",
+      "bytes": 1418450,
+      "reason": "Superseded pose comparison outside the installer and preview"
+    },
+    "docs/previous-packaging/retired-pose-art/fix37-silver_female.png": {
+      "sha256": "e6f664223f75c967e9468e921c7933af4f65b5a13b6e91d6f0747be5f6952dba",
+      "bytes": 1790584,
+      "reason": "Superseded pose comparison outside the installer and preview"
+    },
+    "docs/previous-packaging/retired-pose-art/fix37-silver_male.png": {
+      "sha256": "a174465074af919d0b9a688d66dbbe9cfceb160f910aa934605145d50e596414",
+      "bytes": 1940706,
+      "reason": "Superseded pose comparison outside the installer and preview"
+    }
+  },
+  "bytes": 49503542
+}

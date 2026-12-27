@@ -1,0 +1,4 @@
+/workspace/scratch/071a43ba344b/Ouroboros_UI_R79/native/GridInventory/tests/OuroborosJournalShaderTests.cpp:2:10: fatal error: d3dcompiler.h: No such file or directory
+    2 | #include <d3dcompiler.h>
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.

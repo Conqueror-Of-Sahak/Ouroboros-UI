@@ -1,0 +1,59 @@
+/* Exercise the actual preview controller with DOM/event doubles and its real
+   Skia renderer. This checks integration logic, not browser layout/rendering. */
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const {createCanvas,loadImage}=require('@napi-rs/canvas');
+const root=path.join(__dirname,'..'),spec=JSON.parse(fs.readFileSync(path.join(root,'authoring/dynamic_sunlight_r10.json')));
+const render=require('../PC-Preview/dynamic-sunlight-renderer-r10.js');
+const assets={silver:'loading-main-nologo-r7.png',crimson:'loading-main-crimson-r7.png',ultraSilver:'loading-main-ultra-silver-r7.png'};
+const events={},observers=[],resize=[],canvases=[],callbacks=new Map(),errors=[];let sequence=0,now=0;
+class ImageDouble{
+ constructor(){this.complete=false;this.naturalWidth=0;}
+ set src(url){this._src=url;loadImage(url).then(image=>{this.decoded=image;this.naturalWidth=image.width;this.naturalHeight=image.height;this.complete=true;this.onload?.();}).catch(error=>this.onerror?.(error));}
+ get src(){return this._src;}
+}
+function canvasNode(){
+ const inner=createCanvas(300,150),context=inner.getContext('2d');
+ const proxy=new Proxy(context,{get(target,key){if(key==='drawImage')return (image,...args)=>target.drawImage(image.decoded||image,...args);const value=target[key];return typeof value==='function'?value.bind(target):value;},set(target,key,value){target[key]=value;return true;}});
+ const node={style:{},dataset:{},hidden:false,setAttribute(){},getContext(){return proxy},inner,
+  get width(){return inner.width},set width(v){inner.width=v},get height(){return inner.height},set height(v){inner.height=v}};
+ canvases.push(node);return node;
+}
+function section(name){
+ const source={localName:'img',src:path.join(root,'PC-Preview/review-art',assets.silver),currentSrc:'',nextElementSibling:null,after(node){this.nextElementSibling=node;}};
+ return {name,hidden:name!=='loading',source,classList:{contains(){return true;}},querySelector(){return source;}};
+}
+const scenes={main:section('main'),loading:section('loading')},screen={width:1280,getBoundingClientRect(){return {width:this.width}}};
+const document={hidden:false,baseURI:'file://'+root+'/PC-Preview/',documentElement:{dataset:{reviewEdition:'silver'}},
+ getElementById(id){if(id==='screen')return screen;return scenes[id.replace('scene-','')];},
+ createElement(tag){assert.equal(tag,'canvas','Preloaded scripts must not create other UI');return canvasNode();},
+ addEventListener(name,fn){events[name]=fn;},head:{append(){throw Error('Unexpected dynamic dependency')}}};
+const window={document,devicePixelRatio:1,OuroborosSunlightSpecR10:spec,OuroborosSunlightRendererR10:render,__previewFailure:e=>errors.push(e)};
+const context=vm.createContext({window,document,console:{error:e=>errors.push(String(e))},URL,Image:ImageDouble,
+ MutationObserver:class{constructor(fn){observers.push(fn)}observe(){}},ResizeObserver:class{constructor(fn){resize.push(fn)}observe(){}},
+ getComputedStyle:node=>({display:node.hidden?'none':'block'}),
+ requestAnimationFrame:fn=>{const id=++sequence;callbacks.set(id,fn);return id},cancelAnimationFrame:id=>callbacks.delete(id)});
+const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+async function settle(){for(let i=0;i<100;i++){if(window.OuroborosSunlightR10&&canvases.length===2&&canvases.every(c=>!c.hidden))return;await delay(20);}throw Error('Preview images did not settle');}
+function tick(ms=34){now+=ms;const pending=[...callbacks.values()];callbacks.clear();for(const fn of pending)fn(now);}
+(async()=>{
+ vm.runInContext(fs.readFileSync(path.join(root,'PC-Preview/dynamic-sunlight-r10.js'),'utf8'),context);await settle();
+ const api=window.OuroborosSunlightR10;assert.equal(canvases.length,2);assert(api.running);
+ tick();tick();const active=api.elapsedMs;assert(active>0);
+ api.pause();tick();assert.equal(api.elapsedMs,active);assert(!api.running);
+ api.seek(40000);assert.equal(api.frameIndex,0);api.seek(NaN);assert.equal(api.frameIndex,0);
+ api.play();document.hidden=true;events.visibilitychange();assert(!api.running);tick();assert.equal(api.frameIndex,0);
+ document.hidden=false;events.visibilitychange();assert(api.running);
+ scenes.loading.hidden=true;for(const fn of observers)fn();assert(!api.running);
+ scenes.main.hidden=false;for(const fn of observers)fn();assert(api.running);
+ for(const edition of ['ultraSilver','crimson','silver']){
+  document.documentElement.dataset.reviewEdition=edition;
+  for(const scene of Object.values(scenes))scene.source.src=path.join(root,'PC-Preview/review-art',assets[edition]);
+  api.sync();await settle();api.pause();api.seek(7000);
+  assert.equal(api.state().edition,edition);assert(canvases.every(c=>c.dataset.edition===edition));assert.equal(canvases.length,2);
+  api.play();
+ }
+ api.pause();screen.width=3840;for(const fn of resize)fn();assert(canvases.every(c=>c.width===3840&&c.height===2160));
+ assert.deepEqual(errors,[]);assert.equal(callbacks.size,0);
+ const report={result:'passed',method:'Production controller + renderer with DOM/event doubles',actualBrowserExecuted:false,checks:['one canvas per scene','loaded source visibility','real frame progression','pause/play/seek/wrap','hidden-document pause','hidden-scenes pause','main/loading resume','all material/source switches','no duplicate overlays','4K viewport sizing','no controller errors']};
+ const output=process.argv[2];if(output)fs.writeFileSync(output,JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));
+})().catch(e=>{console.error(e);process.exitCode=1});

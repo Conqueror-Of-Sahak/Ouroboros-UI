@@ -1,0 +1,5 @@
+PASS: actual builder guard accepts Stability Candidate 4 (Fix 62)
+PASS: stale, future, unrelated and empty runtime versions are rejected.
+PASS: RUN-ME.bat title and banner match the manifest.
+PASS: all eight current option groups pass legacy repair without modifying clean source.
+PASS: actual startup version guard, launcher, repair and FOMOD preflight. Native compilation not run.

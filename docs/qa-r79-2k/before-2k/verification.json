@@ -1,0 +1,239 @@
+{
+  "revision": "R79",
+  "version": "R79 Weathered Silver \u2014 corrected6807 layout, slim tooltips and locked-slot reachability",
+  "passed": true,
+  "utc": "2026-11-13T23:33:12.117923+00:00",
+  "scope": "Consolidated focused correction evidence. The locked-slot follow-up reran affected native gates and15 preview tests only; unaffected prior evidence is retained. No Windows, browser or Skyrim acceptance is claimed.",
+  "layoutAuthority": {
+    "reference": "authoring/reference-approved/6807.png",
+    "sha256": "f35ff5f6be98d28b92b93fb5e7c045f4b8a016825fb09723220971e9798b073b",
+    "contract": "authoring/approved-inventory-layout-r79.json",
+    "columns": [
+      "inventory",
+      "character/equipment",
+      "statistics"
+    ]
+  },
+  "gates": {
+    "portableNative": {
+      "passed": true,
+      "targetsPassed": 12,
+      "report": "docs/qa-r79-correction/native-summary.json",
+      "scope": "12 portable targets passed during the layout correction; only OuroborosInventoryViewportTests was rerun for the locked-slot follow-up.",
+      "targetsReexecutedForLockedSlots": [
+        "OuroborosInventoryViewportTests"
+      ],
+      "unaffectedTargetsNotReexecuted": true
+    },
+    "productionFunctions": {
+      "passed": true,
+      "countedCases": 594,
+      "tooltipCases": 360,
+      "additionalGridRecordingChecks": true,
+      "recoveredChromeDrawCommands": 20664,
+      "chromeViewports": 7,
+      "textureUploadSizes": 2,
+      "savedInventoryReflow": true,
+      "productionSourceHashesCurrent": true,
+      "preservedHandlers": 5,
+      "report": "docs/qa-r79-correction/native-summary.json",
+      "scope": "Prior production-function evidence retained; affected production Grid fixture rerun and the focused locked-slot fixture added.",
+      "countedCasesQualification": "594 counted cases belong to the earlier layout/tooltip correction. Locked-art and drop-candidate counts are recorded separately in lockedSlotsNative.",
+      "reexecutedForLockedSlots": [
+        "tests/inventory-runtime-contract-r79.py",
+        "tests/locked-slots-native-r79.py"
+      ],
+      "unaffectedFixturesNotReexecuted": true
+    },
+    "preview": {
+      "passed": true,
+      "focusedTests": 15,
+      "failed": 0,
+      "syntaxChecks": 3,
+      "htmlEditions": 2,
+      "embeddedCurrentModuleCopies": 66,
+      "report": "docs/qa-r79-locked-slots/preview-summary.json",
+      "previousEvidence": "docs/qa-r79-correction/before-locked-slot-fix/preview-summary.json",
+      "scope": "Locked-slot suite plus relevant tooltip/character coverage; unaffected broader preview matrix not rerun."
+    },
+    "tooltipArtwork": {
+      "passed": true,
+      "regeneratedTiers": 5,
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "internalDividers": false,
+      "shippingCopies": 10,
+      "sourcePixelsEditedAfterGeneration": false,
+      "allActiveHashesMatch": true,
+      "originalsPreserved": true,
+      "report": "docs/qa-r79-correction/slim-tooltip-art.json"
+    },
+    "visualSourceReview": {
+      "passed": true,
+      "images": 4,
+      "sourceAndAssetHashesCurrent": true,
+      "report": "docs/qa-r79-correction/final-visual-review.json",
+      "scope": "Previously performed root/preview review of static production-source layouts with fixture content; no browser or game screenshot.",
+      "currentInventoryProofs": [
+        {
+          "path": "docs/qa-r79/static-inventory-layout.png",
+          "sha256": "0e805a3981c2b01fa2ff39f35e379362ade31324dbcb3611df1b14ed0d77671f",
+          "bytes": 2415766,
+          "reviewEvidence": "docs/qa-r79-locked-slots/preview-summary.json"
+        },
+        {
+          "path": "docs/qa-r79/static-inventory-locked-bottom.png",
+          "sha256": "1a0451cd307676de10b45d116f796ddf8023043f59403b8edeb3e18712fa0a70",
+          "bytes": 2392826,
+          "reviewEvidence": "docs/qa-r79-locked-slots/preview-summary.json"
+        }
+      ]
+    },
+    "sourcePackageInputs": {
+      "passed": true,
+      "required": 716,
+      "supplied": 708,
+      "exactDeclaredMissingSet": true,
+      "pendingWindowsOutputs": [
+        "Interface/Ouroboros/dragon_script.swf",
+        "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI.TTF",
+        "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI_BOLD.TTF",
+        "SKSE/Plugins/GridInventory.dll",
+        "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI.TTF",
+        "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI_BOLD.TTF",
+        "SKSE/Plugins/OuroborosDialogue.dll",
+        "SKSE/Plugins/OuroborosHUD.dll"
+      ],
+      "report": "docs/qa-r79-correction/package-inputs.json",
+      "exactMissingSetRecheckedAtUTC": "2026-11-13T23:33:12.117923+00:00"
+    },
+    "hudPreservation": {
+      "passed": true,
+      "filesChecked": 175,
+      "changed": 0,
+      "report": "docs/qa-r79-correction/hud-preservation.json",
+      "lockedSlotFollowupHashRecheck": "175 protected native/runtime files unchanged against pre-follow-up snapshot"
+    },
+    "compiledAssetsPreservation": {
+      "passed": true,
+      "swfFilesChecked": 159,
+      "changed": 0,
+      "recompiledThisCorrection": false,
+      "report": "docs/qa-r79-correction/compiled-assets-preservation.json",
+      "lockedSlotFollowupHashRecheck": "159 runtime/Scaleform SWFs unchanged against pre-follow-up snapshot"
+    },
+    "lockedSlotsNative": {
+      "passed": true,
+      "paintCases": 414,
+      "dropCandidates": 5520,
+      "staminaStates": 23,
+      "initialVisibleLocks": 7,
+      "totalBaseLocks": 85,
+      "bottomVisibleLocks": 85,
+      "nativeArtworkUnchanged": true,
+      "placementRemainsOwnedOnly": true,
+      "invalidPaddingRejected": true,
+      "report": "docs/qa-r79-correction/locked-slots-native.json"
+    }
+  },
+  "behavior": {
+    "visibleGrid": [
+      10,
+      16
+    ],
+    "logicalRows": 24,
+    "baseCapacity": 153,
+    "maximumCapacity": 238,
+    "invalidPaddingCells": 2,
+    "conditionalRowScrolling": true,
+    "statsOnRight": true,
+    "identityAboveStats": true,
+    "tooltipContentSized": true,
+    "internalTooltipDividers": false,
+    "hoverReservesModelSpace": false,
+    "fullDetailsKeepsLiveModel": true,
+    "textShrinksForLongContent": false,
+    "initialVisibleLocks": 7,
+    "totalInitialLocks": 85,
+    "bottomVisibleLocks": 85,
+    "lockedCapacityKeeps24RowsReachable": true,
+    "lockedCellsInspectableButNotPlaceable": true,
+    "fullyUnlockedExtent": "max(viewport, actual items/recovery); held item exposes owned capacity",
+    "followerExtentUnchanged": true,
+    "nativeLockArtworkUnchanged": true
+  },
+  "sourceSnapshots": {
+    "authoring/approved-inventory-layout-r79.json": "8e9fad6bf0344de2e8f99b7e8a29381d1ebe9702ecfd84ae70c624311d62f53d",
+    "native/GridInventory/CMakeLists.txt": "6ff04bc0ae4f98c63f68a07a1bbf9198951b256e093230a552a045d7da053efe",
+    "Build-AIO.ps1": "850385b8e6616ded1c7150dc829fed5508fbdd3c41067e811c5ce5086665b89b",
+    "native/GridInventory/src/ui/OuroborosLayout.h": "00262b64331c959e189018de5ac8dcf3933a16d660ae278a4fdb14eff82b8fdf",
+    "native/GridInventory/src/ui/OuroborosInventoryLayout79.h": "1a76a3d71b190dfaceb1bcef82e1f481130d8f4c2906c2786f125a25f226a71b",
+    "native/GridInventory/src/ui/OuroborosInventoryViewport.h": "aa737c44fe7ababce948c0a600ffb2b5dcd3d685be2868f9f8e07e4f0ad15a15",
+    "native/GridInventory/src/ui/OuroborosProfile.h": "755fbcf7f934e6649d38c9849e36a9986b4bb13392b41a957fce7836f6810c84",
+    "native/GridInventory/src/ui/OuroborosFocusModel.h": "515f81574698b13204ea1594366d78d5f695a3d9ce4afb69a43c3391bdabdeb7",
+    "native/GridInventory/src/game/OuroborosCharacterRules.h": "b02646ae933e187f3b62c3b89c28c3b545f86301c620c9edea459aeeceeb330a",
+    "native/GridInventory/src/game/OuroborosPlayerView.cpp": "155364a74ff289afe920508189537db5fde3eb7c40ab8c87d320be8e571f90a8",
+    "native/GridInventory/src/ui/OuroborosConceptInventory62.h": "93fbdc0e8d9bb9492c5caefcf3d265eb52d29f1808d4b85a5cd388b95134c25a",
+    "native/GridInventory/src/ui/OuroborosRecoveredSilver79.h": "200c5b989422e5a7a7e1bc2ae815636571e58f54f975237aa603c38345b61c14",
+    "native/GridInventory/src/ui/OuroborosStatsLayout.h": "5456cd2da795894b405defb26c6f7a4c76ce3b13f4176bf60ebf28008ab470c9",
+    "native/GridInventory/src/ui/OuroborosConceptNavigation62.h": "9f5f1d43bf61615f0b9cd46ba91269d418d0565c6da2f03013cc47ef3aea8ab4",
+    "native/GridInventory/src/ui/OuroborosMenuTabs.cpp": "a02b92812a7645a0a6f66abf05482bcba3fa791c722e4227cf6e632dc6759df1",
+    "native/GridInventory/src/ui/Grid.h": "9bd815f4d45c694c197b32a9a333cb81a9291d3dfb724133f2d4f2c528f256db",
+    "native/GridInventory/src/ui/Grid.cpp": "4f0fea816943d3dde18e274c0963b2afd8023d7db491591714a6b0552e69c4fd",
+    "native/GridInventory/src/game/OuroborosParty.cpp": "75d18d0d5900f3651f70c8ca464ab58353a1d76570ce30a454c2db939cb6c326",
+    "native/GridInventory/src/game/OuroborosPortrait.cpp": "483885ff692238c676be3c45dc67539543371a9547f4dbcc11f8b0a12d17b7c5",
+    "native/GridInventory/src/ui/OuroborosStatsPanel.cpp": "d94ab1d944c755632f00e54193f81f830d801f2de4e99ec07ad6d9ed4cb515eb",
+    "native/GridInventory/src/ui/OuroborosItemTooltip.cpp": "988c1a081ed70302dcde90b3d37ba1c52c9daf3b1eb7ae1d9f287e16b7ac850c",
+    "native/GridInventory/src/ui/OuroborosSlimTooltipFrames79.h": "6335c2f27532b6e661144b0e2e3d49fd7ae87f3282c1c11e155c380baecf9ed8",
+    "native/GridInventory/src/ui/OuroborosTooltipContent79.h": "db0281adde0fcbb82d9da2f85d65e2897ed8338b05464b27ca3c474e470e507a"
+  },
+  "historicalEvidence": {
+    "report": "docs/qa-r79/verification-before-layout-correction.json",
+    "buildNotes": "docs/qa-r79/BUILD-VALIDATION-before-layout-correction.md",
+    "qualification": "Earlier reports and images are preserved. Only explicitly listed affected gates were rerun for the locked-slot follow-up; carried evidence is not a new execution or game acceptance.",
+    "beforeLockedSlotFix": "docs/qa-r79-correction/before-locked-slot-fix"
+  },
+  "windowsNativeBuilt": false,
+  "skyrimTested": false,
+  "browserRendered": false,
+  "gpuRendered": false,
+  "remainingGates": [
+    "Windows native DLL build and game-font extraction through RUN-ME.bat",
+    "Rendered browser review of both preview materials",
+    "Skyrim rendering, controller input, live data and performance"
+  ],
+  "externalArchiveValidation": {
+    "report": "Ouroboros_UI_R79_Package_Checks.json",
+    "scope": "The packager writes CRC and per-entry SHA256 evidence after building the final archives. Archive results are kept outside the source tree to avoid self-referential hashes."
+  },
+  "lockedSlotConsolidation": "docs/qa-r79-locked-slots/consolidation.json",
+  "proofSnapshots": [
+    {
+      "path": "docs/qa-r79/static-inventory-layout.png",
+      "sha256": "0e805a3981c2b01fa2ff39f35e379362ade31324dbcb3611df1b14ed0d77671f",
+      "bytes": 2415766,
+      "reviewEvidence": "docs/qa-r79-locked-slots/preview-summary.json"
+    },
+    {
+      "path": "docs/qa-r79/static-inventory-locked-bottom.png",
+      "sha256": "1a0451cd307676de10b45d116f796ddf8023043f59403b8edeb3e18712fa0a70",
+      "bytes": 2392826,
+      "reviewEvidence": "docs/qa-r79-locked-slots/preview-summary.json"
+    },
+    {
+      "path": "docs/qa-r79/static-tooltip-content.png",
+      "sha256": "edcc6bc849b9f99015cd6530a486eee11aaaf7b180b3ac76485d74e7f8a47123",
+      "bytes": 1141794,
+      "reviewEvidence": "docs/qa-r79-correction/before-locked-slot-fix/final-visual-review.json"
+    },
+    {
+      "path": "docs/qa-r79/static-tooltip-scroll-end.png",
+      "sha256": "3bc2dfad00e202e762f90d48428b4095c75bf237e8d03d61fa3792b80e4327d0",
+      "bytes": 1054202,
+      "reviewEvidence": "docs/qa-r79-correction/before-locked-slot-fix/final-visual-review.json"
+    }
+  ]
+}

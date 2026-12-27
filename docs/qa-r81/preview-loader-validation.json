@@ -1,0 +1,46 @@
+{
+  "sourceOnly": true,
+  "browserRendered": false,
+  "outcomes": [
+    {
+      "asset": "modern-arpg/shared-frame.png",
+      "loaded": true
+    },
+    {
+      "asset": "../../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/menu-leather.png",
+      "loaded": true
+    },
+    {
+      "asset": "modern-arpg/arch-equipment.png",
+      "loaded": true
+    },
+    {
+      "asset": "modern-arpg/stat-icons.png",
+      "loaded": true
+    },
+    {
+      "asset": "modern-arpg/dragon-terminal.png",
+      "loaded": true
+    },
+    {
+      "asset": "modern-arpg/tooltip-common-frame.png",
+      "loaded": true
+    },
+    {
+      "asset": "modern-arpg/tooltip-uncommon-frame.png",
+      "loaded": true
+    },
+    {
+      "asset": "modern-arpg/tooltip-rare-frame.png",
+      "loaded": true
+    },
+    {
+      "asset": "modern-arpg/tooltip-exquisite-frame.png",
+      "loaded": true
+    },
+    {
+      "asset": "modern-arpg/tooltip-gold-frame.png",
+      "loaded": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+✔ inventory hover remains in the character bay for grid cells, equipment and letterboxed stages (16.771311ms)
+✔ removing the capacity caption leaves every square cell and no caption element (16.879494ms)
+✔ live tier compositor resolves every image, including the consolidated backing plate (110.450385ms)
+✔ all five tier borders survive hover, comparison, compaction and repeat layout (20.313746ms)
+✔ the silhouette has opaque backing before textures decode, clipped below original relief (8.785673ms)
+✔ a failed material load reports failure but leaves card lifecycle and opaque fallback active (3.455173ms)
+✔ native tooltips also preserve their own borders and material fallback (2.649116ms)
+✔ opaque world stays below the isolated panel on every route reinstall (14.643792ms)
+✔ the foreground owner, not just its children, sits above the full-scene image (2.011205ms)
+✔ a repeated item hover cannot show a native title over the authored tooltip (9.397747ms)
+✔ equipment refresh preserves accessibility without reinstating a tooltip title (5.167566ms)
+✔ removing hover scrollbar chrome preserves access to overflowing item text (4.919271ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 431.484122

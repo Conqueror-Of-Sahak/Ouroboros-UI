@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "scope": "Compiled actual Prepare, Ground, Text and Paint against production reference geometry and live content headers with draw recorders",
+  "sources": {
+    "native/GridInventory/src/ui/OuroborosItemTooltip.cpp": "1b1e57fd724c4d3b616a09501d50a5ccabbef9afed23695a9076c48f5eacd48f",
+    "native/GridInventory/src/ui/OuroborosApprovedReference79.h": "dbba23641312922a605cdc4d6cbc522177e7437760f5a9263799b3a45bd499ba",
+    "native/GridInventory/src/ui/OuroborosTooltipContent79.h": "6fddee779506a13a08f7520c449dfd1dd362e5091da22b87f46707eab5238e11",
+    "native/GridInventory/src/ui/OuroborosTooltipLayout.h": "6c5f004df81ce2d54a50011fa2f9dd532181b769318d5ae16cb589b6b3e631f6",
+    "native/GridInventory/src/ui/OuroborosTooltipStyle79.h": "41e6a9ecb7bfe6b419ad5573ce80ff233e4fdc08e2ccf4d0bf6ce759dffeee36"
+  },
+  "output": "270 actual tooltip Prepare/Ground/Text/Paint cases: unchanged reference atlas, bounded UVs, excluded baked example text, centered uppercase title, aligned values, common metadata suppression, content sizing, clipped scroll text, details model and missing-texture handling passed.",
+  "gameTested": false,
+  "gpuRendered": false
+}

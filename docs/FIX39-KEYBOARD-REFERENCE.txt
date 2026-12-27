@@ -1,0 +1,8 @@
+Keyboard tab reference (checked against the upstream journal code)
+https://github.com/schlangster/skyui/blob/master/src/PauseMenu/Quest_Journal.as
+handleInput responds to NavigationCode.GAMEPAD_L2 and GAMEPAD_R2.
+https://github.com/schlangster/skyui/blob/master/src/CLIK/gfx/managers/InputDelegate.as
+inputToNav maps keycode 101 (Num 5) to GAMEPAD_L2 and 104 (Num 8) to GAMEPAD_R2.
+The native adapter uses DirectInput Num 5/Num 8 scan codes 76/72 so its own
+shortcuts work independently of Num Lock. Original journal behavior is retained.
+Physical LB/RB remain the requested controller shortcuts for the shared tab bar.

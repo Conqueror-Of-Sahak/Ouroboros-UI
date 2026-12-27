@@ -1,0 +1,1 @@
+PASS: shipped AS2 collector includes changing frames, excludes wallpaper ancestors, animates independent/mixed text and restores native fields in four menu types

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "scope": "Compiled production DrawIdentity, Text and actual approved-reference PaintAt with input/draw recorders; all ten glyph UVs and targets checked",
+  "source": "native/GridInventory/src/ui/OuroborosStatsPanel.cpp",
+  "sha256": "193a3f5f79b80dbae7d325f036a119f54f44d1e2d05c7aa058ddae3946768b7f",
+  "output": "24 actual DrawIdentity cases: 10 original atlas glyphs with exact UV/target quads, live RESISTANCES heading, far-right fields, separate header, portrait fallback, clipped long name, preserved153 capacity, grouped gold, finite values and XP gating passed.",
+  "gameTested": false
+}

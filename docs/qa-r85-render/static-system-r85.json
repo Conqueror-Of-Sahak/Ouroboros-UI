@@ -1,0 +1,1267 @@
+{
+  "mode": "system",
+  "dimensions": [
+    2048,
+    1152
+  ],
+  "browserRendered": false,
+  "skyrimTested": false,
+  "sourceFunctions": [
+    "renderPause",
+    "installPause",
+    "installSystem"
+  ],
+  "limitations": "Static source geometry with block/flex translation; no browser event/CSS engine, no native game. Original asset pixels intact. Interactive states, CSS pseudo-element effects, animation and live models are not executed. Legacy paint calls occur only in hidden owners or the separately drawn whole world fixture. Shipping TTF with DejaVu Sans fallback only for absent symbols. R85 reads the installed Liberation Serif regular/italic faces; Arial controller text uses local Liberation Sans. Text and box shadows remain omitted. Simple linear-gradient direction and round button backgrounds are represented.",
+  "sources": {
+    "PC-Preview/concept-inventory-r62.js": "73eaede61816e4d84eef3d3db5efcc1c8be267c311c08f0a26cb247efa1aa0c4",
+    "PC-Preview/concept-system-r62.css": "dffa6121282b48f1ca73d6dd7f9c8fa253c15bc98108d6051455d675ee8583b8",
+    "PC-Preview/concept-system-r62.js": "0e0398b1137b4b727b5165da1d6c5a8ed7e9b15450a90940e504e2eb892d6de9",
+    "PC-Preview/concept-world-r62.css": "487ba691523b1d6da0fd38fae2f4b6038f32d8d9e150cee5a08e391858178ac3",
+    "PC-Preview/concept-world-r62.js": "dedea55b20cdc384d6b77c7997f7b87e3afa0cbd1ebdc27010a914540c4d1e93",
+    "PC-Preview/nordic-frame-r71.js": "05d028a64c2fa7470d792b191acadf1a3c715dbb8e09c7dec64a95906a30e2d5",
+    "PC-Preview/original-assets-r81.js": "821d5e74c3a14ae193e98f1e2f39e727c168646ac4e10392b7f6c2e8e2f8e45f",
+    "PC-Preview/preview-core-r45.js": "c163404e610059e25e2f0945e40eeeb1cdf0b713c96d1f9574fd5529220b1c66",
+    "authoring/approved-inventory-layout-r79.json": "302340fa789248efba163ca778bfc8c62b1708115b1765bdd478d2d53451ed14",
+    "authoring/original-assets-r81.json": "b2002c9d5cf9a5ed1024867f141b49156273e4ee5de0b8d279fada1c648eac9b",
+    "authoring/record_menu_contents_r82.cjs": "b2fbad623c72fd1c1d2993e9f1bb9c9f6a7c31e34ad20e25735909c568327fd9",
+    "authoring/record_source_layout_r82.cjs": "fb0302ceb13da78ef29a7fff82fa0c4720f06998e7318670d2d7e0f9cd2936ea",
+    "authoring/render_menu_contents_r82.py": "ca253baecf9c50d04643985d52ad288ce8f6a3ac477478f6832aafdbfa23ffdc",
+    "authoring/render_source_layout_r82.py": "f2a2a35e39edaccfbfae7cb885bb5d31b3cdb0a488ca92a89415d1e44ea350ed",
+    "authoring/shared-menu-layout-r79.json": "c853bb4fb81f43944f12a8fd7f3e5f2a0e927ed887363e297dcbf12ea57e8e46",
+    "authoring/source_dom_r82.cjs": "7327dee75385c7fbbeda299996f6ac4ad2cb8a6295e2450f6ba64389f9e770c2",
+    "authoring/render_menu_contents_r85.py": "1403723556532162163c492bb19d4c64c58962e424899b005ea254f21187aa24"
+  },
+  "assets": {
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/hall-world-r75.png": "ed8aadb2a489504ebb9a35fdd75aff63639cfde7a2947a4dea459739e483abd1",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-leather.png": "5ee9f913bf35500cd71a13f2690e1856ab2959e3afd66f8205bc49ca88e78ade",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-frame.png": "541562e02089bffd95a3d035991755489b4a0a125c0269733f4b3b3093f6d314",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/nordic-divider.png": "2d2bb753ae320c02085864817d7f11b632d4491df897f46ffc32762f82e0977a",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/banner.png": "3e137ddd7a2a0fe18e00a18a1f388b687493be3499c902a9e49b5a32db41ead1",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/system-standing-stone.png": "dfeb55139d272a42a7827b1090ec0ab0cc7eaeb07f594695dfa78fea6e542eed",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/quest-main.png": "f7b79431421ddd8a7889804c16069fe77760279ee0f5b8d790bd13b2663f763b",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/main-world-r62.png": "312a25702e0bfd20b73b08b017afa92384c471cfe72ce29ee14d8b67fb784de7",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/dialogue-world-r62.png": "79277d6fb6646a17314d4fbe767e0a1070650194d1c2178c801dbd4ff878ca32",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/loading-world-r79.png": "dd417e1965b84ed45f1a93486d585f7e4f67bd5d86341ce42241eb6090d437f2",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-inventory.png": "f15f5cb0c8fc11f8f9591465bdb4378a9becffe4b340cadab6f72872ba23a7ba",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-magic.png": "3cb4cf1ff1835213cea80894305ce219763d9c9d869b27cb634cbbe2a55dc941",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-perks.png": "1653dd3a1c9b05fd932070b0d09019702a93a84ba2cc54a3dcbf93dd60425ffa",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-map.png": "de37b418aef55d58d1deb7704ce54765c59ccc43b83568e29574a9f263e18bf1",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-journal.png": "7d8882e5f203700e464cf0a6a27c780a92b5b3524b5a95b0d941c25efc284347",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-system.png": "945866c18356d9381ee91e0bc3f03f095004b2126442820bc54ae17d437a46f5"
+  },
+  "textRecords": [
+    {
+      "text": "System",
+      "box": [
+        91.05207226354942,
+        89.52178533475026,
+        203.52816153028692,
+        26.014877789585547
+      ],
+      "size": 24.484590860786398,
+      "advance": 72.1028161530287,
+      "fits": true,
+      "sourceId": "system82Heading",
+      "sourceClass": "system82-heading"
+    },
+    {
+      "text": "Save game",
+      "box": [
+        363.4431455897981,
+        89.52178533475026,
+        390.2231668437832,
+        26.014877789585547
+      ],
+      "size": 24.484590860786398,
+      "advance": 106.7375132837407,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Save 118 \u2014 Whiterun",
+      "box": [
+        510.35069075451645,
+        153.02869287991498,
+        248.67162592986185,
+        22.954303931987248
+      ],
+      "size": 18.363443145589798,
+      "advance": 164.72403028692884,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-title"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 24",
+      "box": [
+        510.35069075451645,
+        175.98299681190224,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 175.512254250797,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-meta"
+    },
+    {
+      "text": "32:18:40",
+      "box": [
+        510.35069075451645,
+        195.11158342189162,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 54.41186238044634,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-time"
+    },
+    {
+      "text": "Autosave 117 \u2014 Dragonsreach",
+      "box": [
+        510.35069075451645,
+        232.98618490967058,
+        248.67162592986185,
+        22.954303931987248
+      ],
+      "size": 18.363443145589798,
+      "advance": 231.00458289054194,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-title"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 24",
+      "box": [
+        510.35069075451645,
+        255.94048884165784,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 175.512254250797,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-meta"
+    },
+    {
+      "text": "32:04:12",
+      "box": [
+        510.35069075451645,
+        275.0690754516472,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 54.41186238044634,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-time"
+    },
+    {
+      "text": "Save 116 \u2014 Riverwood",
+      "box": [
+        510.35069075451645,
+        312.94367693942615,
+        248.67162592986185,
+        22.954303931987248
+      ],
+      "size": 18.363443145589798,
+      "advance": 176.98126992561112,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-title"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 23",
+      "box": [
+        510.35069075451645,
+        335.8979808714134,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 175.512254250797,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-meta"
+    },
+    {
+      "text": "28:11:09",
+      "box": [
+        510.35069075451645,
+        355.02656748140276,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 54.41186238044634,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-time"
+    },
+    {
+      "text": "Quicksave 115 \u2014 Helgen Keep",
+      "box": [
+        510.35069075451645,
+        392.90116896918175,
+        248.67162592986185,
+        22.954303931987248
+      ],
+      "size": 18.363443145589798,
+      "advance": 233.5510759829968,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-title"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 24",
+      "box": [
+        510.35069075451645,
+        415.855472901169,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 175.512254250797,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-meta"
+    },
+    {
+      "text": "31:52:07",
+      "box": [
+        510.35069075451645,
+        434.98405951115836,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 54.41186238044634,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-time"
+    },
+    {
+      "text": "Save 114 \u2014 Bleak Falls Barrow",
+      "box": [
+        510.35069075451645,
+        472.85866099893735,
+        248.67162592986185,
+        22.954303931987248
+      ],
+      "size": 18.363443145589798,
+      "advance": 238.177802869288,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-title"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 24",
+      "box": [
+        510.35069075451645,
+        495.8129649309246,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 175.512254250797,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-meta"
+    },
+    {
+      "text": "38:42:10",
+      "box": [
+        510.35069075451645,
+        514.9415515409139,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 54.41186238044634,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-time"
+    },
+    {
+      "text": "Save 113 \u2014 The Bannered Mare",
+      "box": [
+        510.35069075451645,
+        552.816153028693,
+        248.67162592986185,
+        22.954303931987248
+      ],
+      "size": 18.363443145589798,
+      "advance": 242.21273910733262,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-title"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 24",
+      "box": [
+        510.35069075451645,
+        575.7704569606802,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 175.512254250797,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-meta"
+    },
+    {
+      "text": "38:42:10",
+      "box": [
+        510.35069075451645,
+        594.8990435706696,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 54.41186238044634,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-time"
+    },
+    {
+      "text": "Save 112 \u2014 Whiterun Stables",
+      "box": [
+        510.35069075451645,
+        632.7736450584486,
+        248.67162592986185,
+        22.954303931987248
+      ],
+      "size": 18.363443145589798,
+      "advance": 222.36085281615306,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-title"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 24",
+      "box": [
+        510.35069075451645,
+        655.7279489904358,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 175.512254250797,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-meta"
+    },
+    {
+      "text": "38:42:10",
+      "box": [
+        510.35069075451645,
+        674.8565356004252,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 54.41186238044634,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-time"
+    },
+    {
+      "text": "Save 111 \u2014 Riften",
+      "box": [
+        510.35069075451645,
+        712.7311370882042,
+        248.67162592986185,
+        22.954303931987248
+      ],
+      "size": 18.363443145589798,
+      "advance": 141.27656748140276,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-title"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 24",
+      "box": [
+        510.35069075451645,
+        735.6854410201914,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 175.512254250797,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-meta"
+    },
+    {
+      "text": "38:42:10",
+      "box": [
+        510.35069075451645,
+        754.8140276301808,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 54.41186238044634,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-time"
+    },
+    {
+      "text": "Save 110 \u2014 Solitude",
+      "box": [
+        510.35069075451645,
+        792.6886291179597,
+        248.67162592986185,
+        22.954303931987248
+      ],
+      "size": 18.363443145589798,
+      "advance": 156.59139213602555,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-title"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 24",
+      "box": [
+        510.35069075451645,
+        815.642933049947,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 175.512254250797,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-meta"
+    },
+    {
+      "text": "38:42:10",
+      "box": [
+        510.35069075451645,
+        834.7715196599364,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 54.41186238044634,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-time"
+    },
+    {
+      "text": "Save 109 \u2014 The Pale",
+      "box": [
+        510.35069075451645,
+        872.6461211477153,
+        248.67162592986185,
+        22.954303931987248
+      ],
+      "size": 18.363443145589798,
+      "advance": 160.13316950053138,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-title"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 24",
+      "box": [
+        510.35069075451645,
+        895.6004250797026,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 175.512254250797,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-meta"
+    },
+    {
+      "text": "38:42:10",
+      "box": [
+        510.35069075451645,
+        914.729011689692,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 54.41186238044634,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-time"
+    },
+    {
+      "text": "Save 108 \u2014 Falkreath",
+      "box": [
+        510.35069075451645,
+        952.603613177471,
+        248.67162592986185,
+        22.954303931987248
+      ],
+      "size": 18.363443145589798,
+      "advance": 164.72403028692878,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-title"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 24",
+      "box": [
+        510.35069075451645,
+        975.5579171094582,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 175.512254250797,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-meta"
+    },
+    {
+      "text": "38:42:10",
+      "box": [
+        510.35069075451645,
+        994.6865037194476,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 54.41186238044634,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-time"
+    },
+    {
+      "text": "Save 107 \u2014 Winterhold",
+      "box": [
+        510.35069075451645,
+        1032.5611052072265,
+        248.67162592986185,
+        22.954303931987248
+      ],
+      "size": 18.363443145589798,
+      "advance": 179.00770456960686,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-title"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 24",
+      "box": [
+        510.35069075451645,
+        1055.5154091392137,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 175.512254250797,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-meta"
+    },
+    {
+      "text": "38:42:10",
+      "box": [
+        510.35069075451645,
+        1074.643995749203,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 54.41186238044634,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-time"
+    },
+    {
+      "text": "Save 106 \u2014 Markarth",
+      "box": [
+        510.35069075451645,
+        1112.518597236982,
+        248.67162592986185,
+        22.954303931987248
+      ],
+      "size": 18.363443145589798,
+      "advance": 163.70184643995748,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-title"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 24",
+      "box": [
+        510.35069075451645,
+        1135.4729011689692,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 175.512254250797,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-meta"
+    },
+    {
+      "text": "38:42:10",
+      "box": [
+        510.35069075451645,
+        1154.6014877789585,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 54.41186238044634,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-time"
+    },
+    {
+      "text": "Save 105 \u2014 The Reach",
+      "box": [
+        510.35069075451645,
+        1192.4760892667375,
+        248.67162592986185,
+        22.954303931987248
+      ],
+      "size": 18.363443145589798,
+      "advance": 174.39891073326248,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-title"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 24",
+      "box": [
+        510.35069075451645,
+        1215.4303931987247,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 175.512254250797,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-meta"
+    },
+    {
+      "text": "38:42:10",
+      "box": [
+        510.35069075451645,
+        1234.558979808714,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 54.41186238044634,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-time"
+    },
+    {
+      "text": "Save 104 \u2014 Ivarstead",
+      "box": [
+        510.35069075451645,
+        1272.433581296493,
+        248.67162592986185,
+        22.954303931987248
+      ],
+      "size": 18.363443145589798,
+      "advance": 162.67069606801277,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-title"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 24",
+      "box": [
+        510.35069075451645,
+        1295.3878852284802,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 175.512254250797,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-meta"
+    },
+    {
+      "text": "38:42:10",
+      "box": [
+        510.35069075451645,
+        1314.5164718384694,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 54.41186238044634,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-time"
+    },
+    {
+      "text": "Save 103 \u2014 High Hrothgar",
+      "box": [
+        510.35069075451645,
+        1352.3910733262485,
+        248.67162592986185,
+        22.954303931987248
+      ],
+      "size": 18.363443145589798,
+      "advance": 202.98419234856541,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-title"
+    },
+    {
+      "text": "Dovahkiin \u00b7 Nord \u00b7 Level 24",
+      "box": [
+        510.35069075451645,
+        1375.3453772582357,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 175.512254250797,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-meta"
+    },
+    {
+      "text": "38:42:10",
+      "box": [
+        510.35069075451645,
+        1394.473963868225,
+        248.67162592986185,
+        19.128586609989373
+      ],
+      "size": 15.302869287991498,
+      "advance": 54.41186238044634,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "system82-save-time"
+    },
+    {
+      "text": "Whiterun",
+      "box": [
+        824.8246546227417,
+        89.52178533475026,
+        368.79914984059513,
+        26.014877789585547
+      ],
+      "size": 24.484590860786398,
+      "advance": 92.46280552603614,
+      "fits": true,
+      "sourceId": "system82Location",
+      "sourceClass": "system82-location"
+    },
+    {
+      "text": "Dovahkiin",
+      "box": [
+        814.8777895855474,
+        360.38257173219984,
+        382.57173219978745,
+        29.840595111583422
+      ],
+      "size": 24.484590860786398,
+      "advance": 103.36609989373008,
+      "fits": true,
+      "sourceId": "system82SaveName",
+      "sourceClass": "system82-save-name"
+    },
+    {
+      "text": "Nord \u00b7 Level 24",
+      "box": [
+        817.173219978746,
+        390.22316684378325,
+        382.57173219978745,
+        24.484590860786398
+      ],
+      "size": 18.363443145589798,
+      "advance": 117.79323857598303,
+      "fits": true,
+      "sourceId": "system82SaveRace",
+      "sourceClass": "system82-save-race"
+    },
+    {
+      "text": "Play time",
+      "box": [
+        822.529224229543,
+        434.6014877789586,
+        66.96462373804464,
+        29.075451647183847
+      ],
+      "size": 17.598299681190223,
+      "advance": 66.96462373804464,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "32:18:40",
+      "box": [
+        1127.2244454038257,
+        434.6014877789586,
+        62.57364173751329,
+        29.075451647183847
+      ],
+      "size": 17.598299681190223,
+      "advance": 62.57364173751329,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Location",
+      "box": [
+        822.529224229543,
+        466.73751328374067,
+        62.547862978214674,
+        29.075451647183847
+      ],
+      "size": 17.598299681190223,
+      "advance": 62.547862978214674,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Whiterun",
+      "box": [
+        1123.3404456695005,
+        466.73751328374067,
+        66.45764147183847,
+        29.075451647183847
+      ],
+      "size": 17.598299681190223,
+      "advance": 66.45764147183847,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Date",
+      "box": [
+        822.529224229543,
+        498.1083953241233,
+        33.22022781615303,
+        29.075451647183847
+      ],
+      "size": 17.598299681190223,
+      "advance": 33.22022781615303,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "17th of Last Seed, 4E 201",
+      "box": [
+        1007.0009049548353,
+        498.1083953241233,
+        182.79718218650373,
+        29.075451647183847
+      ],
+      "size": 17.598299681190223,
+      "advance": 182.79718218650373,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Quicksave",
+      "box": [
+        97.93836344314559,
+        150.73326248671626,
+        203.52816153028695,
+        28.310308182784272
+      ],
+      "size": 18.363443145589798,
+      "advance": 77.5066418703507,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "selectable"
+    },
+    {
+      "text": "Save",
+      "box": [
+        97.93836344314559,
+        188.22529224229544,
+        203.52816153028695,
+        28.310308182784272
+      ],
+      "size": 18.363443145589798,
+      "advance": 35.695735919234856,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "selectable active"
+    },
+    {
+      "text": "Load",
+      "box": [
+        97.93836344314559,
+        225.7173219978746,
+        203.52816153028695,
+        28.310308182784272
+      ],
+      "size": 18.363443145589798,
+      "advance": 37.731137088204036,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "selectable"
+    },
+    {
+      "text": "Settings",
+      "box": [
+        97.93836344314559,
+        263.20935175345375,
+        203.52816153028695,
+        28.310308182784272
+      ],
+      "size": 18.363443145589798,
+      "advance": 59.179064824654624,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "selectable"
+    },
+    {
+      "text": "Controls",
+      "box": [
+        97.93836344314559,
+        300.7013815090329,
+        203.52816153028695,
+        28.310308182784272
+      ],
+      "size": 18.363443145589798,
+      "advance": 63.258833687566415,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "selectable"
+    },
+    {
+      "text": "General Stats",
+      "box": [
+        97.93836344314559,
+        338.1934112646121,
+        203.52816153028695,
+        28.310308182784272
+      ],
+      "size": 18.363443145589798,
+      "advance": 98.41657810839533,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "selectable"
+    },
+    {
+      "text": "Mod Configuration",
+      "box": [
+        97.93836344314559,
+        375.6854410201913,
+        203.52816153028695,
+        28.310308182784272
+      ],
+      "size": 18.363443145589798,
+      "advance": 142.30771785334753,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "selectable"
+    },
+    {
+      "text": "Quit",
+      "box": [
+        97.93836344314559,
+        433.07120085015947,
+        203.52816153028695,
+        28.310308182784272
+      ],
+      "size": 18.363443145589798,
+      "advance": 32.647117428267805,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "selectable"
+    },
+    {
+      "text": "A",
+      "box": [
+        612.552819473964,
+        648.8416578108396,
+        14.954303931987248,
+        16.83315621679065
+      ],
+      "size": 16.83315621679065,
+      "advance": 11.227583687566419,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "key"
+    },
+    {
+      "text": "Select",
+      "box": [
+        642.2191319075453,
+        645.7810839532413,
+        39.25992959617429,
+        22.954303931987248
+      ],
+      "size": 16.068012752391073,
+      "advance": 39.25992959617429,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    }
+  ],
+  "legacyPaintCalls": [
+    "08_System_Load",
+    "hall-world-r75"
+  ],
+  "paintGeometry": [
+    {
+      "kind": "system-save-list-viewport",
+      "bounds": [
+        470.0,
+        192.0,
+        530.0,
+        627.0
+      ],
+      "sourceClass": "save-list scroll"
+    },
+    {
+      "kind": "system-save-row-bottom-rule",
+      "bounds": [
+        470.0,
+        295.1930555555556,
+        530.0,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "selectable active"
+    },
+    {
+      "kind": "system-save-row-bottom-rule",
+      "bounds": [
+        470.0,
+        399.6930555555556,
+        530.0,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "selectable"
+    },
+    {
+      "kind": "system-save-row-bottom-rule",
+      "bounds": [
+        470.0,
+        504.19305555555565,
+        530.0,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "selectable"
+    },
+    {
+      "kind": "system-save-row-bottom-rule",
+      "bounds": [
+        470.0,
+        608.6930555555557,
+        530.0,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "selectable"
+    },
+    {
+      "kind": "system-save-row-bottom-rule",
+      "bounds": [
+        470.0,
+        713.1930555555557,
+        530.0,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "selectable"
+    },
+    {
+      "kind": "system-save-row-bottom-rule",
+      "bounds": [
+        470.0,
+        817.6930555555557,
+        530.0,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "selectable"
+    },
+    {
+      "kind": "system-save-row-bottom-rule",
+      "bounds": [
+        470.0,
+        922.1930555555557,
+        530.0,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "selectable"
+    },
+    {
+      "kind": "system-save-row-bottom-rule",
+      "bounds": [
+        470.0,
+        1026.6930555555557,
+        530.0,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "selectable"
+    },
+    {
+      "kind": "system-save-row-bottom-rule",
+      "bounds": [
+        470.0,
+        1131.1930555555557,
+        530.0,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "selectable"
+    },
+    {
+      "kind": "system-save-row-bottom-rule",
+      "bounds": [
+        470.0,
+        1235.6930555555557,
+        530.0,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "selectable"
+    },
+    {
+      "kind": "system-save-row-bottom-rule",
+      "bounds": [
+        470.0,
+        1340.1930555555557,
+        530.0,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "selectable"
+    },
+    {
+      "kind": "system-save-row-bottom-rule",
+      "bounds": [
+        470.0,
+        1444.6930555555555,
+        530.0,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "selectable"
+    },
+    {
+      "kind": "system-save-row-bottom-rule",
+      "bounds": [
+        470.0,
+        1549.1930555555555,
+        530.0,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "selectable"
+    },
+    {
+      "kind": "system-save-row-bottom-rule",
+      "bounds": [
+        470.0,
+        1653.6930555555552,
+        530.0,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "selectable"
+    },
+    {
+      "kind": "system-save-row-bottom-rule",
+      "bounds": [
+        470.0,
+        1758.1930555555552,
+        530.0,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "selectable"
+    },
+    {
+      "kind": "system-save-row-bottom-rule",
+      "bounds": [
+        470.0,
+        1862.693055555555,
+        530.0,
+        1.3069444444444445
+      ],
+      "strokeIncluded": true,
+      "sourceClass": "selectable"
+    },
+    {
+      "kind": "controller-key-outer-stroke",
+      "bounds": [
+        794.3645182291667,
+        843.0197916666667,
+        31.960416666666667,
+        31.960416666666667
+      ],
+      "strokeIncluded": true,
+      "key": "A",
+      "sourceClass": "key"
+    }
+  ],
+  "systemFooterClearance": {
+    "method": "Resolved painted visible row-rule and controller key geometry, including strokes and save-list clipping; not a text-box-only check. All bounds in the canonical 1672\u00d7941 stage.",
+    "visibleRuleCount": 6,
+    "checks": [
+      {
+        "key": "A",
+        "controllerCircleIncludingStroke": [
+          794.3645182291667,
+          843.0197916666667,
+          31.960416666666667,
+          31.960416666666667
+        ],
+        "lastRuleIncludingStroke": [
+          470.0,
+          817.6930555555557,
+          530.0,
+          1.306944444444298
+        ],
+        "lastRuleBottom": 819.0,
+        "controllerCircleTop": 843.0197916666667,
+        "clearanceCanonical": 24.01979166666672,
+        "clearanceExportPixels": 29.39650660173923,
+        "passes": true
+      }
+    ],
+    "passes": true
+  },
+  "revision": 85,
+  "fonts85": {
+    "regular": {
+      "file": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/ConceptSystemRoman-Regular.ttf",
+      "sha256": "058ea80864aef09a23f45cbec2bb5400bc3dfbdea01c3f10538a21fcb497fb74"
+    },
+    "italic": {
+      "file": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/ConceptSystemRoman-Italic.ttf",
+      "sha256": "0e3dea9f8d613e006ccfa62201f33e265d19167bd0907725c3e145368b04fc2e"
+    },
+    "control": {
+      "file": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+      "sha256": "bade59d822652f76e6941aa87b40a87c13d1cc70db98ededb5011127efafd1d3"
+    }
+  },
+  "pngSha256": "281de38baf1c6fdb9d34b00024fd0601aad866c4e1b360412b3a66d002475251"
+}

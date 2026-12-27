@@ -1,0 +1,5 @@
+PASS: original raw-pointer assignment rejected by the pinned NiPointer header.
+PASS: production operation compiles; retain, same-pointer reuse, replacement, reset and scope release balance reference counts.
+Header SHA256: 901b57f8bb740a6e28cd3fbef294e59c70d19d3ecc1ee6b51c165dfc34d469c3
+CommonLib pin: 0e167dd4c3981d586a53953e2c1a608e2c4ccedf
+Windows/MSVC plugin build and Skyrim runtime were not executed by this test.

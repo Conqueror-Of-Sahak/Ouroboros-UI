@@ -1,0 +1,32 @@
+OUROBOROS UI - FIX 58
+
+PAINTED WATER AND MIST ANIMATION
+The original loading-water PNG supplies every animated water and mist pixel.
+Its two painted mist plumes drift independently, with brighter highlights.
+Foreground ripple textures expand/fade within the lower painted pool. Their
+edges feather into the static water, and the original transparent silhouette
+is preserved. The ripple anchor is in the lower water surface, so motion cannot
+detach as a floating ring. No replacement artwork or bitmap edits are used.
+The sword and hand remain still; the half-size indicator, bottom-right inset
+and 12-second loop remain. The same texture crops, brightness, alpha and motion
+settings feed the native loading movies and both previews.
+
+JOURNAL TRACKING MARKERS
+Quest tracking knots sit to the right of each quest title, inside its row
+and away from the scrollbar. Text reuses the empty left marker space.
+Tracking toggles, list selection and scrolling retain their native handlers.
+Objective markers in the details area and HUD quest emblems are unchanged.
+
+INSTALL
+Extract the Fix57-to-Fix58 update beside your complete
+Ouroboros_UI_SC4_Full_Source folder, allow overwrites, then run RUN-ME.bat.
+Install the rebuilt dist\Ouroboros_UI_PC_FOMOD.zip in MO2.
+Full-source users can extract all three current Fix58 parts together instead.
+These are source packages. No compiled SKSE DLLs are included.
+
+PREVIEW AND VALIDATION
+Open PC-Preview\START.html, choose a material and open Loading.
+Water motion has Play, Center, Right and Left positions.
+See docs/qa-fix58/validation-summary.json. Windows compilation and live Skyrim
+were unavailable. Compiled animation data, native controller logic and both
+material previews are validated separately.

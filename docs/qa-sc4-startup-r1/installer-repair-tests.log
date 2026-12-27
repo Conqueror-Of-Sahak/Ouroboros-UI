@@ -1,0 +1,26 @@
+PASS: clean source is a no-op
+Repaired 1 legacy installer files; restored 1 current paths.
+Original files preserved in: /tmp/ouroboros-upgrade-tests-d8570d2cf2134b998b7551bd759e5324/595780a514ff47268e828e7b5ec4980a/build-recovery/legacy-installer-20261025-213525-540-792eaa14
+PASS: exact reported error, canonical global names, verified backup, repeat run
+Repaired 17 legacy installer files; restored 17 current paths.
+Original files preserved in: /tmp/ouroboros-upgrade-tests-d8570d2cf2134b998b7551bd759e5324/7de16f36a947468f9de5cbce8e8b1bdf/build-recovery/legacy-installer-20261025-213526-075-82f916cc
+PASS: all six option groups and mixed-case legacy aliases
+Repaired 2 legacy installer files; restored 0 current paths.
+Original files preserved in: /tmp/ouroboros-upgrade-tests-d8570d2cf2134b998b7551bd759e5324/f3510915aa9c4b4ea93510f744f2cdcc/build-recovery/legacy-installer-20261025-213526-406-62558669
+PASS: duplicate aliases preserve the canonical option
+Repaired 1 legacy installer files; restored 1 current paths.
+Original files preserved in: /tmp/ouroboros-upgrade-tests-d8570d2cf2134b998b7551bd759e5324/02a5bc71ad4a47f68eb81235aa245d5e/build-recovery/legacy-installer-20261025-213526-681-cf064cdc
+PASS: missing material artwork restored only with an exact source hash
+PASS: stale missing artwork fails before any mutation
+Repaired 1 legacy installer files; restored 0 current paths.
+Original files preserved in: /tmp/ouroboros-upgrade-tests-d8570d2cf2134b998b7551bd759e5324/64bae5dfd1e34942983fdc259a9886fa/build-recovery/legacy-installer-20261025-213527-021-1ec23933
+PASS: current material artwork wins over obsolete copies
+PASS: unknown legacy files are not silently accepted or removed
+Repaired 1 legacy installer files; restored 0 current paths.
+Original files preserved in: /tmp/ouroboros-upgrade-tests-d8570d2cf2134b998b7551bd759e5324/c2befada98494e5486da61445de2567d/build-recovery/legacy-installer-20261025-213527-348-23a370f7
+PASS: canonical content validation remains strict
+Repaired 1 legacy installer files; restored 1 current paths.
+Original files preserved in: /tmp/ouroboros-upgrade-tests-d8570d2cf2134b998b7551bd759e5324/e41ee7eaa0c44c5d8885daacfb3092e1/build-recovery/legacy-installer-20261025-213527-506-20b72223
+PASS: build caches and runtime files remain untouched
+PASS: build entry point repairs before its first installer validation
+PASS: 11 legacy installer upgrade scenarios.

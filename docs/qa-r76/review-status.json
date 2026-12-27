@@ -1,0 +1,21 @@
+{
+  "revision": 76,
+  "baseline": "R75 2K Continuous Backgrounds",
+  "targetedNodeTestsPassed": 49,
+  "newRegressionTests": 5,
+  "baselineRegressionFailures": 5,
+  "previewEditionsSynced": [
+    "Silver",
+    "Crimson"
+  ],
+  "embeddedScriptBlocksParsed": 176,
+  "rasterFilesUnchanged": 1885,
+  "actualBrowserScreenshots": 0,
+  "browserRendered": false,
+  "nativeWindowsBuilt": false,
+  "nativeRuntimeModified": false,
+  "skyrimTested": false,
+  "scope": "Opaque world stacking, hover scrollbar chrome, duplicate equipment tooltip labels",
+  "generatedReference": "Not a screenshot, not installed, not included in this archive",
+  "delivery": "One small overlay archive applied to the existing R75 source folder"
+}

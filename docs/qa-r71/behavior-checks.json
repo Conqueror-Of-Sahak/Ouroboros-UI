@@ -1,0 +1,32 @@
+{
+  "nodeTests": {
+    "passed": 164,
+    "failed": 0,
+    "includes": [
+      "title input handoff",
+      "shared intro/menu music",
+      "button mute and custom cues",
+      "rapid tab caption replacement",
+      "HUD and dialogue",
+      "inventory equipment and capacity",
+      "open frame geometry"
+    ]
+  },
+  "portableCpp": [
+    "OuroborosProfileTests",
+    "OuroborosAudioRulesTests",
+    "OuroborosNordicFrameTests",
+    "OuroborosLayoutTests",
+    "OuroborosPackingTests",
+    "OuroborosCarrySlotsTests",
+    "OuroborosPageModelTests",
+    "OuroborosCompanionNavigationTests",
+    "OuroborosReferenceControlsTests",
+    "OuroborosCatalogueTests"
+  ],
+  "controllerChecks": true,
+  "perkCameraChecks": true,
+  "nativeWindowsBuilt": false,
+  "browserRendered": false,
+  "skyrimTested": false
+}

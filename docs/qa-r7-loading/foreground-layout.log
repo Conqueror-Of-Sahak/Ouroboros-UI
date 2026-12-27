@@ -1,0 +1,28 @@
+{
+  "actual_avm1_frame_drivers": 2,
+  "location_frame_bounds": [
+    -340.0,
+    -60.0,
+    55.0,
+    100.0
+  ],
+  "text_bounds": [
+    -324.0,
+    -77.0,
+    62.0,
+    91.5
+  ],
+  "name_and_safe_area_cases": 60,
+  "loading_tip_visibility_cases": 83,
+  "native_loading_state_unmodified": true,
+  "first_frame_white_text_definitions": 5,
+  "native_disabled_alpha_and_localisation_preserved": true,
+  "tip_stage_bounds_px": [
+    856.9962539672852,
+    1182.990200805664,
+    299.0010070800781,
+    412.39959716796875
+  ],
+  "tip_stage_font_px": 17.27978515625,
+  "in_game_render_tested": false
+}

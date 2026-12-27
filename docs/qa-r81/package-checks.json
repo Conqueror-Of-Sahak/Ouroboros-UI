@@ -1,0 +1,61 @@
+{
+  "revision": 81,
+  "python_syntax_files_passed": [
+    "build-tools/r81_runtime_assets.py",
+    "build-tools/validate_original_assets_r81.py",
+    "build-tools/validate_package.py",
+    "authoring/build_original_movies_r81.py",
+    "tests/r81_asset_fixtures.py",
+    "tests/r81-assets.test.py",
+    "tests/fomod.test.py"
+  ],
+  "native_source_projects": {
+    "GridInventory": {
+      "cmake_project_present": true,
+      "source_files": 54
+    },
+    "OuroborosHUD": {
+      "cmake_project_present": true,
+      "source_files": 2
+    },
+    "OuroborosDialogue": {
+      "cmake_project_present": true,
+      "source_files": 2
+    }
+  },
+  "required_runtime_paths": 706,
+  "unexpected_missing_source_inputs": [],
+  "expected_generated_runtime_outputs": [
+    "Interface/Ouroboros/dragon_script.swf",
+    "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI.TTF",
+    "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI_BOLD.TTF",
+    "SKSE/Plugins/GridInventory.dll",
+    "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI.TTF",
+    "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI_BOLD.TTF",
+    "SKSE/Plugins/OuroborosDialogue.dll",
+    "SKSE/Plugins/OuroborosHUD.dll"
+  ],
+  "tests": {
+    "asset_gate": {
+      "passed": 6,
+      "failed": 0
+    },
+    "fomod_python": {
+      "passed": 23,
+      "failed": 0,
+      "skipped": 2,
+      "skip_reason": "PowerShell runtime unavailable"
+    },
+    "fomod_javascript": {
+      "passed": 18,
+      "failed": 0
+    }
+  },
+  "source_installer_choices_verified": 576,
+  "windows_native_compilation_run": false,
+  "powershell_execution_run": false,
+  "game_tested": false,
+  "retired_paths_absent": 433,
+  "media_files_scanned": 2081,
+  "baseline": "Final five-part R81 source, with packaging fixes rebased after final retirement cleanup"
+}

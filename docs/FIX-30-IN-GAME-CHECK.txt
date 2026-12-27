@@ -1,0 +1,15 @@
+FIX 30 - SHORT IN-GAME CHECK
+
+1. Main menu: original small navigation buttons/text, thin frame; Load and Quit
+   actions and save scrolling still work.
+2. Pause/Journal: carving remains visible but dark/translucent. A single circle
+   stays behind the selected quest name. Change quests/categories and close
+   the menu; the ornament must follow selection/fade without covering letters.
+3. Controller: existing mappings, A/B/X/Y colours and prompt switching work.
+4. Inventory: unchanged fixed grid, stat colours, item sizes and stamina unlocks.
+5. Dialogue: single carved background, normal text reveal, scrolling and Exit.
+6. Loading: thinner frame with location and XP values in their original bounds.
+7. Messages: dark translucent texture; confirmations and buttons work.
+8. HUD: original selected character/layout, liquids, potions and resource colours.
+
+These are manual checks still needed; they are not claimed as completed here.

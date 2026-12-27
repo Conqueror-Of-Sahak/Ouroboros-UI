@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "tests": 15,
+  "failed": 0,
+  "suites": [
+    "nordic-frame-r71.test.cjs",
+    "tooltip-character-r79.test.cjs",
+    "locked-slots-preview-r79.test.cjs"
+  ],
+  "testMaintenance": "R71 frame test now checks the approved R79 grid contract rather than obsolete 17-column geometry. Crop bounds use logical source coordinates; physical texture ceiling checked separately.",
+  "log": "preview-fixture-tests.log",
+  "browserRendered": false
+}

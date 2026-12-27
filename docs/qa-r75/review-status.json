@@ -1,0 +1,35 @@
+{
+  "release": "R75 2K Continuous Backgrounds",
+  "nodeTestsPassed": 171,
+  "nativePortableChecks": [
+    "shared frame geometry",
+    "tooltip layout",
+    "tooltip model rules"
+  ],
+  "protectedTierImageCopies": 10,
+  "inventory": {
+    "columns": 17,
+    "rows": 14,
+    "cell": 42.25,
+    "scrolling": false
+  },
+  "maxRasterEdge": 2560,
+  "sharedFrameSurfaces": 19,
+  "newGeneratedBackgrounds": 10,
+  "newMasterDimensions": [
+    1672,
+    941
+  ],
+  "titleAxis": 177.5,
+  "actualScreenshots": {
+    "journal": "blocked",
+    "inventory": "blocked",
+    "magic": "blocked",
+    "loading": "blocked",
+    "mainMenu": "blocked"
+  },
+  "screenshotBlock": "Automatic approval review rejected local preview access; ERR_BLOCKED_BY_ADMINISTRATOR. No bypass used.",
+  "browserRendered": false,
+  "nativeWindowsBuilt": false,
+  "skyrimTested": false
+}

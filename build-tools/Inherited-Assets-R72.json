@@ -1,0 +1,451 @@
+{
+  "revision": "R72",
+  "description": "Removed byte-identical material overrides inherit the required base component. This map does not copy them back into options.",
+  "assets": [
+    {
+      "removedPath": "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/Ouroboros-Ironbound-Regular.ttf",
+      "canonicalPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/Ouroboros-Ironbound-Regular.ttf",
+      "originalSha256": "a05fba43804d6ec41faf0303da0f8898fcf5d5843e802e6211655a47eebad518"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_arch_master_r43.png",
+      "canonicalPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_arch_master_r43.png",
+      "originalSha256": "552c11466fb19b1d01217f24f4648309a858ac61eeb2cabfef5878a400a96ae1"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_reference_frame_detail_r41.png",
+      "canonicalPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_reference_frame_detail_r41.png",
+      "originalSha256": "fd567e98cb1ee0578e1b587a070189ea1f4f422fe9c79b073f46a8260b247a8c"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/reference_loading_r37.png",
+      "canonicalPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/reference_loading_r37.png",
+      "originalSha256": "4d864384a84a3b1e5fc155c28f6bf33b95170ebd0d35bc26eaa1ec8d0c8538f7"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_dialogue_frame_detail_r41.png",
+      "canonicalPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_dialogue_frame_detail_r41.png",
+      "originalSha256": "608e350a23a273d68512ed5d0a1b273ed8a27bf4fdd06c84551213fc47911194"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/reference_modal_r37.png",
+      "canonicalPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/reference_modal_r37.png",
+      "originalSha256": "840189ead3c2c6c1711a174856e200fec049bd76e02ca018b3198d781f1ae020"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_surface_v035.png",
+      "canonicalPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_surface_v035.png",
+      "originalSha256": "f4da4b2a1812a40368d11cc4e119e698f0fc5accc5834fcbe2e3a66aa9606225"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_leather_detail_r41.png",
+      "canonicalPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_leather_detail_r41.png",
+      "originalSha256": "e9bc19f70e94d31b24ccd9e2b3a4ee350065dab9ef3aa6890b032ad012c3e355"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_frame_master_r43.png",
+      "canonicalPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_frame_master_r43.png",
+      "originalSha256": "17acafdf5f8232b339ca27bb4e666e37b2fdc8a0f5688f4429fdf8998e234827"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/reference_dialogue_r37.png",
+      "canonicalPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/reference_dialogue_r37.png",
+      "originalSha256": "5532dc0a098fa8fffbb8d016af0c352eea8240ac7cc0d2867dd0a50b8d07e5dc"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_selection_master_r43.png",
+      "canonicalPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_selection_master_r43.png",
+      "originalSha256": "5cc0b46cf161b657fe55f5c8e0e61ab21b2b2ca6e31ee0fdbb85ebcf1d3f7ec7"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/reference_journal_r37.png",
+      "canonicalPath": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/reference_journal_r37.png",
+      "originalSha256": "b9fb746467641908f3db925324688231a4d8f76a7d0045841c9937b77b8483a4"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/pause_selection_r46.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/pause_selection_r46.swf",
+      "originalSha256": "8f111695457263fac165eae027cf8a9f16a19f7540adc4164c95cfecfbe8774f"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/journal_footer_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_footer_r43.swf",
+      "originalSha256": "c8fa69f6c7a5ecb74f4ce9f951dd1e672ee9cfd1f5b1ed830511222c59896374"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/dialogue_exit.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/dialogue_exit.swf",
+      "originalSha256": "3836464af6e3ffe25b6c91492f504483b0b4df559df4e4a6b5f66b81885f8779"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/light_button_r39.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_button_r39.swf",
+      "originalSha256": "3589b45f034d731c47c7977b83d85b24a8d399e0b755c5e56444caed3b7fd571"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/dialogue_exit_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/dialogue_exit_r43.swf",
+      "originalSha256": "3836464af6e3ffe25b6c91492f504483b0b4df559df4e4a6b5f66b81885f8779"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/selection_plate.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/selection_plate.swf",
+      "originalSha256": "dca18b0adff35e7272fd4dfdd075a0bf054d4674a2af7f3133c86e77875e7df6"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/journal_well_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_well_r43.swf",
+      "originalSha256": "5eac111ccbe4512c96fa60464a6cd164e0e920f6660d4f6b8c466bbee1e3f104"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/light_level_r70.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_level_r70.swf",
+      "originalSha256": "e3472ca1d122ee020c2aea3795ade901b8fcbdeb400aeb056afb44de3a7f5a14"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/ornate_rail_tile_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_tile_r43.swf",
+      "originalSha256": "b4365cce1fc7c09231f867f1e6b4576d7a9e8a5cac2372e87722b1672d9645fa"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/light_location_r70.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_location_r70.swf",
+      "originalSha256": "ce3a60130f741f01692a8787180ec6ed9c5c939a935abaa13ad402e6d1074334"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/title_reference_brand_r36.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/title_reference_brand_r36.swf",
+      "originalSha256": "c5a2e1d2142db0da21b3660088638f648e51710b5e7a5ba1f152cf1b46a59a67"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/ornate_rail_centre_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_centre_r43.swf",
+      "originalSha256": "e114a4997088b628d2a7c18baf49a55537b2124fedaaa621738ab2f91e076d95"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/dialogue_selection_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/dialogue_selection_r43.swf",
+      "originalSha256": "4b54e2d9a6a32cdb008e0c4b2d82e2ad36ef0d77350399766ad5b1368c7b2116"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/light_intro_r39.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_intro_r39.swf",
+      "originalSha256": "3dd09b02dc532673c2873cf894a6bd4ea61bf593d3e2165a2210f3b30e9d3767"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/reference_tab_r37.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/reference_tab_r37.swf",
+      "originalSha256": "542d284ed3445c7816936fac1e01a8b269decd37250345623349faa58aaae4d8"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/reference_tab_r37_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/reference_tab_r37_r43.swf",
+      "originalSha256": "6105eb71a042d26f58f9acd96b6310bfd13cb9079fc310f95f2949d8d0bbee6c"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/journal_footer.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_footer.swf",
+      "originalSha256": "92bd94f692ce68fe979dbe3fb2ca576002405872a12eaee546fc2d9de3fa3d55"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/light_level_r39.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_level_r39.swf",
+      "originalSha256": "4eacec6f5843da99392556422570791221ce187b970684f414015b2ea78b4e91"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/light_tip_r39.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_tip_r39.swf",
+      "originalSha256": "7a54594736a6847497b42e0a0f776727254007eb6effdeebe69219c8dd326946"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/title_reference_backdrop_r35.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/title_reference_backdrop_r35.swf",
+      "originalSha256": "b97425ee601167a6d447d4d557b49d6a0d5b79e5bbf1cfa0b151fc296c4a3436"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/fonts_reference_r37.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/fonts_reference_r37.swf",
+      "originalSha256": "57cb33a96c7f42254b13f39ef0ee22c703af0ad74f0182554f8f8edbfe3dd18f"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/loading_backdrop_r7.swf",
+      "canonicalPath": "runtime/30-Loading-Menu/Interface/Ouroboros/loading_backdrop_r7.swf",
+      "originalSha256": "1ed2ec6dc2eba570d6df412d10b25018681182012ed5f695031e751c20d38ffd"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/light_loading_r39.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_loading_r39.swf",
+      "originalSha256": "4704a7a48a5fec8216555eef86b982004c85a1e8b202287a1d8ed023835e3a77"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/light_main_r39.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_main_r39.swf",
+      "originalSha256": "56f7c6d14c249c590c69507a20f0b8226e4792648f239d024d0167f86451fb62"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/title_reference_logo_r35.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/title_reference_logo_r35.swf",
+      "originalSha256": "0306227099b6002c52db21056e24a18469e43ef11c3313747932311cd69cc268"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/scroll_thumb_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/scroll_thumb_r43.swf",
+      "originalSha256": "75bdc2d75d11b79138397dec33e2190cd3963e3378f7aca96f0498386fba36c6"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/journal_frame_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_frame_r43.swf",
+      "originalSha256": "b60514d6989ba06500295bd93b99bfa0d8d9f45dac1831b691b6b46499026508"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/selection_plate_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/selection_plate_r43.swf",
+      "originalSha256": "41b488f59ad4c9a80b343fad5fc86748a31294511f978f84fda6d16a976363b3"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/ornate_rail_h_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_h_r43.swf",
+      "originalSha256": "9ca6fbab0260602eb42a469b98d11bef8762f8178a2c2d5f5dbc6168c736c539"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/dialogue_selection.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/dialogue_selection.swf",
+      "originalSha256": "14d6dab23b2c8855696af7e38ca3ac98b5e2730c25805a9eae8a130d117bc0f8"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/fonts_ouroboros.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/fonts_ouroboros.swf",
+      "originalSha256": "e7c9fba21f694e2605ad0808c4576642d978d4f041128f382f0b9c5ed34ccb43"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/journal_well.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_well.swf",
+      "originalSha256": "d8d61fc2190adae96527658fd0d78bc0ab692abda62d393be85ba00eca6519c4"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/scroll_track_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/scroll_track_r43.swf",
+      "originalSha256": "3e8c8fd949bea62445e2cf3e724d433dfaa96eb1778dc1cc40dc9f99ac63a7e9"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/light_main_r70.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_main_r70.swf",
+      "originalSha256": "49183987211b96956d7646d01692eced36e4eab87fbf1866542816d043c9785c"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/journal_frame.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_frame.swf",
+      "originalSha256": "b20dd1a00c15f923b81ce69e78fbf076895b6d5dddb6f363f5690442216171f8"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/light_location_r39.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_location_r39.swf",
+      "originalSha256": "10147cfc37027a458cc10e58132e930d39f798422cc91af0fcd611289c79e18e"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/ouroboros_theme.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf",
+      "originalSha256": "98a3252cb0b27b136897265084111274a19be3934aaaeac854f007de0e8e04f3"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/title_real_fog_r35.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/title_real_fog_r35.swf",
+      "originalSha256": "ecabc59e340fb05eff5a89cf62010f3759c342366a059b5d924e3bee003191f6"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/ornate_rail_v_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_v_r43.swf",
+      "originalSha256": "d3d237cf11782737532d6dac1aef52a86a87bafc00056a38e082fd1b3db15210"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/journal_panel.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_panel.swf",
+      "originalSha256": "6a347639fe22e8ff7e75e6e3a1823f4e16bfca2acfab80f03ef83d0953f3dc76"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/journal_surface.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_surface.swf",
+      "originalSha256": "3aa8c24fdafb8ca71280962d592d52f6560b78770fca290a4da3254ec3cb7cec"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/message_panel.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/message_panel.swf",
+      "originalSha256": "3bf04a6daf3149c01582dcbee2d4086d55539722030234b535a2cfde76720254"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/message_panel_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/message_panel_r43.swf",
+      "originalSha256": "fe7d34be503e1c35672396e11a038f484651916434929bd6b8bc0f8b8dfbbfc5"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/light_intro_r70.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_intro_r70.swf",
+      "originalSha256": "49183987211b96956d7646d01692eced36e4eab87fbf1866542816d043c9785c"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/prompt_plate_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/prompt_plate_r43.swf",
+      "originalSha256": "40f0bc811fa211303a90054b2f50354a12831d2c0d94e59e9f87bc6c767ceecf"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/dialogue_choices.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/dialogue_choices.swf",
+      "originalSha256": "e504f5d51604ef44e21f3fe9d2425872865958898adb90263913a6c90e01a1d4"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/dialogue_choices_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/dialogue_choices_r43.swf",
+      "originalSha256": "bfb52531ffacbeae0329a9bd222947ca7f27a05bef9a5850a01bbbcfc700dc7a"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/Interface/Ouroboros/modern-arpg/main-world.jpg",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/modern-arpg/main-world.jpg",
+      "originalSha256": "f8df599a669b75d2560a96f7bd001a65b97b5fae71e35faa975ab719194491ee"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/hud-liquid-body-stamina-v042.png",
+      "canonicalPath": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/hud-liquid-body-stamina-v042.png",
+      "originalSha256": "6e801cb0a169be866de1a3f8c350651c9f21ebe11f2fa93c4fc5559bbcf1cef6"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/hud-liquid-glow-magicka-v042.png",
+      "canonicalPath": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/hud-liquid-glow-magicka-v042.png",
+      "originalSha256": "5cbcee1ab7d31f2565f8b44447566446466173a890908f4e53d0b07609afbe49"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/hud-energy-liquid-v20.png",
+      "canonicalPath": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/hud-energy-liquid-v20.png",
+      "originalSha256": "5505575780be3b7f1ea67f8e0b8ae6c4e69a1cf5bf0bba3e8537ec0519b55b01"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_reference_frame_detail_r41.png",
+      "canonicalPath": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_reference_frame_detail_r41.png",
+      "originalSha256": "fd567e98cb1ee0578e1b587a070189ea1f4f422fe9c79b073f46a8260b247a8c"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_loading_main_nologo_r7.png",
+      "canonicalPath": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_loading_main_nologo_r7.png",
+      "originalSha256": "47495c16d0dba551e2d3fbe962a6dda1367f040215bf5ccffccdb589f839a88e"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/hud-liquid-body-health-v042.png",
+      "canonicalPath": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/hud-liquid-body-health-v042.png",
+      "originalSha256": "b0b77828f19947e12d268bef957a9b718a544ff6ed61349d213b11b170d0b8a4"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/hud-liquid-body-magicka-v042.png",
+      "canonicalPath": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/hud-liquid-body-magicka-v042.png",
+      "originalSha256": "902a4c8ea1f4c9cd7c503f7bbf73f6eebf34da65d4254acbd274c301859fab86"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_dialogue_frame_detail_r41.png",
+      "canonicalPath": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_dialogue_frame_detail_r41.png",
+      "originalSha256": "608e350a23a273d68512ed5d0a1b273ed8a27bf4fdd06c84551213fc47911194"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_control_ends_r27.png",
+      "canonicalPath": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_control_ends_r27.png",
+      "originalSha256": "61850344a57763a56cccf6a85485685e15db3df4a12c916b7fb3419915333682"
+    },
+    {
+      "removedPath": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/hud-liquid-glow-stamina-v042.png",
+      "canonicalPath": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/hud-liquid-glow-stamina-v042.png",
+      "originalSha256": "3de710ff33e1d75a4a38e698ab02df8319001934b1670d203dad225146944ed5"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/portal_intro_r49.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/portal_intro_r49.swf",
+      "originalSha256": "586224617df5cb5f5b2a482f5e1e805ec26cc958c28ed893213f635b8085a5ba"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/journal_well_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_well_r43.swf",
+      "originalSha256": "5eac111ccbe4512c96fa60464a6cd164e0e920f6660d4f6b8c466bbee1e3f104"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/intro_title_r70.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/intro_title_r70.swf",
+      "originalSha256": "9269a99e87a4191e497ea5b83429209c20d2ef5bdad7b1eefc0eed040c03c7c0"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/ornate_rail_tile_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_tile_r43.swf",
+      "originalSha256": "b4365cce1fc7c09231f867f1e6b4576d7a9e8a5cac2372e87722b1672d9645fa"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/dialogue_selection_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/dialogue_selection_r43.swf",
+      "originalSha256": "4b54e2d9a6a32cdb008e0c4b2d82e2ad36ef0d77350399766ad5b1368c7b2116"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/reference_tab_r37_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/reference_tab_r37_r43.swf",
+      "originalSha256": "6105eb71a042d26f58f9acd96b6310bfd13cb9079fc310f95f2949d8d0bbee6c"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/loading_backdrop_r7.swf",
+      "canonicalPath": "runtime/30-Loading-Menu/Interface/Ouroboros/loading_backdrop_r7.swf",
+      "originalSha256": "1ed2ec6dc2eba570d6df412d10b25018681182012ed5f695031e751c20d38ffd"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/scroll_thumb_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/scroll_thumb_r43.swf",
+      "originalSha256": "75bdc2d75d11b79138397dec33e2190cd3963e3378f7aca96f0498386fba36c6"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/journal_frame_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_frame_r43.swf",
+      "originalSha256": "b60514d6989ba06500295bd93b99bfa0d8d9f45dac1831b691b6b46499026508"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/selection_plate_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/selection_plate_r43.swf",
+      "originalSha256": "41b488f59ad4c9a80b343fad5fc86748a31294511f978f84fda6d16a976363b3"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/ornate_rail_h_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_h_r43.swf",
+      "originalSha256": "9ca6fbab0260602eb42a469b98d11bef8762f8178a2c2d5f5dbc6168c736c539"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/scroll_track_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/scroll_track_r43.swf",
+      "originalSha256": "3e8c8fd949bea62445e2cf3e724d433dfaa96eb1778dc1cc40dc9f99ac63a7e9"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/intro_brand_r70.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/intro_brand_r70.swf",
+      "originalSha256": "aa79f7a7d44fb525176c92285e2be5d6269e8dd7d723e8ea8a25886e7362d8b5"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/ouroboros_theme.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf",
+      "originalSha256": "98a3252cb0b27b136897265084111274a19be3934aaaeac854f007de0e8e04f3"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/ornate_rail_v_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_v_r43.swf",
+      "originalSha256": "d3d237cf11782737532d6dac1aef52a86a87bafc00056a38e082fd1b3db15210"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/message_panel_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/message_panel_r43.swf",
+      "originalSha256": "fe7d34be503e1c35672396e11a038f484651916434929bd6b8bc0f8b8dfbbfc5"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/dialogue_choices_r43.swf",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/dialogue_choices_r43.swf",
+      "originalSha256": "bfb52531ffacbeae0329a9bd222947ca7f27a05bef9a5850a01bbbcfc700dc7a"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/Interface/Ouroboros/modern-arpg/main-world.jpg",
+      "canonicalPath": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/modern-arpg/main-world.jpg",
+      "originalSha256": "f8df599a669b75d2560a96f7bd001a65b97b5fae71e35faa975ab719194491ee"
+    },
+    {
+      "removedPath": "installer/options/material-crimson/SKSE/Plugins/GridInventory_ink/r60/tab-backdrop.png",
+      "canonicalPath": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/tab-backdrop.png",
+      "originalSha256": "e9bf4886669023fbf6e18341e7c3477de40e6f93ec3afe92e18f9567c8ad1b72"
+    }
+  ]
+}

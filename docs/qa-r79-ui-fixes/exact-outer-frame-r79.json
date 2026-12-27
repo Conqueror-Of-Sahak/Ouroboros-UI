@@ -1,0 +1,99 @@
+{
+  "status": "current exact supplied outer-frame implementation",
+  "source": "authoring/approved-silver-r79/approved-outer-frame.png",
+  "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+  "sourceSize": [
+    2048,
+    1152
+  ],
+  "sourcePixelsUnmodified": true,
+  "crop": [
+    30,
+    79,
+    1987,
+    990
+  ],
+  "cornerSourcePixels": 163,
+  "cornerUnits": 32,
+  "cornerAspectPreserved": true,
+  "backgroundSeal": {
+    "outsideFilledOuterContour": 0,
+    "boundaryAlphaMinimum": 249,
+    "boundaryPixels": 5937
+  },
+  "sealInsetSourcePixels": 3,
+  "sealContourPoints": 318,
+  "nativeGroundQuads": 932,
+  "inventoryGroundQuads": 626,
+  "checks": {
+    "previewFrameAndScrollbarTests": 11,
+    "previewFrameAndScrollbarTestsPassed": true,
+    "nativeSharedMenuFrameCompiledAndPassed": true,
+    "nativeConceptWorldHeaderSyntaxPassed": true
+  },
+  "relatedReports": [
+    "docs/qa-r79-outer-frame/background-seal-alpha.json",
+    "docs/qa-r79-frame-fit/native-chrome.json",
+    "docs/qa-r79-ui-fixes/scaleform-outer-frame.json",
+    "docs/qa-r79-ui-fixes/scaleform-build.json"
+  ],
+  "nativeScope": [
+    "Shared outer menu chrome",
+    "Inventory outer+measured world-hole underlay",
+    "Magic outer material",
+    "Container outer material",
+    "Inspect outer material"
+  ],
+  "preserved": [
+    "Internal frames",
+    "Stats housing",
+    "Equipment arch andstonebase",
+    "Tooltips",
+    "Message-box triquetra frame",
+    "Mainmenu composition"
+  ],
+  "limitations": [
+    "Tests record geometry or rasterize supplied pixels; no WindowspluginbuildorSkyrimexecution claimed."
+  ],
+  "straightRailSampling": {
+    "periodSourcePixels": 154,
+    "periodsPerBlock": 4,
+    "topRepeatSource": [
+      865,
+      79,
+      616,
+      163
+    ],
+    "bottomRepeatSource": [
+      945,
+      906,
+      616,
+      163
+    ],
+    "sourceEndConnectorsPreserved": true,
+    "completePeriodsOnly": true,
+    "inventoryPieces": 38,
+    "actualMenuPiecesRange": [
+      38,
+      42
+    ],
+    "maximumAllowedPieces": 256,
+    "previewCachedLayouts": 32,
+    "inventoryRepeatAspectCorrectionPercent": 0.1586,
+    "maximumMenuRepeatAspectCorrectionPercent": 1.2361,
+    "cornerAndSideAspectRatioUnchanged": true,
+    "fitReason": "A small residual is distributed over whole braid periods so the last connector never meets a truncated loop."
+  },
+  "validationTestSources": [
+    "tests/nordic-frame-r71.test.cjs",
+    "tests/shared-menu-frame-r79.cpp",
+    "tests/approved-reference-chrome-r79.cpp",
+    "tests/outer-background-seal-r79.py"
+  ],
+  "visualInspection": {
+    "sourceCommandsZoomed": true,
+    "topRightJoin": "Whole loops retained into original connector; no truncated loop.",
+    "bottomRightJoin": "Whole loops retained into original connector; no truncated loop.",
+    "rootStaticProofReviewed": true
+  }
+}

@@ -1,0 +1,23 @@
+✔ shipping grid creates exactly85 true locks at153/238 and excludes the two padding cells (4.335946ms)
+✔ live and static lock painter uses the original silver glyph with native aspect-correct fit (3.086239ms)
+✔ shipping D-pad focus reaches every locked cell, scrolls the lower rows, and rejects final padding (3.334958ms)
+✔ all menu frames use the same textured open-knot material, with main menu excluded (25.429978ms)
+✔ resizing preserves corner proportions and uses eight nonrepeating bounded crops (185.606545ms)
+✔ continuous material is below source artwork and inventory aperture retains its owner (3.284664ms)
+✔ frame rebuild preserves the corrected R79 square inventory cells and approved grid bounds (12.359857ms)
+✔ message boxes use the four-corner symbol image and do not change main-menu art (1.65488ms)
+✔ message borders preserve four triquetra corners at 35 units from the approved ornate source (4.239353ms)
+✔ hover stays centered over the approved character area across aspect ratios and content lengths (17.189904ms)
+✔ ten-column ownership stays153/238 and the visible sixteen rows remain square (6.111246ms)
+✔ scroll extent exposes remaining locked slots, preserves recovery, and removes unused fully-unlocked rows (1.596154ms)
+✔ Quest/Keys opens only for player browsing and closes to the saved main-grid focus (2.140773ms)
+✔ content-sized tooltip width and height shrink for simple items without scaling type or adding cavities (3.966657ms)
+✔ inventory-only footer suppression restores the previous menu style on route exit (9.189643ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 327.7829

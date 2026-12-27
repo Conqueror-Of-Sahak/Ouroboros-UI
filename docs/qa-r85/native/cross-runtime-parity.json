@@ -1,0 +1,673 @@
+{
+  "label": "Executed shipping preview DOM compared with compiled native geometry; AS2 declarations compared with the shared authoring contract. No browser or Skyrim execution.",
+  "checksPassed": 64,
+  "checksFailed": 0,
+  "checks": [
+    {
+      "name": "C++ / executed preview schools",
+      "passed": true,
+      "native": [
+        143,
+        146,
+        281,
+        645
+      ],
+      "preview": [
+        143.0,
+        146.0,
+        281.0,
+        645.0
+      ]
+    },
+    {
+      "name": "C++ / executed preview list",
+      "passed": true,
+      "native": [
+        503,
+        106,
+        484,
+        688
+      ],
+      "preview": [
+        503.0,
+        106.0,
+        484.0,
+        688.0
+      ]
+    },
+    {
+      "name": "C++ / executed preview detail",
+      "passed": true,
+      "native": [
+        1033,
+        98,
+        540,
+        697
+      ],
+      "preview": [
+        1033.0,
+        98.0,
+        540.0,
+        697.0
+      ]
+    },
+    {
+      "name": "C++ / executed preview filter",
+      "passed": true,
+      "native": [
+        528,
+        204,
+        455,
+        34
+      ],
+      "preview": [
+        528.0,
+        203.99999999999997,
+        455.0,
+        34.0
+      ]
+    },
+    {
+      "name": "C++ / executed preview count",
+      "passed": true,
+      "native": [
+        526,
+        736,
+        200,
+        36
+      ],
+      "preview": [
+        526.0,
+        736.0,
+        200.0,
+        36.0
+      ]
+    },
+    {
+      "name": "C++ / executed preview pager",
+      "passed": true,
+      "native": [
+        716,
+        736,
+        130,
+        36
+      ],
+      "preview": [
+        716.0,
+        736.0,
+        130.0,
+        36.0
+      ]
+    },
+    {
+      "name": "C++ / executed preview archive",
+      "passed": true,
+      "native": [
+        848,
+        733,
+        140,
+        38
+      ],
+      "preview": [
+        848.0000000000001,
+        733.0,
+        139.99999999999997,
+        37.99999999999999
+      ]
+    },
+    {
+      "name": "C++ / executed preview facts",
+      "passed": true,
+      "native": [
+        1068,
+        497,
+        470,
+        155
+      ],
+      "preview": [
+        1068.0,
+        497.0,
+        470.0,
+        155.0
+      ]
+    },
+    {
+      "name": "C++ / executed preview description",
+      "passed": true,
+      "native": [
+        1058,
+        688,
+        505,
+        108
+      ],
+      "preview": [
+        1058.0,
+        688.0,
+        505.0,
+        108.0
+      ]
+    },
+    {
+      "name": "C++ / executed preview preview",
+      "passed": true,
+      "native": [
+        1085,
+        200,
+        445,
+        290
+      ],
+      "preview": [
+        1085.0,
+        200.0,
+        445.0,
+        290.0
+      ]
+    },
+    {
+      "name": "C++ / executed preview listTitle",
+      "passed": true,
+      "native": [
+        533,
+        133,
+        450,
+        38
+      ],
+      "preview": [
+        533.0,
+        133.0,
+        450.0,
+        37.99999999999999
+      ]
+    },
+    {
+      "name": "C++ / executed preview schoolTitle",
+      "passed": true,
+      "native": [
+        143,
+        133,
+        277,
+        38
+      ],
+      "preview": [
+        143.0,
+        133.0,
+        277.0,
+        37.99999999999999
+      ]
+    },
+    {
+      "name": "C++ / executed preview footer",
+      "passed": true,
+      "native": [
+        102,
+        831,
+        1488,
+        64
+      ],
+      "preview": [
+        102.0,
+        831.0,
+        1488.0,
+        64.0
+      ]
+    },
+    {
+      "name": "C++ / executed preview detailTitle",
+      "passed": true,
+      "native": [
+        1103,
+        133,
+        430,
+        38
+      ],
+      "preview": [
+        1103.0,
+        133.0,
+        430.0,
+        37.99999999999999
+      ]
+    },
+    {
+      "name": "C++ / executed category 0",
+      "passed": true,
+      "native": [
+        157,
+        203,
+        267,
+        64.5
+      ],
+      "preview": [
+        157.0,
+        203.0,
+        267.0,
+        64.5
+      ]
+    },
+    {
+      "name": "C++ / executed category 1",
+      "passed": true,
+      "native": [
+        157,
+        267.5,
+        267,
+        64.5
+      ],
+      "preview": [
+        157.0,
+        267.5,
+        267.0,
+        64.5
+      ]
+    },
+    {
+      "name": "C++ / executed category 2",
+      "passed": true,
+      "native": [
+        157,
+        332,
+        267,
+        64.5
+      ],
+      "preview": [
+        157.0,
+        332.0,
+        267.0,
+        64.5
+      ]
+    },
+    {
+      "name": "C++ / executed category 3",
+      "passed": true,
+      "native": [
+        157,
+        396.5,
+        267,
+        64.5
+      ],
+      "preview": [
+        157.0,
+        396.5,
+        267.0,
+        64.5
+      ]
+    },
+    {
+      "name": "C++ / executed category 4",
+      "passed": true,
+      "native": [
+        157,
+        461,
+        267,
+        64.5
+      ],
+      "preview": [
+        157.0,
+        461.0,
+        267.0,
+        64.5
+      ]
+    },
+    {
+      "name": "C++ / executed category 5",
+      "passed": true,
+      "native": [
+        157,
+        525.5,
+        267,
+        64.5
+      ],
+      "preview": [
+        157.0,
+        525.5,
+        267.0,
+        64.5
+      ]
+    },
+    {
+      "name": "C++ / executed category 6",
+      "passed": true,
+      "native": [
+        157,
+        590,
+        267,
+        64.5
+      ],
+      "preview": [
+        157.0,
+        589.9999999999999,
+        267.0,
+        64.5
+      ]
+    },
+    {
+      "name": "C++ / executed category 7",
+      "passed": true,
+      "native": [
+        157,
+        654.5,
+        267,
+        64.5
+      ],
+      "preview": [
+        157.0,
+        654.5,
+        267.0,
+        64.5
+      ]
+    },
+    {
+      "name": "C++ / executed category 8",
+      "passed": true,
+      "native": [
+        157,
+        719,
+        267,
+        64.5
+      ],
+      "preview": [
+        157.0,
+        719.0000000000001,
+        267.0,
+        64.5
+      ]
+    },
+    {
+      "name": "C++ / executed spell flow 0",
+      "passed": true,
+      "native": [
+        533,
+        262,
+        454,
+        64
+      ],
+      "preview": [
+        533.0,
+        262.0,
+        454.0,
+        64.0
+      ]
+    },
+    {
+      "name": "C++ / executed spell flow 1",
+      "passed": true,
+      "native": [
+        533,
+        326,
+        454,
+        64
+      ],
+      "preview": [
+        533.0,
+        326.0,
+        454.0,
+        64.0
+      ]
+    },
+    {
+      "name": "C++ / executed spell flow 2",
+      "passed": true,
+      "native": [
+        533,
+        390,
+        454,
+        64
+      ],
+      "preview": [
+        533.0,
+        390.0,
+        454.0,
+        64.0
+      ]
+    },
+    {
+      "name": "C++ / executed spell flow 3",
+      "passed": true,
+      "native": [
+        533,
+        454,
+        454,
+        64
+      ],
+      "preview": [
+        533.0,
+        454.0,
+        454.0,
+        64.0
+      ]
+    },
+    {
+      "name": "C++ / executed spell flow 4",
+      "passed": true,
+      "native": [
+        533,
+        518,
+        454,
+        64
+      ],
+      "preview": [
+        533.0,
+        518.0,
+        454.0,
+        64.0
+      ]
+    },
+    {
+      "name": "C++ / executed spell flow 5",
+      "passed": true,
+      "native": [
+        533,
+        582,
+        454,
+        64
+      ],
+      "preview": [
+        533.0,
+        582.0,
+        454.0,
+        64.0
+      ]
+    },
+    {
+      "name": "AS2 / JSON System Sidebar",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System SidebarHeading",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System PrimaryHeading",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System Identity",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System HeaderRules",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System Banners",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System StandingStone",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System Landscape",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System SaveList",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System SaveThumbnail",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System SaveBody",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System SaveLocationHeading",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System SaveShot",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System SaveName",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System SaveRace",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System SaveDetailsRule",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System SaveFactRows",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System StatsColumns",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System StatsSectionY",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System StatsDividers",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System Footer",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System SidebarRowHeight",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System QuitGap",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System SaveRowHeight",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System SaveVisibleRows",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System StatsWidth",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System StatsHeaderHeight",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System StatsRowHeight",
+      "passed": true
+    },
+    {
+      "name": "AS2 / JSON System StatsVisibleRows",
+      "passed": true
+    },
+    {
+      "name": "AS2 / preview Journal mask",
+      "passed": true,
+      "native": [
+        113,
+        185,
+        527,
+        618
+      ],
+      "preview": [
+        113,
+        185,
+        527,
+        618
+      ]
+    },
+    {
+      "name": "AS2 / preview Journal footer",
+      "passed": true,
+      "native": [
+        581,
+        841,
+        520,
+        36
+      ],
+      "preview": [
+        581,
+        841,
+        520,
+        36
+      ]
+    },
+    {
+      "name": "AS2 / preview Journal date",
+      "passed": true,
+      "native": [
+        1287,
+        133,
+        265,
+        58
+      ],
+      "preview": [
+        1287,
+        133,
+        265,
+        58
+      ]
+    },
+    {
+      "name": "AS2 / preview Journal familyHeight",
+      "passed": true,
+      "native": [
+        55.0
+      ],
+      "preview": [
+        55
+      ]
+    },
+    {
+      "name": "AS2 / preview Journal questHeight",
+      "passed": true,
+      "native": [
+        31.0
+      ],
+      "preview": [
+        31
+      ]
+    },
+    {
+      "name": "AS2 / preview Journal viewportHeight",
+      "passed": true,
+      "native": [
+        618.0
+      ],
+      "preview": [
+        618
+      ]
+    }
+  ],
+  "sources": {
+    "native/GridInventory/src/ui/OuroborosMagicLayout.h": "c3fc3c6a5c107c63c0360c3cd911301cfd16fe3bdc19302da8189185cbd2466a",
+    "PC-Preview/concept-world-r62.js": "dedea55b20cdc384d6b77c7997f7b87e3afa0cbd1ebdc27010a914540c4d1e93",
+    "authoring/theme/OuroborosConceptWorld62.as": "7a77576ca23f4eda1f657a7d2985810ae635bcbce50b12d4ba3df5f429537450",
+    "authoring/theme/OuroborosQuestLedger80.as": "6b0a1445b681263b1be386dde56b31b3f555a5f2df24b2eea6bc624f7fbe95fa",
+    "authoring/theme/OuroborosSystemLayout82.as": "19f207e986db0d5e13f4a89ca3a4084d77af75cdcc8b0a40b88d0646e373e67b",
+    "authoring/system-stats-layout-r82.json": "ce448efe4d2b7e4f7cbf003f2a62aac1058cc1cdef624237f8c4eba4dc76777f"
+  }
+}

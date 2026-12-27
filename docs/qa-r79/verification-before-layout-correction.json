@@ -1,0 +1,181 @@
+{
+  "revision": "R79",
+  "version": "R79 Weathered Silver",
+  "passed": true,
+  "utc": "2026-11-13T11:18:48.261545+00:00",
+  "scope": "All available source/build/installer/delivery checks passed; environment-only checks are listed separately.",
+  "gates": {
+    "compiledScaleform": {
+      "passed": true,
+      "adapters": 3,
+      "symbolLibraries": 4,
+      "frameExportsChecked": 24,
+      "mainExportsChecked": 3,
+      "allCompiledSourceHashesCurrent": true,
+      "stageHeadersPreserved": true,
+      "report": "scaleform-build.json"
+    },
+    "builderFrontend": {
+      "tests": 167,
+      "passed": 167,
+      "failed": 0,
+      "skipped": 0,
+      "log": "builder-frontend-tests.log"
+    },
+    "additionalTooltipVisibility": {
+      "tests": 12,
+      "passed": 12,
+      "failed": 0,
+      "skipped": 0,
+      "log": "targeted-node-tests.log"
+    },
+    "installerRegression": {
+      "passed": true,
+      "pythonTestsRun": 25,
+      "pythonTestsPassed": 23,
+      "powerShellOnlyTestsUnavailable": 2,
+      "installationCombinationsValidated": 20160,
+      "nodeInstallerCasesIncludedInBuilderGate": true,
+      "log": "installer-python-tests.log"
+    },
+    "portableNative": {
+      "passed": true,
+      "targetsPassed": 45,
+      "targetsDiscovered": 47,
+      "unavailable": [
+        {
+          "name": "OuroborosBackdropTests",
+          "reason": "Pinned ImGui headers are not installed in this Linux environment."
+        },
+        {
+          "name": "OuroborosJournalShaderTests",
+          "reason": "Windows D3D compiler headers and execution are unavailable."
+        }
+      ],
+      "finalFocusedChecks": [
+        "texture-policy.json",
+        "recovered-native-checks.json",
+        "storage-heading-check.json",
+        "perk-vitals-check.json"
+      ],
+      "frameNativeCheck": "Final plain 8-unit and ornate-message 35-unit source geometry compiled and passed after the last frame change.",
+      "report": "native-builder-checks.json"
+    },
+    "mainLoad": {
+      "status": "passed",
+      "loadFrame": "visible 935x785 source pixels",
+      "rows": 6,
+      "plaqueMasks": 5,
+      "recoveredMetalCrops": 4,
+      "continuousGround": true,
+      "liveNativeHeadings": 3,
+      "reviewModes": [
+        "normal world",
+        "explicit grey"
+      ],
+      "scope": "production methods and asset/crop parity; no renderer screenshot",
+      "report": "main-load-check.log"
+    },
+    "mainCopy": {
+      "passed": true,
+      "tests": 1,
+      "log": "main-copy-check.log"
+    },
+    "delivery": {
+      "passed": true,
+      "requiredPaths": 711,
+      "suppliedRequiredPaths": 703,
+      "declaredWindowsOutputsPending": [
+        "Interface/Ouroboros/dragon_script.swf",
+        "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI.TTF",
+        "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI_BOLD.TTF",
+        "SKSE/Plugins/GridInventory.dll",
+        "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI.TTF",
+        "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI_BOLD.TTF",
+        "SKSE/Plugins/OuroborosDialogue.dll",
+        "SKSE/Plugins/OuroborosHUD.dll"
+      ],
+      "previewEditions": 2,
+      "embeddedScriptBlocksParsed": 176,
+      "report": "delivery-check.json"
+    },
+    "compactAssets": {
+      "passed": true,
+      "rasterFilesChecked": 1933,
+      "previewAssetReferences": 1192,
+      "installerArtReferences": 508,
+      "approved4KFrames": [
+        "authoring/approved-silver-r79/frame-inner.png",
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r77/frame-inner.png",
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png",
+        "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r77/frame-inner.png"
+      ],
+      "report": "compact-validation.json"
+    },
+    "hudPreservation": {
+      "baseline": "R78 combined source",
+      "protectedScope": [
+        "native/OuroborosHUD/",
+        "runtime/41-Ouroboros-HUD/"
+      ],
+      "filesChecked": 175,
+      "changed": [],
+      "allBytesUnchanged": true,
+      "visualRuntimeTest": false
+    },
+    "historicalTitleTestAudit": {
+      "passed": true,
+      "productionSourceChanged": false,
+      "report": "title-reveal-test-audit.json"
+    }
+  },
+  "sourceSnapshots": {
+    "changedNativeSource": {
+      "native/GridInventory/src/game/OuroborosParty.cpp": "9e54c22ba369e95501aa900c2958ee1e4fe85d6b3773205ee0793001c44e947c",
+      "native/GridInventory/src/ui/Grid.cpp": "bbe8fde209c641fe3ffd0af0e4f7c4f0a15e22299fc6641792d0f19f4d439560",
+      "native/GridInventory/src/ui/OuroborosConceptInventory62.h": "855c7c1519601e58942eba378fd37a0017bdc714d7d4dfb0c22b66d4e96853f8",
+      "native/GridInventory/src/ui/OuroborosForged.h": "cd503c3a1d36848853a88fb73b98a1adee9ad7370ee83576883de365c898f19f",
+      "native/GridInventory/src/ui/OuroborosItemTooltip.cpp": "747ab3505a2fad50e5cd88e04889f35a5405cadfa14bab247a3a579cb7b64e58",
+      "native/GridInventory/src/ui/OuroborosLayout.h": "4920aa2c1d547977e9cc992047f5f00c2731ea56178b9885d49c3ab8670eaa79",
+      "native/GridInventory/src/ui/OuroborosNordicFrame71.h": "1eea4e1a183c26b0a17bbeab4c93e44f1ac103459604a7a26ec17c1c26703582",
+      "native/GridInventory/src/ui/OuroborosPerkViewR66.inl": "b22804c4bc88ff1048feed35fb4dafd9455799a8d81e8b0bb3eacaf490a454ef",
+      "native/GridInventory/src/ui/OuroborosRecoveredSilver79.h": "e640ca4a0dbe4e91a1af38351e331fee72956edfc5ab650018f5e422bfdc3065",
+      "native/GridInventory/src/ui/OuroborosTextureMetrics.h": "fc771fbd1d770d8902595775cfb42ecdf904dc4ad44cd7d0003767f925135a89",
+      "native/GridInventory/src/ui/OuroborosTooltipLayout.h": "f57d0cdbb2855933e60834728e6ac8c5ea846820917610584aff0a5d59f1bea5",
+      "native/GridInventory/src/ui/OuroborosTooltipReference63.h": "af38774a416dbabd702b710e6780c5ab9fc631e41128b6dadf8a0af426f04a48"
+    },
+    "mainLayoutAS2": "78181a474559ed3d7542c58a2bd712db28d71c4c7fda16e9d3ff8bb2af83dede",
+    "previewModules": {
+      "concept-art-r62.js": "93ac3fbcd1d87adb6f0a3ba9f7946c4e6c9ee76b7175317533531df9fb59c11e",
+      "concept-inventory-r62.js": "595923f1a43e849c1f2958570267b316fb8eeaba4f9f07ff9ab040b4298813d8",
+      "concept-system-r62.js": "3d158c6f68c2478670b33814b72d51043581f5580f5d731313f0a3179e6a4e67",
+      "nordic-frame-r71.js": "cb3c4c6012b6c22115dd1e8f2df774b91c29f9dc00bc068af3794e36265ca3e4"
+    }
+  },
+  "environmentOnlyUnavailable": {
+    "nativeUnitTargets": [
+      {
+        "name": "OuroborosBackdropTests",
+        "reason": "Pinned ImGui headers are not installed in this Linux environment."
+      },
+      {
+        "name": "OuroborosJournalShaderTests",
+        "reason": "Windows D3D compiler headers and execution are unavailable."
+      }
+    ],
+    "powerShellInstallerTests": [
+      "test_powershell_checks_all_20160_installations",
+      "test_production_stager_accepts_own_plugins_and_rejects_unknown"
+    ],
+    "reasonPowerShell": "PowerShell is not installed in this Linux environment."
+  },
+  "windowsNativeBuilt": false,
+  "skyrimTested": false,
+  "browserRendered": false,
+  "gpuRendered": false,
+  "visualEvidenceClass": "Separate static source-layout SVG/Inkscape renders; no browser or game screenshot claim.",
+  "externalArchiveValidation": {
+    "performed": false,
+    "status": "Pending archive compression; final CRC/hash evidence is produced outside the archives by the packager."
+  }
+}

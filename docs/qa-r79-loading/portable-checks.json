@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "javascriptSyntaxFiles": 7,
+  "nativeCompassPassed": true,
+  "windowsDllCompiled": false,
+  "sourceSha256": {
+    "PC-Preview/concept-system-r62.js": "0e7b71cf7ae8191c82cb8d82a50458c0db9f6786047159c69edef592ba14d27b",
+    "PC-Preview/nordic-frame-r71.js": "f0332215c0558594c6a97e3c86025082c0544a930977538bcf9b75f76f2e5329",
+    "PC-Preview/concept-world-r62.js": "949aab602c1c47289bd2dd366db351bbb56dc9cf9e5b8671d0d045494398f592",
+    "PC-Preview/fix42-quests.js": "d67a2dd4358fa665bdf7d036198a9cc234a89cae69767e4ed7622dcb37a2149b",
+    "PC-Preview/compass-r30.js": "e851762fc7ef8945602f5b0c15e8b61bf92497a1f5df2d495cec061475f7cbd1",
+    "PC-Preview/fix62-fog-morph.js": "06146ba5f2a2d34a992bbeb8736cb536f991544325eec978e822afcb8dff0e1a",
+    "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/book-cover-speech.js": "f84b5b4915a0a5bba8a879feeeda10e1cfe1526fccdcda0af699c96d7f9a2a22",
+    "native/OuroborosHUD/src/NativeCompassRules.h": "ee0b7eff95a88a61e1f155454d442e451d5398813fcab770ad26681d78c23c0e",
+    "native/OuroborosHUD/tests/native_compass.cpp": "df91c9a2d5aa195de1cc3f288f8d253a56dd0d1785c73709c7aae50173b0ccff"
+  }
+}

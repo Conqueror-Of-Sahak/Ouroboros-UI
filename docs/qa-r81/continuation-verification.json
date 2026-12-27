@@ -1,0 +1,425 @@
+{
+  "base": "Final five-part R81 source, 4555 verified files",
+  "date_utc": "2026-11-14T21:12:36.271515+00:00",
+  "asset_gate": {
+    "revision": 81,
+    "original_files_verified": 58,
+    "dialogue_original_files_verified": 1,
+    "compiled_movies_verified": 15,
+    "media_files_scanned": 2081,
+    "retired_paths_absent": 433,
+    "errors": [],
+    "passed": true,
+    "browser_or_game_render_verified": false
+  },
+  "package_checks": {
+    "revision": 81,
+    "python_syntax_files_passed": [
+      "build-tools/r81_runtime_assets.py",
+      "build-tools/validate_original_assets_r81.py",
+      "build-tools/validate_package.py",
+      "authoring/build_original_movies_r81.py",
+      "tests/r81_asset_fixtures.py",
+      "tests/r81-assets.test.py",
+      "tests/fomod.test.py"
+    ],
+    "native_source_projects": {
+      "GridInventory": {
+        "cmake_project_present": true,
+        "source_files": 54
+      },
+      "OuroborosHUD": {
+        "cmake_project_present": true,
+        "source_files": 2
+      },
+      "OuroborosDialogue": {
+        "cmake_project_present": true,
+        "source_files": 2
+      }
+    },
+    "required_runtime_paths": 706,
+    "unexpected_missing_source_inputs": [],
+    "expected_generated_runtime_outputs": [
+      "Interface/Ouroboros/dragon_script.swf",
+      "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI.TTF",
+      "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI_BOLD.TTF",
+      "SKSE/Plugins/GridInventory.dll",
+      "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI.TTF",
+      "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI_BOLD.TTF",
+      "SKSE/Plugins/OuroborosDialogue.dll",
+      "SKSE/Plugins/OuroborosHUD.dll"
+    ],
+    "tests": {
+      "asset_gate": {
+        "passed": 6,
+        "failed": 0
+      },
+      "fomod_python": {
+        "passed": 23,
+        "failed": 0,
+        "skipped": 2,
+        "skip_reason": "PowerShell runtime unavailable"
+      },
+      "fomod_javascript": {
+        "passed": 18,
+        "failed": 0
+      }
+    },
+    "source_installer_choices_verified": 576,
+    "windows_native_compilation_run": false,
+    "powershell_execution_run": false,
+    "game_tested": false,
+    "retired_paths_absent": 433,
+    "media_files_scanned": 2081,
+    "baseline": "Final five-part R81 source, with packaging fixes rebased after final retirement cleanup"
+  },
+  "portable_native_passed": 48,
+  "native_checks_unavailable": [
+    {
+      "name": "OuroborosBackdropTests",
+      "reason": "Pinned full ImGui development dependency (imgui.h) unavailable"
+    },
+    {
+      "name": "OuroborosJournalShaderTests",
+      "reason": "Windows SDK D3DCompiler development dependency unavailable"
+    }
+  ],
+  "targeted_magic_glyph_test": {
+    "test": "tests/magic-glyphs-r81.cpp",
+    "test_sha256": "ef29e96470907dfecb4a451bffa4ee0e1caae3188e679576e7ad8a47433f89cc",
+    "scope": "Production native glyph draw-command recorder; no GPU, Windows or Skyrim runtime claim",
+    "checked_utc": "2026-11-14T21:10:23.000452+00:00",
+    "compiler": "g++ -std=c++20 -O0",
+    "include_paths": [
+      "tests/fixtures/sculpted-imgui",
+      "native/GridInventory/src"
+    ],
+    "compile_exit_code": 0,
+    "compile_stderr": "",
+    "run_exit_code": 0,
+    "stdout": "Nine visible category glyphs; square aspect and bounded placement; All uses full UVs; nine missing-asset cases never request retired artwork.\n",
+    "stderr": "",
+    "cases": {
+      "visible_categories": 9,
+      "missing_current_asset_cases": 9,
+      "all_category_full_uv_and_square_aspect": true
+    },
+    "passed": true
+  },
+  "preview_route_and_shared_navigation_tests": {
+    "passed": 10,
+    "failed": 0,
+    "files": [
+      "tests/preview-route-r81.test.cjs",
+      "tests/shared-navigation-r79.test.cjs"
+    ]
+  },
+  "preview_scripts": {
+    "standalone_scripts_parsed": 102,
+    "editions": [
+      {
+        "edition": "Silver",
+        "executable_blocks": 89,
+        "synced_module_hashes": 84,
+        "modules": [
+          "original-assets-r81.js",
+          "book-cover-backgrounds.js",
+          "character-stats-overlay.js",
+          "preview-core-r45.js",
+          "fitted-art52.js",
+          "equipment-art-r31.js",
+          "fix42-preview.js",
+          "fix42-audio.js",
+          "fix61-magic.js",
+          "fix42-repair.js",
+          "fix42-quests.js",
+          "party-model.js",
+          "fix43-party.js",
+          "fix45-character.js",
+          "fix46-controls.js",
+          "fix47-surfaces.js",
+          "fix48-loading-selection.js",
+          "fix50-main-menu.js",
+          "fix50-typography.js",
+          "fix51-quests.js",
+          "fix52-layout.js",
+          "fix59-layout.js",
+          "fix60-main-menu.js",
+          "fix61-tabs.js",
+          "tab-profiles62.js",
+          "fix62-tab-water.js",
+          "fix62-component-fit.js",
+          "fix62-fog-morph.js",
+          "title-cues-r18.js",
+          "title-metal-r19.js",
+          "title-fx-r19.js",
+          "title-screen-r17.js",
+          "fix61-preview-launch.js",
+          "fix62-crystal.js",
+          "review-assets-r7.js",
+          "review-r7.js",
+          "main-buttons-config-r14.js",
+          "main-sunlight-r14.js",
+          "still-focus-r20.js",
+          "control-focus-r27.js",
+          "control-motion-r30.js",
+          "compass-r30.js",
+          "inventory-frames-r31.js",
+          "reference-layout-r34.js",
+          "reference-art-r37.js",
+          "caustics-r37.js",
+          "reference-screens-r37.js",
+          "typography-r38.js",
+          "light-revision-r39.js",
+          "loading-reveal-r42.js",
+          "unified-menu-r44.js",
+          "concept-r43.js",
+          "inventory-layout-r45.js",
+          "menu-interiors-r46.js",
+          "shared-window-r48.js",
+          "menu-readability-r49.js",
+          "main-portal-r49.js",
+          "inventory-art-catalog-r50.js",
+          "inventory-art-model-r50.js",
+          "stats-layout-r52.js",
+          "reference-stats-r52.js",
+          "inventory-restoration-r50.js",
+          "header-panels-r52.js",
+          "stats-inventory-r52.js",
+          "materials-r55.js",
+          "inventory-navigation-r57.js",
+          "inventory-fittings-r57.js",
+          "inventory-tooltip-art.js",
+          "inventory-inspect-r57.js",
+          "compact-r59.js",
+          "loot-frames.js",
+          "forged-r60.js",
+          "load-portal-r51.js",
+          "message-choices.js",
+          "modern-arpg.js",
+          "item-model-bridge.js",
+          "item-details-r61.js",
+          "nordic-frame-r71.js",
+          "concept-art-r62.js",
+          "concept-system-r62.js",
+          "concept-world-r62.js",
+          "concept-inventory-r62.js",
+          "concept-tooltip-r63.js",
+          "edge-review-r64.js"
+        ]
+      },
+      {
+        "edition": "Crimson",
+        "executable_blocks": 89,
+        "synced_module_hashes": 84,
+        "modules": [
+          "original-assets-r81.js",
+          "book-cover-backgrounds.js",
+          "character-stats-overlay.js",
+          "preview-core-r45.js",
+          "fitted-art52.js",
+          "equipment-art-r31.js",
+          "fix42-preview.js",
+          "fix42-audio.js",
+          "fix61-magic.js",
+          "fix42-repair.js",
+          "fix42-quests.js",
+          "party-model.js",
+          "fix43-party.js",
+          "fix45-character.js",
+          "fix46-controls.js",
+          "fix47-surfaces.js",
+          "fix48-loading-selection.js",
+          "fix50-main-menu.js",
+          "fix50-typography.js",
+          "fix51-quests.js",
+          "fix52-layout.js",
+          "fix59-layout.js",
+          "fix60-main-menu.js",
+          "fix61-tabs.js",
+          "tab-profiles62.js",
+          "fix62-tab-water.js",
+          "fix62-component-fit.js",
+          "fix62-fog-morph.js",
+          "title-cues-r18.js",
+          "title-metal-r19.js",
+          "title-fx-r19.js",
+          "title-screen-r17.js",
+          "fix61-preview-launch.js",
+          "fix62-crystal.js",
+          "review-assets-r7.js",
+          "review-r7.js",
+          "main-buttons-config-r14.js",
+          "main-sunlight-r14.js",
+          "still-focus-r20.js",
+          "control-focus-r27.js",
+          "control-motion-r30.js",
+          "compass-r30.js",
+          "inventory-frames-r31.js",
+          "reference-layout-r34.js",
+          "reference-art-r37.js",
+          "caustics-r37.js",
+          "reference-screens-r37.js",
+          "typography-r38.js",
+          "light-revision-r39.js",
+          "loading-reveal-r42.js",
+          "unified-menu-r44.js",
+          "concept-r43.js",
+          "inventory-layout-r45.js",
+          "menu-interiors-r46.js",
+          "shared-window-r48.js",
+          "menu-readability-r49.js",
+          "main-portal-r49.js",
+          "inventory-art-catalog-r50.js",
+          "inventory-art-model-r50.js",
+          "stats-layout-r52.js",
+          "reference-stats-r52.js",
+          "inventory-restoration-r50.js",
+          "header-panels-r52.js",
+          "stats-inventory-r52.js",
+          "materials-r55.js",
+          "inventory-navigation-r57.js",
+          "inventory-fittings-r57.js",
+          "inventory-tooltip-art.js",
+          "inventory-inspect-r57.js",
+          "compact-r59.js",
+          "loot-frames.js",
+          "forged-r60.js",
+          "load-portal-r51.js",
+          "message-choices.js",
+          "modern-arpg.js",
+          "item-model-bridge.js",
+          "item-details-r61.js",
+          "nordic-frame-r71.js",
+          "concept-art-r62.js",
+          "concept-system-r62.js",
+          "concept-world-r62.js",
+          "concept-inventory-r62.js",
+          "concept-tooltip-r63.js",
+          "edge-review-r64.js"
+        ]
+      }
+    ],
+    "errors": [],
+    "passed": true,
+    "browser_executed": false
+  },
+  "static_source_render": {
+    "sourceFilesChangedDuringRender": [],
+    "results": [
+      {
+        "route": "inventory",
+        "png": "docs/qa-r81-render/static-inventory-r81.png",
+        "labelsTooWide": []
+      },
+      {
+        "route": "journal",
+        "png": "docs/qa-r81-render/static-journal-r81.png",
+        "labelsTooWide": []
+      },
+      {
+        "route": "system",
+        "png": "docs/qa-r81-render/static-system-r81.png",
+        "labelsTooWide": []
+      },
+      {
+        "route": "stats",
+        "png": "docs/qa-r81-render/static-stats-r81.png",
+        "labelsTooWide": []
+      }
+    ],
+    "grid": {
+      "columns": 9,
+      "visibleRows": 17,
+      "cells": 153,
+      "scrolling": false
+    },
+    "viewportGeometryChecks": [
+      {
+        "viewport": [
+          1280,
+          720
+        ],
+        "grid": [
+          110.687017887942,
+          106.052128091352,
+          282.249267651054,
+          533.137505563102
+        ],
+        "squareCells": true,
+        "allCellsInsideViewport": true,
+        "visibleCells": 153,
+        "scrolling": false
+      },
+      {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "grid": [
+          166.030530646755,
+          159.07822289316002,
+          423.37390147695,
+          799.70625834535
+        ],
+        "squareCells": true,
+        "allCellsInsideViewport": true,
+        "visibleCells": 153,
+        "scrolling": false
+      },
+      {
+        "viewport": [
+          2560,
+          1440
+        ],
+        "grid": [
+          221.37403577560002,
+          212.10425618243,
+          564.49853530137,
+          1066.2750111248101
+        ],
+        "squareCells": true,
+        "allCellsInsideViewport": true,
+        "visibleCells": 153,
+        "scrolling": false
+      },
+      {
+        "viewport": [
+          3440,
+          1440
+        ],
+        "grid": [
+          661.37402051712,
+          212.10425618243,
+          564.49853530137,
+          1066.2750111248101
+        ],
+        "squareCells": true,
+        "allCellsInsideViewport": true,
+        "visibleCells": 153,
+        "scrolling": false
+      }
+    ],
+    "browserRendered": false,
+    "skyrimTested": false
+  },
+  "original_source_pngs_unchanged": 29,
+  "existing_png_swf_dds_dll_changed": [],
+  "protected_hud_files_checked": 243,
+  "source_repairs": [
+    "Intro resolves fixed R81 leather",
+    "All magic category uses packaged standalone glyph in native and preview",
+    "RESISTANCES heading removed",
+    "Deleted installer thumbnail folder is no longer copied",
+    "Compiled movie dependencies and dialogue leather are required and hash-checked",
+    "Both preview pages embed current route handlers and identify R81",
+    "Generic entry documents point to current source instructions"
+  ],
+  "browser_executed": false,
+  "browser_limitation": "Chromium startup could not create its local process-singleton socket (EPERM).",
+  "powershell_executed": false,
+  "windows_dll_built": false,
+  "skyrim_tested": false,
+  "all_available_targeted_checks_passed": true,
+  "runtime_files_unchanged_from_final_R81": 1248
+}

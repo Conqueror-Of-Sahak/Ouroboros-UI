@@ -1,0 +1,85 @@
+{
+  "revision": 75,
+  "resampled": false,
+  "tiled": false,
+  "records": [
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/main-world-r62.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "312a25702e0bfd20b73b08b017afa92384c471cfe72ce29ee14d8b67fb784de7"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2/main-world-r62.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "312a25702e0bfd20b73b08b017afa92384c471cfe72ce29ee14d8b67fb784de7"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/black-leather-r62.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2/black-leather-r62.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/ash-silver-material.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/inventory-world-r75.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ab0f36ce1a3cf140caa9927850fc9dbdf33822f1189003859dcc4c0a2ff85972"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/hall-world-r75.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ed8aadb2a489504ebb9a35fdd75aff63639cfde7a2947a4dea459739e483abd1"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/moss-emerald-material.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "a8a0d8332d11e48372acb096fbcfca914688e22cc468d35bb92cef722ebc13ed"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/broken-umber-material.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f13c612f178e0ec663066ca7635b234943902ec70377ba05c950ce2cc8d8af24"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/carved-walnut-material.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "41e66726f53dd2af34ad3b4fa70fee8c715ba97dbf9e86605f26151771c4b36c"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/storm-slate-material.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "7e009d97591feb846e6fe99c1e64fae33b19024c4141489effa25407fd9580fc"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/ember-codex-material.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ec768da325d327eb397187dbba1cfc0fe7ecba4c4f756f591d10c918b6c241bb"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/dusk-parchment-material.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f6464fe73b7c5a4c3e53d06879d332753cbfcf660b829e25d3090a762d2ebff4"
+    }
+  ]
+}

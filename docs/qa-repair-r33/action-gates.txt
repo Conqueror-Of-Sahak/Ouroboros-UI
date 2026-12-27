@@ -1,0 +1,1 @@
+PASS: scoped AS2 gates, HUD-matched Journal duration/curve, Load timing/curve and 24 white/black parity cases

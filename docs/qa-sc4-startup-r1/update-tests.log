@@ -1,0 +1,15 @@
+test_candidate1_and_its_invalid_old_vcpkg_name_upgrade_together (__main__.ConsolidatedUpdateTests.test_candidate1_and_its_invalid_old_vcpkg_name_upgrade_together) ... ok
+test_candidate3_upgrade (__main__.ConsolidatedUpdateTests.test_candidate3_upgrade) ... ok
+test_future_or_unknown_source_version_is_rejected (__main__.ConsolidatedUpdateTests.test_future_or_unknown_source_version_is_rejected) ... ok
+test_in_place_extraction (__main__.ConsolidatedUpdateTests.test_in_place_extraction) ... ok
+test_incomplete_download_does_not_replace_the_old_builder (__main__.ConsolidatedUpdateTests.test_incomplete_download_does_not_replace_the_old_builder) ... ok
+test_internally_mismatched_payload_is_rejected_even_with_valid_hashes (__main__.ConsolidatedUpdateTests.test_internally_mismatched_payload_is_rejected_even_with_valid_hashes) ... ok
+test_missing_automatic_root_uses_script_file_path (__main__.ConsolidatedUpdateTests.test_missing_automatic_root_uses_script_file_path) ... ok
+test_omitted_payload_from_unrelated_working_directory (__main__.ConsolidatedUpdateTests.test_omitted_payload_from_unrelated_working_directory) ... ok
+test_repeat_on_candidate4_is_a_no_op (__main__.ConsolidatedUpdateTests.test_repeat_on_candidate4_is_a_no_op) ... ok
+test_reported_candidate2_launcher_with_candidate1_builder (__main__.ConsolidatedUpdateTests.test_reported_candidate2_launcher_with_candidate1_builder) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 25.385s
+
+OK

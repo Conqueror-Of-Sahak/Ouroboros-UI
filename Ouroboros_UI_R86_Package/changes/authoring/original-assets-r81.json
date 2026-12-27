@@ -1,0 +1,1914 @@
+{
+  "revision": 85,
+  "assets": {
+    "banner": {
+      "asset": "r82/banner.png",
+      "movie": "r82/banner.swf",
+      "size": [
+        819,
+        2048
+      ],
+      "opticalBounds": [
+        111,
+        32,
+        596,
+        1988
+      ],
+      "wholeImage": true,
+      "sha256": "3e137ddd7a2a0fe18e00a18a1f388b687493be3499c902a9e49b5a32db41ead1",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/banner.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/banner.png",
+      "masterSize": [
+        819,
+        2048
+      ],
+      "native2KSource": true
+    },
+    "equipment-slot": {
+      "asset": "r85/equipment-slot.png",
+      "movie": "r85/equipment-slot.swf",
+      "size": [
+        1657,
+        2048
+      ],
+      "opticalBounds": [
+        18,
+        16,
+        1622,
+        2015
+      ],
+      "wholeImage": true,
+      "sha256": "18fb75d6625c4af1b4d632a413f9aebfb9b9937242cf579e7b748110f2212258",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/equipment-slot.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r85/equipment-slot.png",
+      "masterSize": [
+        1128,
+        1394
+      ],
+      "native2KSource": false
+    },
+    "lock": {
+      "asset": "r82/lock.png",
+      "movie": "r82/lock.swf",
+      "size": [
+        1365,
+        2048
+      ],
+      "opticalBounds": [
+        107,
+        220,
+        1149,
+        1616
+      ],
+      "wholeImage": true,
+      "sha256": "988234f39b0e95e87045fb5330eea560b2261e55a2335eed887a19ec43c83082",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/lock.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/lock.png",
+      "masterSize": [
+        1365,
+        2048
+      ],
+      "native2KSource": true
+    },
+    "menu-frame": {
+      "asset": "r82/menu-frame.png",
+      "movie": "r82/menu-frame.swf",
+      "size": [
+        2048,
+        1152
+      ],
+      "opticalBounds": [
+        63,
+        61,
+        1922,
+        1058
+      ],
+      "wholeImage": true,
+      "sha256": "541562e02089bffd95a3d035991755489b4a0a125c0269733f4b3b3093f6d314",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/menu-frame.png",
+      "alignX": "center",
+      "masterSource": "authoring/frame-darkened-r84/frame-darkened-2k.png",
+      "masterSize": [
+        2048,
+        1152
+      ],
+      "native2KSource": false
+    },
+    "menu-leather": {
+      "asset": "r82/menu-leather.png",
+      "movie": "r82/menu-leather.swf",
+      "size": [
+        2048,
+        1152
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        2048,
+        1152
+      ],
+      "wholeImage": true,
+      "sha256": "5ee9f913bf35500cd71a13f2690e1856ab2959e3afd66f8205bc49ca88e78ade",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/menu-leather.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/menu-leather.png",
+      "masterSize": [
+        1672,
+        941
+      ],
+      "native2KSource": false
+    },
+    "nordic-divider": {
+      "asset": "r82/nordic-divider.png",
+      "movie": "r82/nordic-divider.swf",
+      "size": [
+        2048,
+        1024
+      ],
+      "opticalBounds": [
+        17,
+        493,
+        2013,
+        48
+      ],
+      "wholeImage": true,
+      "sha256": "2d2bb753ae320c02085864817d7f11b632d4491df897f46ffc32762f82e0977a",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/nordic-divider.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/nordic-divider.png",
+      "masterSize": [
+        2048,
+        1024
+      ],
+      "native2KSource": true
+    },
+    "pedestal": {
+      "asset": "r82/pedestal.png",
+      "movie": "r82/pedestal.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        59,
+        266,
+        1930,
+        343
+      ],
+      "wholeImage": true,
+      "sha256": "988e5880f4522de139cee0c9874b85490052af193748762eb65fa3d2f0d03491",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/pedestal.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/pedestal.png",
+      "masterSize": [
+        2048,
+        683
+      ],
+      "native2KSource": true
+    },
+    "portrait-frame": {
+      "asset": "r82/portrait-frame.png",
+      "movie": "r82/portrait-frame.swf",
+      "size": [
+        2048,
+        2020
+      ],
+      "opticalBounds": [
+        315,
+        95,
+        1394,
+        1743
+      ],
+      "wholeImage": true,
+      "sha256": "72fc6661dc27473d088eda8b5f3d222424dcea6d330653ff2e2d4e006e81d700",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/portrait-frame.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/portrait-frame.png",
+      "masterSize": [
+        2048,
+        2020
+      ],
+      "native2KSource": true
+    },
+    "quest-book": {
+      "asset": "r82/quest-book.png",
+      "movie": "r82/quest-book.swf",
+      "size": [
+        1126,
+        2048
+      ],
+      "opticalBounds": [
+        90,
+        42,
+        915,
+        1846
+      ],
+      "wholeImage": true,
+      "sha256": "c8f91eee21752ffb914534bfc9a85a0e634e6addab7f4c49976cba79cce6463e",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/quest-book.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/quest-book.png",
+      "masterSize": [
+        1126,
+        2048
+      ],
+      "native2KSource": true
+    },
+    "quest-brotherhood": {
+      "asset": "r82/quest-brotherhood.png",
+      "movie": "r82/quest-brotherhood.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        2048,
+        683
+      ],
+      "wholeImage": true,
+      "sha256": "f88706b8617d94993cf2e3c2c711d10786acb121ef716162778e529a69a7446b",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/quest-brotherhood.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/quest-brotherhood.png",
+      "masterSize": [
+        2048,
+        683
+      ],
+      "native2KSource": true
+    },
+    "quest-civilwar": {
+      "asset": "r82/quest-civilwar.png",
+      "movie": "r82/quest-civilwar.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        2048,
+        683
+      ],
+      "wholeImage": true,
+      "sha256": "487e62f13042180602828a34ff621aaac278d934f554f5bedcdd844e117456d9",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/quest-civilwar.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/quest-civilwar.png",
+      "masterSize": [
+        2048,
+        683
+      ],
+      "native2KSource": true
+    },
+    "quest-college": {
+      "asset": "r82/quest-college.png",
+      "movie": "r82/quest-college.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        2048,
+        683
+      ],
+      "wholeImage": true,
+      "sha256": "6b0c72b41045ff613570d6ca01dfb64c311b725ec4c852825a2ba3b89ddab625",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/quest-college.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/quest-college.png",
+      "masterSize": [
+        2048,
+        683
+      ],
+      "native2KSource": true
+    },
+    "quest-companions": {
+      "asset": "r82/quest-companions.png",
+      "movie": "r82/quest-companions.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        2048,
+        683
+      ],
+      "wholeImage": true,
+      "sha256": "3f1cc96d66246fc518ef739803112443c6e999671cbb50bb0095b7bef6795336",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/quest-companions.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/quest-companions.png",
+      "masterSize": [
+        2048,
+        683
+      ],
+      "native2KSource": true
+    },
+    "quest-daedric": {
+      "asset": "r82/quest-daedric.png",
+      "movie": "r82/quest-daedric.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        2048,
+        683
+      ],
+      "wholeImage": true,
+      "sha256": "6e9185d2ebf55a8c0fd756720598ab572fd557cb4164b16983ff6c8c5b0d6e0e",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/quest-daedric.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/quest-daedric.png",
+      "masterSize": [
+        2048,
+        683
+      ],
+      "native2KSource": true
+    },
+    "quest-dawnguard": {
+      "asset": "r82/quest-dawnguard.png",
+      "movie": "r82/quest-dawnguard.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        2048,
+        683
+      ],
+      "wholeImage": true,
+      "sha256": "2c42db481e199987ce476ba8ee25f23b92e4e0b2ec22e708be0550b17e6217e7",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/quest-dawnguard.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/quest-dawnguard.png",
+      "masterSize": [
+        2048,
+        683
+      ],
+      "native2KSource": true
+    },
+    "quest-dragonborn": {
+      "asset": "r82/quest-dragonborn.png",
+      "movie": "r82/quest-dragonborn.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        2048,
+        683
+      ],
+      "wholeImage": true,
+      "sha256": "b4d2414be4195c7be2ba25584a8808b9efddd59eecb1b7a59363b19a43676555",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/quest-dragonborn.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/quest-dragonborn.png",
+      "masterSize": [
+        2048,
+        683
+      ],
+      "native2KSource": true
+    },
+    "quest-main": {
+      "asset": "r82/quest-main.png",
+      "movie": "r82/quest-main.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        2048,
+        683
+      ],
+      "wholeImage": true,
+      "sha256": "f7b79431421ddd8a7889804c16069fe77760279ee0f5b8d790bd13b2663f763b",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/quest-main.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/quest-main.png",
+      "masterSize": [
+        2048,
+        683
+      ],
+      "native2KSource": true
+    },
+    "quest-side": {
+      "asset": "r82/quest-side.png",
+      "movie": "r82/quest-side.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        2048,
+        683
+      ],
+      "wholeImage": true,
+      "sha256": "241e42ebe37b4f9169b971eaed3973be98095b200cded339fd3143b505892e42",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/quest-side.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/quest-side.png",
+      "masterSize": [
+        2048,
+        683
+      ],
+      "native2KSource": true
+    },
+    "quest-thieves": {
+      "asset": "r82/quest-thieves.png",
+      "movie": "r82/quest-thieves.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        2048,
+        683
+      ],
+      "wholeImage": true,
+      "sha256": "7fd200d657807ca1c563965b493d99269501ed101135b0c95a33d3225aa36fd1",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/quest-thieves.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/quest-thieves.png",
+      "masterSize": [
+        2048,
+        683
+      ],
+      "native2KSource": true
+    },
+    "resist-frame": {
+      "asset": "r82/resist-frame.png",
+      "movie": "r82/resist-frame.swf",
+      "size": [
+        2048,
+        709
+      ],
+      "opticalBounds": [
+        28,
+        233,
+        1991,
+        241
+      ],
+      "wholeImage": true,
+      "sha256": "bd17ee23dc0194ee61571891d66a919ac2e091dff55c5c25a5848cf3e14f2ddf",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/resist-frame.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/resist-frame.png",
+      "masterSize": [
+        2048,
+        709
+      ],
+      "native2KSource": true
+    },
+    "stat-frame": {
+      "asset": "r82/stat-frame.png",
+      "movie": "r82/stat-frame.swf",
+      "size": [
+        2048,
+        1518
+      ],
+      "opticalBounds": [
+        66,
+        61,
+        1915,
+        1388
+      ],
+      "wholeImage": true,
+      "sha256": "2a0e245d32c8b2396b5a0947a0c8118ca6277f38c5464dafbb73324cf35315be",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/stat-frame.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/stat-frame.png",
+      "masterSize": [
+        2048,
+        1518
+      ],
+      "native2KSource": true
+    },
+    "tab-inventory": {
+      "asset": "r82/tab-inventory.png",
+      "movie": "r82/tab-inventory.swf",
+      "size": [
+        2048,
+        1599
+      ],
+      "opticalBounds": [
+        195,
+        120,
+        1657,
+        1388
+      ],
+      "wholeImage": true,
+      "sha256": "f15f5cb0c8fc11f8f9591465bdb4378a9becffe4b340cadab6f72872ba23a7ba",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/tab-inventory.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/tab-inventory.png",
+      "masterSize": [
+        2048,
+        1599
+      ],
+      "native2KSource": true
+    },
+    "tab-journal": {
+      "asset": "r82/tab-journal.png",
+      "movie": "r82/tab-journal.swf",
+      "size": [
+        2048,
+        1599
+      ],
+      "opticalBounds": [
+        194,
+        118,
+        1663,
+        1393
+      ],
+      "wholeImage": true,
+      "sha256": "7d8882e5f203700e464cf0a6a27c780a92b5b3524b5a95b0d941c25efc284347",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/tab-journal.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/tab-journal.png",
+      "masterSize": [
+        2048,
+        1599
+      ],
+      "native2KSource": true
+    },
+    "tab-magic": {
+      "asset": "r82/tab-magic.png",
+      "movie": "r82/tab-magic.swf",
+      "size": [
+        2048,
+        1599
+      ],
+      "opticalBounds": [
+        145,
+        185,
+        1757,
+        1222
+      ],
+      "wholeImage": true,
+      "sha256": "3cb4cf1ff1835213cea80894305ce219763d9c9d869b27cb634cbbe2a55dc941",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/tab-magic.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/tab-magic.png",
+      "masterSize": [
+        2048,
+        1599
+      ],
+      "native2KSource": true
+    },
+    "tab-map": {
+      "asset": "r82/tab-map.png",
+      "movie": "r82/tab-map.swf",
+      "size": [
+        2048,
+        1599
+      ],
+      "opticalBounds": [
+        194,
+        118,
+        1660,
+        1390
+      ],
+      "wholeImage": true,
+      "sha256": "de37b418aef55d58d1deb7704ce54765c59ccc43b83568e29574a9f263e18bf1",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/tab-map.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/tab-map.png",
+      "masterSize": [
+        2048,
+        1599
+      ],
+      "native2KSource": true
+    },
+    "tab-perks": {
+      "asset": "r82/tab-perks.png",
+      "movie": "r82/tab-perks.swf",
+      "size": [
+        2048,
+        1599
+      ],
+      "opticalBounds": [
+        194,
+        117,
+        1661,
+        1393
+      ],
+      "wholeImage": true,
+      "sha256": "1653dd3a1c9b05fd932070b0d09019702a93a84ba2cc54a3dcbf93dd60425ffa",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/tab-perks.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/tab-perks.png",
+      "masterSize": [
+        2048,
+        1599
+      ],
+      "native2KSource": true
+    },
+    "tab-system": {
+      "asset": "r82/tab-system.png",
+      "movie": "r82/tab-system.swf",
+      "size": [
+        2048,
+        1599
+      ],
+      "opticalBounds": [
+        196,
+        119,
+        1657,
+        1392
+      ],
+      "wholeImage": true,
+      "sha256": "945866c18356d9381ee91e0bc3f03f095004b2126442820bc54ae17d437a46f5",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/tab-system.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/tab-system.png",
+      "masterSize": [
+        2048,
+        1599
+      ],
+      "native2KSource": true
+    },
+    "tooltip-ink": {
+      "asset": "r82/tooltip-ink.png",
+      "movie": "r82/tooltip-ink.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        1,
+        211,
+        2046,
+        262
+      ],
+      "wholeImage": true,
+      "sha256": "c61704058fd18d118cbd0431792aee50eba8f9d461fa33ca4c0781e968f52562",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/tooltip-ink.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/tooltip-ink.png",
+      "masterSize": [
+        2048,
+        683
+      ],
+      "native2KSource": true
+    },
+    "xp-frame": {
+      "asset": "r82/xp-frame.png",
+      "movie": "r82/xp-frame.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        16,
+        241,
+        2016,
+        200
+      ],
+      "wholeImage": true,
+      "sha256": "a3132dab37621ff74b5512a5a43102abfc422023a97575975a0a11b843bc63bf",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/xp-frame.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/xp-frame.png",
+      "masterSize": [
+        2048,
+        683
+      ],
+      "native2KSource": true
+    },
+    "glyph-health": {
+      "asset": "r60/sigil-health.png",
+      "size": [
+        256,
+        256
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "wholeImage": true,
+      "existingStandaloneGlyph": true
+    },
+    "glyph-magicka": {
+      "asset": "r60/sigil-magicka.png",
+      "size": [
+        256,
+        256
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "wholeImage": true,
+      "existingStandaloneGlyph": true
+    },
+    "glyph-stamina": {
+      "asset": "r60/sigil-stamina.png",
+      "size": [
+        256,
+        256
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "wholeImage": true,
+      "existingStandaloneGlyph": true
+    },
+    "glyph-armor": {
+      "asset": "r60/stat-armor.png",
+      "size": [
+        256,
+        256
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "wholeImage": true,
+      "existingStandaloneGlyph": true
+    },
+    "glyph-damage": {
+      "asset": "r60/stat-damage.png",
+      "size": [
+        256,
+        256
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "wholeImage": true,
+      "existingStandaloneGlyph": true
+    },
+    "glyph-carry": {
+      "asset": "r60/stat-carry.png",
+      "size": [
+        256,
+        256
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "wholeImage": true,
+      "existingStandaloneGlyph": true
+    },
+    "glyph-fire": {
+      "asset": "r50/original-fire.png",
+      "size": [
+        256,
+        256
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "wholeImage": true,
+      "existingStandaloneGlyph": true
+    },
+    "glyph-frost": {
+      "asset": "r50/original-frost.png",
+      "size": [
+        256,
+        256
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "wholeImage": true,
+      "existingStandaloneGlyph": true
+    },
+    "glyph-shock": {
+      "asset": "r50/original-shock.png",
+      "size": [
+        256,
+        256
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "wholeImage": true,
+      "existingStandaloneGlyph": true
+    },
+    "glyph-poison": {
+      "asset": "r50/original-poison.png",
+      "size": [
+        256,
+        256
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "wholeImage": true,
+      "existingStandaloneGlyph": true
+    },
+    "journal-detail-main": {
+      "asset": "r82/journal-detail-main.png",
+      "movie": "r82/journal-detail-main.swf",
+      "size": [
+        2048,
+        1365
+      ],
+      "opticalBounds": [
+        151,
+        97,
+        1872,
+        1248
+      ],
+      "wholeImage": true,
+      "sha256": "54f729a85b3e454d288849175642fd829b524536d2d7cdb5e6e0e860811d6746",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/journal-detail-main.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/journal-detail-main.png",
+      "masterSize": [
+        1536,
+        1024
+      ],
+      "native2KSource": false
+    },
+    "journal-strip-brotherhood": {
+      "asset": "r82/journal-strip-brotherhood.png",
+      "movie": "r82/journal-strip-brotherhood.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        27,
+        236,
+        1994,
+        211
+      ],
+      "wholeImage": true,
+      "sha256": "c75ced1607c18eff9f9a208fc7476ceb3ffd1146979f51c818821b995b64aba0",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/journal-strip-brotherhood.png",
+      "alignX": "end",
+      "masterSource": "authoring/generated-assets-r82/journal-strip-brotherhood.png",
+      "masterSize": [
+        2172,
+        724
+      ],
+      "native2KSource": true
+    },
+    "journal-strip-civilwar": {
+      "asset": "r82/journal-strip-civilwar.png",
+      "movie": "r82/journal-strip-civilwar.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        26,
+        242,
+        1997,
+        247
+      ],
+      "wholeImage": true,
+      "sha256": "27b52ea7fb8bb4a526c87b96258e4a299a7de9aa500b8dc8f8aae3a5f10da082",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/journal-strip-civilwar.png",
+      "alignX": "end",
+      "masterSource": "authoring/generated-assets-r82/journal-strip-civilwar.png",
+      "masterSize": [
+        2172,
+        724
+      ],
+      "native2KSource": true
+    },
+    "journal-strip-college": {
+      "asset": "r82/journal-strip-college.png",
+      "movie": "r82/journal-strip-college.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        17,
+        222,
+        2015,
+        238
+      ],
+      "wholeImage": true,
+      "sha256": "c25d78122fd2e48d0085bce713b67b43354dfbd7093dc4395e17ecd8d18c4441",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/journal-strip-college.png",
+      "alignX": "end",
+      "masterSource": "authoring/generated-assets-r82/journal-strip-college.png",
+      "masterSize": [
+        2172,
+        724
+      ],
+      "native2KSource": true
+    },
+    "journal-strip-companions": {
+      "asset": "r82/journal-strip-companions.png",
+      "movie": "r82/journal-strip-companions.swf",
+      "size": [
+        2048,
+        965
+      ],
+      "opticalBounds": [
+        29,
+        356,
+        1991,
+        269
+      ],
+      "wholeImage": true,
+      "sha256": "8a19cc74d9f07c17aa5f1d9aaacb083e80ab50c8f3b422a1b0bf7542558ee5dd",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/journal-strip-companions.png",
+      "alignX": "end",
+      "masterSource": "authoring/generated-assets-r82/journal-strip-companions.png",
+      "masterSize": [
+        1827,
+        861
+      ],
+      "native2KSource": false
+    },
+    "journal-strip-daedric": {
+      "asset": "r82/journal-strip-daedric.png",
+      "movie": "r82/journal-strip-daedric.swf",
+      "size": [
+        2048,
+        965
+      ],
+      "opticalBounds": [
+        37,
+        371,
+        1975,
+        237
+      ],
+      "wholeImage": true,
+      "sha256": "b8e6314fb6dc71e31330dadfe13655c22156f00449131349909bb51ea4e09759",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/journal-strip-daedric.png",
+      "alignX": "end",
+      "masterSource": "authoring/generated-assets-r82/journal-strip-daedric.png",
+      "masterSize": [
+        1827,
+        861
+      ],
+      "native2KSource": false
+    },
+    "journal-strip-dawnguard": {
+      "asset": "r82/journal-strip-dawnguard.png",
+      "movie": "r82/journal-strip-dawnguard.swf",
+      "size": [
+        2048,
+        965
+      ],
+      "opticalBounds": [
+        26,
+        373,
+        1997,
+        259
+      ],
+      "wholeImage": true,
+      "sha256": "7c02cb08bebac50f2d58737135185b4c9392615a0c64eaddc3595382bc0e4d41",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/journal-strip-dawnguard.png",
+      "alignX": "end",
+      "masterSource": "authoring/generated-assets-r82/journal-strip-dawnguard.png",
+      "masterSize": [
+        1827,
+        861
+      ],
+      "native2KSource": false
+    },
+    "journal-strip-dragonborn": {
+      "asset": "r82/journal-strip-dragonborn.png",
+      "movie": "r82/journal-strip-dragonborn.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        27,
+        230,
+        1994,
+        223
+      ],
+      "wholeImage": true,
+      "sha256": "aed7cbcd2d2a17dc015d4e2c6840d890d04f697d4d8e1862ca44b1cbdd604bb6",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/journal-strip-dragonborn.png",
+      "alignX": "end",
+      "masterSource": "authoring/generated-assets-r82/journal-strip-dragonborn.png",
+      "masterSize": [
+        2172,
+        724
+      ],
+      "native2KSource": true
+    },
+    "journal-strip-main": {
+      "asset": "r82/journal-strip-main.png",
+      "movie": "r82/journal-strip-main.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        14,
+        230,
+        2026,
+        222
+      ],
+      "wholeImage": true,
+      "sha256": "6345584ef22d92ea826bdd6a1c904e5ba71f4ad904dd52e3996261861651420d",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/journal-strip-main.png",
+      "alignX": "end",
+      "masterSource": "authoring/generated-assets-r82/journal-strip-main.png",
+      "masterSize": [
+        2172,
+        724
+      ],
+      "native2KSource": true
+    },
+    "journal-strip-side": {
+      "asset": "r82/journal-strip-side.png",
+      "movie": "r82/journal-strip-side.swf",
+      "size": [
+        2048,
+        965
+      ],
+      "opticalBounds": [
+        26,
+        345,
+        1997,
+        286
+      ],
+      "wholeImage": true,
+      "sha256": "44eefa8d0c4adef458a941d1c4d41f58b205ad4cfe8a76c3114869b9c97c0a8b",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/journal-strip-side.png",
+      "alignX": "end",
+      "masterSource": "authoring/generated-assets-r82/journal-strip-side.png",
+      "masterSize": [
+        1827,
+        861
+      ],
+      "native2KSource": false
+    },
+    "journal-strip-thieves": {
+      "asset": "r82/journal-strip-thieves.png",
+      "movie": "r82/journal-strip-thieves.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        24,
+        232,
+        2000,
+        228
+      ],
+      "wholeImage": true,
+      "sha256": "ef8debf9e324e5eabcfcaee130ef33b36efac6d19df0d05c342463c56ccb044c",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/journal-strip-thieves.png",
+      "alignX": "end",
+      "masterSource": "authoring/generated-assets-r82/journal-strip-thieves.png",
+      "masterSize": [
+        2172,
+        724
+      ],
+      "native2KSource": true
+    },
+    "system-standing-stone": {
+      "asset": "r82/system-standing-stone.png",
+      "movie": "r82/system-standing-stone.swf",
+      "size": [
+        2048,
+        1365
+      ],
+      "opticalBounds": [
+        120,
+        90,
+        1800,
+        1205
+      ],
+      "wholeImage": true,
+      "sha256": "dfeb55139d272a42a7827b1090ec0ab0cc7eaeb07f594695dfa78fea6e542eed",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/system-standing-stone.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r82/system-standing-stone.png",
+      "masterSize": [
+        1536,
+        1024
+      ],
+      "native2KSource": false
+    },
+    "grid-cell": {
+      "asset": "r85/grid-cell.png",
+      "movie": "r85/grid-cell.swf",
+      "size": [
+        2048,
+        2048
+      ],
+      "opticalBounds": [
+        0,
+        0,
+        2048,
+        2048
+      ],
+      "wholeImage": true,
+      "sha256": "f8391d97b54843ee0bbfa514089017d14bbbe22c2c05330a804f60bbdc12761c",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/grid-cell.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r85/grid-cell.png",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "native2KSource": false
+    },
+    "sculpted-divider": {
+      "asset": "r85/sculpted-divider.png",
+      "movie": "r85/sculpted-divider.swf",
+      "size": [
+        2048,
+        683
+      ],
+      "opticalBounds": [
+        42,
+        325,
+        1964,
+        50
+      ],
+      "wholeImage": true,
+      "sha256": "13f0165488bff48f961e1d5539754956b33c3a44a500dfc415b9c3b522e26c91",
+      "textureTier": "2K",
+      "source": "authoring/original-assets-r82/sculpted-divider.png",
+      "alignX": "center",
+      "masterSource": "authoring/generated-assets-r85/sculpted-divider.png",
+      "masterSize": [
+        2172,
+        724
+      ],
+      "native2KSource": true
+    }
+  },
+  "components": {
+    "EquipmentBase": {
+      "asset": "r82/pedestal.png",
+      "assetKey": "pedestal",
+      "bounds": [
+        0,
+        0,
+        2048,
+        683
+      ],
+      "target": [
+        633,
+        806,
+        412,
+        73
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "IdentityPortrait": {
+      "asset": "r82/portrait-frame.png",
+      "assetKey": "portrait-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        2020
+      ],
+      "target": [
+        1147,
+        137,
+        128,
+        136
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "IdentityXP": {
+      "asset": "r82/xp-frame.png",
+      "assetKey": "xp-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        683
+      ],
+      "target": [
+        1281,
+        239,
+        271,
+        27
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "CardHealth": {
+      "asset": "r82/stat-frame.png",
+      "assetKey": "stat-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        1518
+      ],
+      "target": [
+        1144,
+        285,
+        134,
+        104
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "CardMagicka": {
+      "asset": "r82/stat-frame.png",
+      "assetKey": "stat-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        1518
+      ],
+      "target": [
+        1281,
+        285,
+        134,
+        104
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "CardStamina": {
+      "asset": "r82/stat-frame.png",
+      "assetKey": "stat-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        1518
+      ],
+      "target": [
+        1418,
+        285,
+        134,
+        104
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "CardArmor": {
+      "asset": "r82/stat-frame.png",
+      "assetKey": "stat-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        1518
+      ],
+      "target": [
+        1144,
+        398,
+        134,
+        104
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "CardDamage": {
+      "asset": "r82/stat-frame.png",
+      "assetKey": "stat-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        1518
+      ],
+      "target": [
+        1281,
+        398,
+        134,
+        104
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "CardCarry": {
+      "asset": "r82/stat-frame.png",
+      "assetKey": "stat-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        1518
+      ],
+      "target": [
+        1418,
+        398,
+        134,
+        104
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "CardFire": {
+      "asset": "r82/resist-frame.png",
+      "assetKey": "resist-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        709
+      ],
+      "target": [
+        1144,
+        526,
+        200,
+        30
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "CardFrost": {
+      "asset": "r82/resist-frame.png",
+      "assetKey": "resist-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        709
+      ],
+      "target": [
+        1352,
+        526,
+        200,
+        30
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "CardShock": {
+      "asset": "r82/resist-frame.png",
+      "assetKey": "resist-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        709
+      ],
+      "target": [
+        1144,
+        564,
+        200,
+        30
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "CardPoison": {
+      "asset": "r82/resist-frame.png",
+      "assetKey": "resist-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        709
+      ],
+      "target": [
+        1352,
+        564,
+        200,
+        30
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "Party0": {
+      "asset": "r82/portrait-frame.png",
+      "assetKey": "portrait-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        2020
+      ],
+      "target": [
+        660,
+        103,
+        65,
+        65
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "Party1": {
+      "asset": "r82/portrait-frame.png",
+      "assetKey": "portrait-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        2020
+      ],
+      "target": [
+        731,
+        103,
+        65,
+        65
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "Party2": {
+      "asset": "r82/portrait-frame.png",
+      "assetKey": "portrait-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        2020
+      ],
+      "target": [
+        802,
+        103,
+        65,
+        65
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "Party3": {
+      "asset": "r82/portrait-frame.png",
+      "assetKey": "portrait-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        2020
+      ],
+      "target": [
+        873,
+        103,
+        65,
+        65
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "Party4": {
+      "asset": "r82/portrait-frame.png",
+      "assetKey": "portrait-frame",
+      "bounds": [
+        0,
+        0,
+        2048,
+        2020
+      ],
+      "target": [
+        944,
+        103,
+        65,
+        65
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "Tab0": {
+      "asset": "r82/tab-inventory.png",
+      "assetKey": "tab-inventory",
+      "bounds": [
+        0,
+        0,
+        2048,
+        1599
+      ],
+      "target": [
+        599,
+        14,
+        72,
+        56
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "Tab1": {
+      "asset": "r82/tab-magic.png",
+      "assetKey": "tab-magic",
+      "bounds": [
+        0,
+        0,
+        2048,
+        1599
+      ],
+      "target": [
+        680,
+        14,
+        72,
+        56
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "Tab2": {
+      "asset": "r82/tab-perks.png",
+      "assetKey": "tab-perks",
+      "bounds": [
+        0,
+        0,
+        2048,
+        1599
+      ],
+      "target": [
+        761,
+        14,
+        72,
+        56
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "Tab3": {
+      "asset": "r82/tab-map.png",
+      "assetKey": "tab-map",
+      "bounds": [
+        0,
+        0,
+        2048,
+        1599
+      ],
+      "target": [
+        842,
+        14,
+        72,
+        56
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "Tab4": {
+      "asset": "r82/tab-journal.png",
+      "assetKey": "tab-journal",
+      "bounds": [
+        0,
+        0,
+        2048,
+        1599
+      ],
+      "target": [
+        923,
+        14,
+        72,
+        56
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "Tab5": {
+      "asset": "r82/tab-system.png",
+      "assetKey": "tab-system",
+      "bounds": [
+        0,
+        0,
+        2048,
+        1599
+      ],
+      "target": [
+        1004,
+        14,
+        72,
+        56
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "GlyphHealth": {
+      "asset": "r60/sigil-health.png",
+      "assetKey": "glyph-health",
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "target": [
+        1199,
+        295,
+        23,
+        23
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "GlyphMagicka": {
+      "asset": "r60/sigil-magicka.png",
+      "assetKey": "glyph-magicka",
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "target": [
+        1336,
+        295,
+        23,
+        23
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "GlyphStamina": {
+      "asset": "r60/sigil-stamina.png",
+      "assetKey": "glyph-stamina",
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "target": [
+        1473,
+        295,
+        23,
+        23
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "GlyphArmor": {
+      "asset": "r60/stat-armor.png",
+      "assetKey": "glyph-armor",
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "target": [
+        1199,
+        408,
+        23,
+        23
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "GlyphDamage": {
+      "asset": "r60/stat-damage.png",
+      "assetKey": "glyph-damage",
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "target": [
+        1336,
+        408,
+        23,
+        23
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "GlyphCarry": {
+      "asset": "r60/stat-carry.png",
+      "assetKey": "glyph-carry",
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "target": [
+        1473,
+        408,
+        23,
+        23
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "GlyphFire": {
+      "asset": "r50/original-fire.png",
+      "assetKey": "glyph-fire",
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "target": [
+        1149,
+        529,
+        24,
+        24
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "GlyphFrost": {
+      "asset": "r50/original-frost.png",
+      "assetKey": "glyph-frost",
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "target": [
+        1357,
+        529,
+        24,
+        24
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "GlyphShock": {
+      "asset": "r50/original-shock.png",
+      "assetKey": "glyph-shock",
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "target": [
+        1149,
+        567,
+        24,
+        24
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    },
+    "GlyphPoison": {
+      "asset": "r50/original-poison.png",
+      "assetKey": "glyph-poison",
+      "bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "target": [
+        1357,
+        567,
+        24,
+        24
+      ],
+      "keep": [],
+      "holes": [],
+      "wholeImage": true
+    }
+  },
+  "sharedFrame": "menu-frame",
+  "material": "menu-leather",
+  "backgroundChoices": false,
+  "rendering": "complete PNG, uniform aspect-preserving display fit, full UV 0..1",
+  "approvedFrame": "authoring/frame-darkened-r84/frame-darkened-2k.png",
+  "frameThicknessReview": {
+    "revision": 83,
+    "status": "frame thickness candidate; awaiting visual review; not a release",
+    "approvedDesignAuthority": "authoring/approved-designs-r82/frame-bottom-approved.png",
+    "thicknessReference": "R81 frame at canonical target [56,70,1560,860]",
+    "master": "authoring/frame-thickness-review-r83/frame-thickness-candidate-master.png",
+    "masterSize": [
+      1672,
+      941
+    ],
+    "masterSha256": "12506ceb82f7170fd5133181ea5733481f07b0c2efc461232c10458513e95774",
+    "export": "authoring/frame-thickness-review-r83/frame-thickness-candidate-2k.png",
+    "exportSize": [
+      2048,
+      1152
+    ],
+    "exportSha256": "8e37b868198d8198f137389a7005ace9f6af42b474b7cfbfb65d9902ab56af1e",
+    "native2KSource": false,
+    "exportMethod": "uniform Lanczos fit within2048x1152 with transparent rounding margin; no nonuniform stretch, crop, recolour or sharpening",
+    "artwork": "New thickness-only ImageGen edit based on the approved R82 frame; visually reviewed, not pixel-identical to that approved master",
+    "sharedMenus": [
+      "inventory",
+      "magic",
+      "journal",
+      "system",
+      "stats"
+    ],
+    "frameDisplay": "complete PNG; full UV0..1; uniform aspect-preserving fit",
+    "layout": "Inventory numeric geometry restored from preserved R81; Magic final R81-visible rectangles restored; all actions/data retained. Journal/System/Stats interior layout not redesigned in this review.",
+    "verification": "static source renders; live browser blocked by automatic approval review; Windows native build and Skyrim testing not performed"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "standalone": 102,
+  "editions": [
+    {
+      "edition": "Silver",
+      "executableBlocksParsed": 89,
+      "namedSources": 92
+    },
+    {
+      "edition": "Crimson",
+      "executableBlocksParsed": 89,
+      "namedSources": 92
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

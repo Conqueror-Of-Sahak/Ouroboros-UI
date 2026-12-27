@@ -1,0 +1,1447 @@
+{
+  "base_parts": [
+    {
+      "name": "Ouroboros_UI_R80_Source_Part_01_of_05.zip",
+      "sha256": "9074065c6fe89c9d465b75d3b670bd4403056a24e0d070613b994166c11d8e6f",
+      "verified": true
+    },
+    {
+      "name": "Ouroboros_UI_R80_Source_Part_02_of_05.zip",
+      "sha256": "24c445ca32514806c47f0a3e2e53844a0469bab9aae33c8303d28d9672971879",
+      "verified": true
+    },
+    {
+      "name": "Ouroboros_UI_R80_Source_Part_03_of_05.zip",
+      "sha256": "e16e41b35e49c713ac74efc61ad68e382d33f5823c56f5bb34d2921d5c2a83a3",
+      "verified": true
+    },
+    {
+      "name": "Ouroboros_UI_R80_Source_Part_04_of_05.zip",
+      "sha256": "887552eeea4e8d1b0a75ab58f29956543d8f38495a1b69e29155d14ba580dff7",
+      "verified": true
+    },
+    {
+      "name": "Ouroboros_UI_R80_Source_Part_05_of_05.zip",
+      "sha256": "aa45c3cf0fe100f9153dbbe4cf9b723fa58b79959f4420a207d921886f126657",
+      "verified": true
+    }
+  ],
+  "baseline_changes_and_retirements_verified": 282,
+  "baseline_checks": [
+    {
+      "path": "BUILD-AIO.bat",
+      "sha256": "815b542da7e82aae955990067dd7bb5afa0f632be1e90077a87bdaf2e183cf9e",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/book-cover-backgrounds.js",
+      "sha256": "edf4025b2cdb20a2a05346e25fa2757f9b0d5c89650cc48dda4ffb0b252cc19a",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/concept-art-r62.css",
+      "sha256": "92927615a6ce4ff3956302536557a31c6b57b3ae464b14cede46bf1c22db37d9",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/concept-inventory-r62.css",
+      "sha256": "c2416f464b73f67ab8926ea7dfd0de7a9641ef2c84669cde1f6d2bd9a20f8eba",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/preview-assets/modern-arpg/leather-dark.png",
+      "sha256": "b13cc408eb6194fe1f859275d12a63737f57649c01f58f14b7e589a2e1b1e75c",
+      "matched": true
+    },
+    {
+      "path": "authoring/build_approved_menu_frame_r80.py",
+      "sha256": "3c19f0ce8492299c719e135621df23140b3d1f115fbdb9819a87f43a11194724",
+      "matched": true
+    },
+    {
+      "path": "authoring/build_approved_reference_chrome_r79.py",
+      "sha256": "ea2775cd5ceefb8ae26304a4017a43f36eaf39688533a45187edd89a99274dbc",
+      "matched": true
+    },
+    {
+      "path": "authoring/reference-concepts-v2/06_Journal.png",
+      "sha256": "7e799b49958619de3427925180938a88028ed70474ac01a7fb1765fd4830f5ea",
+      "matched": true
+    },
+    {
+      "path": "authoring/reference-concepts-v2/08_System_Load.png",
+      "sha256": "4c000652f6fb93370328ca60815a642b65f002892a0bee2fd6a39329b109315e",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R55-Update/fomod/ModuleConfig.xml",
+      "sha256": "62e527b56f5989a34cd6a639d685fe0e22853dbe7385459e4216e02090d5816c",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R58-Update/fomod/info.xml",
+      "sha256": "7c2520dd0a73973f0742f297cdcc929ab8606782eaf456d5baf7d85e9412a98f",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R64-Update/fomod/ModuleConfig.xml",
+      "sha256": "448858133ea20d2b1cb023259b1063d207bfa98ef1887f24a9032e22b0d4f0a8",
+      "matched": true
+    },
+    {
+      "path": "build-tools/validate_package.py",
+      "sha256": "204e1f809aa52fdacd5d4f6d58b9459d2008273b34bc3d8a5f126c8e156395fc",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-correction/before-locked-slot-fix/static-inventory-layout.png",
+      "sha256": "afe3dd2aaf42cb9d22ee59d07d76aacf75908ad9eda272fcb516b7c9d28877ad",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-reference-tooltip/static-tooltip-content.svg",
+      "sha256": "e14f3017fdbd2a95542f83b3df8088b762cee04fc6a310267eb4352ac687023e",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-reviewed-tooltips/static-tooltip-scroll-end.png",
+      "sha256": "3195ec203b5f8969d2d94bd023d59e2b1f74c4678db59f2c027c3b4106d32d7f",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-fixed-cells.png",
+      "sha256": "4a45385b21005ce5eace6c9309b4ac15e2e0e9add022dc71e9ec04f792fbd4fc",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-layout.svg",
+      "sha256": "c1a333deb817dc92f49b75be3957d010dc8f2d1e3901a67d25aa9c880a07c831",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-reviewed.png",
+      "sha256": "88fb706003fa12de917b900954a4ae71efa758c93f431a414e707d1837173883",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-journal-reviewed.png",
+      "sha256": "7aa9ccc71a93405f33a54196a4f6c362306939c8501ed06d9932de77e507d923",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-system-reviewed.png",
+      "sha256": "a743a4155c455591608a88949fcebbe75a89fe44f140bbf217b9ca1eddb61f73",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-tooltip-content.svg",
+      "sha256": "13a98b53d73caad62434360d1511fae96ee5270656dd63335024d2116f09245f",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-tooltip-scroll-end.png",
+      "sha256": "d4458c0d69ab74be122e8225497f5663c9584c56cd6acfd98a353c06ec8b7bf7",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79/static-inventory-layout.svg",
+      "sha256": "9280d3471653e97e08c84c121a2818b154c6174b5756aee26c988040e70e5e42",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79/static-inventory-locked-bottom.svg",
+      "sha256": "88497e27a3a423e8fc731aa693578507029974ce9ec38662dd0dead5ea188946",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79/static-main-menu-layout.svg",
+      "sha256": "71203f4a5fabde1831049dbbf4ea219428e7784ecaf1ec280a4c482349998223",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/book-covers/ember-codex.png",
+      "sha256": "5f60f9132c679a5224256594e74a83d996788c91a422102c035c9e19fdc9e3b7",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/book-covers/storm-slate.png",
+      "sha256": "e80fae86dec3e9e1a857dea5cad5a5a7b0e17599dfb716a24ea6a48ddee90fe2",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/background-10.png",
+      "sha256": "fdc5e7f6a4f5ec0d23fdd549b1ad5ac1e24fad0ef38a8c0a3ae00f76b71caa21",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/material-crimson.png",
+      "sha256": "fdc5e7f6a4f5ec0d23fdd549b1ad5ac1e24fad0ef38a8c0a3ae00f76b71caa21",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/background-30.png",
+      "sha256": "484643e32058abe3e40837a5a5d7e716a0c75004eef005f11298cda1ed0356d5",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/material-ultra-silver.png",
+      "sha256": "606f150654e8ebe3c7abb07b0c5bac1c4b96dc290af95728f33e84aab87accb1",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/time-live.png",
+      "sha256": "606f150654e8ebe3c7abb07b0c5bac1c4b96dc290af95728f33e84aab87accb1",
+      "matched": true
+    },
+    {
+      "path": "installer/options/background-50/SKSE/Plugins/OuroborosSurface.ini",
+      "sha256": "baba7d2678f44d2785db1592e17cb852f585810f2b8a72c0e72ae93410fd140b",
+      "matched": true
+    },
+    {
+      "path": "installer/options/background-80/SKSE/Plugins/OuroborosSurface.ini",
+      "sha256": "4e7a6dda115692d3ff0c93be05a2fb7f4fd5e4b45f7ed262a62aaf040db69a90",
+      "matched": true
+    },
+    {
+      "path": "installer/options/background-original/SKSE/Plugins/OuroborosSurface.ini",
+      "sha256": "7d9a7d8fe5fd6e2f1e9466a95928fb113c1f556a8bc4b6dcd5e378aa23ffa6d9",
+      "matched": true
+    },
+    {
+      "path": "installer/options/book-cover-carved-walnut/SKSE/Plugins/OuroborosBookCovers.ini",
+      "sha256": "dab690dc6adca98348d1e05f4cfbeae998b118667160e08fa2a22f315d4fdedd",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosConceptInventory62.h",
+      "sha256": "d2ff9bb85915737b9c26c6e538919d6bfe1c33d3887b6286e71cdeb615bb8855",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosConceptMaterial62.h",
+      "sha256": "48c4153b158e35c5b44a24c2798d371b6a70047b5d8c17592dba3d84caf2b9b8",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosInventoryArt.cpp",
+      "sha256": "5563ac0c946d19fbdf512c72ef367bcc5499e1c7d1294cf777ffc9a578f1dd3b",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosOuterFrame79.h",
+      "sha256": "89783c3f3f03be2578a88c436778ed94e5b4e488a28f40acc259e93b2cc0d545",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosRecoveredSilver79.h",
+      "sha256": "1fe9c630ad9262afb73c1afe30909f45a344cca069d9735c56ac4e005507349a",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosStatsPanel.cpp",
+      "sha256": "16ee358194be7478078a01bf35b03519d8038b83bd7fc90e3b31924943010450",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosTooltipReference63.h",
+      "sha256": "b982747f9b6d27e2bdb48867c61f88461c8860271f939604579edeef1a49ee73",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosNordicFrameTests.cpp",
+      "sha256": "796935b02c6adedde00a620be040b96248bc9d5edf8aaa318e0a0da1091eac12",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/broken-umber-material.png",
+      "sha256": "f13c612f178e0ec663066ca7635b234943902ec70377ba05c950ce2cc8d8af24",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/dusk-parchment-material.png",
+      "sha256": "f6464fe73b7c5a4c3e53d06879d332753cbfcf660b829e25d3090a762d2ebff4",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/caustics-r40/leather-response.png",
+      "sha256": "03a8a5de01cf5c9d67e9bd3017ff7a73e6051fa395e91f154a1c539f7f4a72fb",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2/02_Inventory.png",
+      "sha256": "eee4a59e8831e22041953858fc603273ede3f011b4a9f33c4a9fbb14cd4fce8b",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2/03_Magic.png",
+      "sha256": "3a719995fa81d8e274258a30e1a2e18752bcd7aaa9a0ebdc938a3f4d654b5d56",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2/08_System_Load.png",
+      "sha256": "4c000652f6fb93370328ca60815a642b65f002892a0bee2fd6a39329b109315e",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2/black-leather-r62.png",
+      "sha256": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/modern-arpg/leather-dark.png",
+      "sha256": "b13cc408eb6194fe1f859275d12a63737f57649c01f58f14b7e589a2e1b1e75c",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/paper.png",
+      "sha256": "8469e31b0784023ee0d87e07c6b7ff21d5df0e7c9f7e1e81ceaff45cf10c57ec",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/window-inventory-2k.png",
+      "sha256": "21db0285b3f7b8397642aacbf0cdda87a70a7a4b211037691129d69c4343a803",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/approved-inventory-reference.png",
+      "sha256": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/party.png",
+      "sha256": "45eb7cf866050a1778991fa82fce2fddb68dc8e5b22e0d6552de265157774532",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/dusk-parchment.swf",
+      "sha256": "87d6919ce567b1b6e43dc3dc21ded47e71e4e59b5383c92af8bbf25fca1a3e02",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/02_Inventory.png",
+      "sha256": "eee4a59e8831e22041953858fc603273ede3f011b4a9f33c4a9fbb14cd4fce8b",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/03_Magic.swf",
+      "sha256": "a590c5963ccd7e9a3af74185ec60963d030af9d02fafa03ec9a55e0c1797567e",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r80/menu-frame.png",
+      "sha256": "06460c91d6de37913854d0b52a94388796a85119d6ba85cccc366de4b391ccf4",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r80/menu-ornaments.png",
+      "sha256": "7ad4a39f874a39a948a9e5da05a44d3df8f76728d1a0b841473fcb2d360cae8a",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/carved-walnut-material.png",
+      "sha256": "41e66726f53dd2af34ad3b4fa70fee8c715ba97dbf9e86605f26151771c4b36c",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/dusk-parchment-material.png",
+      "sha256": "f6464fe73b7c5a4c3e53d06879d332753cbfcf660b829e25d3090a762d2ebff4",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/concepts-v2/06_Journal.png",
+      "sha256": "7e799b49958619de3427925180938a88028ed70474ac01a7fb1765fd4830f5ea",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/approved-outer-frame.png",
+      "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+      "matched": true
+    },
+    {
+      "path": "tests/fixtures/nordic-imgui/imgui.h",
+      "sha256": "b5811a3285779096333a9efebdd959406ca39f3fcbeacba358ee7da7794ff38b",
+      "matched": true
+    },
+    {
+      "path": "tests/fixtures/sculpted-imgui/imgui.h",
+      "sha256": "6d4e357a705bf8fd298adaabe3a02edd6061da808818009ba08b5d998730aed0",
+      "matched": true
+    },
+    {
+      "path": "tests/grid-lines-r75.test.cjs",
+      "sha256": "764d1c360e0ab97a964afa6d511764aca706f57d98375d0020b1d115fce6b540",
+      "matched": true
+    },
+    {
+      "path": "tests/shared-navigation-r79.test.cjs",
+      "sha256": "463baa490dc4edbdfda1284f8cc0ccd43d2994be3de77547bbdefc5c9bdb8c8f",
+      "matched": true
+    },
+    {
+      "path": "tests/tooltip-character-r79.test.cjs",
+      "sha256": "808fdb6d404b4143cc12cc4563d6d9387d236ce26250c09b05098e17c1da7326",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/concept-art-r62.js",
+      "sha256": "b71d805b831a2b5d1fec666ad03a5f61f472898f0a77a919ef3adfbf0bd0697a",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/concept-inventory-r62.js",
+      "sha256": "b32fe7bef532b45331c8d996908c498d74009d1db61b13550141a4d7a80168fb",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/concept-world-r62.js",
+      "sha256": "863686c9880c81c305775cb8082a24152d97920d670a8044ba0eef9861b79fd4",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/inventory-art-catalog-r50.js",
+      "sha256": "4b6e1051b1f4e1f9c8c085e41dd47ba824d2e4e8c6e271a56973ee296deffcff",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/modern-arpg.css",
+      "sha256": "52bd8cb7f3c6140cc5d700a72b583ab3a39112630048f38abdffb2bdaeb5f6da",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/preview-assets/book-covers/ash-silver-material.png",
+      "sha256": "b13cc408eb6194fe1f859275d12a63737f57649c01f58f14b7e589a2e1b1e75c",
+      "matched": true
+    },
+    {
+      "path": "authoring/approved-r80/quest-artwork.png",
+      "sha256": "49d87e118e5749487a72ec366c1d2873085c8917102cda648d75556d741f5fb4",
+      "matched": true
+    },
+    {
+      "path": "authoring/approved-silver-r79/approved-outer-frame.png",
+      "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+      "matched": true
+    },
+    {
+      "path": "authoring/reference-approved/20_inventory_tooltip.png",
+      "sha256": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+      "matched": true
+    },
+    {
+      "path": "authoring/reference-concepts-v2/03_Magic.png",
+      "sha256": "3a719995fa81d8e274258a30e1a2e18752bcd7aaa9a0ebdc938a3f4d654b5d56",
+      "matched": true
+    },
+    {
+      "path": "authoring/sync_approved_r80.py",
+      "sha256": "4ed0a942211665edcdd6740ba74e07937e8387fb6c1ba580ed177e13ce2f363d",
+      "matched": true
+    },
+    {
+      "path": "authoring/theme/OuroborosNordicFrame71.as",
+      "sha256": "71c9ba0a362d0343d48de29cb6789f1f064985633ec5765e82fc982cb5b08df8",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R55-Update/fomod/info.xml",
+      "sha256": "937bbfe1894d0c6ad2fca3bd3d89e4b8d00bbbfbdc0ecda410b8572a9a29ff09",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R57-Update/fomod/ModuleConfig.xml",
+      "sha256": "55ecc5fa68fb1bef211d24fc3fadd16989706824c5e60adf2f9703e71cf6816d",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R59-Update/fomod/ModuleConfig.xml",
+      "sha256": "909475b8ba19076950d69620b9b626e8ea9c4a0e97ed1a6a68b8e574f712345e",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R64-Update/fomod/info.xml",
+      "sha256": "32b5283cc0cc8e19875e080907cccf955fd74b134bb01c50ca47ad4a34059354",
+      "matched": true
+    },
+    {
+      "path": "build-tools/Repair-R80-Source.ps1",
+      "sha256": "a59fabc67d6a384dccc9826ac2ae27e5c2cd9ed56a482417ab6bdf7b23a1910f",
+      "matched": true
+    },
+    {
+      "path": "build-tools/Validate-SourceInputs.ps1",
+      "sha256": "67cfb437c5038e1e6c844b552177fe4a36de8b2bf3949efc274056e89f9adc8a",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-gem-tooltip/static-tooltip-content.svg",
+      "sha256": "d0b04f21a38bde1de082f8ae8c03c7317c875c3454c39672494b82c6f41e08c5",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-loading/static-dialogue-loading-review.png",
+      "sha256": "a1d46ebfd2a60163418b0013c65d993b80e04b0db12ac25e9d3f75748b325876",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-loading/static-main-load-loading-review.png",
+      "sha256": "5a811f0115e3d06f628d2b394a51be876c8ab943d93ebb10075c483753caace6",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-reference-tooltip/static-tooltip-content.png",
+      "sha256": "5eb1491f59e0eb7a68d5538621c81c43717e6d9050a217b888aeb246ab20afd2",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-paged.svg",
+      "sha256": "a963fc476d94adc19850c04adac4ae0bbf2fd3377776422a26417ef47502a1ea",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-storage-pages.svg",
+      "sha256": "975fca28f2459a2ca25c0ae40bf6681696a3d94160ec89dcbc7a727b061bcf0c",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-tooltip-scroll-end.svg",
+      "sha256": "a4cd71af565024f73869275384b83c027ae9f65aaaffb27a889fb3d4b3c44820",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79/main-load-chrome.svg",
+      "sha256": "e143264a6594847258b2dd2bd362b6bac15c5f72df5ec56d51804370b056a35c",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79/static-inventory-locked-bottom.png",
+      "sha256": "1a0451cd307676de10b45d116f796ddf8023043f59403b8edeb3e18712fa0a70",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79/static-main-load-layout.png",
+      "sha256": "c127640f5794578fe64b259aa511d0d4f146c6b58bb3c57facb2e505c9fbfa3a",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79/static-main-menu-layout.png",
+      "sha256": "c8541ba948bddf7d17307781badb9341e1602e6d5a01bcd503a1fffcd5a62477",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79/static-tooltip-content.png",
+      "sha256": "edcc6bc849b9f99015cd6530a486eee11aaaf7b180b3ac76485d74e7f8a47123",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/book-covers/dusk-parchment.png",
+      "sha256": "fe433de608df82cc53f6c80a9ec3869556e30905d629def59100b019bb2b1362",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/book-covers/moss-emerald.png",
+      "sha256": "1eea0f32b86742ce0349a5e85b5764d84a5ce48a642c8024e4e02bbfa7654668",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/background-25.png",
+      "sha256": "31554597203531e18ed68525aab9c14eda1271e71dd60f87be6576d02244bf6d",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/background-15.png",
+      "sha256": "a593dc8c4ebb7fe140f3b6b9fd2a319666d150254224da135dd245c3d2e07ce5",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/background-20.png",
+      "sha256": "81edfe8dc8d474db61215f7f440972e957a41a265985a707db259f6532b11c29",
+      "matched": true
+    },
+    {
+      "path": "installer/options/background-70/SKSE/Plugins/OuroborosSurface.ini",
+      "sha256": "0fc84ebd582a9476e3e707c16c40afa39f0840be6daccd12e311f687adb87efb",
+      "matched": true
+    },
+    {
+      "path": "installer/options/book-cover-ash-silver/SKSE/Plugins/OuroborosBookCovers.ini",
+      "sha256": "805d88da793d30e1083a2a01ff99a6f7d0e054342792781578dc51992cfa7132",
+      "matched": true
+    },
+    {
+      "path": "installer/options/book-cover-moss-emerald/SKSE/Plugins/OuroborosBookCovers.ini",
+      "sha256": "64d9d64e387c178235501ee311bbeafa3fd1998ffae999645e4462ec8016ffd9",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosBookCoverStyles.h",
+      "sha256": "f25c0c404bc5543e6c006ee99f8830da6cd3711abfc3dba849b7f3f04953384e",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosConceptNavigation62.h",
+      "sha256": "52e29bfdcb0b2b316e7918db3e8ec1c79ba9d5108bc2ea96e0b44703803de825",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosSurfaceSettings.h",
+      "sha256": "73e7efa3fc241f729dc9a6b2c6fd51ac73cc29636a08bbb881c7c83a107c5381",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosTextureMetrics.h",
+      "sha256": "9ad33f8c6612b8548d250ebe21475883d26551bf617895b4d14a902ea88c25ec",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosTooltipStyle79.h",
+      "sha256": "41315d110deaf085f96865b80119649e80309aa80f8d936fe73d54949f280e3c",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r51/intro-book.png",
+      "sha256": "96cbd6bc3dc11ab841086081e469ac132824eb71a05cc5b63099b12d9cdd5d43",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/07_General_Stats.swf",
+      "sha256": "2313b8925c4c66e50ec64da3cb1f8772bf3f9aa0f6600105e0ec17d93f6d4f86",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/equipment-arch.png",
+      "sha256": "b8aba9b4ea1b310feb56dd23675c4bee6c971b77369f2fb05a0fcd11da75872a",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/stats.png",
+      "sha256": "ddb6adfdc5808466b5574422bb6114831420ab7ee616be0920073b181f301880",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r80/menu-chrome.swf",
+      "sha256": "e073f92e0b181273e0616e02dfb0ecc94d78157a499757e64199e34a5c1050ae",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/moss-emerald-material.png",
+      "sha256": "a8a0d8332d11e48372acb096fbcfca914688e22cc468d35bb92cef722ebc13ed",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/storm-slate-material.png",
+      "sha256": "7e009d97591feb846e6fe99c1e64fae33b19024c4141489effa25407fd9580fc",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/concepts-v2/07_General_Stats.png",
+      "sha256": "7fff449a4d797d3170f2d8d6374e2651b3011defe03b4efd33818f8598bd3a19",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/concepts-v2/black-leather-r62.png",
+      "sha256": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/book-cover-data.js",
+      "sha256": "fbf6f396c9823c6399ca22a820ac94a0182c417c4bb232ae6a12f98bbfbeb8b2",
+      "matched": true
+    },
+    {
+      "path": "Build-AIO.ps1",
+      "sha256": "7c9db5180120bade790d732c9f829992c2fc3ffa57739be0dd8795447431e2a8",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/inventory-restoration-r50.js",
+      "sha256": "ba9f9f20d5296525af2e6f7b1f517e4faf0e8de22ba0d220eece277229b95ab0",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/inventory-tooltip-art.js",
+      "sha256": "16ee545b86851b8694137c5b86267e527c6bce90a636f57b9d097bad595b3dfa",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/nordic-frame-r71.js",
+      "sha256": "9f76375a42f40dc796bd82de59c14ca70fdee8b9a8d63e003dfd0bf1cb5f3967",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/preview-assets/r79/approved-inventory-reference.png",
+      "sha256": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+      "matched": true
+    },
+    {
+      "path": "authoring/approved-inventory-layout-r79.json",
+      "sha256": "12371d42a2a34d35d811460ccfabd47aa67ab65c0608a7d5bccaf98f641cfcd5",
+      "matched": true
+    },
+    {
+      "path": "authoring/book-cover-variants.json",
+      "sha256": "8ab91b4a3784db3e8f77d969b192a612aaceb85215986c540c4bcc8633c80323",
+      "matched": true
+    },
+    {
+      "path": "authoring/build_book_cover_backgrounds.py",
+      "sha256": "acc830c71b6b25a68ff128641e81e85a565d54532f83a26d74f871ba9825b547",
+      "matched": true
+    },
+    {
+      "path": "authoring/theme/OuroborosOuterFrame79.as",
+      "sha256": "3d1cf4f0a11c8242f738d5622c4c2696f6c3d0785d4b5daddd9ef6cd61aa4557",
+      "matched": true
+    },
+    {
+      "path": "authoring/theme/OuroborosQuestLedger80.as",
+      "sha256": "7080bf9a4b07e1e6be125c2730d85c0c04041b7ec25d9399c8b41419fcaff10c",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R56-Update/fomod/info.xml",
+      "sha256": "82ecc7b84796b8ef9c800b75fa5eb4c20ecf78478043fd882cbab296ea541f5d",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R58-Update/fomod/ModuleConfig.xml",
+      "sha256": "9bce05125985a825e262787b3860e559400a6584ca9dbe4b24ab7ad436762cea",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R60-Update/fomod/info.xml",
+      "sha256": "8c888ad29594d9ee459ec7fa0861a7627624cfc9c3516ed0a0c74b025e74ca1a",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R61-Update/fomod/ModuleConfig.xml",
+      "sha256": "ee6bc37f65588f842e87de1608aaf7a2553bdb8a8fdbf256672eb3b6431204d6",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R62-Update/fomod/ModuleConfig.xml",
+      "sha256": "a47485cfd8fef6118eea28cc15929820ce7847d8827534e272d79851cab6b385",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R62-Update/fomod/info.xml",
+      "sha256": "34bcffac7959194f8833c3bd9f01733ae7d1cf976505e7da96df915418ecafab",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R63-Update/fomod/info.xml",
+      "sha256": "fc8ebfd46b85453dcc618fb7acb783f81084264bad01c72964be7eaa76907b75",
+      "matched": true
+    },
+    {
+      "path": "build-tools/Restore-Source-Duplicates.ps1",
+      "sha256": "d779b52a63fbc18e142239e28fdc03dbbf2ac3e5c429aab77bd212cd836235e0",
+      "matched": true
+    },
+    {
+      "path": "build-tools/Stage-FixedPackage.ps1",
+      "sha256": "cf087ef3226fec5e00f60f03dde93a3f86b642ea6c27bf2a72d1131ae20b415c",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-gem-tooltip/static-tooltip-content.png",
+      "sha256": "34e6210a803679bd3ce95c2c50249460d2a655af35a5d4f8299347215fa50aea",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-gem-tooltip/static-tooltip-scroll-end.png",
+      "sha256": "87278de32467bf5c5d847314d368b6f88a270d567d5c7dfedf3e3dec96271f58",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-loading/static-loading-loading-review.png",
+      "sha256": "a14f4322182a10598d62cbe475b54d8904fbc4b1fa60690be6d1c3f74e62550f",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/approved-stats-mask-proof.png",
+      "sha256": "623860ce774ac4efabd45e23ebe34e03c9ed8046141260b66eb969c4226dd9dd",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-fixed-storage.png",
+      "sha256": "77b15e0c6200e3875a0f61e376387217450050a7bcb0bbdbe1330b76ebdaca3d",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-layout.png",
+      "sha256": "bd89f07768ff6159991136562e620bd0848b5d9040ff55edaa7f98002b423bfe",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-storage-pages.png",
+      "sha256": "ea8136d539942e13eed980c639793f06da52b5fb54f32028621b4dc3851513c2",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-stats-reviewed.png",
+      "sha256": "903356b4aca698923240cf94068ec77b36e5aea7cccf998f02d170318d017f46",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79/static-main-load-layout.svg",
+      "sha256": "274172cfe202c1ba2ee5045ef7d8c13d93c691836a76a1fc43e0ce2a4431095f",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79/static-tooltip-scroll-end.png",
+      "sha256": "3bc2dfad00e202e762f90d48428b4095c75bf237e8d03d61fa3792b80e4327d0",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/book-covers/ash-silver.png",
+      "sha256": "9568e922646671f96f546f133c10b76d0bc808ddb54c780a36a30d145ab301f6",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/background-15.png",
+      "sha256": "8c0bf31e273bb0df7ebd9be79a2847e32c11a16b7044844326f69538efc27c73",
+      "matched": true
+    },
+    {
+      "path": "installer/options/background-60/PrismaUI/views/OuroborosDialogue/background-option.js",
+      "sha256": "cfaf83e8649964aee76c6ead9dc9c4ed09cc2e95a9883b8633c1b3b191a8b1bc",
+      "matched": true
+    },
+    {
+      "path": "installer/options/background-original/PrismaUI/views/OuroborosDialogue/background-option.js",
+      "sha256": "42dca30b9ff4886adffc20cbc27e4b8bc88afc85893becab2471e6fe7e1ede2f",
+      "matched": true
+    },
+    {
+      "path": "installer/options/book-cover-ember-codex/SKSE/Plugins/OuroborosBookCovers.ini",
+      "sha256": "514aa005ec59e6673d3a942fcfff4d94ace41ebfd6a089af5be9b415432c2136",
+      "matched": true
+    },
+    {
+      "path": "installer/options/material-crimson/SKSE/Plugins/GridInventory_ink/r60/window-inventory-2k.png",
+      "sha256": "2d389b40aa1ae85ce7e4e7d2b326cfbd93aebae05f75939e2c3e9d7a23cc4c3e",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/Grid.cpp",
+      "sha256": "a602478ae8302e5beaba4e8a39acf011bb68070657c1d4a8c3e06ee5abdb4cad",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosConceptInventoryData62.h",
+      "sha256": "4b08de5b31d4d30c89edd52ff85b1a3c486117b3b3f99f41d4374062eadb23b7",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosModernArch.h",
+      "sha256": "ed1c5cc43c64acb7cc0e95201c8ca0c42ec636be7bc7b45b670d3a7e01028228",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosBookCoverFitTests.cpp",
+      "sha256": "52313d92b57abad2b766f3736873d73dcce198c541eb5cd6ead6be6f4e98883b",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/ember-codex-material.png",
+      "sha256": "ec768da325d327eb397187dbba1cfc0fe7ecba4c4f756f591d10c918b6c241bb",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/storm-slate-material.png",
+      "sha256": "7e009d97591feb846e6fe99c1e64fae33b19024c4141489effa25407fd9580fc",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/caustics-r39/leather-response.png",
+      "sha256": "8db22a8d0a729ef64e6b1f3a43edd1eea5644fcd04f93694b3b098fe63c382f8",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r51/upper-weight.png",
+      "sha256": "d29541e3cd8426db8b760413a72a2edff794b6bd248ac09e75dd532730fc8699",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/approved-outer-frame.png",
+      "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/ash-silver.swf",
+      "sha256": "2c8d045a952d8ce76d47f269d5f8093ede639f9f465824cfedc334d0556acaff",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/broken-umber.swf",
+      "sha256": "69b4a31ee71b197173f056a45c18a02b6e1c521496ad359ad79cd58a147c74fc",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/ember-codex.swf",
+      "sha256": "f108469000bf09648e1b42940728b6ed17bddcfe51029bd28bcbbb9a4859c3db",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/02_Inventory.swf",
+      "sha256": "ef2495189aea6bdfc7545e4e9777edd1da0d7da8cafa3a65e018d6103c6fd097",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/03_Magic.png",
+      "sha256": "3a719995fa81d8e274258a30e1a2e18752bcd7aaa9a0ebdc938a3f4d654b5d56",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/06_Journal.swf",
+      "sha256": "59e5214a36caee7416a1b7753bbf4cbe69d580dee267ac271ab42f0e0c593b18",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/07_General_Stats.png",
+      "sha256": "7fff449a4d797d3170f2d8d6374e2651b3011defe03b4efd33818f8598bd3a19",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/QuestArtwork80.swf",
+      "sha256": "a96f94a2b475fcf327582ee58b5bd148f8e2f6f8ced62f6b419a5ffdbb7e5dd4",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/black-leather-r62.swf",
+      "sha256": "b8bd18db6b740e7793d19e196c23c3d5c710e65790e446b9b649cfd2a0df45a7",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf",
+      "sha256": "cbf520d796aabf1f59e9a41102903b77857076932a442f404ecdf66f9d95acd8",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/party.png",
+      "sha256": "45eb7cf866050a1778991fa82fce2fddb68dc8e5b22e0d6552de265157774532",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/ash-silver-material.png",
+      "sha256": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/concepts-v2/02_Inventory.png",
+      "sha256": "eee4a59e8831e22041953858fc603273ede3f011b4a9f33c4a9fbb14cd4fce8b",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/concepts-v2/08_System_Load.png",
+      "sha256": "4c000652f6fb93370328ca60815a642b65f002892a0bee2fd6a39329b109315e",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/equipment-arch.png",
+      "sha256": "b8aba9b4ea1b310feb56dd23675c4bee6c971b77369f2fb05a0fcd11da75872a",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/stats.png",
+      "sha256": "ddb6adfdc5808466b5574422bb6114831420ab7ee616be0920073b181f301880",
+      "matched": true
+    },
+    {
+      "path": "tests/locked-slots-preview-r79.test.cjs",
+      "sha256": "42146659d8fc635f432dcd374a3f5d1f25f45cefce122911d9ca9352f7f9d9fc",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/INVENTORY-ART.html",
+      "sha256": "5b11de324c15038a3dd6827e9ec63212e4fccbf2b8262f931ba34500937d0922",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Silver_Fix62_PC_Preview.html",
+      "sha256": "026051af0e063738b4d267ed3dbdaa44b6d261074b23747436b04aeeeb13272d",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/inventory-art-model-r50.js",
+      "sha256": "3917357ab34c9a0665a6b7161b3502fbc623417fc4c1c4c41913fb841104d719",
+      "matched": true
+    },
+    {
+      "path": "RUN-ME.bat",
+      "sha256": "bbb81f1d007f3276d7bb40652e320daa0224c09d2997d55b17f67f6ce1576302",
+      "matched": true
+    },
+    {
+      "path": "authoring/apply_approved_layout_r80.py",
+      "sha256": "164170499b2d7b7c874201bd153d44a6432e8a88604fc7f44f5fe91ffd3d3a9d",
+      "matched": true
+    },
+    {
+      "path": "authoring/approved-r80/menu-frame.png",
+      "sha256": "06460c91d6de37913854d0b52a94388796a85119d6ba85cccc366de4b391ccf4",
+      "matched": true
+    },
+    {
+      "path": "authoring/reference-concepts-v2/07_General_Stats.png",
+      "sha256": "7fff449a4d797d3170f2d8d6374e2651b3011defe03b4efd33818f8598bd3a19",
+      "matched": true
+    },
+    {
+      "path": "authoring/theme/OuroborosConceptWorld62.as",
+      "sha256": "fda61b1f216b952905ad30b29c02b0f40fe65846fd4906c916f2ef432486ea1b",
+      "matched": true
+    },
+    {
+      "path": "build-tools/FixedPackage.json",
+      "sha256": "0a0a1e1fc97de663940a1c12c725d16b631bf97801f3684401da7cb1a715b333",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R59-Update/fomod/info.xml",
+      "sha256": "4e400491d2f2db162f5697769842044f863638b99c34b4acabf40f827c6bc89d",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R60-Update/fomod/ModuleConfig.xml",
+      "sha256": "ee1f980a483d495cb2a7f0e4fc2ae3be8f68cfeb1755644063d28b81a549c283",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R61-Update/fomod/info.xml",
+      "sha256": "011add591df55c6e1632977833629db2431a461655f26893a9c35051a3cb1eed",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R63-Update/fomod/ModuleConfig.xml",
+      "sha256": "2e62d4094f671c8870ad28229a9ba13d0859f148ded2384f9c4b67828eb00478",
+      "matched": true
+    },
+    {
+      "path": "build-tools/Restore-Source-Duplicates.py",
+      "sha256": "adaa91c8b6dd1bb49bc4a2858b22a7016055c2522738cc44ede5d9ab3cdf441f",
+      "matched": true
+    },
+    {
+      "path": "docs/FIXED-PACKAGE-VALIDATION.json",
+      "sha256": "6aaa0443fd822f1540b41fed71b0b488b5194218cf5b63f80cdfc8a1fca5f418",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-gem-tooltip/static-tooltip-scroll-end.svg",
+      "sha256": "385e3dbc638a9729774a56233a399b430c324d0b5133ef0e3e0dbc2fb4e35be4",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-loading/static-hud-loading-review.png",
+      "sha256": "611c3b7747f6f3d89f4778ab24e1ae0535247407f57c1bbc602fa3343c941ca5",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-loading/static-message-loading-review.png",
+      "sha256": "297b55cb30982d3f097262448ef47920bfff7ff832f3bea3a9000b828ef0eca1",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-menu-fixes/shared-menu-geometry.svg",
+      "sha256": "ad8e5d0115609566425bfca1f010cc3a1ab99d36eb73f8d53ede25be243c7fac",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-reference-tooltip/static-tooltip-scroll-end.svg",
+      "sha256": "e3ffb86f7f108cad6758edc14b6d310a9a6e08ec731b9c07d3ef367397bd4d34",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/approved-stats-mask-proof.svg",
+      "sha256": "7fe6de4e0d0119c074ac719b032e59c7b731f618d68c8824d602da920d121a70",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-paged.png",
+      "sha256": "e51ca19c5e93fd988de1af3ffd825127fdb14daeb8618db039e456a74837a442",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-reference-restored.png",
+      "sha256": "6f6ac4605fabfae8dddbb2cd7f6cd5f417628014b86ca6f0e0cc5cde038620ed",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-reference-restored.svg",
+      "sha256": "2646894ec9a0dd8e55c23e48b7d04d931a4797209283179522f00106a228ae64",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79/static-tooltip-content.svg",
+      "sha256": "ad3677b9fb2e8a7d4ca70a7d787573a7e7fbd7409a954870d9c1bbedf6c88c7c",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r80/preview-sync.json",
+      "sha256": "6bd865cc0cfd029ca84b462bb648bf38e5f9c7d5279827d351742167bba152c8",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/ModuleConfig.xml",
+      "sha256": "8e3d1eff54b826e9d1b539f952caf3495c1e0192741f8e30e2446816df65020d",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/book-covers/broken-umber.png",
+      "sha256": "b917f4e7044c90518c30b7b46130ee1c66ace0a866f92e0519ae1d05ccbda88e",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/book-covers/carved-walnut.png",
+      "sha256": "3a7718d378ae9f9cd81b8a69576d585e51af5a81d33d06e7836c5ecda94827d5",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/background-20.png",
+      "sha256": "ec9bdaeb90247cdc0b0085951c94397508e745f8e2ee198e72269b23ebb443b6",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/background-30.png",
+      "sha256": "ab81db60597115e842affece5e81a08a240177fe23bdfc21d145dbcec3ea39dd",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/background-25.png",
+      "sha256": "aebaaf09d83f77bdb60cf0c61935a37aeac3ca5c8557af225559b78ab488993d",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/time-paused.png",
+      "sha256": "606f150654e8ebe3c7abb07b0c5bac1c4b96dc290af95728f33e84aab87accb1",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/info.xml",
+      "sha256": "6321be9f63834ee3af1441ffd0523475974b94e1fa6e572d863e661d1eb73e47",
+      "matched": true
+    },
+    {
+      "path": "installer/options/background-50/PrismaUI/views/OuroborosDialogue/background-option.js",
+      "sha256": "f77b6dcede2458150e1350401a09c283fa9d889bfb6a59164a51c09cc089bf81",
+      "matched": true
+    },
+    {
+      "path": "installer/options/background-60/SKSE/Plugins/OuroborosSurface.ini",
+      "sha256": "dccc31fb2d9a7513c198214c9ba0e288ef633b0f2577f27b3e1ff06097c49d4d",
+      "matched": true
+    },
+    {
+      "path": "installer/options/background-80/PrismaUI/views/OuroborosDialogue/background-option.js",
+      "sha256": "afd6a2ce75e6e72f06367c5550e8c2103834dfdcabaa79e300864ff726d6199c",
+      "matched": true
+    },
+    {
+      "path": "installer/options/book-cover-broken-umber/SKSE/Plugins/OuroborosBookCovers.ini",
+      "sha256": "95d78f35e9e563d53040f513ee66ad43cf1a63c11e2d0117f3b741f613004a16",
+      "matched": true
+    },
+    {
+      "path": "installer/options/book-cover-dusk-parchment/SKSE/Plugins/OuroborosBookCovers.ini",
+      "sha256": "a76330685a4e7866e963c068de2bde7595fac1592ece20746e62bbb5188af3f4",
+      "matched": true
+    },
+    {
+      "path": "installer/options/book-cover-storm-slate/SKSE/Plugins/OuroborosBookCovers.ini",
+      "sha256": "802a7fa2714a8526d8782abffb3d31f02a40dc95040d802099557f40a8c087c8",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosApprovedReferenceRenderer79.h",
+      "sha256": "c9fe80544219e1b796525c32859def980b683d762922bb20c43c0fefc8ce593c",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosBookCoverAssets.h",
+      "sha256": "de8711014d1567321c2dbc89436995e9b6db9d33ad1e8441aad3abda745c88ac",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosInventoryLayout79.h",
+      "sha256": "39e89f33d0e0a2f5bf09e303b7c0be4a80981ad7b23a1b14b2b7f2e51aaf0fe5",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/ash-silver-material.png",
+      "sha256": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/inventory-tooltip-material.png",
+      "sha256": "4d9ccf707d81724afca6abde49ec6546f3c19d1774a882002992f35347163221",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2/06_Journal.png",
+      "sha256": "7e799b49958619de3427925180938a88028ed70474ac01a7fb1765fd4830f5ea",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r80/menu-ornaments.png",
+      "sha256": "7ad4a39f874a39a948a9e5da05a44d3df8f76728d1a0b841473fcb2d360cae8a",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r80/quest-artwork.png",
+      "sha256": "49d87e118e5749487a72ec366c1d2873085c8917102cda648d75556d741f5fb4",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/carved-walnut.swf",
+      "sha256": "8adc11246ebdd3560fe9ecf4532be95e0c327eb3d8512c953a23b5d212a1f248",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/black-leather-r62.png",
+      "sha256": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/approved-outer-frame.png",
+      "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/broken-umber-material.png",
+      "sha256": "f13c612f178e0ec663066ca7635b234943902ec70377ba05c950ce2cc8d8af24",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/concepts-v2/03_Magic.png",
+      "sha256": "3a719995fa81d8e274258a30e1a2e18752bcd7aaa9a0ebdc938a3f4d654b5d56",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Crimson_Fix62_PC_Preview.html",
+      "sha256": "747d20dc76e6518fc4f458b987e347ad57ac2813dcfa662701e4d93b18915fb4",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/concept-system-r62.js",
+      "sha256": "6a9233371585b9b145909ffe41c3e7a8ab184e2d173a8b50a87f2fc3bfdca181",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/concept-tooltip-r63.js",
+      "sha256": "905e57b649b1208c7d3f36160e2a6f82173f34031b0d3287f4d7d8decb98298e",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/fix47-surfaces.js",
+      "sha256": "3b54a537cae35b4a7eacdea5370fd0aa6f19014bd9b8ca0705a9b91dedb380d8",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/modern-arpg.js",
+      "sha256": "eac1485ee7cc4799ef4dd175edfd8e669022bfbcbcc774709a898a40c3bccc4d",
+      "matched": true
+    },
+    {
+      "path": "PC-Preview/preview-assets/r79/approved-outer-frame.png",
+      "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+      "matched": true
+    },
+    {
+      "path": "authoring/concept-inventory-r62.json",
+      "sha256": "1e7811bb23a29ed5e95d1e2b45693aee60ef71cc7b71bd6cfede7c9c396d4b49",
+      "matched": true
+    },
+    {
+      "path": "authoring/reference-concepts-v2/02_Inventory.png",
+      "sha256": "eee4a59e8831e22041953858fc603273ede3f011b4a9f33c4a9fbb14cd4fce8b",
+      "matched": true
+    },
+    {
+      "path": "authoring/theme/OuroborosBookCoverSurface.as",
+      "sha256": "5835cf96a67d92c238ab3a0e91cdda5de0cc68d2ce610d1f1e9193d1fda25c24",
+      "matched": true
+    },
+    {
+      "path": "authoring/theme/OuroborosConceptArt62.as",
+      "sha256": "56ad77fe531c64c4ce2aae822ea1ace69d85c534a51856741ca3d0650901eb5b",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R56-Update/fomod/ModuleConfig.xml",
+      "sha256": "7b000062c185bffa16d02239d2f7c319a16aa056984d559423cf2f151e5c35f4",
+      "matched": true
+    },
+    {
+      "path": "build-tools/R57-Update/fomod/info.xml",
+      "sha256": "fec6ce9ed0623746055170f98d48c9c99dfbf50fc3018d5761bcd25e7190e9dc",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-correction/before-locked-slot-fix/static-inventory-layout.svg",
+      "sha256": "c5d48d57c1c32cedb5be7eb145f1ea7960d31cfa880c21665e8c03237903228c",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-reference-tooltip/static-tooltip-scroll-end.png",
+      "sha256": "ae15755126dda39beb7267b66ae222078f0b8fb7ae8083acf01c5fc9800cb521",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-reviewed-tooltips/static-tooltip-content.png",
+      "sha256": "ac2ea922ad351e2a1412d238939e0a07ead99fcb8979f7278af75d13b579c399",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-frame-fit.png",
+      "sha256": "740d2d263615f6be3662157568500a0e4e02074d719c15978be706d57bbca54e",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-frame-fit.svg",
+      "sha256": "14f31b9a37229ee6d12242a914f6ce2182cb4cde99657c13e729eabfa39e998c",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-tooltip-content.png",
+      "sha256": "7ec0d89533e56bac599f4f88bf5464b64bace15c9c513d79f27d118617f15925",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79/main-load-chrome.png",
+      "sha256": "e704a5c2873691f56707f21597daabac7c1d25c1accff913435b6b4e0bc2d1bc",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79/static-inventory-layout.png",
+      "sha256": "0e805a3981c2b01fa2ff39f35e379362ade31324dbcb3611df1b14ed0d77671f",
+      "matched": true
+    },
+    {
+      "path": "docs/qa-r79/static-tooltip-scroll-end.svg",
+      "sha256": "629ade6b891f2de92b91bd80056df6f2b4e9c5aec048118cce085bb3e9e1847a",
+      "matched": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/background-10.png",
+      "sha256": "606f150654e8ebe3c7abb07b0c5bac1c4b96dc290af95728f33e84aab87accb1",
+      "matched": true
+    },
+    {
+      "path": "installer/options/background-70/PrismaUI/views/OuroborosDialogue/background-option.js",
+      "sha256": "9e7ddce24eaf7f77b3f5e6a11cb685c243c40250e35a866be9dcbf7ed7e42ff5",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosApprovedReference79.h",
+      "sha256": "82dba95585b8fc81ebe2be495a4a374689d3c1ae96c61ece6b1787024eb40109",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosBookCoverSettings.h",
+      "sha256": "20ef25681906f5c4cb049f7dd2cfb63c840aa0c1823e18f3ef557511ce146eda",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosInventoryArt.inc",
+      "sha256": "3063cf38536304462ca8b37a742ce34ffa782c95799b9f137e477f6ca9786893",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosMenuFinish80.h",
+      "sha256": "d1705c632bd8c83290aeea012cd94530524c5763bd402639a8e3a0735ed4587f",
+      "matched": true
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosTextureMetricsTests.cpp",
+      "sha256": "aee30b9e9ea305d3a4b062436506f60f2f253cf3a5335de9ab7ef6e60b0896e1",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/carved-walnut-material.png",
+      "sha256": "41e66726f53dd2af34ad3b4fa70fee8c715ba97dbf9e86605f26151771c4b36c",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/moss-emerald-material.png",
+      "sha256": "a8a0d8332d11e48372acb096fbcfca914688e22cc468d35bb92cef722ebc13ed",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2/07_General_Stats.png",
+      "sha256": "7fff449a4d797d3170f2d8d6374e2651b3011defe03b4efd33818f8598bd3a19",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/equipment-arch.png",
+      "sha256": "b8aba9b4ea1b310feb56dd23675c4bee6c971b77369f2fb05a0fcd11da75872a",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/stats.png",
+      "sha256": "ddb6adfdc5808466b5574422bb6114831420ab7ee616be0920073b181f301880",
+      "matched": true
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r80/menu-frame.png",
+      "sha256": "06460c91d6de37913854d0b52a94388796a85119d6ba85cccc366de4b391ccf4",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/moss-emerald.swf",
+      "sha256": "827bc069e640a9bc90ae8e68e771f02bcf4d7932ba9e29879101279b8259e0bf",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/storm-slate.swf",
+      "sha256": "89b8217293d95cf89dc1b39d0c79fd8a9998001a80f29e558af984218ea7d9da",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/06_Journal.png",
+      "sha256": "7e799b49958619de3427925180938a88028ed70474ac01a7fb1765fd4830f5ea",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/08_System_Load.png",
+      "sha256": "4c000652f6fb93370328ca60815a642b65f002892a0bee2fd6a39329b109315e",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/08_System_Load.swf",
+      "sha256": "3de5e1d0f6c24961fdffe7fa5a710efb782acc8fd27c18be796d4e6ce2af4a84",
+      "matched": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/approved-inventory-reference.png",
+      "sha256": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/ember-codex-material.png",
+      "sha256": "ec768da325d327eb397187dbba1cfc0fe7ecba4c4f756f591d10c918b6c241bb",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/modern-arpg/leather-dark.png",
+      "sha256": "b13cc408eb6194fe1f859275d12a63737f57649c01f58f14b7e589a2e1b1e75c",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/party.png",
+      "sha256": "45eb7cf866050a1778991fa82fce2fddb68dc8e5b22e0d6552de265157774532",
+      "matched": true
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/book-cover-speech.js",
+      "sha256": "f84b5b4915a0a5bba8a879feeeda10e1cfe1526fccdcda0af699c96d7f9a2a22",
+      "matched": true
+    }
+  ],
+  "checkpoint_changes_verified": 215,
+  "retired_paths_absent": 196,
+  "files": 4776,
+  "reconstructed_bytes": 2297303135,
+  "passed": true
+}

@@ -1,0 +1,45 @@
+{
+  "revision": "R79",
+  "passed": true,
+  "cases": 140,
+  "textureCases": [
+    [
+      1695,
+      928,
+      1
+    ],
+    [
+      847,
+      464,
+      1
+    ],
+    [
+      0,
+      928,
+      1
+    ],
+    [
+      1695,
+      928,
+      0
+    ]
+  ],
+  "helpersCompiled": [
+    "R66HudFrame",
+    "R66Vitals"
+  ],
+  "source": "native/GridInventory/src/ui/OuroborosPerkViewR66.inl",
+  "sourceSha256": "b22804c4bc88ff1048feed35fb4dafd9455799a8d81e8b0bb3eacaf490a454ef",
+  "liveFillsAndLabelsPreserved": true,
+  "normalizedUVsPreserved": true,
+  "fallbackPreserved": true,
+  "gpuRendered": false,
+  "windowsPluginsCompiled": false,
+  "skyrimTested": false,
+  "outputs": [
+    "Perk vitals passed: 1695x928, available=1, 35 viewport/value cases, 3 live fills and 6 labels per case.",
+    "Perk vitals passed: 847x464, available=1, 35 viewport/value cases, 3 live fills and 6 labels per case.",
+    "Perk vitals passed: 0x928, available=1, 35 viewport/value cases, 3 live fills and 6 labels per case.",
+    "Perk vitals passed: 1695x928, available=0, 35 viewport/value cases, 3 live fills and 6 labels per case."
+  ]
+}

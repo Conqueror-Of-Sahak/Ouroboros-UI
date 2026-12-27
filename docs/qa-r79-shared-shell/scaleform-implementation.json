@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "scope": [
+    "Journal",
+    "General Stats",
+    "System",
+    "MCM",
+    "Vanilla MapMenu aperture and original footer"
+  ],
+  "sharedGeometry": "authoring/shared-menu-layout-r79.json",
+  "implementation": [
+    "authoring/theme/OuroborosSharedMenuLayout79.as",
+    "authoring/theme/OuroborosConceptWorld62.as",
+    "authoring/theme/OuroborosConceptSystem62.as"
+  ],
+  "buildReport": "docs/qa-r79-ui-fixes/scaleform-build.json",
+  "validation": "docs/qa-r79-shared-shell/scaleform-shared-menu.json",
+  "tests": [
+    "7 viewport fit calculations",
+    "35 route body contain cases",
+    "Production text fields, list masks, row hit targets, font scale and cached list updates",
+    "Original callbacks, selection index, scroll position and entry-list identities unchanged",
+    "24 compiled silver-frame exports and exact Outerbitmap/seal/tile stream unchanged",
+    "Actual vanilla map adapter and native input exclusion: docs/qa-r79-seamless/vanilla-map.json"
+  ],
+  "limitations": [
+    "No Skyrim/Scaleform GPU runtime capture in this environment.",
+    "Terrain and picking retain native coordinates; exterior masking and original footer placement need installed world/local map, search and travel-confirmation acceptance."
+  ]
+}

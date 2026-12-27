@@ -1,0 +1,12 @@
+R7 NATIVE LOADING AND FOG
+
+The intact loading wallpaper is a separate one-frame SWF, displayed before the original MistMenu::PostDisplay model pass. LoadingMenu.swf holds the foreground UI only. No model clone, second model render, camera write, model scale/translation change, full-screen sliced border, image color transform, image filter or resampling step is added. The wallpaper bitmap retains its actual generated 1672 x 941 dimensions. ShowAll and picture_contain preserve its proportions.
+
+Silver and Crimson main-menu SWFs remain byte-identical to R6. Ultra Silver changes only the main wallpaper child, retaining the original ambient mist timelines and native controls. Five smaller loading frames remain. The tip frame and complete text/button fader move left 28 logical pixels; the sword animation moves inward 36 pixels in both axes with its existing 0.5 scale.
+
+Fog entry runs at 1.08 times the prior speed (995.37037 ms from the 1075 ms baseline) after the existing exit gate. Exit stays 1075 ms. White previously changed plume opacity and reversed the rim color; it now changes vapor RGB only. Black masks, alpha, UVs, motion and edge values stay unchanged.
+
+Verification: all three actual SWF bitmaps decompress to the unchanged source pixels; bitmap matrices are uniform; all five small frames and native loading actions remain. Production AS2 drawing commands match between white and black after normalizing vapor RGB over 24 size/phase cases. Native C++ loading-hook harness verifies one original call, wallpaper-before-model ordering, disabled/closed/main-menu guards, missing-asset fallback, and four viewport sizes. Existing native fog flow harness passes. These are source/bytecode/typed-double checks, not a Windows DLL build or Skyrim/GPU rendering test.
+
+Rebuild authored movies: python authoring/build_loading_r7.py --mtasc PATH --std PATH
+Build the Windows DLL with the normal RUN-ME/Build-AIO workflow before in-game validation. Installing only the foreground SWF without the rebuilt DLL will not activate the new wallpaper pass.

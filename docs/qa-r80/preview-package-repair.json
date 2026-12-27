@@ -1,0 +1,31 @@
+{
+  "rootCause": "Original four-part packaging omitted required duplicate paths before its manual restore step.",
+  "missingFilesBeforeRepair": 571,
+  "missingImagesBeforeRepair": 342,
+  "startupFailureReproduced": [
+    {
+      "asset": "modern-arpg/shared-frame.png",
+      "loaded": false,
+      "error": "The source image cannot be decoded."
+    },
+    {
+      "asset": "modern-arpg/leather-dark.png",
+      "loaded": false,
+      "error": "The source image cannot be decoded."
+    },
+    {
+      "asset": "modern-arpg/tooltip-common-frame.png",
+      "loaded": false,
+      "error": "The source image cannot be decoded."
+    }
+  ],
+  "startupImagesLoadedAfterRepair": 10,
+  "allOriginalSourceHashesRestored": true,
+  "localEditsPreserved": true,
+  "incompleteSourceAbortsBeforeWrites": true,
+  "repeatRepairIsNoOp": true,
+  "validationMethod": "Production JavaScript loader in Node with file-backed PNG decoding adapter; restoration plan executed in Python.",
+  "windowsPowerShellExecuted": false,
+  "browserRendered": false,
+  "skyrimTested": false
+}

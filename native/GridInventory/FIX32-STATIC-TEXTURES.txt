@@ -1,0 +1,73 @@
+HISTORICAL FIX32 NOTE — SUPERSEDED BY FIX33
+Current installed UI textures are capped at2048px, and UploadLimit now uses2048.
+The measurements and4096px examples below describe the previous Fix32 export.
+See docs/FIX-33-RELEASE-NOTES.txt for the current package.
+
+FIX 32 — 4K STATIC ART / NATIVE UPLOAD DENSITY
+
+The installed Ouroboros PNG exports keep a 4096-pixel long edge. Their original
+authored coordinate system remains in OuroborosTextureMetrics.h, so increasing
+source resolution never enlarges frame slices, rails, icons or hit areas.
+
+Uploading every tiny sprite as an uncompressed 4K Direct3D surface would create
+a substantial new performance cost. The existing loader creates a full CPU
+mip chain and retains the texture in its cache. A 4096-square RGBA texture plus
+mips consumes about 85.33 MiB. The 12 empty-equipment silhouettes alone would
+consume 713.10 MiB if their entire 4K export were uploaded.
+
+The generic IconCache::LoadPngTexture API now has an optional fifth argument,
+a_maxDimension=0. Zero preserves every existing non-Ouroboros caller. Only owned
+static Ouroboros art supplies a cap, calculated as:
+
+  min(4096, ceil(authoredLongEdge * max(1, viewportWidth / 1920)))
+
+Theme's lazy cache and the directly loaded skill, perk and enchantment atlases
+use that policy. Unknown filenames keep the original loader behavior. Item
+model capture, inventory previews, potion previews and semantic colour code
+are unchanged.
+
+For capped loads, WIC converts to premultiplied PBGRA, uses Fant area filtering,
+then converts back to straight RGBA before the existing mean-colour, mip and
+GPU-upload path. This avoids dark fringes from transparent RGB. A failed scaler
+does not silently bypass the cap. The 4K source PNG is not modified.
+
+Examples:
+                           1920-wide viewport       3840-wide viewport
+empty gauntlet             257 x 263                 514 x 526
+potion sparkle             29 x 28                   58 x 56
+carved background          1024 x 1024               2048 x 2048
+main frame source          1420 x 921                2840 x 1842
+progress frame             2172 x 724                4096 x 1365
+
+Calculated RGBA + full-mip storage from current PNG dimensions (MiB):
+                                        Full 4K       1920w     2560w     3840w
+40 source-referenced packaged assets     2168.81        78.48    139.57    310.44
+12 empty-equipment silhouettes            713.10         2.78      4.95     11.14
+All 61 packaged assets, if all loaded    3362.16       138.81    246.83    534.57
+
+These are texture-data calculations, not measured in-game VRAM or frame times.
+The cache is lazy: only requested files are loaded. Driver allocation overhead,
+other textures and decode buffers are not included. WIC still must decode the
+4K source on first use; the cap specifically bounds our RGBA output, mean/mip
+work and resident GPU texture. Density is selected when an asset is first
+loaded; restart after changing render resolution to rebuild all static atlases.
+
+Validation available here:
+- OuroborosTextureMetricsTests.cpp compiled and ran with g++ -std=c++20 -Wall
+  -Wextra -pedantic -UNDEBUG. It checks authored coordinates, tiny-sprite caps,
+  1080p/1440p/4K density, the 4096 ceiling, invalid viewport values and unknown
+  filenames. CMake includes an EXCLUDE_FROM_ALL target of the same name.
+- All 61 current PNGs retain a 4096 long edge. Cap dimensions were checked at
+  viewport widths 1280, 1920, 2560, 3840 and 7680 against the source bounds.
+- WIC COM signatures, conversion flow and object-release order were reviewed
+  against official Microsoft API documentation and independently reviewed.
+- Windows WIC, Direct3D, the full DLL and Skyrim were not executed here.
+
+The baseline references ouroboros_perk_martial_v031.png without supplying that
+file. Its existing DrawGlyph fallback is preserved; this patch does not invent
+a replacement atlas or change its glyph meanings.
+
+References
+https://learn.microsoft.com/en-us/windows/win32/api/wincodec/nf-wincodec-iwicbitmapscaler-initialize
+https://learn.microsoft.com/en-us/windows/win32/api/wincodec/ne-wincodec-wicbitmapinterpolationmode
+https://learn.microsoft.com/en-us/windows/win32/wic/-wic-codec-native-pixel-formats

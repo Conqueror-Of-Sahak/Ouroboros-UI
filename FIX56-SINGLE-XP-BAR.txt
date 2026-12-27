@@ -1,0 +1,30 @@
+OUROBOROS UI - FIX 56
+
+FIXED
+The preview frame was an <i> element matching the XP-fill CSS. It painted a
+second red bar with a fixed 62% width, alongside the actual responsive fill.
+Frames now use a neutral span; fill styles target only the cavity's live fill.
+The correction applies to every shared XP track, including inventory.
+
+Loading location labels now center vertically inside the existing frame in
+both the preview and compiled game theme. The custom font and enlarged size
+are retained, including after the native game changes the location name.
+
+GAME METER
+Both shipped loading movies contain exactly one masked XP fill. Their native
+140-frame meter timelines are unchanged. The theme's existing XP overlay is
+caption-only and repeated discovery reuses it; it does not create another bar.
+The location-alignment change is compiled into both material theme SWFs.
+
+INSTALL
+For an existing complete Fix55 source folder, extract the Fix55-to-Fix56
+update ZIP into its parent directory and allow overwriting. Then run RUN-ME.bat
+and install the rebuilt dist\Ouroboros_UI_PC_FOMOD.zip with MO2.
+Alternatively extract all three current full-source ZIPs together and build.
+These are source packages, not ready-built SKSE DLLs.
+
+VALIDATION
+Both complete previews: real slider at 0, 1, 25, 50, 62, 75, 100 and back to 0;
+three viewport sizes; location choices; shared inventory decoration.
+Native theme logic and actual shipped SWF structure checked.
+Skyrim itself was not available here; an in-game render has not been tested.

@@ -1,0 +1,23 @@
+✔ shipping grid creates exactly85 true locks at153/238 and excludes the two padding cells (3.601744ms)
+✔ live and static lock painter uses the original silver glyph with native aspect-correct fit (3.297843ms)
+✔ shipping D-pad focus reaches every locked cell, scrolls the lower rows, and rejects final padding (2.631552ms)
+✔ hover stays centered over the approved character area across aspect ratios and content lengths (6.54467ms)
+✔ ten-column ownership stays153/238 and the visible sixteen rows remain square (2.766193ms)
+✔ scroll extent exposes remaining locked slots, preserves recovery, and removes unused fully-unlocked rows (0.797506ms)
+✔ Quest/Keys opens only for player browsing and closes to the saved main-grid focus (0.923493ms)
+✔ content-sized tooltip width and height shrink for simple items without scaling type or adding cavities (2.312348ms)
+✔ inventory-only footer suppression restores the previous menu style on route exit (7.70147ms)
+✔ live tier compositor resolves every image, including the consolidated backing plate (76.474965ms)
+✔ all five tier borders survive hover, comparison, compaction and repeat layout (7.451418ms)
+✔ the silhouette has opaque backing before textures decode, clipped below original relief (3.434246ms)
+✔ a failed material load reports failure but leaves card lifecycle and opaque fallback active (1.600569ms)
+✔ native tooltips also preserve their own borders and material fallback (2.41413ms)
+✔ content-sized slim shells preserve corner and crest proportions with no divider pieces (5.213892ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 187.455249

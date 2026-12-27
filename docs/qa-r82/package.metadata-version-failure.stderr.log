@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/tmp/ouroboros-r82-dd0598cc2770/Ouroboros_UI_R82/build-tools/validate_package.py", line 355, in validate
+    installer = validate_installer(spec, basefiles, installer_root, staged_installer)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ouroboros-r82-dd0598cc2770/Ouroboros_UI_R82/build-tools/validate_package.py", line 242, in validate_installer
+    check(info.tag == 'fomod' and info.findtext('Version') == spec['packageVersion'],
+  File "/tmp/ouroboros-r82-dd0598cc2770/Ouroboros_UI_R82/build-tools/validate_package.py", line 37, in check
+    raise AssertionError(message)
+AssertionError: FOMOD metadata version

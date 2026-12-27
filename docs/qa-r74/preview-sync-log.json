@@ -1,0 +1,67 @@
+{'duplicateFiles': 186, 'duplicateBytes': 128327931, 'base64CharactersExternalized': 35266332, 'textFilesChanged': 0}
+[
+  {
+    "edition": "Silver",
+    "modules": [
+      "book-cover-backgrounds.js",
+      "caustics-r37.js",
+      "concept-art-r62.js",
+      "concept-inventory-r62.css",
+      "concept-inventory-r62.js",
+      "concept-system-r62.css",
+      "concept-system-r62.js",
+      "concept-tooltip-r63.js",
+      "concept-world-r62.css",
+      "concept-world-r62.js",
+      "edge-review-r64.js",
+      "fix42-audio.js",
+      "fix42-quests.js",
+      "fix61-preview-launch.js",
+      "fix62-fog-morph.js",
+      "load-portal-r51.js",
+      "main-portal-r49.js",
+      "nordic-frame-r71.js",
+      "preview-core-r45.js",
+      "reference-layout-r34.js",
+      "title-screen-r17.js",
+      "unified-menu-r44.js"
+    ],
+    "runtimes": [
+      "dialogue/book-cover-speech.js",
+      "dialogue/modern-dialogue.css"
+    ],
+    "sha256": "60bbb0255cc586f07c4b895ab11375db47b560febd7276ba21fab65c9e59289a"
+  },
+  {
+    "edition": "Crimson",
+    "modules": [
+      "book-cover-backgrounds.js",
+      "caustics-r37.js",
+      "concept-art-r62.js",
+      "concept-inventory-r62.css",
+      "concept-inventory-r62.js",
+      "concept-system-r62.css",
+      "concept-system-r62.js",
+      "concept-tooltip-r63.js",
+      "concept-world-r62.css",
+      "concept-world-r62.js",
+      "edge-review-r64.js",
+      "fix42-audio.js",
+      "fix42-quests.js",
+      "fix61-preview-launch.js",
+      "fix62-fog-morph.js",
+      "load-portal-r51.js",
+      "main-portal-r49.js",
+      "nordic-frame-r71.js",
+      "preview-core-r45.js",
+      "reference-layout-r34.js",
+      "title-screen-r17.js",
+      "unified-menu-r44.js"
+    ],
+    "runtimes": [
+      "dialogue/book-cover-speech.js",
+      "dialogue/modern-dialogue.css"
+    ],
+    "sha256": "3be77b0aa475aecbc8cfd86936ae97b48e89e1a0aee80998a0559fde73c3339c"
+  }
+]

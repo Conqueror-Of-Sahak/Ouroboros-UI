@@ -1,0 +1,107 @@
+[
+ {
+  "out": "shots/before/before_silver_inventory_1280x720.png",
+  "size": [
+   1280,
+   720
+  ],
+  "errors": [
+   "[requestfailed] PC-Preview/assets/r81/menu-leather.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/null",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-health.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-magicka.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-stamina.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-xp.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-health.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-magicka.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-stamina.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-xp.png"
+  ],
+  "decodeFailures": [],
+  "consoleLines": 26
+ },
+ {
+  "out": "shots/before/before_silver_inventory_1920x1080.png",
+  "size": [
+   1920,
+   1080
+  ],
+  "errors": [
+   "[requestfailed] PC-Preview/assets/r81/menu-leather.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/null",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-health.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-magicka.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-stamina.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-xp.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-health.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-magicka.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-stamina.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-xp.png"
+  ],
+  "decodeFailures": [],
+  "consoleLines": 26
+ },
+ {
+  "out": "shots/before/before_silver_inventory_2560x1440.png",
+  "size": [
+   2560,
+   1440
+  ],
+  "errors": [
+   "[requestfailed] PC-Preview/assets/r81/menu-leather.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/null",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-health.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-magicka.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-stamina.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-xp.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-health.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-magicka.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-stamina.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-xp.png"
+  ],
+  "decodeFailures": [],
+  "consoleLines": 26
+ },
+ {
+  "out": "shots/before/before_silver_inventory_3440x1440.png",
+  "size": [
+   3440,
+   1440
+  ],
+  "errors": [
+   "[requestfailed] PC-Preview/assets/r81/menu-leather.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/null",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-health.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-magicka.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-stamina.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-xp.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-health.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-magicka.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-stamina.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-xp.png"
+  ],
+  "decodeFailures": [],
+  "consoleLines": 26
+ },
+ {
+  "out": "shots/before/before_crimson_inventory_1920x1080.png",
+  "size": [
+   1920,
+   1080
+  ],
+  "errors": [
+   "[requestfailed] PC-Preview/assets/r81/menu-leather.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/null",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-health.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-magicka.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-stamina.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-xp.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-health.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-magicka.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-stamina.png",
+   "[requestfailed] runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-xp.png"
+  ],
+  "decodeFailures": [],
+  "consoleLines": 24
+ }
+]

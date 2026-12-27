@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "actualAS2FunctionsExecuted": true,
+  "canonicalSpec": "authoring/shared-menu-layout-r79.json",
+  "viewportFits": 7,
+  "routeBodyFits": 35,
+  "liveFieldAdapters": 3,
+  "liveListMaskHitAdapters": 3,
+  "unchangedNativeCallbacksAndSelection": true,
+  "singleCachedCommonShell": true,
+  "exactOuterSealReused": true,
+  "navigationOwner": "native OuroborosMenuTabs with fixed hitboxes",
+  "mapLegacyFitHelperChecked": true,
+  "mapContainmentReport": "docs/qa-r79-seamless/vanilla-map.json",
+  "mapTerrainTransformChanged": false,
+  "helperSha256": "a8ef3640de7c7bac7ac18efa1bf82049165af227621c3de5afd06075950e1d19"
+}

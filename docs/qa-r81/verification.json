@@ -1,0 +1,29 @@
+{
+  "revision": 81,
+  "original_assets": 29,
+  "original_runtime_copies_verified": 58,
+  "retired_paths_removed": 433,
+  "native_regressions_passed": 42,
+  "native_regressions_not_run": [
+    "OuroborosBackdropTests",
+    "OuroborosJournalShaderTests"
+  ],
+  "whole_image_aspect_checks_passed": 32,
+  "native_artwork_cpp_syntax_checked_with_portable_declarations": true,
+  "behavior_tests_passed": 18,
+  "tooltip_tests_passed": 4,
+  "standalone_js_parsed": 102,
+  "embedded_blocks_parsed_per_edition": 89,
+  "compiled_menu_movies": true,
+  "installer_combinations_checked": 576,
+  "preexisting_failure": {
+    "test": "tests/action-gate62.test.cjs",
+    "unchanged_baseline_also_fails": true,
+    "scope": "Deferred main-menu animation"
+  },
+  "source_png_pixels_modified": false,
+  "windows_dll_built": false,
+  "browser_rendered": false,
+  "skyrim_tested": false,
+  "powershell_executed": false
+}

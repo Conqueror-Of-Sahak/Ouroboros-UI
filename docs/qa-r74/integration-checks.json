@@ -1,0 +1,30 @@
+[
+  {
+    "check": "tests/compact-assets-r72.py",
+    "passed": true
+  },
+  {
+    "check": "tests/check_nordic_sources_r71.py",
+    "passed": true
+  },
+  {
+    "check": "tests/verify_r71_delivery.py",
+    "passed": true
+  },
+  {
+    "check": "tests/world_edges_r73.py",
+    "passed": true
+  },
+  {
+    "check": "tests/main_load_r73.cjs",
+    "passed": true
+  },
+  {
+    "check": "tests/system_layout_r70.cjs",
+    "passed": true
+  },
+  {
+    "check": "tests/pause_footer_r73.cjs",
+    "passed": true
+  }
+]

@@ -1,0 +1,10 @@
+﻿# Large pre-modernize backup archives (exceeds GitHub 100MB file limit)
+backups/
+dist/
+*.zip
+*.rar
+*.7z
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

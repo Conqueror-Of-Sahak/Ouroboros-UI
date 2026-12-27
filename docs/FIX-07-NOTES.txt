@@ -1,0 +1,8 @@
+UI Fix 07
+- Vanilla Skyrim font aliases restored; only dialogue/start menu use Carolingia.
+- Native inventory and Ouroboros HUD use Futura extracted from the player's game.
+- Original books, handwriting, symbols and alphabet-specific aliases retained.
+- Loading location plate and text share native top-right safe-area placement.
+- Old name-length ribbon offset is neutralized on the background artwork only.
+- Includes Fix 06; no change to dialogue design, crimson outlines or True Flasks NG.
+- Portable font tools are SHA256-pinned and cached on F:. Temporary files use D:.

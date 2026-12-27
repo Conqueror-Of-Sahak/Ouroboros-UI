@@ -1,0 +1,52 @@
+OUROBOROS UI — PER-BUTTON SOUNDS (FIX37)
+
+Put your own WAV files directly in these folders. Every listed button can use a
+different file. Do not put sound files inside another folder named after the
+button: the filename itself is the button key.
+
+Examples in the installed Skyrim Data folder:
+  Sound/FX/OuroborosUI/Buttons/main/continue.wav
+  Sound/FX/OuroborosUI/Buttons/main/load.wav
+  Sound/FX/OuroborosUI/Buttons/inventory/backpack.wav
+  Sound/FX/OuroborosUI/Buttons/inventory/pose.wav
+  Sound/FX/OuroborosUI/Buttons/inventory/skill_tree.wav
+  Sound/FX/OuroborosUI/Buttons/inventory/map.wav
+  Sound/FX/OuroborosUI/Buttons/inventory/equip_left.wav
+  Sound/FX/OuroborosUI/Buttons/journal/journal.wav
+  Sound/FX/OuroborosUI/Buttons/journal/system.wav
+  Sound/FX/OuroborosUI/Buttons/journal/save.wav
+
+Use short PCM WAV files, preferably 16-bit 44.1 or 48 kHz. Renaming MP3/OGG to
+.wav does not convert it. No dummy or silent WAV files are shipped. If a file
+is absent or cannot play, the original click behavior remains.
+
+The updated native DLL is REQUIRED to play these files. The menu artwork-only
+overlay cannot add the native sound bridge by itself. Sounds play asynchronously
+through Windows audio; use the game's Windows volume mixer entry. Skyrim's
+own UI volume slider does not control this loose-file route. Native Scaleform
+click sounds can still play under the custom sound. Starting another custom
+sound replaces the previous custom sound; it never blocks menu input.
+
+Settings: Data/SKSE/Plugins/OuroborosButtonSounds.ini
+  [Sounds]
+  Enabled=1
+Set Enabled=0 and restart Skyrim to disable the loose-file sounds.
+
+Each inventory action button also resolves its visible label to a filename:
+lowercase English letters/numbers, punctuation and spaces become underscores.
+For example 'Equip Both' -> inventory/equip_both.wav. Hidden ImGui IDs are used
+when the visible label is empty or contains only symbols. New journal/MCM action labels follow the
+same rule inside journal/. Main-menu Continue, New Game, Load and Quit use the
+fixed filenames shown above. Localized/custom labels can produce different
+keys; optional LogMissing=1 writes missing cue names to the SKSE plugin log.
+Repeated quest rows share quest_select.wav; item rows share their action cue.
+
+COPYING
+Copy Sound and SKSE to a separate MO2 mod placed after the rebuilt Fix37 mod,
+or use the matching folders in your mod's Data root. Your sound mod can then
+survive later UI updates. No ESP editing or audio archive rebuilding is needed.
+
+OFFLINE AUDITION
+Open START.html from the Fix37 preview. In Inventory, click 'Test button sounds'
+and select this Buttons directory. The browser plays matching WAV files when
+you click sample menu controls. This is an audio audition, not an in-game test.

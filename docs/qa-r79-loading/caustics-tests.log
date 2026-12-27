@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: native irradiance advances and crossfades the same 20-second loop without moving its coordinates
+ok 1 - native irradiance advances and crossfades the same 20-second loop without moving its coordinates
+  ---
+  duration_ms: 98.11619
+  type: 'test'
+  ...
+# Subtest: hidden lighting stops; resume is bounded and crimson is preserved
+ok 2 - hidden lighting stops; resume is bounded and crimson is preserved
+  ---
+  duration_ms: 95.119675
+  type: 'test'
+  ...
+# Subtest: metal receives the same field at its actual position, with no independent sparkle clock
+ok 3 - metal receives the same field at its actual position, with no independent sparkle clock
+  ---
+  duration_ms: 75.675152
+  type: 'test'
+  ...
+# Subtest: each native screen chooses its aligned material and matching metal receiver
+ok 4 - each native screen chooses its aligned material and matching metal receiver
+  ---
+  duration_ms: 268.774357
+  type: 'test'
+  ...
+# Subtest: upper book reflection tracks both original interpolation frames and is dormant on Loading
+ok 5 - upper book reflection tracks both original interpolation frames and is dormant on Loading
+  ---
+  duration_ms: 310.944602
+  type: 'test'
+  ...
+# Subtest: current artwork uses fitted receivers without lighting the retired loading rim
+ok 6 - current artwork uses fitted receivers without lighting the retired loading rim
+  ---
+  duration_ms: 438.652055
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1403.139928

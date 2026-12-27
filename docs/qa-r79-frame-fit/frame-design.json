@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "report": "docs/qa-r79-ui-fixes/exact-outer-frame-r79.json",
+  "sourcePixelsUnmodified": true,
+  "cornerAspectPreserved": true,
+  "braidSampling": {
+    "periodSourcePixels": 154,
+    "periodsPerBlock": 4,
+    "topRepeatSource": [
+      865,
+      79,
+      616,
+      163
+    ],
+    "bottomRepeatSource": [
+      945,
+      906,
+      616,
+      163
+    ],
+    "sourceEndConnectorsPreserved": true,
+    "completePeriodsOnly": true,
+    "inventoryPieces": 38,
+    "actualMenuPiecesRange": [
+      38,
+      42
+    ],
+    "maximumAllowedPieces": 256,
+    "previewCachedLayouts": 32,
+    "inventoryRepeatAspectCorrectionPercent": 0.1586,
+    "maximumMenuRepeatAspectCorrectionPercent": 1.2361,
+    "cornerAndSideAspectRatioUnchanged": true,
+    "fitReason": "A small residual is distributed over whole braid periods so the last connector never meets a truncated loop."
+  },
+  "visualInspection": {
+    "sourceCommandsZoomed": true,
+    "topRightJoin": "Whole loops retained into original connector; no truncated loop.",
+    "bottomRightJoin": "Whole loops retained into original connector; no truncated loop.",
+    "rootStaticProofReviewed": true
+  },
+  "renderedInSkyrim": false
+}

@@ -1,0 +1,33 @@
+OUROBOROS UI - SC4 COMPILE REPAIR R2 - 26 OCTOBER 2026
+
+For the complete Candidate 4 / Fix 45 source folder only.
+The supplied log confirms that OuroborosHUD.dll and OuroborosDialogue.dll built.
+GridInventory stopped at OuroborosCharacterScene.cpp:133, error C2679.
+This was an incompatible raw-pointer assignment in the supplied source.
+
+FIX
+Use source.reset(body), the raw-pointer retaining operation provided by the
+exact CommonLib revision used by GridInventory. No dependency version changed.
+This preserves ownership and uses the same source-release code on close.
+
+APPLY THE SMALL FIX ZIP
+Extract its contents into F:\, allowing replacement. It contains the folder
+Ouroboros_UI_SC4_Full_Source, matching the path in the supplied build log.
+The corrected file ends up at:
+F:\Ouroboros_UI_SC4_Full_Source\native\GridInventory\src\game\OuroborosCharacterScene.cpp
+Then run F:\Ouroboros_UI_SC4_Full_Source\RUN-ME.bat again.
+Keep .build: the existing dependencies and compiled objects can be reused.
+This small ZIP is a source repair; it is not an installable MO2 mod.
+
+FULL SOURCE
+Part 1 of the full source kit has also been updated. Parts 2 and 3 are unchanged.
+The small fix ZIP is sufficient for the already extracted complete kit.
+
+VALIDATION
+The original expression fails compilation against the unchanged pinned
+NiSmartPointer.h. The actual corrected scene expression compiles and passes
+retain/reuse/replace/reset/destructor reference-count tests. Source/installer
+validation and all five character integration contracts also pass.
+These checks used GNU C++20 and PowerShell 7 on Linux. This environment has not
+compiled the repaired Windows plugin or run Skyrim; the next Windows build
+still needs to complete. Full details are in docs\qa-sc4-compile-r2.

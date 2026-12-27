@@ -1,0 +1,92 @@
+[
+  {
+    "edition": "Silver",
+    "modules": [
+      "book-cover-backgrounds.js",
+      "concept-art-r62.css",
+      "concept-art-r62.js",
+      "concept-inventory-r62.css",
+      "concept-inventory-r62.js",
+      "concept-system-r62.css",
+      "concept-system-r62.js",
+      "concept-tooltip-r63.js",
+      "concept-world-r62.css",
+      "concept-world-r62.js",
+      "fix43-party.js",
+      "fix47-surfaces.js",
+      "fix61-magic.js",
+      "fix61-preview-launch.js",
+      "inventory-art-catalog-r50.js",
+      "inventory-art-model-r50.js",
+      "inventory-inspect-r57.js",
+      "inventory-navigation-r57.js",
+      "inventory-restoration-r50.js",
+      "inventory-tooltip-art.js",
+      "item-details-r61.js",
+      "item-model-bridge.js",
+      "load-portal-r51.js",
+      "menu-interiors-r46.js",
+      "modern-arpg.css",
+      "modern-arpg.js",
+      "nordic-frame-r71.js",
+      "original-assets-r81.js",
+      "preview-core-r45.js",
+      "reference-layout-r34.js"
+    ],
+    "embeddedScripts": [
+      {
+        "owner": "dialogue.js/book-cover-data.js",
+        "source": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/book-cover-data.js",
+        "sha256": "38f71d8f7d05b48b65224f9bb94e6d3c30d67ed59897f879f27f06e73c6da8b8",
+        "updated": false
+      }
+    ],
+    "sha256": "8f92667afca0ab96de53c9d23fce6c104826926c24aaea33490680412828185e",
+    "browserVerified": false
+  },
+  {
+    "edition": "Crimson",
+    "modules": [
+      "book-cover-backgrounds.js",
+      "concept-art-r62.css",
+      "concept-art-r62.js",
+      "concept-inventory-r62.css",
+      "concept-inventory-r62.js",
+      "concept-system-r62.css",
+      "concept-system-r62.js",
+      "concept-tooltip-r63.js",
+      "concept-world-r62.css",
+      "concept-world-r62.js",
+      "fix43-party.js",
+      "fix47-surfaces.js",
+      "fix61-magic.js",
+      "fix61-preview-launch.js",
+      "inventory-art-catalog-r50.js",
+      "inventory-art-model-r50.js",
+      "inventory-inspect-r57.js",
+      "inventory-navigation-r57.js",
+      "inventory-restoration-r50.js",
+      "inventory-tooltip-art.js",
+      "item-details-r61.js",
+      "item-model-bridge.js",
+      "load-portal-r51.js",
+      "menu-interiors-r46.js",
+      "modern-arpg.css",
+      "modern-arpg.js",
+      "nordic-frame-r71.js",
+      "original-assets-r81.js",
+      "preview-core-r45.js",
+      "reference-layout-r34.js"
+    ],
+    "embeddedScripts": [
+      {
+        "owner": "dialogue.js/book-cover-data.js",
+        "source": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/book-cover-data.js",
+        "sha256": "38f71d8f7d05b48b65224f9bb94e6d3c30d67ed59897f879f27f06e73c6da8b8",
+        "updated": false
+      }
+    ],
+    "sha256": "579c896e2a6c6f527ee69ec7832cf754e5bbbe550ae93e89494d0479d34f35b4",
+    "browserVerified": false
+  }
+]

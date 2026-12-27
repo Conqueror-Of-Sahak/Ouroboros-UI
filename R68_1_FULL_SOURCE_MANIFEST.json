@@ -1,0 +1,28 @@
+{
+  "release": "R68.1 full source with corrected PC-Preview launcher",
+  "complete_cumulative_source": true,
+  "source_root": "Ouroboros_R64_Unified_Inventory_Header",
+  "base_version": "R64",
+  "cumulative_changes": [
+    "R66-R",
+    "R67",
+    "R67.1",
+    "R68",
+    "R68.1"
+  ],
+  "revision_gate_fix": {
+    "module": "PC-Preview/fix61-preview-launch.js",
+    "expected_magic_revision": "R68",
+    "original_incorrect_revision": "R36"
+  },
+  "verification": {
+    "R68_portable_tests": "25/25 passed",
+    "R67_portable_tests": "27/27 passed",
+    "R68_1_preview_launcher_isolated_test": "pass",
+    "R68_1_silver_crimson_embedded_module_hashes": "matched",
+    "Windows_DLL_compiled": false,
+    "Skyrim_tested": false,
+    "full_browser_tested": false
+  },
+  "note": "Full source, not compiled binaries. Extract all ten ZIP files into same clean directory."
+}

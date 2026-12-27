@@ -1,0 +1,38 @@
+VALIDATION SCOPE — v0.1 preview
+
+Fix 02 additional checks:
+- 184 changed start-menu matrix keyframes retain their new placement.
+- Every non-matrix byte in those placement records is unchanged, preserving
+  instance names, input/event code, filters and opacity animation.
+- Actual SWF bounds separate the title/content/navigation/footer areas, place
+  save/load and settings controls inside the panel, and separate confirmation
+  text from buttons. No duplicate logo or redundant footer-rule artwork remains.
+- Main/load/settings/confirmation layout proofs rendered and inspected.
+- Native Fix 01 corrections are present. The automatic Windows patch launcher
+  was reviewed but could not be executed here.
+
+Passed during preparation:
+- 64 Core FOMOD combinations and 1,344 full-build FOMOD combinations simulated.
+  Component sources, conditional presets and file override priorities checked.
+  The full-build simulation accounts explicitly for three not-yet-compiled DLLs.
+- Both edited SWFs parse successfully with no duplicate or missing symbols.
+  Original ActionScript, import declarations and export declarations are unchanged.
+- Main-menu artwork rendered from the new native SWF symbols and inspected.
+  Preview button text is illustrative; the in-game labels remain in the SWF.
+- 8 dialogue JavaScript behavior tests, including speaker changes, Unicode,
+  stale packets, heartbeat recovery and portrait fallback.
+- 40 supplied Ouroboros HUD JavaScript regression tests.
+- 2 Ouroboros HUD and 5 Ouroboros Inventory engine-free C++ test executables.
+  Assertions were enabled. These are not Windows DLL load tests.
+- The two supplied OuroborosInventory RARs have identical extracted files.
+  The Core's GridInventory.dll and SkyUINavbar.dll match the supplied AE port.
+
+Not performed:
+- Windows native compilation or linking of the new source modifications.
+- Executing BUILD-AIO.bat / Build-AIO.ps1 on Windows.
+- Any Skyrim, SKSE, MO2 or actual FOMOD-manager run.
+- In-game portrait capture, dialogue input, menu layout or camera-mod integration.
+
+The Core is packaged for installation and testing, not certified as game-tested.
+The separate build kit produces a full TEST installer only after a successful
+Windows compile. See TEST-IN-GAME.txt for the short remaining gameplay check.

@@ -1,0 +1,65 @@
+{
+  "revision": 82,
+  "scope": "Magic and Journal approved geometry and data preservation; long Magic prose pagination; native glyph rendering; Journal input and bounded overflow",
+  "checks": [
+    {
+      "name": "preview syntax",
+      "command": "node --check PC-Preview/concept-world-r62.js && node --check PC-Preview/fix61-magic.js",
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "name": "Magic prose data and paging",
+      "command": "node tests/magic-prose-r82.test.cjs",
+      "exitCode": 0,
+      "output": "R82 Magic prose: measured pages preserve all words and Unicode; every page reachable through the existing draw callback; pager stays above the footer; short descriptions retain full space.\n"
+    },
+    {
+      "name": "Journal records and input",
+      "command": "node tests/quest-ledger-r82.test.cjs",
+      "exitCode": 0,
+      "output": "R82 Journal: 13-record reference fits; one-open groups; 93 records preserved; native highlight/activate/input callbacks; bounded overflow; padded artwork cannot enlarge hit targets.\n"
+    },
+    {
+      "name": "Magic layout and rules",
+      "command": "g++ -std=c++23 -O2 -UNDEBUG -I native/GridInventory/src native/GridInventory/tests/OuroborosMagicRulesTests.cpp -o /tmp/ouroboros-r82-magic-rules && /tmp/ouroboros-r82-magic-rules docs/qa42-magic/synthetic-font.swf",
+      "exitCode": 0,
+      "output": "Original-outline parser, counters, truncation, pagination and layout checks passed.\n"
+    },
+    {
+      "name": "Perk and live preview geometry",
+      "command": "g++ -std=c++23 -O2 -UNDEBUG -I native/GridInventory/src native/GridInventory/tests/OuroborosPerkPreviewTests.cpp -o /tmp/ouroboros-r82-perk-preview && /tmp/ouroboros-r82-perk-preview",
+      "exitCode": 0,
+      "output": "Custom perk routing, directional navigation, confirmation, live source freshness, model warming and measured R82 preview geometry passed\n"
+    },
+    {
+      "name": "Native Magic glyphs",
+      "command": "g++ -std=c++20 -O0 -I tests/fixtures/sculpted-imgui -I native/GridInventory/src tests/magic-glyphs-r81.cpp -o /tmp/ouroboros-r82-magic-glyphs && /tmp/ouroboros-r82-magic-glyphs",
+      "exitCode": 0,
+      "output": "Nine visible category glyphs; square aspect and bounded placement; All uses full UVs; nine missing-asset cases never request retired artwork.\n"
+    }
+  ],
+  "sourceHashes": {
+    "PC-Preview/concept-world-r62.js": "d2ba6ad3e486026556e65fbb59f4d117530a90d17743f36fd5dab46da386bdad",
+    "PC-Preview/concept-world-r62.css": "2fe2912c820f0908135ff645a814cad3810d8c39ce2e0618b0d8f227b00dd32b",
+    "PC-Preview/fix61-magic.js": "3ad33739f8f7103bf05b45cb979486c6bb4508819832150b0d4bafa843b4f571",
+    "native/GridInventory/src/ui/OuroborosConceptWorld62.h": "2a493a19ab79b85f4d9e939231e60b55bfefae666bc41e4dd34ee5e300dde529",
+    "native/GridInventory/src/ui/OuroborosMagicLayout.h": "bb2c5b485a3362b81842e500c112512627e8856947b3fe28a6448b80765cec9f",
+    "native/GridInventory/src/ui/OuroborosPages.cpp": "0fd069078bb1f4164ff64d9930c684079e3ce853e0e03d3d008d342a306f073a",
+    "native/GridInventory/tests/OuroborosMagicRulesTests.cpp": "c17b0a85cc419357e5cbb3d5c6b6ac9c833e853fb905b8ff98472b3b9e1d1f8a",
+    "native/GridInventory/tests/OuroborosPerkPreviewTests.cpp": "ec3c0697c5f85ed5afd460aae5115c4d0012db84494b0e8e774142d665d18bbc",
+    "authoring/theme/OuroborosConceptWorld62.as": "98622732b31af06558d112e49bac30113c93c4cb2c6a817c1e4e28e2267197e4",
+    "authoring/theme/OuroborosQuestLedger80.as": "0f1b907e94a2be9ea42a1a4849b0d4010092b5d1c7bb532a55ba7f08e1872c95",
+    "tests/quest-ledger-r82.test.cjs": "299dda22e05e16ddee0ee66ffc8300be639bf49a72919f2280040527500b7244",
+    "tests/magic-prose-r82.test.cjs": "4f425242331ee1dad4d7031e67c674380032af6ede1bb2b78678ccbe26306e7e",
+    "tests/magic-glyphs-r81.cpp": "ef29e96470907dfecb4a451bffa4ee0e1caae3188e679576e7ad8a47433f89cc"
+  },
+  "visualReview": {
+    "renders": [
+      "docs/qa-r82-render/static-magic-r82.png",
+      "docs/qa-r82-render/static-journal-r82.png"
+    ],
+    "finding": "The rendered sample states fit below the approved frame: nine Magic schools, six spells, facts and prose; ten Journal families, two visible quest rows, tracked objective, date and footer. Whole original artwork is uniformly fitted. Static source composites are not browser or Skyrim captures."
+  },
+  "runtimeLimits": "These focused tests do not compile the Windows DLL or run Skyrim. AS2 display-list and DOM doubles execute shipping logic but do not validate browser/Scaleform appearance. Final theme compilation and packaged runtime validation are performed by the build owner."
+}

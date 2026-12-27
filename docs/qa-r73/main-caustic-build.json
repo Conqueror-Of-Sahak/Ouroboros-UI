@@ -1,0 +1,211 @@
+{
+  "sourceHashes": {
+    "01_Main_Menu_Load.png": "6b3c9564d4b71f5b7b250f37a7bca4560dd63533cd475c6910f9cbf4f8798230"
+  },
+  "sourceArtChanged": false,
+  "plaqueContour": [
+    [
+      0,
+      0
+    ],
+    [
+      76,
+      0
+    ],
+    [
+      157,
+      16
+    ],
+    [
+      248,
+      58
+    ],
+    [
+      322,
+      110
+    ],
+    [
+      373,
+      174
+    ],
+    [
+      402,
+      235
+    ],
+    [
+      408,
+      282
+    ],
+    [
+      382,
+      322
+    ],
+    [
+      350,
+      378
+    ],
+    [
+      323,
+      450
+    ],
+    [
+      306,
+      524
+    ],
+    [
+      304,
+      607
+    ],
+    [
+      316,
+      691
+    ],
+    [
+      339,
+      768
+    ],
+    [
+      370,
+      829
+    ],
+    [
+      402,
+      878
+    ],
+    [
+      451,
+      913
+    ],
+    [
+      520,
+      940
+    ],
+    [
+      466,
+      936
+    ],
+    [
+      414,
+      933
+    ],
+    [
+      357,
+      926
+    ],
+    [
+      301,
+      915
+    ],
+    [
+      254,
+      904
+    ],
+    [
+      207,
+      895
+    ],
+    [
+      170,
+      890
+    ],
+    [
+      132,
+      891
+    ],
+    [
+      101,
+      896
+    ],
+    [
+      76,
+      905
+    ],
+    [
+      58,
+      914
+    ],
+    [
+      43,
+      920
+    ],
+    [
+      31,
+      922
+    ],
+    [
+      23,
+      919
+    ],
+    [
+      16,
+      911
+    ],
+    [
+      11,
+      897
+    ],
+    [
+      0,
+      894
+    ]
+  ],
+  "revision": "R73",
+  "mainOnly": true,
+  "loopSeconds": 20,
+  "frames": 96,
+  "receiverGeometryAdapted": true,
+  "historicalR60ArchiveComparison": false,
+  "skyrimTested": false,
+  "receivers": [
+    {
+      "kind": "main",
+      "tiles": 95,
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "321368e54c1a330f35b9b8232043d3b81cc1a8e3c77df312206b4dfdd37f5cc5"
+    },
+    {
+      "kind": "intro",
+      "tiles": 95,
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "321368e54c1a330f35b9b8232043d3b81cc1a8e3c77df312206b4dfdd37f5cc5"
+    }
+  ],
+  "waterMovies": [
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/water_caustics_r37.swf",
+      "changed": [
+        [
+          "materialBitmap",
+          30210
+        ],
+        [
+          "materialBitmap",
+          30212
+        ]
+      ],
+      "allOtherSwfTagsByteIdentical": true,
+      "sha256": "32901c8b88b00e088ecaa17326b1819f58fd66206e1814ba1047dd2dc1e788fa"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/water_caustics_r37.swf",
+      "changed": [
+        [
+          "materialBitmap",
+          30210
+        ],
+        [
+          "materialBitmap",
+          30212
+        ]
+      ],
+      "allOtherSwfTagsByteIdentical": true,
+      "sha256": "c50c30f4dc1de9d1fd0402c863bfcce4b430e123e67ee5fd764452032a6e3dbc"
+    }
+  ]
+}

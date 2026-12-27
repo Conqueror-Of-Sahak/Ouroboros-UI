@@ -1,0 +1,107 @@
+{
+  "font": "authoring/fonts/Ouroboros-Ironbound-Regular.ttf",
+  "display_width": 460,
+  "previous_width": 620,
+  "vector_canvas": [
+    1000,
+    280
+  ],
+  "materials": {
+    "Ultra_Silver": {
+      "asset": "installer/options/material-ultra-silver/Interface/Ouroboros/title_screen_letters.swf",
+      "sha256": "324eb8a77969cef7d476c9422472df6e8e62312b9e2aa64c48e977f98e0a1a38",
+      "vector_shapes": 94,
+      "bitmap_tags": 0,
+      "anchors": [
+        [
+          84.8,
+          120.55
+        ],
+        [
+          259.15,
+          110.3
+        ],
+        [
+          439.7,
+          100.0
+        ],
+        [
+          607.95,
+          113.7
+        ],
+        [
+          753.4,
+          96.6
+        ],
+        [
+          962.65,
+          113.7
+        ]
+      ]
+    },
+    "Silver": {
+      "asset": "installer/options/material-crimson-silver/Interface/Ouroboros/title_screen_letters.swf",
+      "sha256": "448577eeb314522f112d1ad4ffc9ae7078e525ef80a5b83d7ccc7f7db12116d5",
+      "vector_shapes": 94,
+      "bitmap_tags": 0,
+      "anchors": [
+        [
+          84.8,
+          120.55
+        ],
+        [
+          259.15,
+          110.3
+        ],
+        [
+          439.7,
+          100.0
+        ],
+        [
+          607.95,
+          113.7
+        ],
+        [
+          753.4,
+          96.6
+        ],
+        [
+          962.65,
+          113.7
+        ]
+      ]
+    },
+    "Crimson": {
+      "asset": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/title_screen_letters.swf",
+      "sha256": "4590f643fdd75b6a5b955445bd778c0362e06f33bfa439b437fca7427c12d9a3",
+      "vector_shapes": 94,
+      "bitmap_tags": 0,
+      "anchors": [
+        [
+          84.8,
+          120.55
+        ],
+        [
+          259.15,
+          110.3
+        ],
+        [
+          439.7,
+          100.0
+        ],
+        [
+          607.95,
+          113.7
+        ],
+        [
+          753.4,
+          96.6
+        ],
+        [
+          962.65,
+          113.7
+        ]
+      ]
+    }
+  }
+}

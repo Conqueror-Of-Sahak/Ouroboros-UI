@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns:ns0="http://www.w3.org/1999/xlink" class="bars-frame" viewBox="0 0 520 285" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="520" height="285"><defs>
+   <linearGradient id="bars-metal" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#a23b32" /><stop offset=".15" stop-color="#68131c" /><stop offset=".38" stop-color="#22080c" /><stop offset=".65" stop-color="#8c1d28" /><stop offset=".84" stop-color="#23070a" /><stop offset="1" stop-color="#aa4235" /></linearGradient>
+   <linearGradient id="bars-gem" x2=".5" y2="1"><stop stop-color="#ae483e" /><stop offset=".3" stop-color="#7d1623" /><stop offset="1" stop-color="#29070d" /></linearGradient>
+   <pattern id="shout-blood-depth" width="132" height="132" patternUnits="userSpaceOnUse"><image width="132" height="132" preserveAspectRatio="xMidYMid slice" ns0:href="assets/hud-blood-depth-v20.png" /></pattern>
+   <g id="bars-outline"><path d="M147 78 L155 68 H490 L503 78 L490 88 H155 Z" /><path d="M159 128.5 L167 120.5 H488 L501 128.5 L488 136.5 H167 Z" /><path d="M166 175.5 L174 167.5 H481 L494 175.5 L481 183.5 H174 Z" /></g>
+  </defs>
+   <use fill="#12070e" stroke="#0d050a" stroke-width="3" stroke-linejoin="miter" ns0:href="#bars-outline" />
+   <use fill="none" stroke="url(#bars-metal)" stroke-width="1.5" ns0:href="#bars-outline" />
+   <g fill="none" stroke="#b85943" stroke-opacity=".6" stroke-width=".45"><path d="M156 67.7 H490 L503.4 78" /><path d="M168 120.2 H488 L501.4 128.5" /><path d="M175 167.2 H481 L494.4 175.5" /></g>
+   <g fill="url(#bars-gem)" stroke="#8b302a" stroke-width=".5"><path d="M502 74.5 L505.5 78 L502 81.5 L498.5 78Z" /><path d="M500 125.5 L503 128.5 L500 131.5 L497 128.5Z" /><path d="M493 172.5 L496 175.5 L493 178.5 L490 175.5Z" /></g>
+  </svg>

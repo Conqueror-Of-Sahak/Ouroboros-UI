@@ -1,0 +1,87 @@
+CRIMSON RELIC OUROBOROS — UI FIX 33 / 2K
+
+WHAT CHANGED
+The menu materials now use a new housing-derived painted master: dark black
+marble, worn crimson metallic mouldings, neutral silver edge wear, stepped
+corner caps and pointed Gothic arches. The former vine/leather panel artwork
+is replaced, not merely recoloured. Legacy texture filenames stay stable for
+native sprite and UV compatibility.
+
+Buttons share the new marble/metal material. Five horizontal slices retain the
+end caps and pointed centre crest at different native control widths. Main-menu
+art includes a proportionally fitted housing arch; dialogue portrait pixels sit
+inside a sampled pointed-arch aperture. Text/input rectangles keep their owners.
+
+Quest artwork retains all eleven native category silhouettes. The circular vine
+medallion and four horizontal vines are removed. The glyph is centred at (0,0)
+and the controller places it using the visible title's measured text bounds.
+The glyph face is 64/255 opacity (about 25%); arch rim 18%; shadow 23%. Preview text
+and art share the same vertical centre. The journal's former engraved/vine
+background is entirely replaced, removing the smeared/ghosted background art
+marked in the supplied preview screenshot.
+
+Inventory grid backing is black at 140/255 opacity (about 55%). Locked X facets
+and their highlights are darker; thresholds, stamina locks and controller input
+are unchanged. Resistance/resource colours and item/potion previews are retained.
+
+Both HUD layouts have animated liquid and crystal surfaces. Bars use the Orb's
+blood, blue and green liquid textures under crystal facets. Orb drift/refraction
+is more visible. The old Fix23 CSS explicitly removed bar facets/textures; this
+revision replaces that override. The reported missing Orb animation was not
+reproduced in Skyrim here. Motion uses CSS transforms/opacity and pauses when
+hidden, inactive, paused or reduced-motion. No new native tasks, browser calls,
+per-frame DOM queries or JavaScript animation loops were introduced.
+
+RESOLUTION AND PACKAGING
+Shipped raster UI artwork, including embedded movie bitmaps and Silver overrides,
+has a maximum edge of 2048px. Fonts and vector quest insignia remain resolution
+independent. Existing source detail is preserved; resizing does not create extra
+painted detail. Original game models/captures keep their existing renderers.
+Native static-art uploads cap at min(2048,ceil(authoredLongEdge*max(1,viewportWidth/1920))).
+The source kit and the complete eight-scene preview are packaged together.
+Historical, unreferenced preview assets are omitted from the download.
+
+Crimson is still the default. CRIMSON SILVER is an independent material selection,
+alongside the independent Bars/Orb and Dragon/Paladin/Kawa choices (12 combinations).
+Native HUD version 0.4.16; frontend 0.4.16-ui-fix33; theme revision 33; package 0.1.33.
+
+PERFORMANCE AND NATIVE MENU STATUS
+Fix32's native task limits, cached browser-focus state, latest-frame mailbox,
+duplicate-state suppression, visibility epochs and transition HUD suppression
+are retained. The previous profiler slow-frame evidence is unchanged. This
+revision does not claim an in-game FPS result, fix every Prisma renderer wait,
+or establish how much of the reported FPS loss belongs to each cause.
+The source fixes for native HUD flashes, first-frame white menu text, bounded
+style refresh and passive decorations are retained. Native up/down bindings and
+handlers are unchanged. The actual winning journal SWF in the user's MO2 setup
+has not been verified here; the supplied journal candidate and logic harnesses
+cannot establish in-game scrolling or mask/hit-test behavior.
+
+VALIDATION
+- 126 default PNGs fully decoded; 23 SWFs with 50 embedded bitmaps;
+  2 SVG bitmaps. Every checked bitmap is at most 2048 pixels per edge.
+- 83 Silver overrides: 63 PNGs, 19 SWFs with 49 embedded bitmaps,
+  and 1 SVG with 2 embedded bitmaps. All pass the same 2048-pixel limit.
+- Silver/default dimensions, alpha, nonmaterial movie bytes, geometry, native
+  actions, imports, exports, labels and placements match.
+- Main/loading native actions and exports retained; 184 animation placements,
+  58 main/5 loading first-frame white text definitions checked.
+- Loading tip typography and bounds retained from Fix32; 60 safe-area/name cases
+  and 83 visibility cases passed.
+- 80 menu-controller tests and 8 dialogue behavior tests passed.
+- HUD renderer/integration/stationary-state checks passed, including no DOM
+  writes across 300 settled duplicate packets. Source/runtime views match.
+- Five native control skins keep their extents, continuous slices and centred
+  crest; native plaque source passed 24 draw-stub size/tint cases.
+- Portable texture-density and locked-cell geometry checks passed.
+- Installer validation covers all 12 independent choices and 83 Silver art
+  overrides. Seven DLL/font package slots await the Windows build.
+- The complete preview retains all 8 scenes and production HUD/dialogue sources.
+  All 188 referenced asset hashes, 16 menu-skin geometries and 21 JavaScript
+  syntax checks passed.
+
+Windows DLL compilation and Skyrim execution are not available here. The browser
+preview uses sample game data and native-menu simulations, not game screenshots.
+Static SVG rendering does not verify Skyrim colour, controls or performance.
+Build all three DLLs on F: via RUN-ME.bat; then install the produced FOMOD ZIP in
+MO2. Do not install this source kit directly as a mod. Read START-HERE.txt first.

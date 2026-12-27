@@ -1,0 +1,696 @@
+name: Ouroboros HUD v0.4 Inventory Visibility Bridge
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ouroboros-v027-perks-levelup]
+    paths:
+      - '.github/workflows/ouroboros-hud-bridge.yml'
+      - 'OuroborosHUD-compat/**'
+
+concurrency:
+  group: ouroboros-hud-bridge-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 70
+    defaults:
+      run:
+        shell: pwsh
+    env:
+      OUROBOROS_ROOT: C:\ouroboros-v017a
+      VCPKG_ROOT: C:\vcpkg-v017a
+      VCPKG_DISABLE_METRICS: '1'
+      VCPKG_BINARY_SOURCES: clear
+      GH_TOKEN: ${{ github.token }}
+
+    steps:
+      - name: Checkout project
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+
+      - name: Reconstruct source and preflight v0.30 complete Ouroboros progression
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $zip = Join-Path $env:GITHUB_WORKSPACE 'Ouroboros-Ouroboros-GridInventory-SE1597-v0.14.1-Native-Build-Kit-JavaFix.zip'
+          $expected = '7e3dabf0bbaea67357fa2b8e224eb22bc2ab607b47f80fe2eb21f4e69782c7d6'
+          if (-not (Test-Path $zip)) { throw 'Source build kit is missing.' }
+          if ((Get-FileHash $zip -Algorithm SHA256).Hash.ToLowerInvariant() -ne $expected) { throw 'Source build kit hash mismatch.' }
+          Expand-Archive $zip -DestinationPath $env:OUROBOROS_ROOT
+
+          Push-Location $env:OUROBOROS_ROOT
+          try {
+            foreach ($relative in @('patches/actual-v015-p1.patch','patches/actual-v015-p2.patch','patches/actual-v015-p3.patch','patches/actual-v015-p4.patch','patches/force-ouroboros-v0152.patch')) {
+              & git apply --ignore-space-change --directory=source/GridInventory (Join-Path $env:GITHUB_WORKSPACE $relative)
+              if ($LASTEXITCODE -ne 0) { throw "Base patch failed: $relative" }
+            }
+
+            $part0 = (Get-Content (Join-Path $env:GITHUB_WORKSPACE 'patches\v016\v016-pages-00.gz.b64') -Raw).Trim()
+            $part1 = (Get-Content (Join-Path $env:GITHUB_WORKSPACE 'patches\v016\v016-pages-01.gz.b64') -Raw).Trim()
+            $compressed = [Convert]::FromBase64String($part0 + $part1)
+            $gzPath = Join-Path $env:TEMP 'ouroboros-v016.patch.gz'
+            $patchPath = Join-Path $env:TEMP 'ouroboros-v016.patch'
+            [IO.File]::WriteAllBytes($gzPath, $compressed)
+            $input = [IO.File]::OpenRead($gzPath)
+            try {
+              $gzip = [IO.Compression.GZipStream]::new($input, [IO.Compression.CompressionMode]::Decompress)
+              try {
+                $output = [IO.File]::Create($patchPath)
+                try { $gzip.CopyTo($output) } finally { $output.Dispose() }
+              } finally { $gzip.Dispose() }
+            } finally { $input.Dispose() }
+
+            $oldNativePref = $PSNativeCommandUseErrorActionPreference
+            $PSNativeCommandUseErrorActionPreference = $false
+            & git apply --reject --whitespace=nowarn --directory=source/GridInventory $patchPath
+            $PSNativeCommandUseErrorActionPreference = $oldNativePref
+
+            $plugin = Join-Path $env:OUROBOROS_ROOT 'source\GridInventory\plugin'
+            $src = Join-Path $plugin 'src'
+            $tabs = Join-Path $src 'ui\OuroborosMenuTabs.cpp'
+            $tabsLines = @(
+              '#include "ui/OuroborosMenuTabs.h"', '', '#include "ui/Grid.h"', '#include "ui/OuroborosTabBar.h"', '#include "ui/Sfx.h"', '#include "ui/Theme.h"', '', '#include <algorithm>', '#include <atomic>', '',
+              'namespace FUI::OuroborosMenuTabs', '{', '    namespace', '    {', '        constexpr const char* kLabels[] = {"BACKPACK", "SPELLS", "SKILLS"};', '        std::atomic<int> g_page{0};', '    }', '',
+              '    Page CurrentPage()', '    {', '        return static_cast<Page>((std::clamp)(g_page.load(), 0, 2));', '    }', '',
+              '    void SetPage(Page page)', '    {', '        g_page.store((std::clamp)(static_cast<int>(page), 0, 2));', '    }', '',
+              '    void Reset()', '    {', '        g_page.store(0);', '    }', '',
+              '    void Draw(const OuroborosLayout::Layout& layout)', '    {', '        auto* dl = ImGui::GetWindowDrawList();', '        const int active = static_cast<int>(CurrentPage());',
+              '        const int selected = OuroborosTabBar::Draw(layout.tabs, !Grid::IsHolding(),', '            [&](int i, const OuroborosLayout::Rect& r, bool hovered) {',
+              '                Theme::RasterPlaque(dl, {r.x, r.y}, {r.Right(), r.Bottom()}, i == active, hovered);', '                const float size = Theme::SnapAbs(21.0f * layout.scale);',
+              '                const auto text = Theme::TrackedSize(kLabels[i], size, 0.0f);', '                const ImU32 color = i == active ? IM_COL32(239, 222, 157, 255) :',
+              '                    hovered ? IM_COL32(232, 226, 204, 255) : IM_COL32(197, 193, 172, 255);', '                Theme::TextOutlined(dl,',
+              '                    {r.x + (r.w - text.x) * .5f, r.y + (r.h - text.y) * .5f},', '                    color, kLabels[i], size);', '            });',
+              '        if (selected >= 0 && selected != active) {', '            SetPage(static_cast<Page>(selected));', '            Sfx::SelectOn();', '        }', '    }', '}'
+            )
+            [IO.File]::WriteAllLines($tabs, $tabsLines, [Text.UTF8Encoding]::new($false))
+
+            $uiroot = Join-Path $src 'ui\UIRoot.cpp'
+            $rootText = [IO.File]::ReadAllText($uiroot)
+            if ($rootText -notmatch '#include "ui/OuroborosPages.h"') {
+              if ($rootText -match '#include "ui/OuroborosMenuTabs.h"') {
+                $rootText = $rootText.Replace('#include "ui/OuroborosMenuTabs.h"', "#include `"ui/OuroborosMenuTabs.h`"`r`n#include `"ui/OuroborosPages.h`"")
+              } else {
+                $rootText = $rootText.Replace('#include "ui/UIRoot.h"', "#include `"ui/UIRoot.h`"`r`n#include `"ui/OuroborosPages.h`"")
+              }
+              [IO.File]::WriteAllText($uiroot, $rootText, [Text.UTF8Encoding]::new($true))
+            }
+            Get-ChildItem (Join-Path $env:OUROBOROS_ROOT 'source\GridInventory') -Recurse -Filter '*.rej' -File | Remove-Item -Force
+
+            # Recover the original intact v0.17A payload. It already contains the dark
+            # skill-tree backdrop; later payload rewrites were truncated or corrupted.
+            $goodPayloadCommit = 'cb2ac05fa34f99d0abb53578f4821f839600f685'
+            $payloadSpec = "${goodPayloadCommit}:patches/v017a/ouroboros-v017a-stable.patch.gz.b64"
+            $v17raw = (& git -C $env:GITHUB_WORKSPACE show $payloadSpec | Out-String)
+            if ($LASTEXITCODE -ne 0) { throw 'Could not recover known-good v0.17A payload from git history.' }
+            $v17b64 = ($v17raw -replace '[^A-Za-z0-9+/=]', '')
+            if (-not $v17b64.StartsWith('H4sI')) { throw 'Recovered v0.17A payload is not a gzip/base64 stream.' }
+            if (($v17b64.Length % 4) -ne 0) { throw "Recovered v0.17A payload has invalid base64 length: $($v17b64.Length)." }
+            if ($v17b64.Length -ne 11544) { throw "Unexpected recovered v0.17A payload length: $($v17b64.Length)." }
+            $v17gz = Join-Path $env:TEMP 'ouroboros-v017a.patch.gz'
+            $v17patch = Join-Path $env:TEMP 'ouroboros-v017a.patch'
+            [IO.File]::WriteAllBytes($v17gz, [Convert]::FromBase64String($v17b64))
+            $v17Expected = '1a6a43e621eafb0cce7320e11a8d3e5c3f57c1c8dfe243772429e4d5438a6c79'
+            $v17Actual = (Get-FileHash $v17gz -Algorithm SHA256).Hash.ToLowerInvariant()
+            if ($v17Actual -ne $v17Expected) { throw "Recovered v0.17A payload hash mismatch: $v17Actual" }
+            Write-Host "Recovered verified v0.17A payload chars: $($v17b64.Length)"
+            $input2 = [IO.File]::OpenRead($v17gz)
+            try {
+              $gzip2 = [IO.Compression.GZipStream]::new($input2, [IO.Compression.CompressionMode]::Decompress)
+              try {
+                $output2 = [IO.File]::Create($v17patch)
+                try { $gzip2.CopyTo($output2) } finally { $output2.Dispose() }
+              } finally { $gzip2.Dispose() }
+            } finally { $input2.Dispose() }
+
+            # v0.17A was generated from the source snapshot where src/ui was exported as ui.
+            # Normalize those paths back to the actual plugin tree before touching source.
+            $v17Text = [IO.File]::ReadAllText($v17patch)
+            $v17Text = $v17Text.Replace('a/ui/', 'a/src/ui/').Replace('b/ui/', 'b/src/ui/')
+            $v17Text = $v17Text.Replace('a/game/', 'a/src/game/').Replace('b/game/', 'b/src/game/')
+            $v17Text = $v17Text.Replace('a/main.cpp', 'a/src/main.cpp').Replace('b/main.cpp', 'b/src/main.cpp')
+            [IO.File]::WriteAllText($v17patch, $v17Text, [Text.UTF8Encoding]::new($false))
+
+            Push-Location $plugin
+            try {
+              Write-Host '=== v0.17A PATCH PREFLIGHT ==='
+              & git apply --check --ignore-space-change --whitespace=nowarn $v17patch
+              if ($LASTEXITCODE -ne 0) { throw 'v0.17A preflight failed: patch does not apply cleanly.' }
+              & git apply --ignore-space-change --whitespace=nowarn $v17patch
+              if ($LASTEXITCODE -ne 0) { throw 'v0.17A stable patch failed after successful preflight.' }
+            } finally {
+              Pop-Location
+            }
+
+            # Apply the cumulative v0.20 open-board, readable-font, Nordic-icon,
+            # animated-spell and semantic-perk pass over the known v0.17A source.
+            $uxPayload = Join-Path $env:GITHUB_WORKSPACE 'patches\v020\ouroboros-v020-ui.patch.gz.b64'
+            $uxB64 = ((Get-Content $uxPayload -Raw) -replace '[^A-Za-z0-9+/=]', '')
+            if (-not $uxB64.StartsWith('H4sI')) { throw 'v0.20 UI payload is not a gzip/base64 stream.' }
+            if (($uxB64.Length % 4) -ne 0 -or $uxB64.Length -ne 34720) {
+              throw "Unexpected v0.20 UI payload length: $($uxB64.Length)."
+            }
+            $uxGz = Join-Path $env:TEMP 'ouroboros-v020-ui.patch.gz'
+            $uxPatch = Join-Path $env:TEMP 'ouroboros-v020-ui.patch'
+            [IO.File]::WriteAllBytes($uxGz, [Convert]::FromBase64String($uxB64))
+            $uxInput = [IO.File]::OpenRead($uxGz)
+            try {
+              $uxGzip = [IO.Compression.GZipStream]::new($uxInput, [IO.Compression.CompressionMode]::Decompress)
+              try {
+                $uxOutput = [IO.File]::Create($uxPatch)
+                try { $uxGzip.CopyTo($uxOutput) } finally { $uxOutput.Dispose() }
+              } finally { $uxGzip.Dispose() }
+            } finally { $uxInput.Dispose() }
+            $uxExpected = 'a5d150c8919192682d46b4ce1be9a86c93a9fbbe837e26be7e40885f5fba4936'
+            $uxActual = (Get-FileHash $uxPatch -Algorithm SHA256).Hash.ToLowerInvariant()
+            if ($uxActual -ne $uxExpected) { throw "v0.20 UI patch hash mismatch: $uxActual" }
+
+            Push-Location $plugin
+            try {
+              & git apply --check --ignore-space-change --whitespace=nowarn $uxPatch
+              if ($LASTEXITCODE -ne 0) { throw 'v0.20 UI preflight failed.' }
+              & git apply --ignore-space-change --whitespace=nowarn $uxPatch
+              if ($LASTEXITCODE -ne 0) { throw 'v0.20 UI patch failed after successful preflight.' }
+            } finally {
+              Pop-Location
+            }
+
+            $pages = Join-Path $src 'ui\OuroborosPages.cpp'
+            foreach ($check in @('QueueEquipMagicBoth','EQUIP BOTH','v0.17A readability pass')) {
+              if (-not (Select-String -Path $pages -SimpleMatch $check -Quiet)) { throw "Missing v0.17A feature: $check" }
+            }
+            if (-not (Select-String -Path (Join-Path $src 'ui\Grid.cpp') -SimpleMatch 'DrawTagPlate' -Quiet)) { throw 'Item tag redesign missing.' }
+            if (-not (Select-String -Path (Join-Path $src 'ui\Equip.h') -SimpleMatch 'kOuroborosRingScale' -Quiet)) { throw 'Ring resize missing.' }
+            if (-not (Select-String -Path (Join-Path $src 'ui\Grid.h') -SimpleMatch 'kGridCellWidth' -Quiet)) { throw 'Grid density change missing.' }
+
+            # Extra source sanity checks before spending time on vcpkg/compiler setup.
+            if ((Select-String -Path $pages -Pattern 'SetCursorPosY\(\(row \+ 1\) \* rowH\)' -Quiet)) { throw 'Old spell-list cursor overflow pattern still present.' }
+            if ((Select-String -Path $pages -Pattern 'SetCursorPosY\(\(i \+ 1\) \* rowH\)' -Quiet)) { throw 'Old skill-list cursor overflow pattern still present.' }
+            if (-not (Select-String -Path $pages -SimpleMatch 'IM_COL32(17, 19, 21' -Quiet)) { throw 'Dark skill-tree background missing.' }
+            foreach ($check in @('RequestSpellIcon','DrawItemIconRot','ouroboros_skill_glyphs_norse.png','Search spells...')) {
+              if (-not (Select-String -Path $pages -SimpleMatch $check -Quiet)) { throw "Missing v0.20 spell feature: $check" }
+            }
+            foreach ($check in @('ouroboros_perk_nodes_norse.png','ouroboros_perk_magic_norse.png','layoutRoots','nodeRadius','g_unlockPulsePerk')) {
+              if (-not (Select-String -Path $pages -SimpleMatch $check -Quiet)) { throw "Missing v0.20 perk-tree feature: $check" }
+            }
+            $tabBar = Join-Path $src 'ui\OuroborosTabBar.h'
+            if (-not (Select-String -Path $tabBar -SimpleMatch 'if (pressed) selected = i;' -Quiet)) { throw 'BACKPACK return navigation fix missing.' }
+            $gridSource = Join-Path $src 'ui\Grid.cpp'
+            foreach ($check in @('compactRing','Theme::LightItemShadow() && !Theme::IsOuroborosLayout()','LoreElementColour')) {
+              if (-not (Select-String -Path $gridSource -SimpleMatch $check -Quiet)) { throw "Missing v0.18 item visibility fix: $check" }
+            }
+            $layoutSource = Join-Path $src 'ui\OuroborosLayout.h'
+            if (-not (Select-String -Path $layoutSource -SimpleMatch 'l.left = l.Map({1402, 50' -Quiet)) { throw 'Right-side character panel layout missing.' }
+            if (-not (Select-String -Path (Join-Path $src 'ui\UIRoot.cpp') -SimpleMatch 'true, false, false' -Quiet)) { throw 'Open backpack grid treatment missing.' }
+            if (-not (Select-String -Path $gridSource -SimpleMatch 'The lore card keeps a translucent black reading surface' -Quiet)) { throw 'Framed lore card missing.' }
+            if (-not (Select-String -Path (Join-Path $src 'ui\Theme.cpp') -SimpleMatch 'IM_COL32(25, 43, 70, 202)' -Quiet)) { throw 'Night-readable occupied blue missing.' }
+            if (-not (Select-String -Path (Join-Path $src 'ui\UIRoot.cpp') -SimpleMatch 'OUROBOROS_READABLE.TTF' -Quiet)) { throw 'Readable body font wiring missing.' }
+            if (-not (Select-String -Path (Join-Path $src 'ui\WinManager.cpp') -SimpleMatch 'ouroborosOpenBoard' -Quiet)) { throw 'Open loot-board treatment missing.' }
+            if (-not (Select-String -Path (Join-Path $src 'ui\OuroborosRaster.cpp') -SimpleMatch 'ouroboros_equipment_knot_dial.png' -Quiet)) { throw 'Single Nordic equipment medallion missing.' }
+
+            Write-Host 'v0.20 baseline source preflight passed.'
+
+            # Apply v0.21 as a small incremental patch over the exact v0.20
+            # source used by the previous successful artifact. Keeping the
+            # QA pass separate makes the new native-magic/effects work easy to
+            # preflight and keeps the known-good v0.20 payload immutable.
+            $qaPayload = Join-Path $env:GITHUB_WORKSPACE 'patches\v021\ouroboros-v021-qa.patch.gz.b64'
+            $qaB64 = ((Get-Content $qaPayload -Raw) -replace '[^A-Za-z0-9+/=]', '')
+            if (-not $qaB64.StartsWith('H4sI')) { throw 'v0.21 QA payload is not a gzip/base64 stream.' }
+            if (($qaB64.Length % 4) -ne 0 -or $qaB64.Length -ne 16628) {
+              throw "Unexpected v0.21 QA payload length: $($qaB64.Length)."
+            }
+            $qaGz = Join-Path $env:TEMP 'ouroboros-v021-qa.patch.gz'
+            $qaPatch = Join-Path $env:TEMP 'ouroboros-v021-qa.patch'
+            [IO.File]::WriteAllBytes($qaGz, [Convert]::FromBase64String($qaB64))
+            $qaInput = [IO.File]::OpenRead($qaGz)
+            try {
+              $qaGzip = [IO.Compression.GZipStream]::new($qaInput, [IO.Compression.CompressionMode]::Decompress)
+              try {
+                $qaOutput = [IO.File]::Create($qaPatch)
+                try { $qaGzip.CopyTo($qaOutput) } finally { $qaOutput.Dispose() }
+              } finally { $qaGzip.Dispose() }
+            } finally { $qaInput.Dispose() }
+            $qaExpected = '97cf810ace80a99148a4ca83a175bc87de16ce6d209f8e031b3540b531cd36ae'
+            $qaActual = (Get-FileHash $qaPatch -Algorithm SHA256).Hash.ToLowerInvariant()
+            if ($qaActual -ne $qaExpected) { throw "v0.21 QA patch hash mismatch: $qaActual" }
+
+            # Hotfix the Active Effects description source after the immutable
+            # v0.21 payload. CommonLib exposes MGEF text directly through
+            # EffectSetting::magicItemDescription; neither EffectSetting nor
+            # its MagicItem owner is a TESDescription base object.
+            $hotfixPayload = Join-Path $env:GITHUB_WORKSPACE 'patches\v021\ouroboros-v021-active-effects-hotfix.patch.gz.b64'
+            $hotfixB64 = ((Get-Content $hotfixPayload -Raw) -replace '[^A-Za-z0-9+/=]', '')
+            if (-not $hotfixB64.StartsWith('H4sI') -or $hotfixB64.Length -ne 568) { throw 'Invalid v0.21 Active Effects hotfix payload.' }
+            $hotfixGz = Join-Path $env:TEMP 'ouroboros-v021-active-effects-hotfix.patch.gz'
+            $hotfixPatch = Join-Path $env:TEMP 'ouroboros-v021-active-effects-hotfix.patch'
+            [IO.File]::WriteAllBytes($hotfixGz, [Convert]::FromBase64String($hotfixB64))
+            $hotfixInput = [IO.File]::OpenRead($hotfixGz)
+            try {
+              $hotfixGzip = [IO.Compression.GZipStream]::new($hotfixInput, [IO.Compression.CompressionMode]::Decompress)
+              try {
+                $hotfixOutput = [IO.File]::Create($hotfixPatch)
+                try { $hotfixGzip.CopyTo($hotfixOutput) } finally { $hotfixOutput.Dispose() }
+              } finally { $hotfixGzip.Dispose() }
+            } finally { $hotfixInput.Dispose() }
+            $hotfixExpected = '3a8b412ab0fdc22dc162a7915b737471b08a4590a4e63585d065169b183cac7f'
+            $hotfixActual = (Get-FileHash $hotfixPatch -Algorithm SHA256).Hash.ToLowerInvariant()
+            if ($hotfixActual -ne $hotfixExpected) { throw "Active Effects hotfix hash mismatch: $hotfixActual" }
+
+            Push-Location $plugin
+            try {
+              & git apply --check --ignore-space-change --whitespace=nowarn $qaPatch
+              if ($LASTEXITCODE -ne 0) { throw 'v0.21 QA preflight failed.' }
+              & git apply --ignore-space-change --whitespace=nowarn $qaPatch
+              if ($LASTEXITCODE -ne 0) { throw 'v0.21 QA patch failed after successful preflight.' }
+              & git apply --check --ignore-space-change --whitespace=nowarn $hotfixPatch
+              if ($LASTEXITCODE -ne 0) { throw 'Active Effects hotfix preflight failed.' }
+              & git apply --ignore-space-change --whitespace=nowarn $hotfixPatch
+              if ($LASTEXITCODE -ne 0) { throw 'Active Effects hotfix failed after successful preflight.' }
+            } finally {
+              Pop-Location
+            }
+
+            # v0.22 is the focused follow-up to the player's in-game QA: fill
+            # the board, stabilize the real magic preview, clean effect text,
+            # enlarge enchantment seals, attach the tabs and add spatial sort.
+            $v22Payload = Join-Path $env:GITHUB_WORKSPACE 'patches\v022\ouroboros-v022-grid-effects.patch.gz.b64'
+            $v22B64 = ((Get-Content $v22Payload -Raw) -replace '[^A-Za-z0-9+/=]', '')
+            if (-not $v22B64.StartsWith('H4sI')) { throw 'v0.22 payload is not a gzip/base64 stream.' }
+            if (($v22B64.Length % 4) -ne 0 -or $v22B64.Length -ne 19696) {
+              throw "Unexpected v0.22 payload length: $($v22B64.Length)."
+            }
+            $v22Gz = Join-Path $env:TEMP 'ouroboros-v022-grid-effects.patch.gz'
+            $v22Patch = Join-Path $env:TEMP 'ouroboros-v022-grid-effects.patch'
+            [IO.File]::WriteAllBytes($v22Gz, [Convert]::FromBase64String($v22B64))
+            $v22GzExpected = 'f0a6b12c5864db69c94a826fb380acb45b2450ea566510f39818e083d66dce63'
+            $v22GzActual = (Get-FileHash $v22Gz -Algorithm SHA256).Hash.ToLowerInvariant()
+            if ($v22GzActual -ne $v22GzExpected) { throw "v0.22 gzip hash mismatch: $v22GzActual" }
+            $v22Input = [IO.File]::OpenRead($v22Gz)
+            try {
+              $v22Gzip = [IO.Compression.GZipStream]::new($v22Input, [IO.Compression.CompressionMode]::Decompress)
+              try {
+                $v22Output = [IO.File]::Create($v22Patch)
+                try { $v22Gzip.CopyTo($v22Output) } finally { $v22Output.Dispose() }
+              } finally { $v22Gzip.Dispose() }
+            } finally { $v22Input.Dispose() }
+            $v22Expected = '4f05243cb9e155a164e5d60e5431cbf95a53ede814f6037fab916adb5f83bc8a'
+            $v22Actual = (Get-FileHash $v22Patch -Algorithm SHA256).Hash.ToLowerInvariant()
+            if ($v22Actual -ne $v22Expected) { throw "v0.22 patch hash mismatch: $v22Actual" }
+
+            # Use an explicit root prefix. This works for the extracted build
+            # kit and also prevents Git from silently skipping plugin-relative
+            # paths if the kit is ever reconstructed inside a worktree.
+            & git apply --check --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v22Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.22 source preflight failed.' }
+            & git apply --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v22Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.22 patch failed after successful preflight.' }
+
+            # MSVC correctly rejects the read-only ItemAt() result when the
+            # sorter builds its mutable placement list. Index the same guarded
+            # g_items storage directly; this is the only v0.22 compile hotfix.
+            $gridText = [IO.File]::ReadAllText($gridSource)
+            $sortOld = '            if (auto* item = ItemAt(idx)) sorted.push_back(item);'
+            $sortNew = "            if (idx >= 0 && idx < static_cast<int>(g_items.size()))`r`n                sorted.push_back(&g_items[idx]);"
+            if (-not $gridText.Contains($sortOld)) { throw 'v0.22 auto-sort const hotfix target missing.' }
+            $gridText = $gridText.Replace($sortOld, $sortNew)
+            [IO.File]::WriteAllText($gridSource, $gridText, [Text.UTF8Encoding]::new($true))
+
+            foreach ($check in @('PrepareLiveSpellPreview','DrawActiveEffects','GetActiveEffectList','ouroboros_perk_description')) {
+              if (-not (Select-String -Path $pages -SimpleMatch $check -Quiet)) { throw "Missing v0.21 page feature: $check" }
+            }
+            if (-not (Select-String -Path (Join-Path $src 'ui\OuroborosMenuTabs.h') -SimpleMatch 'kEffects = 3' -Quiet)) { throw 'Fourth EFFECTS tab missing.' }
+            if (-not (Select-String -Path (Join-Path $src 'ui\Theme.cpp') -SimpleMatch 'IM_COL32(25, 51, 84, 94)' -Quiet)) { throw 'Translucent occupied blue missing.' }
+            if (-not (Select-String -Path $gridSource -SimpleMatch 'ouroboros_enchantment_runes.png' -Quiet)) { throw 'Semantic enchantment badge atlas missing.' }
+            if (-not (Select-String -Path $gridSource -SimpleMatch '14.0f * Theme::Scale()' -Quiet)) { throw 'External lore-card frame spacing missing.' }
+            if (-not (Select-String -Path (Join-Path $src 'ui\OuroborosRaster.cpp') -SimpleMatch 'ouroboros_equipment_rune_brown.png' -Quiet)) { throw 'Integrated equipment rune panel missing.' }
+            if (-not (Select-String -Path $pages -SimpleMatch 'setting->magicItemDescription.c_str()' -Quiet)) { throw 'Active Effects description hotfix missing.' }
+
+            foreach ($check in @('AutoSortActiveTab','DrawBoardGround','ouroboros_enchantment_runes.png')) {
+              if (-not (Select-String -Path $gridSource -SimpleMatch $check -Quiet)) { throw "Missing v0.22 grid feature: $check" }
+            }
+            if (-not (Select-String -Path $gridSource -SimpleMatch 'sorted.push_back(&g_items[idx])' -Quiet)) { throw 'Auto-sort mutable lookup hotfix missing.' }
+            foreach ($check in @('a_stableAnchor','m_stableParkApplied')) {
+              if (-not (Select-String -Path (Join-Path $src 'ui\ItemPreview.cpp') -SimpleMatch $check -Quiet)) { throw "Missing stable preview feature: $check" }
+            }
+            foreach ($check in @('ReplaceEffectTag','kHideInUI','ouroboros_spell_description','PASSIVE')) {
+              if (-not (Select-String -Path $pages -SimpleMatch $check -Quiet)) { throw "Missing v0.22 page feature: $check" }
+            }
+            if (-not (Select-String -Path $layoutSource -SimpleMatch 'kGridCellWidth = kGridWidth' -Quiet)) { throw 'Full-width grid treatment missing.' }
+            if (-not (Select-String -Path (Join-Path $src 'ui\UIRoot.cpp') -SimpleMatch 'Auto-sort this board' -Quiet)) { throw 'Auto-sort control missing.' }
+
+            Write-Host 'v0.22 board, stable magic, effects and sorting preflight passed.'
+
+            # v0.23 removes the overbuilt navigation spine and duplicate board
+            # shade, then installs the self-contained forged plaque treatment.
+            $v23Payload = Join-Path $env:GITHUB_WORKSPACE 'patches\v023\ouroboros-v023-tabs-grid.patch.gz.b64'
+            $v23B64 = ((Get-Content $v23Payload -Raw) -replace '[^A-Za-z0-9+/=]', '')
+            if (-not $v23B64.StartsWith('H4sI')) { throw 'v0.23 payload is not a gzip/base64 stream.' }
+            if (($v23B64.Length % 4) -ne 0 -or $v23B64.Length -ne 7876) {
+              throw "Unexpected v0.23 payload length: $($v23B64.Length)."
+            }
+            $v23Gz = Join-Path $env:TEMP 'ouroboros-v023-tabs-grid.patch.gz'
+            $v23Patch = Join-Path $env:TEMP 'ouroboros-v023-tabs-grid.patch'
+            [IO.File]::WriteAllBytes($v23Gz, [Convert]::FromBase64String($v23B64))
+            $v23GzExpected = 'ea2ea6dbb7651ef6c702880f60aacd6bf693bf00f4819d174f8afc4d89749388'
+            $v23GzActual = (Get-FileHash $v23Gz -Algorithm SHA256).Hash.ToLowerInvariant()
+            if ($v23GzActual -ne $v23GzExpected) { throw "v0.23 gzip hash mismatch: $v23GzActual" }
+            $v23Input = [IO.File]::OpenRead($v23Gz)
+            try {
+              $v23Gzip = [IO.Compression.GZipStream]::new($v23Input, [IO.Compression.CompressionMode]::Decompress)
+              try {
+                $v23Output = [IO.File]::Create($v23Patch)
+                try { $v23Gzip.CopyTo($v23Output) } finally { $v23Output.Dispose() }
+              } finally { $v23Gzip.Dispose() }
+            } finally { $v23Input.Dispose() }
+            $v23Expected = '8baad82b97e7c1d5a65c7edce63508398477b7228ad6e184166120b9f962e1a5'
+            $v23Actual = (Get-FileHash $v23Patch -Algorithm SHA256).Hash.ToLowerInvariant()
+            if ($v23Actual -ne $v23Expected) { throw "v0.23 patch hash mismatch: $v23Actual" }
+
+            & git apply --check --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v23Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.23 source preflight failed.' }
+            & git apply --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v23Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.23 patch failed after successful preflight.' }
+
+            $tabsSource = Join-Path $src 'ui\OuroborosMenuTabs.cpp'
+            $rasterSource = Join-Path $src 'ui\OuroborosRaster.cpp'
+            $tabBarSource = Join-Path $src 'ui\OuroborosTabBar.h'
+            $rootSource = Join-Path $src 'ui\UIRoot.cpp'
+            foreach ($forbidden in @('railY','g_pulsingTab','g_pulseStarted')) {
+              if (Select-String -Path $tabsSource -SimpleMatch $forbidden -Quiet) { throw "Obsolete animated tab rail remains: $forbidden" }
+            }
+            foreach ($check in @('ReadableFont','held ? 3.0f*s','RasterPlaque(dl, p0, p1, i == active, hovered, held)')) {
+              if (-not (Select-String -Path $tabsSource -SimpleMatch $check -Quiet)) { throw "Missing v0.23 tab feature: $check" }
+            }
+            if (-not (Select-String -Path $tabBarSource -SimpleMatch 'ImGui::IsItemActive()' -Quiet)) { throw 'Held-only button state missing.' }
+            if (-not (Select-String -Path $rasterSource -SimpleMatch 'ouroboros_tab_face_v023.png' -Quiet)) { throw 'Forged tab-face texture wiring missing.' }
+            if (-not (Select-String -Path $gridSource -SimpleMatch 'IM_COL32(132, 116, 70, 224)' -Quiet)) { throw 'Weathered brass grid colour missing.' }
+            if (-not (Select-String -Path $gridSource -SimpleMatch 'IM_COL32(6, 7, 7, 48)' -Quiet)) { throw 'Subtle neutral grid wash missing.' }
+            if (Select-String -Path $gridSource -SimpleMatch 'IM_COL32(79, 139, 184, 214)' -Quiet) { throw 'v0.22 blue lattice colour remains.' }
+            if (Select-String -Path $rootSource -SimpleMatch 'IM_COL32(3,10,15,72)' -Quiet) { throw 'Duplicate v0.22 board backdrop remains.' }
+            $tabAsset = Join-Path $env:GITHUB_WORKSPACE 'assets\ouroboros_tab_face_v023.png'
+            if ((Get-FileHash $tabAsset -Algorithm SHA256).Hash.ToLowerInvariant() -ne '813a002bb508c130ebff7718bdb976563cc545919b50dbfc1b06a83a1872bb2d') { throw 'v0.23 source tab asset hash mismatch.' }
+
+            Write-Host 'v0.23 open grid and forged held-state tabs preflight passed.'
+
+            # v0.24 is a focused in-game QA pass over the exact successful
+            # v0.23 source: Carolingia plaques with fixed hardware, complete
+            # lattice coverage, bare semantic enchantment runes, a larger
+            # no-flash native spell capture, aligned lore chrome, unclipped
+            # gold and a second-press restore for AUTO SORT.
+            $v24Payload = Join-Path $env:GITHUB_WORKSPACE 'patches\v024\ouroboros-v024-polish.patch.gz.b64'
+            $v24B64 = ((Get-Content $v24Payload -Raw) -replace '[^A-Za-z0-9+/=]', '')
+            if (-not $v24B64.StartsWith('H4sI')) { throw 'v0.24 payload is not a gzip/base64 stream.' }
+            if (($v24B64.Length % 4) -ne 0 -or $v24B64.Length -ne 13472) {
+              throw "Unexpected v0.24 payload length: $($v24B64.Length)."
+            }
+            $v24Gz = Join-Path $env:TEMP 'ouroboros-v024-polish.patch.gz'
+            $v24Patch = Join-Path $env:TEMP 'ouroboros-v024-polish.patch'
+            [IO.File]::WriteAllBytes($v24Gz, [Convert]::FromBase64String($v24B64))
+            $v24GzExpected = '99803661393ac616a1acc9dda29329a0fa2c769106e689a70364dbe74ea7e8e4'
+            $v24GzActual = (Get-FileHash $v24Gz -Algorithm SHA256).Hash.ToLowerInvariant()
+            if ($v24GzActual -ne $v24GzExpected) { throw "v0.24 gzip hash mismatch: $v24GzActual" }
+            $v24Input = [IO.File]::OpenRead($v24Gz)
+            try {
+              $v24Gzip = [IO.Compression.GZipStream]::new($v24Input, [IO.Compression.CompressionMode]::Decompress)
+              try {
+                $v24Output = [IO.File]::Create($v24Patch)
+                try { $v24Gzip.CopyTo($v24Output) } finally { $v24Output.Dispose() }
+              } finally { $v24Gzip.Dispose() }
+            } finally { $v24Input.Dispose() }
+            $v24Expected = 'dd17f6b781e310a4e20e78f475735521998c5b033e096722718e1c95ae391649'
+            $v24Actual = (Get-FileHash $v24Patch -Algorithm SHA256).Hash.ToLowerInvariant()
+            if ($v24Actual -ne $v24Expected) { throw "v0.24 patch hash mismatch: $v24Actual" }
+
+            & git apply --check --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v24Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.24 source preflight failed.' }
+            & git apply --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v24Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.24 patch failed after successful preflight.' }
+
+            foreach ($check in @('BoldFont("BACKPACK SPELLS SKILLS EFFECTS")','RasterTabBolt','ouroboros_tab_plate_v024.png')) {
+              if (-not (Select-String -Path $tabsSource,$rasterSource -SimpleMatch $check -Quiet)) { throw "Missing v0.24 tab feature: $check" }
+            }
+            foreach ($check in @('CanRestoreAutoSortActiveTab','ouroboros_enchantment_runes_v024.png','iconW = cell * (ouroboros ? 0.52f','RasterLoreFrame')) {
+              if (-not (Select-String -Path $gridSource -SimpleMatch $check -Quiet)) { throw "Missing v0.24 grid feature: $check" }
+            }
+            if (Select-String -Path $gridSource -SimpleMatch 'if (ouroboros) DrawTagPlate' -Quiet) { throw 'Framed Ouroboros enchantment badge remains.' }
+            if (-not (Select-String -Path $layoutSource -SimpleMatch 'kGridWidth = 1254.0f' -Quiet)) { throw 'Edge-to-edge v0.24 grid width missing.' }
+            foreach ($check in @('g_livePreviewSize, 1.55f','previewSide = 288.0f*s')) {
+              if (-not (Select-String -Path $pages -SimpleMatch $check -Quiet)) { throw "Missing v0.24 live spell preview feature: $check" }
+            }
+            foreach ($check in @('ouroboros_gold_coins_v024.png','ouroboros_sort_restore_v024.png','l.Map({128, 338')) {
+              if (-not (Select-String -Path $rootSource -SimpleMatch $check -Quiet)) { throw "Missing v0.24 root layout feature: $check" }
+            }
+
+            $assetHashes = @{
+              'ouroboros_enchantment_runes_v024.png' = '76b6188527b319cf87a1c059d41b84792180f40731956d9464a6ea23c1d5cbda'
+              'ouroboros_gold_coins_v024.png' = 'db0e81bde12210315b8a558fb06d6b81c5b20920e4a6d6884bb42c95cf313d6f'
+              'ouroboros_lore_frame_v024.png' = '2c4b79b42388f7ca7fa874888f5b813f7d24fce0b1ed7b0e57854009f1c38d7f'
+              'ouroboros_sort_restore_v024.png' = '96d33844cd72b34b8e46d404924f9ba02413cb6a4112e2270f8ae1f7ffdc497a'
+              'ouroboros_tab_bolt_v024.png' = '5f07a4c7d614c8e6033005157b4033fab3d82af6d21bbd31d02e44ea0c95e529'
+              'ouroboros_tab_plate_v024.png' = '5db223c7d125efbdcbe3087c7ff1eb1019f23826e64ad08c140a0a2a7f3c58d6'
+            }
+            foreach ($asset in $assetHashes.Keys) {
+              $assetPath = Join-Path $env:GITHUB_WORKSPACE "assets\$asset"
+              $actual = (Get-FileHash $assetPath -Algorithm SHA256).Hash.ToLowerInvariant()
+              if ($actual -ne $assetHashes[$asset]) { throw "v0.24 asset hash mismatch for ${asset}: $actual" }
+            }
+
+            Write-Host 'v0.24 inventory polish and reversible-sort preflight passed.'
+
+            # v0.25 keeps the approved plaque faces while replacing the small
+            # utility chrome: mounted Ouroboros-style tab feet, a restrained
+            # lower-left sort control, a complete 22x8 viewport and compact
+            # unframed semantic enchantment marks.
+            $v25Payload = Join-Path $env:GITHUB_WORKSPACE 'patches\v025\ouroboros-v025-ouroboros-controls.patch.gz.b64'
+            $v25B64 = ((Get-Content $v25Payload -Raw) -replace '[^A-Za-z0-9+/=]', '')
+            if (-not $v25B64.StartsWith('H4sI')) { throw 'v0.25 payload is not a gzip/base64 stream.' }
+            if (($v25B64.Length % 4) -ne 0 -or $v25B64.Length -ne 7392) {
+              throw "Unexpected v0.25 payload length: $($v25B64.Length)."
+            }
+            $v25Gz = Join-Path $env:TEMP 'ouroboros-v025-ouroboros-controls.patch.gz'
+            $v25Patch = Join-Path $env:TEMP 'ouroboros-v025-ouroboros-controls.patch'
+            [IO.File]::WriteAllBytes($v25Gz, [Convert]::FromBase64String($v25B64))
+            if ((Get-FileHash $v25Gz -Algorithm SHA256).Hash.ToLowerInvariant() -ne '2eb692c2461b545c24582e592e9b33ed9ce04a2fa57e27e5cfe85f7b5531dcef') {
+              throw 'v0.25 gzip hash mismatch.'
+            }
+            $v25Input = [IO.File]::OpenRead($v25Gz)
+            try {
+              $v25Gzip = [IO.Compression.GZipStream]::new($v25Input, [IO.Compression.CompressionMode]::Decompress)
+              try {
+                $v25Output = [IO.File]::Create($v25Patch)
+                try { $v25Gzip.CopyTo($v25Output) } finally { $v25Output.Dispose() }
+              } finally { $v25Gzip.Dispose() }
+            } finally { $v25Input.Dispose() }
+            if ((Get-FileHash $v25Patch -Algorithm SHA256).Hash.ToLowerInvariant() -ne 'ee8c773001751800d5da137a6142853ee9f68d6dc797274c475498d47f6480b3') {
+              throw 'v0.25 patch hash mismatch.'
+            }
+
+            & git apply --check --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v25Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.25 source preflight failed.' }
+            & git apply --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v25Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.25 patch failed after successful preflight.' }
+
+            foreach ($check in @('RasterTabMount','ouroboros_tab_mount_v025.png')) {
+              if (-not (Select-String -Path $tabsSource,$rasterSource -SimpleMatch $check -Quiet)) { throw "Missing v0.25 tab mount feature: $check" }
+            }
+            foreach ($check in @('DrawOuroborosSortButton','ouroboros_sort_button_v025.png','if (Theme::IsOuroborosLayout()) return 0.0f')) {
+              if (-not (Select-String -Path $rootSource -SimpleMatch $check -Quiet)) { throw "Missing v0.25 root control feature: $check" }
+            }
+            foreach ($check in @('l.grid = l.Map({128 + gridInset, 338, kGridCellWidth, 456})','kGridWidth = 1254.0f')) {
+              if (-not (Select-String -Path $layoutSource -SimpleMatch $check -Quiet)) { throw "Missing v0.25 full-grid geometry: $check" }
+            }
+            foreach ($check in @('DrawOuroborosEnchantmentGlyph','iconW = cell * (ouroboros ? 0.30f','IM_COL32(70, 137, 232, 250)')) {
+              if (-not (Select-String -Path $gridSource -SimpleMatch $check -Quiet)) { throw "Missing v0.25 enchantment simplification: $check" }
+            }
+            if (Select-String -Path $rootSource -SimpleMatch 'ouroboros_sort_restore_v024.png' -Quiet) { throw 'Old glowing v0.24 sort control remains wired.' }
+            $v25Assets = @{
+              'ouroboros_tab_mount_v025.png' = 'd2542bcc0b5c384920aa48374e1051c69db1f401c42ada42aaab761c989e4eb2'
+              'ouroboros_sort_button_v025.png' = '977006af69923cf1e6f19b690c2a7f1256f78e328ab32ec208eabaefe991dd66'
+            }
+            foreach ($asset in $v25Assets.Keys) {
+              $assetPath = Join-Path $env:GITHUB_WORKSPACE "assets\$asset"
+              $actual = (Get-FileHash $assetPath -Algorithm SHA256).Hash.ToLowerInvariant()
+              if ($actual -ne $v25Assets[$asset]) { throw "v0.25 asset hash mismatch for ${asset}: $actual" }
+            }
+
+            Write-Host 'v0.25 Ouroboros controls and complete-grid preflight passed.'
+
+            $v26B64 = ((Get-Content (Join-Path $env:GITHUB_WORKSPACE 'patches\v026\ouroboros-v026-alignment-sort.patch.gz.b64') -Raw) -replace '[^A-Za-z0-9+/=]', '')
+            if ($v26B64.Length -ne 13824 -or -not $v26B64.StartsWith('H4sI')) { throw 'v0.26 payload length/header mismatch.' }
+            $v26Gz = Join-Path $env:TEMP 'ouroboros-v026.patch.gz'
+            $v26Patch = Join-Path $env:TEMP 'ouroboros-v026.patch'
+            [IO.File]::WriteAllBytes($v26Gz, [Convert]::FromBase64String($v26B64))
+            if ((Get-FileHash $v26Gz -Algorithm SHA256).Hash.ToLowerInvariant() -ne 'b501451fcbfd4ee513f15376d1966cdd5cea1953fce35103c05d20bd11bb23c8') { throw 'v0.26 gzip hash mismatch.' }
+            $v26Input = [IO.File]::OpenRead($v26Gz)
+            try {
+              $v26Stream = [IO.Compression.GZipStream]::new($v26Input, [IO.Compression.CompressionMode]::Decompress)
+              try {
+                $v26Output = [IO.File]::Create($v26Patch)
+                try { $v26Stream.CopyTo($v26Output) } finally { $v26Output.Dispose() }
+              } finally { $v26Stream.Dispose() }
+            } finally { $v26Input.Dispose() }
+            if ((Get-FileHash $v26Patch -Algorithm SHA256).Hash.ToLowerInvariant() -ne 'bd61c868585d051277d74e2aa2d665a1662f62d81c5b199327a233aeb94a8099') { throw 'v0.26 patch hash mismatch.' }
+            & git apply --check --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v26Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.26 source preflight failed.' }
+            & git apply --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v26Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.26 patch failed after successful preflight.' }
+            foreach ($check in @('RasterContentFrame','ContentFrame(dl,innerLo,innerHi,true,22.0f)')) {
+              if (-not (Select-String -Path $rasterSource -SimpleMatch $check -Quiet)) { throw "Missing v0.26 frame fix: $check" }
+            }
+            if (-not (Select-String -Path $pages -SimpleMatch 'g_livePreviewSize, 3.5f' -Quiet)) { throw 'Missing enlarged live spell preview.' }
+            if (-not (Select-String -Path $gridSource -SimpleMatch 'GridSortPacking::Arrange' -Quiet)) { throw 'Missing grouped sort plan.' }
+            Write-Host 'v0.26 frame alignment and tidy-sort preflight passed.'
+
+
+            # v0.27 increment is based on the verified v0.26 source above.
+            $v27B64 = (Get-Content (Join-Path $env:GITHUB_WORKSPACE 'patches\v027\ouroboros-v027-perks-levelup.patch.gz.b64') -Raw).Trim()
+            $v27Bytes = [Convert]::FromBase64String($v27B64)
+            $v27Memory = [IO.MemoryStream]::new($v27Bytes)
+            $v27Patch = Join-Path $env:TEMP 'ouroboros-v027.patch'
+            try {
+              $v27Gzip = [IO.Compression.GZipStream]::new($v27Memory, [IO.Compression.CompressionMode]::Decompress)
+              try {
+                $v27Out = [IO.File]::Create($v27Patch)
+                try { $v27Gzip.CopyTo($v27Out) } finally { $v27Out.Dispose() }
+              } finally { $v27Gzip.Dispose() }
+            } finally { $v27Memory.Dispose() }
+            if ((Get-FileHash $v27Patch -Algorithm SHA256).Hash.ToLowerInvariant() -ne 'ceff42ee13d707ed49eadc8ac38a93d85c0951bd4a27d184f9b140cbf6830cfa') { throw 'v0.27 patch hash mismatch.' }
+            & git apply --check --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v27Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.27 source preflight failed.' }
+            & git apply --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v27Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.27 patch apply failed.' }
+            Write-Host 'v0.27 native progression and level-up controls applied.'
+
+
+            # v0.28 increment preserves the working v0.27 perk grants.
+            $v28B64 = (Get-Content (Join-Path $env:GITHUB_WORKSPACE 'patches\v028\ouroboros-v028-attributes-chrome.patch.gz.b64') -Raw).Trim()
+            $v28Memory = [IO.MemoryStream]::new([Convert]::FromBase64String($v28B64))
+            $v28Patch = Join-Path $env:TEMP 'ouroboros-v028.patch'
+            try {
+              $v28Gzip = [IO.Compression.GZipStream]::new($v28Memory, [IO.Compression.CompressionMode]::Decompress)
+              try {
+                $v28Out = [IO.File]::Create($v28Patch)
+                try { $v28Gzip.CopyTo($v28Out) } finally { $v28Out.Dispose() }
+              } finally { $v28Gzip.Dispose() }
+            } finally { $v28Memory.Dispose() }
+            if ((Get-FileHash $v28Patch -Algorithm SHA256).Hash.ToLowerInvariant() -ne '142796959fce04ce8940593da1263e5abb426ff4600c8e0500b9aeadd385b1d4') { throw 'v0.28 patch hash mismatch.' }
+            & git apply --check --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v28Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.28 source preflight failed.' }
+            & git apply --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v28Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.28 patch apply failed.' }
+            Write-Host 'v0.28 attribute transaction, rune chooser, rail bolts and glowing foreground controls applied.'
+
+
+            # v0.29 increment starts from the attribute flow confirmed in-game.
+            $v29B64 = (Get-Content (Join-Path $env:GITHUB_WORKSPACE 'patches\v029\ouroboros-v029-points-soft-glow.patch.gz.b64') -Raw).Trim()
+            $v29Memory = [IO.MemoryStream]::new([Convert]::FromBase64String($v29B64))
+            $v29Patch = Join-Path $env:TEMP 'ouroboros-v029.patch'
+            try {
+              $v29Gzip = [IO.Compression.GZipStream]::new($v29Memory, [IO.Compression.CompressionMode]::Decompress)
+              try {
+                $v29Out = [IO.File]::Create($v29Patch)
+                try { $v29Gzip.CopyTo($v29Out) } finally { $v29Out.Dispose() }
+              } finally { $v29Gzip.Dispose() }
+            } finally { $v29Memory.Dispose() }
+            if ((Get-FileHash $v29Patch -Algorithm SHA256).Hash.ToLowerInvariant() -ne '10bf81609d46deda26220dc0b0c6aabae2faf0b35ffc89c14a0be4dda51513f5') { throw 'v0.29 patch hash mismatch.' }
+            & git apply --check --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v29Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.29 source preflight failed.' }
+            & git apply --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v29Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.29 patch apply failed.' }
+            Write-Host 'v0.29 level-up point balance, Skills redirect, smooth glow and corner sort applied.'
+
+
+            # v0.30 increment removes the failed vanilla-menu dependency.
+            $v30B64 = (Get-Content (Join-Path $env:GITHUB_WORKSPACE 'patches\v030\ouroboros-v030-complete-progression.patch.gz.b64') -Raw).Trim()
+            $v30Memory = [IO.MemoryStream]::new([Convert]::FromBase64String($v30B64))
+            $v30Patch = Join-Path $env:TEMP 'ouroboros-v030.patch'
+            try {
+              $v30Gzip = [IO.Compression.GZipStream]::new($v30Memory, [IO.Compression.CompressionMode]::Decompress)
+              try {
+                $v30Out = [IO.File]::Create($v30Patch)
+                try { $v30Gzip.CopyTo($v30Out) } finally { $v30Out.Dispose() }
+              } finally { $v30Gzip.Dispose() }
+            } finally { $v30Memory.Dispose() }
+            if ((Get-FileHash $v30Patch -Algorithm SHA256).Hash.ToLowerInvariant() -ne 'cba839c466244939818667f00a9959b5203b3250c70085bfe3dda15d2907d9f9') { throw 'v0.30 patch hash mismatch.' }
+            & git apply --check --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v30Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.30 source preflight failed.' }
+            & git apply --ignore-space-change --whitespace=nowarn --directory=source/GridInventory/plugin $v30Patch
+            if ($LASTEXITCODE -ne 0) { throw 'v0.30 patch apply failed.' }
+            Write-Host 'v0.30 direct attribute claim, perk award and commit-time Skills routing applied.'
+            # Add a read-only, versioned menu-state export; no inventory behavior changes.
+            $bridgeSource = Join-Path $env:GITHUB_WORKSPACE 'OuroborosHUD-compat\GridMenuState.cpp'
+            Copy-Item $bridgeSource (Join-Path $src 'api\OuroborosHUDMenuState.cpp') -Force
+            $cmake = Join-Path $env:OUROBOROS_ROOT 'source\GridInventory\plugin\CMakeLists.txt'
+            Add-Content -LiteralPath $cmake -Encoding UTF8 -Value 'target_sources(GridInventory PRIVATE src/api/OuroborosHUDMenuState.cpp)'
+
+
+            $global:LASTEXITCODE = 0
+          } finally {
+            Pop-Location
+          }
+          exit 0
+
+      - name: Prepare compiler and vcpkg
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $vswhere = Join-Path ${env:ProgramFiles(x86)} 'Microsoft Visual Studio\Installer\vswhere.exe'
+          $vs = (& $vswhere -latest -products '*' -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath).Trim()
+          if (-not $vs) { throw 'Visual Studio 2022 C++ tools not found.' }
+          "VS_INSTANCE=$vs" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          & git -c core.longpaths=true clone --quiet https://github.com/microsoft/vcpkg.git $env:VCPKG_ROOT
+          if ($LASTEXITCODE -ne 0) { throw 'vcpkg clone failed.' }
+          & git -C $env:VCPKG_ROOT checkout --detach ddd0023b0eee70986e42ed49d9d4afb8098f212e
+          if ($LASTEXITCODE -ne 0) { throw 'vcpkg pin checkout failed.' }
+          & (Join-Path $env:VCPKG_ROOT 'bootstrap-vcpkg.bat') -disableMetrics
+          if ($LASTEXITCODE -ne 0) { throw 'vcpkg bootstrap failed.' }
+
+      - name: Build Ouroboros v0.30 GridInventory.dll and regression checks
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $toolchain = Join-Path $env:VCPKG_ROOT 'scripts\buildsystems\vcpkg.cmake'
+          $grid = 'C:\build-v017a\grid'
+          $gen = @('-G','Visual Studio 17 2022','-A','x64',"-DCMAKE_GENERATOR_INSTANCE=$env:VS_INSTANCE")
+          $src = Join-Path $env:OUROBOROS_ROOT 'source\GridInventory\plugin'
+          & cmake -S $src -B $grid @gen "-DCMAKE_TOOLCHAIN_FILE=$toolchain" '-DVCPKG_TARGET_TRIPLET=x64-windows-static' '-DENABLE_SKYRIM_SE=ON' '-DENABLE_SKYRIM_AE=OFF' '-DENABLE_SKYRIM_VR=OFF' '-DGI_CAPTURE_DIAG=OFF' '-DMOD_ROOT='
+          if ($LASTEXITCODE -ne 0) { throw 'GridInventory configure failed.' }
+          & cmake --build $grid --config Release --target GridInventory OuroborosPackingTests OuroborosProgressionTests OuroborosProgressionFlowTests --parallel 2
+          if ($LASTEXITCODE -ne 0) { throw 'GridInventory build failed.' }
+          & (Join-Path $grid 'Release\OuroborosPackingTests.exe')
+          if ($LASTEXITCODE -ne 0) { throw 'Ouroboros packing and layout tests failed.' }
+          & (Join-Path $grid 'Release\OuroborosProgressionTests.exe')
+          if ($LASTEXITCODE -ne 0) { throw 'Ouroboros progression tests failed.' }
+          & (Join-Path $grid 'Release\OuroborosProgressionFlowTests.exe')
+          if ($LASTEXITCODE -ne 0) { throw 'Ouroboros production progression flow tests failed.' }
+          $dll = Join-Path $grid 'Release\GridInventory.dll' 
+          if (-not (Test-Path $dll)) { throw 'GridInventory.dll was not produced.' }
+          if ((Get-Item $dll).Length -lt 100000) { throw 'GridInventory.dll is unexpectedly small.' }
+          "GRID_DLL=$dll" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Verify and prepare the native compatibility artifact
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $out = Join-Path $env:GITHUB_WORKSPACE 'hud-bridge-native'
+          New-Item -ItemType Directory -Path $out -Force | Out-Null
+          Copy-Item $env:GRID_DLL (Join-Path $out 'GridInventory.dll') -Force
+          $pdb = [IO.Path]::ChangeExtension($env:GRID_DLL, '.pdb')
+          if (Test-Path $pdb) { Copy-Item $pdb (Join-Path $out 'GridInventory.pdb') -Force }
+          $hash = (Get-FileHash $env:GRID_DLL -Algorithm SHA256).Hash.ToLowerInvariant()
+          Write-Host "HUD_BRIDGE_DLL_SHA256=$hash"
+          [ordered]@{sourceCommit=$env:GITHUB_SHA; baseline='Ouroboros GridInventory v0.30'; export='OuroborosHUD_GetMenuStateV1'; dllSHA256=$hash} | ConvertTo-Json | Set-Content (Join-Path $out 'build-info.json') -Encoding UTF8
+
+      - name: Upload HUD inventory bridge
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: Ouroboros-GridInventory-HUD-Bridge-v0.4
+          path: hud-bridge-native/*
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 6

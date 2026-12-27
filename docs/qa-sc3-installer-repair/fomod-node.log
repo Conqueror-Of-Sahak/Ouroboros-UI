@@ -1,0 +1,24 @@
+✔ FOMOD installs bars + dragon + crimson independently (8.169158ms)
+✔ FOMOD installs bars + dragon + crimson-silver independently (4.763009ms)
+✔ FOMOD installs bars + paladin + crimson independently (5.659282ms)
+✔ FOMOD installs bars + paladin + crimson-silver independently (4.834861ms)
+✔ FOMOD installs bars + kawa + crimson independently (7.095462ms)
+✔ FOMOD installs bars + kawa + crimson-silver independently (3.48499ms)
+✔ FOMOD installs orb + dragon + crimson independently (3.156803ms)
+✔ FOMOD installs orb + dragon + crimson-silver independently (2.922528ms)
+✔ FOMOD installs orb + paladin + crimson independently (4.245955ms)
+✔ FOMOD installs orb + paladin + crimson-silver independently (5.703981ms)
+✔ FOMOD installs orb + kawa + crimson independently (4.064312ms)
+✔ FOMOD installs orb + kawa + crimson-silver independently (3.392945ms)
+✔ base settings retain the recommended bars + dragon + crimson defaults (1.211652ms)
+✔ reselecting layout preserves the selected artwork (0.890563ms)
+✔ reselecting artwork preserves the selected layout (0.955271ms)
+✔ reselecting material preserves both HUD choices and custom settings (1.051189ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 188.567395

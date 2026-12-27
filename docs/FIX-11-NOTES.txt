@@ -1,0 +1,9 @@
+UI FIX 11 - includes all earlier fixes
+
+Ouroboros Carolingia now covers inventory tabs, character stats,
+item details, capacity text and all loading-screen text.
+The supplied font is bundled; missing glyphs retain fallback support.
+
+Preview checked at desktop and phone sizes. Controller tests passed.
+The loading controller is compiled. GridInventory rebuilds on Windows.
+In-game verification remains.

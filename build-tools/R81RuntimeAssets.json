@@ -1,0 +1,81 @@
+{
+  "revision": 81,
+  "note": "Legacy-compatible compiled menu artwork and controller. Refresh only after a successful authoring build; native/package builds verify these hashes without changing them.",
+  "files": [
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/ash-silver.swf",
+      "bytes": 2588132,
+      "sha256": "75f67ad1be677f772347ea971443a6f7ef068a856a6a092da66ae273480b9d54"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf",
+      "bytes": 181649,
+      "sha256": "6ecdb9f21cccc6c5cf694128d2863ae37194e2b40aeaeebbf87c1e2ae2221135"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/auxiliary-chrome.swf",
+      "bytes": 2838789,
+      "sha256": "3d74db3c79be304cdf43b55900287dc856d14069c787174e9d6ab3de1864830d"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/menu-assets.swf",
+      "bytes": 3285687,
+      "sha256": "c5e4ecc2f55c38e2847d7d5d63b872a6a15baca5613788adc4194d2c29d09879"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/menu-material.swf",
+      "bytes": 2577840,
+      "sha256": "ef4f56c46cf328d5f05faabfc96dd32bab36c17aa1ea6ceaa42da9554f26d51e"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-brotherhood.swf",
+      "bytes": 3463820,
+      "sha256": "614ec0a5ec18816000fafb7e3b7f583ed572a96422302c7f25fee76d6ccd86cf"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-civilwar.swf",
+      "bytes": 3303544,
+      "sha256": "bd10c95e43a73b8674281f098fc1a1fca7df3c89d8d9cbee1386cc3da9d60120"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-college.swf",
+      "bytes": 3622071,
+      "sha256": "adb0c3ee042bacb6bd38edc4fb279a129af18812a274465991fafc4fd9cf7f4e"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-companions.swf",
+      "bytes": 3869931,
+      "sha256": "a5bd4cd3ac07a870c14b6efc4ec4eb1876920c9545ebd6be44c159c9b0767d9f"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-daedric.swf",
+      "bytes": 3257498,
+      "sha256": "c6814a7a533a93aba222c37d9402185cc521508349f5d6ef6e9574722fd49b0a"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-dawnguard.swf",
+      "bytes": 3700876,
+      "sha256": "5c483faf133092f23076996eb77e027e502729dd754acaceefcec6827ba44d4f"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-dragonborn.swf",
+      "bytes": 3324585,
+      "sha256": "ce05877ac21a523cf5a0f638de8cc4e4a1fc1cb2fe7ead39624ce3d966939b5c"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-main.swf",
+      "bytes": 3655017,
+      "sha256": "95c0f86eb92de410cfd39ca02216fd430dfcc560cc044904183b279a98a14cc4"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-side.swf",
+      "bytes": 3818259,
+      "sha256": "83a31db558abebe25a6dfba0e49df227387dab73005c0b9d3c74b53bb4123d86"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-thieves.swf",
+      "bytes": 3323473,
+      "sha256": "d937b241c5b00c10e858a9302a38fde3485aa301861bdf02fa6e0c2819b2b35b"
+    }
+  ]
+}

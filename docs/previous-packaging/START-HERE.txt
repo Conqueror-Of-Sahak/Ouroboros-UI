@@ -1,0 +1,44 @@
+CRIMSON RELIC OUROBOROS — UI FIX 33 / 2K
+Skyrim SE/AE 1.6.1170 • Windows native build required
+
+BUILD AND INSTALL
+1. Extract the complete kit to F:\Ouroboros-Fix33, or overlay your existing
+   build-kit folder on F: and keep its .build cache. If the download is split,
+   keep every numbered part together and extract the first part with 7-Zip.
+2. Run RUN-ME.bat. The console stays open. The builder compiles OuroborosHUD,
+   GridInventory and OuroborosDialogue with the matching current sources.
+3. Install dist\Ouroboros_UI_AIO_v0.1_UI_Fix_33_FOMOD.zip with MO2.
+   The source kit itself is not an MO2 mod.
+4. Replace the older complete Crimson AIO package. Disable older standalone
+   Crimson runtime hotfixes so their scripts/art cannot overwrite this build.
+   Keep unrelated dependencies and mods as before.
+5. Choose HUD layout, character and material independently: Crystal Bars or
+   Orb; Dragon, Paladin or Kawa; Crimson (default) or CRIMSON SILVER.
+6. Restart Skyrim. OuroborosHUD.log should report native 0.4.16 and
+   frontend 0.4.16-ui-fix33.
+
+2K ART
+Owned static raster artwork uses a 2048-pixel maximum edge, retaining aspect
+and logical layout dimensions. Fonts and vector geometry stay resolution
+independent. Game models, item previews and dynamic potion captures retain
+their own renderers. The potion housing is the menu material/design reference.
+Native static-art uploads retain the display-density limit added in Fix32.
+
+PERFORMANCE CHECK
+Fix32's native queue limits, cached focus state and latest-frame delivery are
+retained. A new native build is required to get those changes if upgrading
+from Fix31. No measured in-game FPS improvement is claimed by this source kit.
+[Layout] PerformanceLog=1 in OuroborosHUD.ini records stage summaries.
+Compare the same scene/save/settings with the previous Hitch Hunter capture;
+then set PerformanceLog=0 if you no longer need the diagnostics.
+
+PREVIEW
+Open preview\Ouroboros_Fix_33_Preview.html with its adjacent assets.
+The included inventory, HUD and menu previews use sample data. They do not
+verify Skyrim controls, runtime color/lighting, compatibility or performance.
+
+VALIDATION LIMIT
+Windows DLL compilation and Skyrim verification are required. This environment
+cannot execute either. The historical Fix32 investigation remains in
+docs\FIX-32-RUNTIME-AUDIT.txt; Fix33 changes are recorded separately so older
+findings are not confused with verification of this revision.

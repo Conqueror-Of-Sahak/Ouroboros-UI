@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "reviewedAtUTC": "2026-11-13T22:49:41.578864+00:00",
+  "method": "Assistant visual review of the final source-rendered PNGs",
+  "browserRendered": false,
+  "skyrimTested": false,
+  "checks": [
+    "Confirmed6807 left grid, central character/equipment and far-right stats with separate identity",
+    "All five frame identities and coloured gems retained with proportional corners",
+    "Short cards materially smaller than long cards without smaller type",
+    "No internal tooltip divider lines or empty reserved sections",
+    "Moderate hover remains in the central character bay",
+    "Long-content end lines stay clear of the bottom ornaments"
+  ],
+  "images": [
+    {
+      "path": "docs/qa-r79/static-inventory-layout.png",
+      "sha256": "afe3dd2aaf42cb9d22ee59d07d76aacf75908ad9eda272fcb516b7c9d28877ad",
+      "bytes": 2416397
+    },
+    {
+      "path": "docs/qa-r79/static-tooltip-content.png",
+      "sha256": "edcc6bc849b9f99015cd6530a486eee11aaaf7b180b3ac76485d74e7f8a47123",
+      "bytes": 1141794
+    },
+    {
+      "path": "docs/qa-r79/static-tooltip-scroll-end.png",
+      "sha256": "3bc2dfad00e202e762f90d48428b4095c75bf237e8d03d61fa3792b80e4327d0",
+      "bytes": 1054202
+    }
+  ]
+}

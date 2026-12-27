@@ -1,0 +1,30 @@
+{
+  "label": "Static source layout; sample content; not a browser or Skyrim capture",
+  "sourceSha256": {
+    "authoring/record_menu_review_r79.cjs": "dacd49795b7608384cc13968d40c573628d9b72b98eb9bea99613ed79c0b4fca",
+    "authoring/render_menu_review_r79.py": "40688b357cccb592fc8c9744878fdb5fbe5ee4790f65e500ce71962fd32574a8",
+    "authoring/theme/OuroborosBookSpread79.as": "3831e22c90705bb6dbed2be3a85c772863d5c6679dd379ac920dcb2690237366",
+    "authoring/theme/OuroborosConceptWorld62.as": "3f10d27923769c181b6536ba9ec806d992c9400218698f447f7dfc023e9b7e6c",
+    "authoring/theme/OuroborosConceptSystem62.as": "1559326285e7e649dd10fca550f5c32ba78da9a329e0760e6b7444e3de3999e8",
+    "authoring/shared-menu-layout-r79.json": "50e44b60eaf86615f909e406e72560ae739585906382d98e5baafedc19e737d0",
+    "authoring/approved-inventory-layout-r79.json": "055f4005c2480a907441b9055bc08c9b6260e501eec1af2ff77c0b69ecf0395a",
+    "PC-Preview/concept-inventory-r62.js": "7fb649b8b53d6220606f6c573a2a733ba2b8664d4af2969ccbf5ec9f7a12481f",
+    "PC-Preview/nordic-frame-r71.js": "8ec578d6d4fed477e93869953e4c1c8d2c011d0cdccf61fe41618739e4ac8dde",
+    "PC-Preview/concept-system-r62.js": "8b40ca7e2805131a756b314a8959f18a0e5a30c58b5f9e9ace90c9a043fdbcbf",
+    "PC-Preview/concept-world-r62.js": "0d7ecf892fe03937347ea3fc67efbf39dcd296d5f3633fa5b73db657d156db64",
+    "PC-Preview/concept-world-r62.css": "ae91c1e658be50b17f87af95f320e1eb84ea3cae9b42605cc1b064ffba788643"
+  },
+  "assets": {
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/inventory-world-r75.png": "ab0f36ce1a3cf140caa9927850fc9dbdf33822f1189003859dcc4c0a2ff85972",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/approved-outer-frame.png": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/approved-inventory-reference.png": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png": "64be7d8e3a1f49c6d5e15caa7b684e7ae767e86ade390900ae58ff8c3fdf64f4"
+  },
+  "pngSha256": "7aa9ccc71a93405f33a54196a4f6c362306939c8501ed06d9932de77e507d923",
+  "sourcesChangedDuringRender": [],
+  "route": "journal",
+  "dimensions": [
+    2560,
+    1440
+  ]
+}

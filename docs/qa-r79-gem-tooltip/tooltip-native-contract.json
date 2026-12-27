@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "scope": "Compiled actual Prepare, Ground, Text and Paint against production gem-frame geometry and live content headers with draw recorders",
+  "sources": {
+    "native/GridInventory/src/ui/OuroborosItemTooltip.cpp": "e454a270e9fa9bc0ff55d9de0795fab8f3aa2779f337f28e475f28403072a756",
+    "native/GridInventory/src/ui/OuroborosGemTooltipFrames79.h": "a994f6bbf89d03000e406732133486948c35891a911c41ecaf3770edab730822",
+    "native/GridInventory/src/ui/OuroborosTooltipContent79.h": "fccc6635129e1c3364653a109a2d7a7537aa929f1df1be823d9c10715d200646",
+    "native/GridInventory/src/ui/OuroborosTooltipLayout.h": "6c5f004df81ce2d54a50011fa2f9dd532181b769318d5ae16cb589b6b3e631f6",
+    "native/GridInventory/src/ui/OuroborosTooltipStyle79.h": "e2f78a6222bed813c89e99ad0d04d8afbc8537173366318ada5d96f43ee31f8f"
+  },
+  "output": "270 actual tooltip Prepare/Ground/Text/Paint cases: approved gem frames, bounded UVs, centered title with one divider before identity, aligned values, conditional metadata, shrinking short cards, empty/valueless-field suppression, fixed-size wrapped scroll text, details model ordering and missing-texture handling passed.",
+  "gameTested": false,
+  "gpuRendered": false
+}

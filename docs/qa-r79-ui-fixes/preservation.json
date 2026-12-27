@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "protectedHudFiles": 175,
+  "changedHudFiles": 0,
+  "existingRasterFiles": 1952,
+  "changedRasterFiles": 0,
+  "sourceAtlasSha256": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+  "sourceAtlasSize": [
+    1585,
+    992
+  ],
+  "artworkRepainted": false,
+  "baseline": "Delivered R79 all-2K version3 five-part archives",
+  "note": "Original approved reference now supplies inventory chrome and shared tabs/tooltips; unrelated replacement art remains archived, not active."
+}

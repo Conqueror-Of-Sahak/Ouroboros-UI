@@ -1,0 +1,21 @@
+const assert=require('node:assert/strict'),fs=require('fs'),path=require('path'),{pathToFileURL}=require('url'),{chromium}=require('playwright');
+const [root,chrome,out]=process.argv.slice(2);
+(async()=>{fs.mkdirSync(out,{recursive:true});const browser=await chromium.launch({executablePath:chrome,args:['--no-sandbox','--no-zygote','--disable-dev-shm-usage','--disable-gpu']});try{
+ const p=await browser.newPage({viewport:{width:1800,height:1200}}),errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.addInitScript(()=>{window.testPads36=[];Object.defineProperty(navigator,'getGamepads',{value:()=>testPads36})});
+ await p.goto(pathToFileURL(path.join(root,'PC-Preview/Ouroboros_Ultra_Silver_Fix62_PC_Preview.html')).href+'?scene=main');await p.waitForFunction(()=>window.__previewDelivery?.ready);
+ const freeze=async ms=>{await p.evaluate(ms=>{OuroborosAudioPreview.titleClock=()=>({status:2,ms});OuroborosTitle17.seek(ms)},ms);await p.waitForTimeout(100)};
+ await freeze(0);assert(await p.locator('#titleBrand36').isHidden());assert(await p.locator('#titlePrompt17').isHidden());
+ await p.locator('#screen').screenshot({path:path.join(out,'R36-Title-Before-Reveal.png')});
+ await freeze(4000);assert(await p.locator('#titleBrand36').isHidden());assert(await p.locator('#titlePrompt17').isHidden());assert.equal(await p.locator('#titleLetters17').evaluate(n=>n.style.filter),'');
+ await freeze(4600);assert(await p.locator('#titleBrand36').isVisible());assert((await p.locator('#titleBrand36').evaluate(n=>n.style.filter)).includes('title-brand-r36'));assert(await p.locator('#titlePrompt17').isHidden());
+ await freeze(5300);assert.equal(await p.locator('#titleBrand36').evaluate(n=>n.style.filter),'');assert(await p.locator('#titlePrompt17').isHidden());
+ await freeze(6000);assert.equal(await p.locator('#titlePrompt17').innerText(),'Press a key to start');
+ await p.evaluate(()=>{testPads36=[{index:0,connected:true,mapping:'standard',buttons:Array.from({length:17},()=>({pressed:false,value:0})),axes:[0,0,0,0]}]});await p.waitForFunction(()=>document.querySelector('#titlePrompt17').textContent==='Press A to start');
+ await p.locator('#screen').screenshot({path:path.join(out,'R36-Press-A.png')});
+ await p.selectOption('#promptMode','keyboard');await p.waitForFunction(()=>document.querySelector('#titlePrompt17').textContent==='Press a key to start');
+ await p.evaluate(()=>testPads36=[]);await p.selectOption('#promptMode','gamepad');await p.waitForFunction(()=>document.querySelector('#titlePrompt17').textContent==='Press A to start');
+ await p.mouse.move(1100,500);assert.equal(await p.locator('#promptMode').inputValue(),'gamepad');
+ await p.keyboard.press('Enter');await p.waitForFunction(()=>OuroborosTitle17.state.phase==='menu');assert(await p.locator('#titleReference35').isHidden());
+ assert.deepEqual(errors,[]);fs.writeFileSync(path.join(out,'title-browser.json'),JSON.stringify({revision:'R36',sequence_ms:{skyrim:4000,ouroboros:[4000,5200],prompt:6000},auto_connected_pad:true,manual_keyboard_override:true,manual_gamepad_without_pad:true,title_handoff:true,errors},null,2));console.log('PASS R36 title ordering, connected gamepad, manual overrides and handoff');
+}finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});

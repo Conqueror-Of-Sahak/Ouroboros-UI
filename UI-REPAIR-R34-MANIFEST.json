@@ -1,0 +1,2484 @@
+{
+  "revision": "R34",
+  "base": "Complete Ouroboros R23 source kit; R25-R33 updates included cumulatively",
+  "source_only": true,
+  "native_windows_built": false,
+  "skyrim_tested": false,
+  "native_rebuild_required": true,
+  "cleanup": "RUN-ME.bat applies build-tools/RetiredAssets-R20.json",
+  "retired_files": [
+    "PC-Preview/audio/main_menu.wav",
+    "PC-Preview/preview-assets/0d10949b1b12245173713413.svg",
+    "PC-Preview/preview-assets/2fae3222999800b128c9b3cc.svg",
+    "PC-Preview/preview-assets/42cfdd0d7c61bf72e1cefdf2.svg",
+    "PC-Preview/preview-assets/4959fbdd25692372280068b4.svg",
+    "PC-Preview/preview-assets/505e07611e81a431d1e687fe.svg",
+    "PC-Preview/preview-assets/5a7b0982f1fac97ff14a6a1e.svg",
+    "PC-Preview/preview-assets/60b7367d5298be57f5310cbe.png",
+    "PC-Preview/preview-assets/6476060e18aad25e5816abd6.png",
+    "PC-Preview/preview-assets/6b855b16e681ded58b61d23a.png",
+    "PC-Preview/preview-assets/8618c89a51164f34379133cc.svg",
+    "PC-Preview/preview-assets/95052ba93a5774af623c9460.svg",
+    "PC-Preview/preview-assets/9a6fb58b274b670289fff2b9.svg",
+    "PC-Preview/preview-assets/a2ea431eec63c5c07614e957.svg",
+    "PC-Preview/preview-assets/a4c7419563e18e7ac5c38ac4.svg",
+    "PC-Preview/preview-assets/aa75020d110db2902e7f45a5.svg",
+    "PC-Preview/preview-assets/b043616deaf5038530df9a53.png",
+    "PC-Preview/preview-assets/c67689b268a704f32673d9ca.svg",
+    "PC-Preview/preview-assets/db51ee467ef63a8e4598f62a.svg",
+    "PC-Preview/preview-assets/dbdfedbde8e3d4f4923c0215.svg",
+    "PC-Preview/preview-assets/e89708fdf1bb98f313a21c6e.svg",
+    "PC-Preview/preview-assets/f2a054606987d51c622af934.svg",
+    "PC-Preview/preview-assets/fbd917a52dc7efe8c357a997.svg",
+    "authoring/control-art-r22/Crimson-ouroboros_housing_bottom_joined_r22.svg",
+    "authoring/control-art-r22/Crimson-ouroboros_housing_footer_return_r22.svg",
+    "authoring/control-art-r22/Crimson-ouroboros_housing_top_joined_r22.svg",
+    "authoring/control-art-r22/Silver-ouroboros_housing_bottom_joined_r22.svg",
+    "authoring/control-art-r22/Silver-ouroboros_housing_footer_return_r22.svg",
+    "authoring/control-art-r22/Silver-ouroboros_housing_top_joined_r22.svg",
+    "authoring/control-art-r22/Ultra_Silver-ouroboros_housing_bottom_joined_r22.svg",
+    "authoring/control-art-r22/Ultra_Silver-ouroboros_housing_footer_return_r22.svg",
+    "authoring/control-art-r22/Ultra_Silver-ouroboros_housing_top_joined_r22.svg",
+    "authoring/theme/OuroborosFit52Down.as",
+    "authoring/theme/OuroborosFit52Up.as",
+    "installer/options/material-crimson-silver/Interface/Ouroboros/scroll_down.swf",
+    "installer/options/material-crimson-silver/Interface/Ouroboros/scroll_up.swf",
+    "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_down_v036.png",
+    "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_up_v036.png",
+    "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_control_border_r21.png",
+    "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_scroll_down_v036.png",
+    "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_scroll_up_v036.png",
+    "installer/options/material-ultra-silver/Interface/Ouroboros/scroll_down.swf",
+    "installer/options/material-ultra-silver/Interface/Ouroboros/scroll_up.swf",
+    "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_down_v036.png",
+    "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_up_v036.png",
+    "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_control_border_r21.png",
+    "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_control_border_r21.png.tmp",
+    "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_scroll_down_v036.png",
+    "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_scroll_up_v036.png",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_control_border_r21.png",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_scroll_down_v036.png",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_scroll_up_v036.png",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/scroll_down.swf",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/scroll_up.swf",
+    "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_down_v036.png",
+    "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_up_v036.png"
+  ],
+  "files": [
+    {
+      "path": "Build-AIO.ps1",
+      "size": 16600,
+      "sha256": "e6e7530854fe4ec6bd65ed7aad2896967f659f9ff681b3f4cc77a52515711dc1"
+    },
+    {
+      "path": "FILL-FOG-R26-MANIFEST.json",
+      "size": 53668,
+      "sha256": "9800b88951403ece57b95490377e2b72e7cb787e24d9b8f2be7ab518e64e5d1a"
+    },
+    {
+      "path": "HOOKED-FRAMES-R25-MANIFEST.json",
+      "size": 50249,
+      "sha256": "b78964fcf66ce273a6fa95b5c97035d2b0a7267b4778eba74a4d8ae5d3147f62"
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Crimson_Fix42_PC_Preview.html",
+      "size": 5886170,
+      "sha256": "9c6c611f5b89cd9564d519defd01b211f3910b62563940e1644ab6cadac48fda"
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Crimson_Fix60_R1_PC_Preview.html",
+      "size": 5886170,
+      "sha256": "9c6c611f5b89cd9564d519defd01b211f3910b62563940e1644ab6cadac48fda"
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Crimson_Fix61_PC_Preview.html",
+      "size": 5886170,
+      "sha256": "9c6c611f5b89cd9564d519defd01b211f3910b62563940e1644ab6cadac48fda"
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Crimson_Fix62_PC_Preview.html",
+      "size": 7558482,
+      "sha256": "a8bd4b1d975abf7b046314bcc84f1c1ac39a4302eafc70aafc8ef49933ef1a76"
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Silver_Fix42_PC_Preview.html",
+      "size": 6028782,
+      "sha256": "22c9d83a1576d7f9334e53833700bceecf174e6364321367c4694f88c28ac3d2"
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Silver_Fix60_R1_PC_Preview.html",
+      "size": 6028782,
+      "sha256": "22c9d83a1576d7f9334e53833700bceecf174e6364321367c4694f88c28ac3d2"
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Silver_Fix61_PC_Preview.html",
+      "size": 6028782,
+      "sha256": "22c9d83a1576d7f9334e53833700bceecf174e6364321367c4694f88c28ac3d2"
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Silver_Fix62_PC_Preview.html",
+      "size": 7701105,
+      "sha256": "42594ecce5eb1ce58719de20e071e13e9b804e309dce0c05c73c792b8e3cc11e"
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Ultra_Silver_Fix62_PC_Preview.html",
+      "size": 8001983,
+      "sha256": "5ec770dd496a88be1a5f7e3b710cc6c2c72c038000690cd74bc3e0def5077a0d"
+    },
+    {
+      "path": "PC-Preview/READ-ME.txt",
+      "size": 772,
+      "sha256": "6390b5c6e273767b5788e10a82c6d0120afa9ae4d0853973a17b77e655d2d639"
+    },
+    {
+      "path": "PC-Preview/START.html",
+      "size": 1438,
+      "sha256": "549fdbc8b00d0d7ed83de2fd76add644d911beda89409ede25f2b85b777e003e"
+    },
+    {
+      "path": "PC-Preview/compass-r30.js",
+      "size": 1620,
+      "sha256": "c3d5dab5f4672300dbf395849c08f09d152b5c8f20b45bae6ba318aa16fe20c7"
+    },
+    {
+      "path": "PC-Preview/control-focus-r27.js",
+      "size": 2729,
+      "sha256": "46753800da946c600f9d3cbce7a6eff27a8286d31c51f5354a8d3ed8b276be0c"
+    },
+    {
+      "path": "PC-Preview/control-motion-r30.js",
+      "size": 2781,
+      "sha256": "fc924537734a583d998103c76ec07734c5952d0513d4eb615988906913280d11"
+    },
+    {
+      "path": "PC-Preview/equipment-art-r31.js",
+      "size": 2768,
+      "sha256": "d1e236174942b19e564e5e7a8c93f3c84620fe1537d348a3f663fb6451cf2ba1"
+    },
+    {
+      "path": "PC-Preview/fitted-art52.js",
+      "size": 5054,
+      "sha256": "b2a5a559e24ed953eab7c2a80c8c7c52fc420f373c5784dbdded34ade8d9e1c7"
+    },
+    {
+      "path": "PC-Preview/fix42-audio.js",
+      "size": 8661,
+      "sha256": "16670ccb45c4d46adef4530ab199a01728d6475e81957d7e391e166ae43258e5"
+    },
+    {
+      "path": "PC-Preview/fix42-magic.js",
+      "size": 21658,
+      "sha256": "ce6142a884b45906ff6d49db7fd9efe47f09bf3877ff9674eb12db4e8fdd6762"
+    },
+    {
+      "path": "PC-Preview/fix42-preview.js",
+      "size": 10165,
+      "sha256": "5191ed18c1006ae7b54450c84378ac5efbc6aa210402d9446b659878b86b06f3"
+    },
+    {
+      "path": "PC-Preview/fix42-quests.js",
+      "size": 5470,
+      "sha256": "5ced900f3731b93ba40e196209cf8e371c676f908d38526acb72b8ce73cfa2bb"
+    },
+    {
+      "path": "PC-Preview/fix43-party.js",
+      "size": 12385,
+      "sha256": "cef7525a37ef53ce2df65fdf28fd7f6472fa172eda8a56f9f1d00338ee544a0c"
+    },
+    {
+      "path": "PC-Preview/fix46-controls.js",
+      "size": 10628,
+      "sha256": "b61c6787665803c24be43e6b7013156c454273bfa91355d603d2ca789d6b8ef8"
+    },
+    {
+      "path": "PC-Preview/fix47-surfaces.js",
+      "size": 7653,
+      "sha256": "3b54a537cae35b4a7eacdea5370fd0aa6f19014bd9b8ca0705a9b91dedb380d8"
+    },
+    {
+      "path": "PC-Preview/fix48-loading-selection.js",
+      "size": 11635,
+      "sha256": "9ea9bd0f7ccc2fb5e00f3271ba9502738008beb77e7580884661b38f6b2833a7"
+    },
+    {
+      "path": "PC-Preview/fix51-quests.js",
+      "size": 2439,
+      "sha256": "c9bf1a0c3fe0f706507b380b8bbfaecf0c33a1040c72de83c8ef45bc6197d733"
+    },
+    {
+      "path": "PC-Preview/fix60-main-menu.js",
+      "size": 4491,
+      "sha256": "4cb37fb878d6da1f460bab9152befd4fb25bf7a02c38f4dbffa2020047a62218"
+    },
+    {
+      "path": "PC-Preview/fix61-magic.js",
+      "size": 37262,
+      "sha256": "d8a047dca0d19d50b8acf3c9d2646e7eda51d21bb8128a8f37e7efa15317d267"
+    },
+    {
+      "path": "PC-Preview/fix61-preview-launch.js",
+      "size": 1727,
+      "sha256": "42a0d3fffe8b9b1c5111840fe135653973521ffe21d3a2c3036404d0a35c4e4e"
+    },
+    {
+      "path": "PC-Preview/fix61-tabs.js",
+      "size": 4028,
+      "sha256": "bc9760ca0a4afdfc118aa7b9e5a923bf0b0caf3ea223a24019740814ee5b313a"
+    },
+    {
+      "path": "PC-Preview/fix62-component-fit.js",
+      "size": 6720,
+      "sha256": "6979463be31974b3ee09e2686976862886df3d7341b10ee76ced854aaf73ace7"
+    },
+    {
+      "path": "PC-Preview/fix62-crystal.js",
+      "size": 7166,
+      "sha256": "ffdae8902919453ccea5aa58511ab566e26a5183f5e9b1c8cc47d26e843fc250"
+    },
+    {
+      "path": "PC-Preview/fix62-fog-morph.js",
+      "size": 18851,
+      "sha256": "aa099e5d5f5daf4325e86257a6bdb8f066ab0a62cd37240f1eb855ff9914a047"
+    },
+    {
+      "path": "PC-Preview/fix62-tab-water.js",
+      "size": 8542,
+      "sha256": "7e2df8c485bf1308cae821a0a74359b3c2f8e2c780fcdf6bdd1a81eeb3164eb0"
+    },
+    {
+      "path": "PC-Preview/inventory-frames-r31.js",
+      "size": 6640,
+      "sha256": "bf81ae4e8a5d99aa0a6a8b8fdcb7be6f0a387cb273ad5e74e445b1935652bb01"
+    },
+    {
+      "path": "PC-Preview/loading-sunlight-spec-r11.js",
+      "size": 1056609,
+      "sha256": "12fc5f85b0040232aec5829c74585cb6b74acc07a36ee2999e5004a2129ace8b"
+    },
+    {
+      "path": "PC-Preview/main-buttons-config-r14.js",
+      "size": 27625,
+      "sha256": "5bf9eea3fb2a93653d495d51c949ce42748c29de734ddc652f9edb83dc71e317"
+    },
+    {
+      "path": "PC-Preview/main-buttons-renderer-r14.js",
+      "size": 4771,
+      "sha256": "7278f58bac6290660b02de307b4b7dd6b2898605ccac386bd811fd106ca2e61a"
+    },
+    {
+      "path": "PC-Preview/main-sunlight-r14.js",
+      "size": 9519,
+      "sha256": "331f70508c99894fd336e193eb9eab513f7bdde1cbea1b589936af1e374a96c2"
+    },
+    {
+      "path": "PC-Preview/preview-assets/4ed729dbfabe7f4b36872674.svg",
+      "size": 634290,
+      "sha256": "4ed729dbfabe7f4b36872674b6f1b0842ad159bb078309b98ec7287a75ccdb9d"
+    },
+    {
+      "path": "PC-Preview/preview-assets/78754c59ef881d533b3aa2c4.svg",
+      "size": 628794,
+      "sha256": "78754c59ef881d533b3aa2c464ceefb653e52621bba0c8c14f352c789bb78cea"
+    },
+    {
+      "path": "PC-Preview/preview-assets/7fac93e41ea7fa4ac2711db7.svg",
+      "size": 633667,
+      "sha256": "7fac93e41ea7fa4ac2711db7bcd397bac9b52030f982c233af9099502b198d17"
+    },
+    {
+      "path": "PC-Preview/preview-assets/88bd91b96148532c519a3316.svg",
+      "size": 627590,
+      "sha256": "88bd91b96148532c519a33163973c0066e00dffd205f47b030d13a796a48c095"
+    },
+    {
+      "path": "PC-Preview/preview-assets/935855fdfc218a15157c03a1.svg",
+      "size": 628171,
+      "sha256": "935855fdfc218a15157c03a1310ad62f441e131b37dd59e165f1b9a1ca14808f"
+    },
+    {
+      "path": "PC-Preview/preview-assets/a868648a260d10815b2a45d7.svg",
+      "size": 636979,
+      "sha256": "a868648a260d10815b2a45d76742f8d3aad1af0316c63453e794b3c049790626"
+    },
+    {
+      "path": "PC-Preview/preview-assets/c2d6bf028e3af718c5be9e36.svg",
+      "size": 633086,
+      "sha256": "c2d6bf028e3af718c5be9e363ba33262f55bccbe5538ec1cdf590976d56595f2"
+    },
+    {
+      "path": "PC-Preview/preview-assets/c9899ad53b845349358aed85.svg",
+      "size": 636398,
+      "sha256": "c9899ad53b845349358aed85ffabda54411589603c63975be6bcf6e5afec939e"
+    },
+    {
+      "path": "PC-Preview/preview-assets/eb3baae4a568ad6dc2147dc8.svg",
+      "size": 637602,
+      "sha256": "eb3baae4a568ad6dc2147dc882ea42e592b7bd633b92981a0c2dd29ff8a36fb3"
+    },
+    {
+      "path": "PC-Preview/preview-assets/reference-r34/inventory.png",
+      "size": 376816,
+      "sha256": "2e56b3a4ab74086634105e034bb3162fede649f3059adfeb1024082b958a09d1"
+    },
+    {
+      "path": "PC-Preview/preview-assets/reference-r34/magic.png",
+      "size": 371621,
+      "sha256": "d80172e72ddc8868412abdce16fcb39be657950fc4e5e850b6fd8a518ea203e2"
+    },
+    {
+      "path": "PC-Preview/reference-layout-r34.js",
+      "size": 39132,
+      "sha256": "fbfed4337da1ff0f8054f12ff201f73626ecc47fd883d49f8999dec3e94108e9"
+    },
+    {
+      "path": "PC-Preview/review-assets-r7.js",
+      "size": 1091,
+      "sha256": "b6b1d1824b043e22709bc23e4cb41076d1beeee4a1836b6eb13b22d9ed173b86"
+    },
+    {
+      "path": "PC-Preview/review-r7.js",
+      "size": 14261,
+      "sha256": "5fa96c13e341782ea09cea52b7c2cc049e636db912f805c8d4085a7830125529"
+    },
+    {
+      "path": "PC-Preview/still-focus-r20.js",
+      "size": 3175,
+      "sha256": "f9dc40dca536cb33746e932c637f16a12ba2bb0a100b6d27f21b5650683e1568"
+    },
+    {
+      "path": "PC-Preview/surface-light-config-r28.js",
+      "size": 16735,
+      "sha256": "c66c346d9a13457ee2eacb91274188f698979b1828d9f4fc851c37408cf1d90d"
+    },
+    {
+      "path": "PC-Preview/surface-light-r28.js",
+      "size": 2985,
+      "sha256": "3810816b99417833f0322607ac878d5b32cf5ed8856ab3ac9fb4404bb037e6a3"
+    },
+    {
+      "path": "PC-Preview/title-cues-r18.js",
+      "size": 381,
+      "sha256": "df13df6a2b3841baee6e3037d241345a54e3b8de50e7d4e56f810387c34db42a"
+    },
+    {
+      "path": "PC-Preview/title-screen-r17.js",
+      "size": 7899,
+      "sha256": "3c5eea93b5a0ea8daaa2cdd7e2155367217fad2a7b6184a3e18a21b063cb8773"
+    },
+    {
+      "path": "README-R25.txt",
+      "size": 2793,
+      "sha256": "8c4ea311de7a1c483c0b6212a01567bbedcc547e747d93663ffd2335744e1da1"
+    },
+    {
+      "path": "README-R26.txt",
+      "size": 2170,
+      "sha256": "3e7516873248939eed616c44c737617fdc10a680527b6e06b1ca9fc27928e8f5"
+    },
+    {
+      "path": "README-R27.txt",
+      "size": 3074,
+      "sha256": "05b03c57d5211dca14b45371e777b789db8e6271adc5ae6f5b221ec294f2577b"
+    },
+    {
+      "path": "README-R28.txt",
+      "size": 3491,
+      "sha256": "0c4edda7e9bf35368facc5fcc24835869bb452a242be1947d6e0333449aa2660"
+    },
+    {
+      "path": "README-R29.txt",
+      "size": 3849,
+      "sha256": "248073e7dbd6adbbef7eb90d4a22b714237354ab1a5af0d838d73bea7399c02a"
+    },
+    {
+      "path": "README-R30.txt",
+      "size": 2817,
+      "sha256": "7ac97b0ebb8d45cf349394f971af3f5add9ca017ca4f319d4bb8382976cda487"
+    },
+    {
+      "path": "README-R31.txt",
+      "size": 2711,
+      "sha256": "9f2522fb3314f09c29e947114d6e951bd8fb36d2f0bfcfacefb5a98ae89440f1"
+    },
+    {
+      "path": "README-R32.txt",
+      "size": 2608,
+      "sha256": "16139a4c37e04e0c4893991aeb4825a4e70286ac045b276cc2825545576f933c"
+    },
+    {
+      "path": "README-R33.txt",
+      "size": 3058,
+      "sha256": "66c88d35373742bcae76420d7eadf9aea9797de87331ab0766508d8f4a725759"
+    },
+    {
+      "path": "README-R34.txt",
+      "size": 5110,
+      "sha256": "a6eedb1c1bf016c7b10cc711d17d7997ea3ff32e067ca9eb41bf386b4aee434c"
+    },
+    {
+      "path": "README.md",
+      "size": 2817,
+      "sha256": "7ac97b0ebb8d45cf349394f971af3f5add9ca017ca4f319d4bb8382976cda487"
+    },
+    {
+      "path": "README.txt",
+      "size": 2817,
+      "sha256": "7ac97b0ebb8d45cf349394f971af3f5add9ca017ca4f319d4bb8382976cda487"
+    },
+    {
+      "path": "RUN-ME.bat",
+      "size": 1585,
+      "sha256": "7590bf0d1b3548ba0955d6f8be9d03661531202d35ac71e80b769e434de97408"
+    },
+    {
+      "path": "SOURCE-FILES-SHA256.json",
+      "size": 742738,
+      "sha256": "0d89d1d48ae1a6fb6763256744c5682842a16b5416d4e8aee5eda6eaa6e774db"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "size": 810469,
+      "sha256": "8a67515e91324adc0850ecae833e93c417ecd0e0fa7d9cc69c8a390dd83123cd"
+    },
+    {
+      "path": "START-HERE.txt",
+      "size": 355,
+      "sha256": "829396416fd893c4cbeacf21e5b71bd444084c5700abc62d83339d5256cc4bd8"
+    },
+    {
+      "path": "UI-REPAIR-R27-MANIFEST.json",
+      "size": 62246,
+      "sha256": "6f420693662dab375c1514fb5b3ff8b2e6ac7f1f8da77cea173c6d2e9e997870"
+    },
+    {
+      "path": "UI-REPAIR-R28-MANIFEST.json",
+      "size": 67915,
+      "sha256": "05119052849b341d34841f9aad8617dd3d7d002e785b12475bf10bd0bdf51807"
+    },
+    {
+      "path": "UI-REPAIR-R29-MANIFEST.json",
+      "size": 69271,
+      "sha256": "cfb864306d8b4b75f08c549e23444bf38811dc3f7dc48f85744d699b413501f5"
+    },
+    {
+      "path": "UI-REPAIR-R30-MANIFEST.json",
+      "size": 75183,
+      "sha256": "70e0fb7fffde3630e97d3f4f849fbcc49434a4013978478ec5684987e34bae31"
+    },
+    {
+      "path": "UI-REPAIR-R31-MANIFEST.json",
+      "size": 80437,
+      "sha256": "833a94455440bd89eea521ca8ebc87c8e4727617520757d4b6f0e9add751fc90"
+    },
+    {
+      "path": "UI-REPAIR-R32-MANIFEST.json",
+      "size": 83485,
+      "sha256": "9284bd402d0b0137e9875c76619da1df6c841811068a649c024018235a4efcc3"
+    },
+    {
+      "path": "UI-REPAIR-R33-MANIFEST.json",
+      "size": 86518,
+      "sha256": "abebc9cd020c4d8c0c3a182a08326c4f34ce1dba2df305b282d5a455f3b05db3"
+    },
+    {
+      "path": "authoring/MAIN-BUTTONS-R14-BUILD.json",
+      "size": 5424,
+      "sha256": "cead85fa01fe1e7479157d192548378e9e2fde564c55b7067957fb6e6355085f"
+    },
+    {
+      "path": "authoring/approved-art-source/ouroboros_nordic_relief_r31.png",
+      "size": 962337,
+      "sha256": "b475071ab6d655d675cb1fd70552fb16bf1d27ff49bfa7a2df69731c41bc6bb6"
+    },
+    {
+      "path": "authoring/audio/title-cues-r20.json",
+      "size": 252,
+      "sha256": "6e7f40b7970151fce16c9c99fa7d657e6573037bd3ad11fcb9f994be74ef3ca9"
+    },
+    {
+      "path": "authoring/backdrop_frame_r25.py",
+      "size": 2897,
+      "sha256": "69528253b5286494e2a71abddce810f0225128b30ea28bd16680e2b3b3250c60"
+    },
+    {
+      "path": "authoring/build_controls_r22.py",
+      "size": 4435,
+      "sha256": "e416d38a3e5726493fe658ac6388ad97e4ef67c4a4366679fdcbe5b64b4a0ca4"
+    },
+    {
+      "path": "authoring/build_controls_r27.py",
+      "size": 1568,
+      "sha256": "1235c30e1fef5c6a777352b6b0d35ae25e5332bc0257cc08849c0727e343114f"
+    },
+    {
+      "path": "authoring/build_fill_fog_r26.py",
+      "size": 2247,
+      "sha256": "6e81366c369a1d8b36145c113dd4a675181b3244bbfd1416997efd9598e860a8"
+    },
+    {
+      "path": "authoring/build_fix51.py",
+      "size": 3676,
+      "sha256": "cb1a71ec95c348d888cdca01ba510b7168100182fbd1db3cab3ad45adeab7b74"
+    },
+    {
+      "path": "authoring/build_fix52.py",
+      "size": 7152,
+      "sha256": "4d94fb009871e3beaa412cce1f5bc50732c655cf9d57e52d911e85ba9138f083"
+    },
+    {
+      "path": "authoring/build_fix62_crystal.py",
+      "size": 5527,
+      "sha256": "02ac65815ac8e0b33ad04f16105e5d8d0de24af25a6ae6e9ef2ff4d728bae1a8"
+    },
+    {
+      "path": "authoring/build_hooked_frames_r25.py",
+      "size": 6690,
+      "sha256": "a8243d08af7b00aa957afa7b6e182b6c668064ca940be301be72ef1fb7122ebd"
+    },
+    {
+      "path": "authoring/build_loading_backdrop_r7.py",
+      "size": 7372,
+      "sha256": "ecf0d7135b9dbd374f026efdcf4fab840c7a9afca37c527246756661a8037ba1"
+    },
+    {
+      "path": "authoring/build_menu_frame_svg.py",
+      "size": 446,
+      "sha256": "0d7c7256883d660e7ab0db3f588d4573c3a36ddbc12c1cfd8f20c9eb8e1416ee"
+    },
+    {
+      "path": "authoring/build_preview_r27.py",
+      "size": 7601,
+      "sha256": "828e5ba75c2c644b375a09ae96c23bb7e3513580d6b38720c63075730a2a3282"
+    },
+    {
+      "path": "authoring/build_preview_r28.py",
+      "size": 8034,
+      "sha256": "15d703d0ae389b43dcfed2c5abf0a0db50fe641bb40e5f67041cbba1762963ea"
+    },
+    {
+      "path": "authoring/build_preview_r29.py",
+      "size": 8066,
+      "sha256": "e149be770035ffd8696b301601d4d94e7f8959ff6c996c95c863df6f828ba34e"
+    },
+    {
+      "path": "authoring/build_preview_r30.py",
+      "size": 8480,
+      "sha256": "168411661f2f2b7d8c58a9c4fc05a64809f226934b250047e1e237afafdff516"
+    },
+    {
+      "path": "authoring/build_preview_r31.py",
+      "size": 8378,
+      "sha256": "1a0b2e6ed089c0a2bcdaa2e5f6fe4efc263274020b3336f946e4c69b094e589a"
+    },
+    {
+      "path": "authoring/build_preview_r32.py",
+      "size": 8702,
+      "sha256": "fd5af9be162ce804ee7dcc0bed29be44f7c77d0a67261afde084ae13390b44b6"
+    },
+    {
+      "path": "authoring/build_preview_r33.py",
+      "size": 8793,
+      "sha256": "265aa9c59824f5ef19523c788b6fb2eac54bda0e1804fb27b156dc0dcaf21e0f"
+    },
+    {
+      "path": "authoring/build_preview_r34.py",
+      "size": 9529,
+      "sha256": "b94da9fd8ad1eb26107c72221e6c7c1cf4faca5747a3c30cc6f67aca58875d8b"
+    },
+    {
+      "path": "authoring/build_quest_backing_r24.py",
+      "size": 2528,
+      "sha256": "280acd1434b3acfc6e67bbb58a32564d8ccf8716bdc81475eef0f0875a73e8ac"
+    },
+    {
+      "path": "authoring/build_quest_sides_r27.py",
+      "size": 1742,
+      "sha256": "d2784cde5a0bf105472b4ebfd030401a7bc5b02e669131acfe7ec1d0db254669"
+    },
+    {
+      "path": "authoring/build_repair_r30.py",
+      "size": 3007,
+      "sha256": "616204d284744fa1d9a23868e652f1e5714989838ae7284c90df299a802df055"
+    },
+    {
+      "path": "authoring/build_surface_light_r28.py",
+      "size": 1671,
+      "sha256": "a139ce4953d1e34a9ecee2a437632a3233236f3572f93cf505f5f38d738de0f2"
+    },
+    {
+      "path": "authoring/build_theme.py",
+      "size": 8133,
+      "sha256": "95ba3a06bbe6798c2f2d2df0ed1476b765043ec23f2df49725d44307d5ec52ec"
+    },
+    {
+      "path": "authoring/build_title_cues_r18.py",
+      "size": 1648,
+      "sha256": "998c24def19be2bafcedb116ff56242bf544eea4958244b71a22b2602a7914d7"
+    },
+    {
+      "path": "authoring/control-frame-r27.json",
+      "size": 427,
+      "sha256": "1697d381058b250dd09cde3c76863148dc37af261e78ff133d40f15208511dee"
+    },
+    {
+      "path": "authoring/control_frame_r27.py",
+      "size": 1209,
+      "sha256": "f8afc8a9aa9c53d532fd1fd5c7c3537feacfd415304607b79c737f02796562f6"
+    },
+    {
+      "path": "authoring/equipment_art_r31.py",
+      "size": 3059,
+      "sha256": "754f8007c7139c04d6bec480026e40d19e5408c1de480a8380ee53adc565e864"
+    },
+    {
+      "path": "authoring/frame-art-r24/Crimson-control-master.png",
+      "size": 1135539,
+      "sha256": "15e1e3113db975e30515430e54270c5f23049a0655868ba2c323ee380e676035"
+    },
+    {
+      "path": "authoring/frame-art-r24/Crimson-panel-master.png",
+      "size": 1775577,
+      "sha256": "9cae63cb003f42b9ba870a506dd0b68b078db3980072f306b4ca9c608a49b04b"
+    },
+    {
+      "path": "authoring/frame-art-r24/Silver-control-master.png",
+      "size": 1163065,
+      "sha256": "2a1a640ac699482bd5ccb9ae7a617c1b11f9f502a01c3fbb6585dd23ca55be20"
+    },
+    {
+      "path": "authoring/frame-art-r24/Silver-panel-master.png",
+      "size": 1781078,
+      "sha256": "03a6f13b24c01a639787b018e9df446d29c5f746ed6524d20930eae684c966a1"
+    },
+    {
+      "path": "authoring/frame-art-r24/Ultra_Silver-control-master.png",
+      "size": 1093370,
+      "sha256": "9291ed9c13dd1f002301c66fd130ffdf1f597b1c9564eb9ff656692b717e4bab"
+    },
+    {
+      "path": "authoring/frame-art-r24/Ultra_Silver-panel-master.png",
+      "size": 1787763,
+      "sha256": "032f166a5d622cf25c64fe27d75bcdd065df2e2925bd4edb344d9770d52cf2f5"
+    },
+    {
+      "path": "authoring/frame-art-r24/main_menu_stone_reference.png",
+      "size": 5125329,
+      "sha256": "87e3dda3cf3d2e9d48eab131a623fa801dc24b19bfc143c0f83d2b325282e0ea"
+    },
+    {
+      "path": "authoring/frame-art-r24/provenance.json",
+      "size": 594,
+      "sha256": "70966f4b59d9f67598925821ecfcef5ad6f6a1adc14742ced49b0e377faf3ac7"
+    },
+    {
+      "path": "authoring/frame-art-r25/Crimson-backdrop.svg",
+      "size": 4023555,
+      "sha256": "80d4433170d8df8a926662facbf055af297fb19ec7820021a2368ad8802e8dd0"
+    },
+    {
+      "path": "authoring/frame-art-r25/Crimson-master.png",
+      "size": 516084,
+      "sha256": "59ded50b50b1e080d90bb1b8dfb2a4634f5f98ed3320e641014d53edb590fef5"
+    },
+    {
+      "path": "authoring/frame-art-r25/Silver-backdrop.svg",
+      "size": 4151519,
+      "sha256": "9165627226b6f0019f48db03fbc69d3b8612b2f4ab6045804c7941d54d7cc761"
+    },
+    {
+      "path": "authoring/frame-art-r25/Silver-master.png",
+      "size": 534057,
+      "sha256": "62f04cb60f1228229f6454c5d53a847a637f91448dae78da023089287ce9bd96"
+    },
+    {
+      "path": "authoring/frame-art-r25/Ultra_Silver-backdrop.svg",
+      "size": 4068027,
+      "sha256": "2ca15ea8ce6624ee379ef42a71b884bd8bf4e4aabf42d75fc446022b44dd81e7"
+    },
+    {
+      "path": "authoring/frame-art-r25/Ultra_Silver-master.png",
+      "size": 545011,
+      "sha256": "76719cbc2cf6ddf2d944ad3bb4fc41b3399c8d7f49b3a55dd2b64c125bec40fb"
+    },
+    {
+      "path": "authoring/frame-art-r25/frame-spec.json",
+      "size": 712,
+      "sha256": "e7a9a04e1f681df0f8659eb332dd858ad8965b6db492aa497552e5b15f4c5622"
+    },
+    {
+      "path": "authoring/frame-art-r25/provenance.json",
+      "size": 5290,
+      "sha256": "990e79bcf87a586bd5e3f6e911d434bbd0c7d89f780057b6046e52a2dd2d6446"
+    },
+    {
+      "path": "authoring/frame_system_r24.py",
+      "size": 2903,
+      "sha256": "d371527cd2531bbd46ec0d7ca70a776902bad18adb2f8eca368bdd09c5b33f59"
+    },
+    {
+      "path": "authoring/frame_system_r25.py",
+      "size": 3331,
+      "sha256": "031b718d3dcafcda452ab70d49e4310d84e14a2bdb880925cddc1fc0e67025a4"
+    },
+    {
+      "path": "authoring/hooked_frame_svg_r25.py",
+      "size": 2021,
+      "sha256": "cf937612a7d041d1cc1d50c9cc1d162b922ddddff3efdcccabec1f136428d4c2"
+    },
+    {
+      "path": "authoring/housing_frame.py",
+      "size": 293,
+      "sha256": "c3c2a49ac7f913601506c901bb235ee69fc8b04e09473311518ad397c6106a8d"
+    },
+    {
+      "path": "authoring/inventory-frame-r31.json",
+      "size": 1206,
+      "sha256": "9a090da64de84d793421f59d04a624c5be7cb1f0ef5a00ae01905886702e8f03"
+    },
+    {
+      "path": "authoring/loading_sunlight_r11.json",
+      "size": 1056504,
+      "sha256": "d710dcbd3773ec065d2f3cbe9b5ea5bad167cb02f9fef17375a61c81622f9639"
+    },
+    {
+      "path": "authoring/loading_sunlight_r11.py",
+      "size": 17076,
+      "sha256": "ed5f87f246a49da54ae33b546e072dc3ba00102e0c42fd89414331b9f3108d89"
+    },
+    {
+      "path": "authoring/main_buttons_r14.py",
+      "size": 14358,
+      "sha256": "2a2e192d113a8cf15e826ed56bf60b6186ec1d617174dc02d0ecbb3d69787889"
+    },
+    {
+      "path": "authoring/material-source/texture-metrics.json",
+      "size": 8485,
+      "sha256": "6605b72bec4b725c87b866c2da6a9a7b0332246cfde7f1ac296fc8af3386bf57"
+    },
+    {
+      "path": "authoring/quest_backing_r24.py",
+      "size": 1105,
+      "sha256": "52f2eb0288255b32a819f9d52176b8fdb67ec7f7354e29a48ad2bd082dfd2a76"
+    },
+    {
+      "path": "authoring/quest_sides_r27.py",
+      "size": 1062,
+      "sha256": "4958ebb0f7f95435502210a9c88874378f1421eefeda04c7e1e598017b5b97c2"
+    },
+    {
+      "path": "authoring/restore_quest_knotwork.py",
+      "size": 6562,
+      "sha256": "62275388ac87a6ec860d75914b4206a713cb485ff635fc2869e28c589bfaf4be"
+    },
+    {
+      "path": "authoring/selection_frame.py",
+      "size": 808,
+      "sha256": "d5f27b54b69c137a908c0ef66f9bfce328e9f028c0b778ff28b470b7182beb48"
+    },
+    {
+      "path": "authoring/structural_art_r26.py",
+      "size": 491,
+      "sha256": "c36e8f1b00e0e599eb479c0b377cd2146cb218a4c0dbe0ed175b68c9b8d0cb23"
+    },
+    {
+      "path": "authoring/theme/OuroborosControlFrameR27.as",
+      "size": 644,
+      "sha256": "20ab66d9e2254c24d58a662ccfc24cbce06e688102ce4b03ef507b5a866996b1"
+    },
+    {
+      "path": "authoring/theme/OuroborosEngravedLabels.as",
+      "size": 8676,
+      "sha256": "127d6adea2cb58d8e83f2260af7f05d402f1f1a4aaf142c79f61d578b53af5ed"
+    },
+    {
+      "path": "authoring/theme/OuroborosFittedArt.as",
+      "size": 10582,
+      "sha256": "72fe4b07031825db3bafcf4f5883507384de1723c20c7aadc96bdfeb9e14e990"
+    },
+    {
+      "path": "authoring/theme/OuroborosFogReveal.as",
+      "size": 31276,
+      "sha256": "ca3d57901af0840a17421b64dc6052b0f5f02115eea1ade3afd3c636d6fd1da0"
+    },
+    {
+      "path": "authoring/theme/OuroborosFrameR24.as",
+      "size": 1504,
+      "sha256": "5ea8f7ad970bab9eb3e3357a2af66453c596bb6b7a80db35198934e783d07c84"
+    },
+    {
+      "path": "authoring/theme/OuroborosFrameR25.as",
+      "size": 1101,
+      "sha256": "90ac20d94fa8c551266cedf138d6a08bd92da61ec27d0ea50bfc90e6b916f95b"
+    },
+    {
+      "path": "authoring/theme/OuroborosQuestHeading.as",
+      "size": 343,
+      "sha256": "d4b52bc13a228e73ac803fe6a14fe37baf8098cfbcfbef23b6c7aa9e6498e040"
+    },
+    {
+      "path": "authoring/theme/OuroborosQuestNotifications.as",
+      "size": 12736,
+      "sha256": "9c3838f7a218e0d22e42448ff6b613369594f1f1450e94b7da0ad5836985626d"
+    },
+    {
+      "path": "authoring/theme/OuroborosQuestTracking.as",
+      "size": 12254,
+      "sha256": "8d7aa15c73588551219461d88730838b7ab8415df4b1567ad9f9c6f31ac74e8e"
+    },
+    {
+      "path": "authoring/theme/OuroborosR22DialogueChoices.as",
+      "size": 193,
+      "sha256": "74eed32d1f0e21a509b2b6445e172c5b02438b55830cac6517d375e5fda9aab0"
+    },
+    {
+      "path": "authoring/theme/OuroborosR25DialogueChoices.as",
+      "size": 193,
+      "sha256": "c83408cdd120a263e7fa997c73e85ae5304f3dc982d6721a49ee67854c82e042"
+    },
+    {
+      "path": "authoring/theme/OuroborosR25DialogueExit.as",
+      "size": 190,
+      "sha256": "dab8d528a735888d492825b24fa9a12072303499513a15cedc0395504b2f750d"
+    },
+    {
+      "path": "authoring/theme/OuroborosR25JournalFrame.as",
+      "size": 191,
+      "sha256": "50c1acce56e790df8d741ff83775d0610414667380440d5b407d88e7bb560784"
+    },
+    {
+      "path": "authoring/theme/OuroborosR25JournalPanel.as",
+      "size": 190,
+      "sha256": "90880961a49d787f41a0af77f983f4f13c11753ef434607fde75897931f5101b"
+    },
+    {
+      "path": "authoring/theme/OuroborosR25JournalWell.as",
+      "size": 191,
+      "sha256": "fa994c3214df0863160fc712b0759b6766c20ee2229dc2da8648cbe8e639b857"
+    },
+    {
+      "path": "authoring/theme/OuroborosR25MessagePanel.as",
+      "size": 191,
+      "sha256": "5a0110b81ada3d65688ea20b5165168c8cc6e0f7499d0f348503931f93198105"
+    },
+    {
+      "path": "authoring/theme/OuroborosR25PromptPlate.as",
+      "size": 189,
+      "sha256": "9bc8cb7b924d11cf41582191ebc2aef74df3e5953910b744aeb1a437e75d0ba7"
+    },
+    {
+      "path": "authoring/theme/OuroborosSelector.as",
+      "size": 3011,
+      "sha256": "c0cd432655c02d8591518df0d6c37c3c0eba9990e1c33706cb7850eb9f732f84"
+    },
+    {
+      "path": "authoring/theme/OuroborosSurfaceLightDataR28.as",
+      "size": 16227,
+      "sha256": "5ba03de18e496e368bb6e1e66d5e934d5612aa432fbff243233fd5cf8d61a890"
+    },
+    {
+      "path": "authoring/theme/OuroborosSurfaceLightR28.as",
+      "size": 4282,
+      "sha256": "37a352f6281580470ca37cd4e1748e3282a078586b098d393b1eba1427419bf8"
+    },
+    {
+      "path": "authoring/theme/OuroborosTheme.as",
+      "size": 61544,
+      "sha256": "63a866c53a43a12f3282e878b7f0de73fe8c8fbf7d0e176d08fe18acb1a96172"
+    },
+    {
+      "path": "authoring/theme/OuroborosThemeAssets.as",
+      "size": 2633,
+      "sha256": "3104ae053d84c65b45aaa78a727896b46d52027d96a34e3220a28079ece6859d"
+    },
+    {
+      "path": "authoring/theme/OuroborosThemeLive.as",
+      "size": 37939,
+      "sha256": "ff7a488f071e4f9ca17804c6ebb75e7cf7940d1afb804a5fe96d74909ef3b900"
+    },
+    {
+      "path": "authoring/theme/OuroborosTitleCues.as",
+      "size": 545,
+      "sha256": "89377f25ef88c834b42623f6dc406cba6ba170d568eecc190748786f06ecc7ba"
+    },
+    {
+      "path": "authoring/theme/OuroborosTitleScreen.as",
+      "size": 10445,
+      "sha256": "6c793c5f4e7c15a5bc34e4e0339570898dc8b4c2aa35e9bf21c62575a956d5c2"
+    },
+    {
+      "path": "authoring/validate_loading_lake.py",
+      "size": 5480,
+      "sha256": "0ffa61cd314e2cf0e2e7cb178160ffba9deb4f8cc43cf91b45e36e5a0f558352"
+    },
+    {
+      "path": "build-tools/FixedPackage.json",
+      "size": 83758,
+      "sha256": "7c61b7b763ab7d2e55cc2f6685ce4756f69407b58952e58fab86ca888b82290c"
+    },
+    {
+      "path": "build-tools/RetiredAssets-R20.json",
+      "size": 4334,
+      "sha256": "4f1aaa028471dd12367d74daf671a8da735425422e119262d15ecb518cb997e1"
+    },
+    {
+      "path": "docs/FIX35-QUEST-KNOTWORK-ultra_silver.json",
+      "size": 3605,
+      "sha256": "dd5fd57003858c76b06407bce7c2e62b5b8b714b0461399a93c61cced7e25f46"
+    },
+    {
+      "path": "docs/FIXED-PACKAGE-VALIDATION.json",
+      "size": 3803731,
+      "sha256": "e50dd229051b72b484e62a3ded3eabe57c05f0905ac567f8c86475636346e9f7"
+    },
+    {
+      "path": "docs/qa-content-light-r28/as2-checks.log",
+      "size": 14427,
+      "sha256": "3d33082994bf80514ae1ce159f7fe422ba0c704625c0efbe448328de7a48831e"
+    },
+    {
+      "path": "docs/qa-content-light-r28/background-regression.json",
+      "size": 2441,
+      "sha256": "eb75c6b005d02ceef87b0395a8b7de7bb9f77a70de0a24f22b4402a8b16e63d4"
+    },
+    {
+      "path": "docs/qa-content-light-r28/compiled-assets.json",
+      "size": 4923,
+      "sha256": "0108e3d9ffe6c5fc29cf52b66145952d2d4cbdd0e0701f33a389bf85ce1c66a3"
+    },
+    {
+      "path": "docs/qa-content-light-r28/compiled-loading-timelines.json",
+      "size": 1380,
+      "sha256": "5bf3697c7025ad63a35254a5bd3fabde142bc8fc791ba07c9cbfe10334d2e2ab"
+    },
+    {
+      "path": "docs/qa-content-light-r28/controls-compiled.json",
+      "size": 9782,
+      "sha256": "7504ef42a5ca455f1bee5d3e88dfbd3062bccc065af25fb0973cd47c6a6ed2d6"
+    },
+    {
+      "path": "docs/qa-content-light-r28/delivered-preview-checks.json",
+      "size": 332,
+      "sha256": "c934e8d835afa01491b74e21dda2266e39abc955e0049e2c87a147e026e0f91b"
+    },
+    {
+      "path": "docs/qa-content-light-r28/native-fog-flow.log",
+      "size": 195,
+      "sha256": "07155e00b3741e9d5c313a2eb4fd0c5bbb21d38c02d97c2e3e641c3cbcbe7628"
+    },
+    {
+      "path": "docs/qa-content-light-r28/native-raster-compile.log",
+      "size": 76,
+      "sha256": "cd64066b8b7e593f297ed6b47f3ade2d602fe21492200b4fb9f190764dcb1a8f"
+    },
+    {
+      "path": "docs/qa-content-light-r28/native-raster.log",
+      "size": 164,
+      "sha256": "cdf4e5499d7184ec5babef528d24f948c724ecb4c37d05337dcd6f4e9703ada1"
+    },
+    {
+      "path": "docs/qa-content-light-r28/source-preview-checks.json",
+      "size": 979,
+      "sha256": "479b12466792808c0fe6592ed893aa6ee939e9f5219ca521ea5dd3a85ccd588c"
+    },
+    {
+      "path": "docs/qa-content-light-r28/verification.json",
+      "size": 1406,
+      "sha256": "ec0ef9661a3d4dadcb63f7a845b439917c3d9a5cdcb1420f11ab834d3acbfa90"
+    },
+    {
+      "path": "docs/qa-fill-fog-r26/browser-checks.json",
+      "size": 1336,
+      "sha256": "67dafe4bcb42bed35123ce03ce30a939af8601790ecff65f826b82b63916d98a"
+    },
+    {
+      "path": "docs/qa-fill-fog-r26/compiled-assets.json",
+      "size": 4923,
+      "sha256": "0518dbd7c76f9326c339eb604e98dc38c6c8b85437630532c7c722c7b7fbcb91"
+    },
+    {
+      "path": "docs/qa-fill-fog-r26/frame-pixel-checks.json",
+      "size": 1129,
+      "sha256": "3c8d1a392a49595d7f3a8161f3e12b8aa35ede46c14f14df4b98bfa5bac70874"
+    },
+    {
+      "path": "docs/qa-fill-fog-r26/frame-regression.json",
+      "size": 1926,
+      "sha256": "6a1881019cff4f6f07e5aff8d4f38866bb7ab040b915a1e97f5102465383f8df"
+    },
+    {
+      "path": "docs/qa-fill-fog-r26/loading-light-checks.json",
+      "size": 1380,
+      "sha256": "5bf3697c7025ad63a35254a5bd3fabde142bc8fc791ba07c9cbfe10334d2e2ab"
+    },
+    {
+      "path": "docs/qa-fill-fog-r26/native-checks.json",
+      "size": 2722,
+      "sha256": "5a697e9d744be9ff9150f2062393de35a9d80a5cd48bc942daf774a08e70abb4"
+    },
+    {
+      "path": "docs/qa-fill-fog-r26/verification.json",
+      "size": 1027,
+      "sha256": "402d69660bd455deca3a7db78fc44aa5f40c90483d3a597997e511f14687c3fb"
+    },
+    {
+      "path": "docs/qa-hooked-frames-r25/browser-checks.json",
+      "size": 1588,
+      "sha256": "34551d85dd5ad4e3334f2a8e3aec5552e3e0abd0219250e0c5517dbdc8001f93"
+    },
+    {
+      "path": "docs/qa-hooked-frames-r25/compiled-assets.json",
+      "size": 16757,
+      "sha256": "3d6e86c39479454c002fac22e21c0ec4d95f73324dc7b69c2f32224f248655fe"
+    },
+    {
+      "path": "docs/qa-hooked-frames-r25/compiled-checks.json",
+      "size": 1926,
+      "sha256": "6a1881019cff4f6f07e5aff8d4f38866bb7ab040b915a1e97f5102465383f8df"
+    },
+    {
+      "path": "docs/qa-hooked-frames-r25/loading-browser-checks.json",
+      "size": 328,
+      "sha256": "a2b8eec12782e369c34ef00ca3ebcb4bd32b3159e99f8c607bb995c426060183"
+    },
+    {
+      "path": "docs/qa-hooked-frames-r25/loading-light-checks.json",
+      "size": 1380,
+      "sha256": "5bf3697c7025ad63a35254a5bd3fabde142bc8fc791ba07c9cbfe10334d2e2ab"
+    },
+    {
+      "path": "docs/qa-hooked-frames-r25/native-checks.json",
+      "size": 2722,
+      "sha256": "5a697e9d744be9ff9150f2062393de35a9d80a5cd48bc942daf774a08e70abb4"
+    },
+    {
+      "path": "docs/qa-hooked-frames-r25/verification.json",
+      "size": 879,
+      "sha256": "b658c7eb2bc3e3fddc0d1054e05980582a3400ccaace9e014308622d54cc25cd"
+    },
+    {
+      "path": "docs/qa-preview-timing-r27/as2-checks.log",
+      "size": 2272,
+      "sha256": "0cadc722b6b058a01e0d4f16cde21f98b4be8fc48ae4432ae7d325259ed9be7b"
+    },
+    {
+      "path": "docs/qa-preview-timing-r27/compiled-assets.json",
+      "size": 2116,
+      "sha256": "f8d7fae53fbfca63fdcea9d10432445c49b08d7c81d60d1ac7f571637f17d73b"
+    },
+    {
+      "path": "docs/qa-preview-timing-r27/controls-compiled.json",
+      "size": 9782,
+      "sha256": "e08b8715deb7002ac145d1249f1aefac243981e4676f2dfb3c1f12f44616298a"
+    },
+    {
+      "path": "docs/qa-preview-timing-r27/delivered-preview-checks.json",
+      "size": 829,
+      "sha256": "8a0ad3661ef4ad6596698cdcbc400f6858282ade411fd70a4ce8fbe6e057c6ca"
+    },
+    {
+      "path": "docs/qa-preview-timing-r27/frame-regression.json",
+      "size": 1926,
+      "sha256": "6a1881019cff4f6f07e5aff8d4f38866bb7ab040b915a1e97f5102465383f8df"
+    },
+    {
+      "path": "docs/qa-preview-timing-r27/installer-checks.json",
+      "size": 3803731,
+      "sha256": "e50dd229051b72b484e62a3ded3eabe57c05f0905ac567f8c86475636346e9f7"
+    },
+    {
+      "path": "docs/qa-preview-timing-r27/native-fog-flow.log",
+      "size": 195,
+      "sha256": "07155e00b3741e9d5c313a2eb4fd0c5bbb21d38c02d97c2e3e641c3cbcbe7628"
+    },
+    {
+      "path": "docs/qa-preview-timing-r27/native-raster-compile.log",
+      "size": 76,
+      "sha256": "cd64066b8b7e593f297ed6b47f3ade2d602fe21492200b4fb9f190764dcb1a8f"
+    },
+    {
+      "path": "docs/qa-preview-timing-r27/native-raster.log",
+      "size": 164,
+      "sha256": "cdf4e5499d7184ec5babef528d24f948c724ecb4c37d05337dcd6f4e9703ada1"
+    },
+    {
+      "path": "docs/qa-preview-timing-r27/source-art-checks.json",
+      "size": 547,
+      "sha256": "b7c2788cbed3256e2ecd4edbf70b888299bc798c661006236412c668602f0507"
+    },
+    {
+      "path": "docs/qa-preview-timing-r27/source-preview-checks.json",
+      "size": 2152,
+      "sha256": "59ad933a7c3c469cd2ee084a74187c90c15efa21e5a2bbf5f26b2353e572a136"
+    },
+    {
+      "path": "docs/qa-preview-timing-r27/verification.json",
+      "size": 1646,
+      "sha256": "71b266c4e57ad1d429ddd6f6ef58c7957fa8e2384befd44c0b74b2346c2b1488"
+    },
+    {
+      "path": "docs/qa-quest-border-r24/compiled-assets.json",
+      "size": 2087,
+      "sha256": "dbe7cb9c1c430456793dc1eb14e138952e9b6746f530dc27f3716350c9a5cc03"
+    },
+    {
+      "path": "docs/qa-reference-r34/Crimson-inventory.png",
+      "size": 1339009,
+      "sha256": "ffad1f1eee2de2ef6e4ee6902666f080c779a243cfe6b9aea958ce0e9b822df9"
+    },
+    {
+      "path": "docs/qa-reference-r34/Crimson-magic.png",
+      "size": 1277463,
+      "sha256": "caf99438fa4d526b0db9420a617a742c777cebf42f7fafa095991c7880da41d5"
+    },
+    {
+      "path": "docs/qa-reference-r34/Crimson-tab-exit.png",
+      "size": 1417254,
+      "sha256": "837f42a0dcf22c43087bd9be35245f0b0da5c38eeb0b0795bdb1a995307f6474"
+    },
+    {
+      "path": "docs/qa-reference-r34/Silver-inventory.png",
+      "size": 1341804,
+      "sha256": "850a29e9c2ac2f35f947904aa7a57465aa2748808fc3d77ef9f13e51cd983365"
+    },
+    {
+      "path": "docs/qa-reference-r34/Silver-magic.png",
+      "size": 1278769,
+      "sha256": "0f5e7e85520e64fdce81403e58bd2cf22a512ecd4007c0bb28670ad9604cb44d"
+    },
+    {
+      "path": "docs/qa-reference-r34/Silver-tab-exit.png",
+      "size": 1417324,
+      "sha256": "796e8c61cea2e8daa19868e7786b6f43c0fd623f845ea4ab9cb7967d7371d577"
+    },
+    {
+      "path": "docs/qa-reference-r34/Ultra_Silver-inventory.png",
+      "size": 1350310,
+      "sha256": "0046c1576757da28e4bc9895bfefe515fc1793b0e60a8613e4997413ceb3a2df"
+    },
+    {
+      "path": "docs/qa-reference-r34/Ultra_Silver-magic.png",
+      "size": 1283954,
+      "sha256": "d6a522c0c249bb2bcea1a281c9d3ca81568bae6c6e3a5c9b2621db743ea7e48c"
+    },
+    {
+      "path": "docs/qa-reference-r34/Ultra_Silver-tab-exit.png",
+      "size": 1424348,
+      "sha256": "7304f547c7b192ced478715b822d1fa98fa25e1673977b2afac411f12c887eec"
+    },
+    {
+      "path": "docs/qa-reference-r34/browser-final-ultra-results.json",
+      "size": 601,
+      "sha256": "5df6c3453fcd78809ca1afc375128d0e0d14c1581de7fabe8e296a0aac56c9d0"
+    },
+    {
+      "path": "docs/qa-reference-r34/browser-results.json",
+      "size": 1788,
+      "sha256": "82bc6e167a7a81717aed0b0e690a8b2ef6807145a5a00f38e11124bcb331b515"
+    },
+    {
+      "path": "docs/qa-reference-r34/native-results.json",
+      "size": 2819,
+      "sha256": "2072ee64b755e10b9b053901a85119862ed77a07040148b846dc9d7f890fd792"
+    },
+    {
+      "path": "docs/qa-reference-r34/preserved-assets-and-timing.json",
+      "size": 11488,
+      "sha256": "313073071dd08655d4f6d8120a4e2686503ab16f8efca53e3a0635da3e3129ce"
+    },
+    {
+      "path": "docs/qa-reference-r34/verification.json",
+      "size": 2015,
+      "sha256": "6403df4d9cdb2d83f80fbcf6b11dab4928b4e4f3cc1a0d53d211f354d043e1b7"
+    },
+    {
+      "path": "docs/qa-repair-r30/as2-tests.log",
+      "size": 14426,
+      "sha256": "cf7004beb1d0b48e017f27945ede2c19a4b24af4cb661e76c1e832bbcc0a339f"
+    },
+    {
+      "path": "docs/qa-repair-r30/browser-checks.json",
+      "size": 1605,
+      "sha256": "53831b638d12d16b85f49db4f6052c893e254f3092940435c3c51ddda6122c8c"
+    },
+    {
+      "path": "docs/qa-repair-r30/compass-tests.log",
+      "size": 705,
+      "sha256": "fb25a53d0ed78c7a7d76db48245da772f31eb920589f8a657ece74d90c8ff862"
+    },
+    {
+      "path": "docs/qa-repair-r30/compiled.json",
+      "size": 517,
+      "sha256": "50570f8b5c4112e0dbf5aa956c4965bda40659809c9f107159296c27bc58dd0e"
+    },
+    {
+      "path": "docs/qa-repair-r30/main-button-tests.log",
+      "size": 293,
+      "sha256": "2b38c024f541d3a9b32eb97229b6a1d023d06a254151ad8e690ae2fba4cfbe98"
+    },
+    {
+      "path": "docs/qa-repair-r30/preservation.json",
+      "size": 1594,
+      "sha256": "d834f694e85f24ebeadaf8c317a5072b477a9f27b8c031f9707961ddc23071b8"
+    },
+    {
+      "path": "docs/qa-repair-r30/verification.json",
+      "size": 1496,
+      "sha256": "c46b9ebe5c4703c8e0ff1607a0beee395efdf8b1b962b8e971e97af3ef00eb0c"
+    },
+    {
+      "path": "docs/qa-repair-r31/inventory-browser.json",
+      "size": 53664,
+      "sha256": "288b1f2072a40744757ae3728039838f4493938ee4f9810c0933dccd375eb97e"
+    },
+    {
+      "path": "docs/qa-repair-r31/native-fog-flow.txt",
+      "size": 195,
+      "sha256": "07155e00b3741e9d5c313a2eb4fd0c5bbb21d38c02d97c2e3e641c3cbcbe7628"
+    },
+    {
+      "path": "docs/qa-repair-r31/native-raster.txt",
+      "size": 219,
+      "sha256": "c2ab19e8219eec9445732f4bdcc764ab1dfcf553a885b74e7163d7592a8111b2"
+    },
+    {
+      "path": "docs/qa-repair-r31/preservation.json",
+      "size": 366,
+      "sha256": "9187f5589588a9a82d12a4b0cdecd2485591afc5318ae51fd1b532fb7d3f2eb6"
+    },
+    {
+      "path": "docs/qa-repair-r31/preview-assets.json",
+      "size": 2890,
+      "sha256": "47037689ed9335331ad09749147545be746ddbafe89531228605418ecd6b3b8e"
+    },
+    {
+      "path": "docs/qa-repair-r31/standalone-browser.json",
+      "size": 540,
+      "sha256": "94c0bb29740c483a7a49d45935b000d7390720a841747555aae859d20724d710"
+    },
+    {
+      "path": "docs/qa-repair-r31/transitions-browser.json",
+      "size": 1605,
+      "sha256": "53831b638d12d16b85f49db4f6052c893e254f3092940435c3c51ddda6122c8c"
+    },
+    {
+      "path": "docs/qa-repair-r31/verification.json",
+      "size": 1954,
+      "sha256": "8fe30398d8b2702a224e8f8c76aff2f163c08da9238f071859cedb527e45f28b"
+    },
+    {
+      "path": "docs/qa-repair-r32/action-gates.txt",
+      "size": 114,
+      "sha256": "9a906bf9a5ad9e1b9eca46acb9a6eb44e7eea4fc93791ec2371b5be604ba68d7"
+    },
+    {
+      "path": "docs/qa-repair-r32/as2-collector.txt",
+      "size": 162,
+      "sha256": "05654a6176f7382ea8dd196b082946b792d27995e03cb1dba7db1c98d0415cca"
+    },
+    {
+      "path": "docs/qa-repair-r32/browser-checks.json",
+      "size": 1677,
+      "sha256": "dd60e10c5f2d7d2d4796992a9fc5cf406f68fc93fded8691413b9c94fc4bf1e6"
+    },
+    {
+      "path": "docs/qa-repair-r32/compiled.json",
+      "size": 694,
+      "sha256": "9c874278c546a4f46de28ccab10dc500ce2670ce6c765f0e3f7f93a71f271863"
+    },
+    {
+      "path": "docs/qa-repair-r32/fog-math.txt",
+      "size": 132,
+      "sha256": "12cc4ddcb16a68c5881d1d48e3911a62246dc0980700fafb814900a4f4a2b8c9"
+    },
+    {
+      "path": "docs/qa-repair-r32/menu-theme.txt",
+      "size": 13957,
+      "sha256": "ef5de8b7943cd5c20ddfa4a66eaeb66bb7606f8ea17b4014908ab3ac4f64c8c2"
+    },
+    {
+      "path": "docs/qa-repair-r32/native-fog-compile.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qa-repair-r32/native-fog-flow.txt",
+      "size": 236,
+      "sha256": "7c6bce7f1ac46d8e03f85776f1d8d0b0516b36a7c9c1d4ef43fd83102afad7d0"
+    },
+    {
+      "path": "docs/qa-repair-r32/preserved-assets.json",
+      "size": 2632,
+      "sha256": "9d5c10b98f4cf5f0fdbf15edabba44cb3a24fb1f808993d5a9af531342a77599"
+    },
+    {
+      "path": "docs/qa-repair-r32/verification.json",
+      "size": 984,
+      "sha256": "13049f6b1caa354857f6a0324fa99c6bd9da2a88347f172f76ec977167648e66"
+    },
+    {
+      "path": "docs/qa-repair-r33/action-gates.txt",
+      "size": 110,
+      "sha256": "6f8b8e42c2cba0bc893c4b57f7c54ebbf7cee4637db59cf2443b658850f1e138"
+    },
+    {
+      "path": "docs/qa-repair-r33/as2-collector.txt",
+      "size": 184,
+      "sha256": "dd27d2c5448fb3d6b36605ee8ce5fc80158aa82caafabb7d5c3265b51a0f2700"
+    },
+    {
+      "path": "docs/qa-repair-r33/browser-checks.json",
+      "size": 5256,
+      "sha256": "df0f0e77f4067dd1cc7624c7767bcc0288da2667dea5efb09c68d372106049c5"
+    },
+    {
+      "path": "docs/qa-repair-r33/compiled.json",
+      "size": 694,
+      "sha256": "52eb1a97ee6e01679a03a7d3dd1e28bb8b0b5a4958019b6504bade8d87ea020a"
+    },
+    {
+      "path": "docs/qa-repair-r33/menu-theme.txt",
+      "size": 13952,
+      "sha256": "2ff2cc9a5743b596592c1b06f4d5f948de3ec21694677a6db01b0e424549ba21"
+    },
+    {
+      "path": "docs/qa-repair-r33/native-compile.txt",
+      "size": 112,
+      "sha256": "6f65563ba6d3f19bc69915648fae6f99f033d5722c127532ce7144028c9f080a"
+    },
+    {
+      "path": "docs/qa-repair-r33/native-flow.txt",
+      "size": 264,
+      "sha256": "da543a093e0e3752a44f4140e2aff83fd1908952c08c5b5b400a56658c0f0719"
+    },
+    {
+      "path": "docs/qa-repair-r33/preserved-assets.json",
+      "size": 2470,
+      "sha256": "2f04d9a0df74eb809e5ab8b054141fc4d94efe9bbf33e851219e1e597b2fa5ba"
+    },
+    {
+      "path": "docs/qa-repair-r33/quest-overlap.json",
+      "size": 373,
+      "sha256": "7852ec0baa08a148c6f7050af09ff266d34282f98c11655236e68512e78ba88c"
+    },
+    {
+      "path": "docs/qa-repair-r33/quest-panels-as2.txt",
+      "size": 162,
+      "sha256": "9b7e282dbe1041792acbba7b04ba5ea28eebb3a38aa21a84fd269795deded96c"
+    },
+    {
+      "path": "docs/qa-repair-r33/quest-pixel-checks.json",
+      "size": 463,
+      "sha256": "aa57d0d84c553db2175cde7b70d48799b2d9e47090097e7f3056f0a8d7ad061c"
+    },
+    {
+      "path": "docs/qa-repair-r33/standalone-browser-checks.json",
+      "size": 1757,
+      "sha256": "68187ce0742b5fd0fee5b858fe3720536d8cbf65d48f26884e591e19b881a07b"
+    },
+    {
+      "path": "docs/qa-repair-r33/verification.json",
+      "size": 1913,
+      "sha256": "fb4866c21098d539c359f418a21dc7b79cc78b6fb4e1526d21d8513b4a83903f"
+    },
+    {
+      "path": "docs/qa-tab-glow-r29/asset-regression.json",
+      "size": 132,
+      "sha256": "839bab4dca7a15f39aa076ad2451518a8c07c190bf9764e211eb81f9d4d81445"
+    },
+    {
+      "path": "docs/qa-tab-glow-r29/browser-checks.json",
+      "size": 3116,
+      "sha256": "25b420f22ff51119d6eda6fed071cbc01ccdb572ccef07bf0159d9f65dcff301"
+    },
+    {
+      "path": "docs/qa-tab-glow-r29/native-raster-compile.log",
+      "size": 76,
+      "sha256": "cd64066b8b7e593f297ed6b47f3ade2d602fe21492200b4fb9f190764dcb1a8f"
+    },
+    {
+      "path": "docs/qa-tab-glow-r29/native-raster-geometry.log",
+      "size": 164,
+      "sha256": "cdf4e5499d7184ec5babef528d24f948c724ecb4c37d05337dcd6f4e9703ada1"
+    },
+    {
+      "path": "docs/qa-tab-glow-r29/verification.json",
+      "size": 929,
+      "sha256": "a409ab02e00991e1c2de5b33ec7eaf865bf5c96944715767b9b21233b3db1535"
+    },
+    {
+      "path": "installer/fomod/ModuleConfig.xml",
+      "size": 66237,
+      "sha256": "8e0493bdf802ee96ac57e337fd74fe6591a5a08415c48a011b50c10d2d326bd1"
+    },
+    {
+      "path": "installer/fomod/info.xml",
+      "size": 749,
+      "sha256": "73755eec744b1eeb4ded11515f63697f4b2dba6ac6db3f845fa199a6f982570a"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/compass_crest_r30.swf",
+      "size": 5038040,
+      "sha256": "1ce293bdda92370d01ca9330189972e529731fa3055815f358a32e8c1c86523f"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/compass_left_r30.swf",
+      "size": 5037984,
+      "sha256": "f0f3fb08165f0a2b54fb9602e1ba82a2c1db84df566a85924cd0ef789213fb7c"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/compass_rail_r30.swf",
+      "size": 5037984,
+      "sha256": "1212ed24be1cd9bb0753d09690082381cb96faabf7a504cc4d7692aa487038b6"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/compass_right_r30.swf",
+      "size": 5037983,
+      "sha256": "2d9eac76a35e97def40597f8387dd3019efc218cd290fc350a76928af94b928c"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/dialogue_choices.swf",
+      "size": 1457395,
+      "sha256": "2d942fc6462058e94fc300374ceb94ff88950eb0685c1594c1aff6d509562821"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/dialogue_exit.swf",
+      "size": 2250720,
+      "sha256": "168d35c8a58c6ec582f47cc6231353f2c538e1fcb1468ac14f8408379b461af0"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/dialogue_selection.swf",
+      "size": 525688,
+      "sha256": "8edba54e695ee1ea8b5318a5a053e2cb06d9ae45a92fd76a694d5d07dae2292a"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_backpack.swf",
+      "size": 2361926,
+      "sha256": "9f4bd31ef61dfe27ef3be38cae1c65f05ba5f0f5f49b63cb15fba426ca646bb7"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_continue.swf",
+      "size": 2365331,
+      "sha256": "acf287c45e0d5af962b4fb39d3b988de0ae11a157b3e3cf82bf4026205bfc117"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_effects.swf",
+      "size": 2357115,
+      "sha256": "95d3ecc343f5bc41c23f2621c7bc17e272a3b55e7e790d7ea6e65ceaddb05049"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_general_stats.swf",
+      "size": 2370523,
+      "sha256": "90d15577d0ad9e93f1dca853c7de4f1f6ca04d51ca72a937444a676c596da2ab"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_inventory.swf",
+      "size": 2371655,
+      "sha256": "51153511921a21bb46f6fd5d96d96146a603a83be4e3a39908fc0bc22128f826"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_journal.swf",
+      "size": 2360842,
+      "sha256": "fcd885a845ec96c137cf4fda8c5310cbde7e7322450164c17681178508bcb103"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_load.swf",
+      "size": 2350100,
+      "sha256": "d2154ef8b44c74b3ef6456ac80d0688321115e0f91368bbb399048f69153a1e1"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_magic.swf",
+      "size": 2357566,
+      "sha256": "e754760fe68d1686e04bd7e923109286d65c52842cea29e6ac058da3ca377f7e"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_map.swf",
+      "size": 2349160,
+      "sha256": "07cace12d4f11e770aaaeb3e77602b3425fa4cdd30c641b68ab3efacba01a9e9"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_new_game.swf",
+      "size": 2367438,
+      "sha256": "cd049be1dc6bfdb1d4f2fbefaf83f08d9602b71065912728afbc7d7b71a1b06e"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_powers.swf",
+      "size": 2368454,
+      "sha256": "7ada8a4f31c477bb89a1e32f30c36e48be36ff72d7ab90cb5241d1f864c3795c"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_quit.swf",
+      "size": 2351975,
+      "sha256": "0af21c271b552d6100a61b3b31db1688d3e93c98ef4a8260b12ffd2de23f2458"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_shouts.swf",
+      "size": 2359235,
+      "sha256": "087b6c5e22be1f7d510e8956a8d03e68c00b52f93bca0215f020d090d6b38471"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_skill_tree.swf",
+      "size": 2364952,
+      "sha256": "0948758a34876fb6dbaa0bce5ceced5b7d6653333af109c2da46c314a39c1712"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_skills.swf",
+      "size": 2355949,
+      "sha256": "62f81b3ad2ecf6fca7d9e3a75460ec3fb50642f53095f6b29164a7137bf62a44"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_spells.swf",
+      "size": 2356044,
+      "sha256": "9f68ef6ab9b44d5fd961453bd6c777562a0fd414cc15ac49de9b50fa4cb1db79"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/engraved_system.swf",
+      "size": 2363679,
+      "sha256": "353ee1f2e333cae2e9e18374f94f7eb51c57c47fe0da4e4645b5872643e1934f"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/journal_frame.swf",
+      "size": 528491,
+      "sha256": "e2b73966bb0584eabb2a1e3d410ad3d938fe168b97d5e8673d36cfb09cf51c15"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/journal_panel.swf",
+      "size": 1457387,
+      "sha256": "3542f25940f60d2eba0d43181f564cc97080cfeb866112a9891c345484cd59e3"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/journal_surface.swf",
+      "size": 933857,
+      "sha256": "aff134b3aba8e78d08f00f2ca1d2a3c0ad3b99b36519e46d3fa7e57c62251cc5"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/journal_well.swf",
+      "size": 528488,
+      "sha256": "b706e90fb89e222b91e9d11e55d95b9c4c4270aa18707360027eb55698bebaa3"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/loading_backdrop_r7.swf",
+      "size": 2792834,
+      "sha256": "4a8aeeeb79c7794cbc2df8896e26092ffdcbc31167cf9a2892f36d5022d5e7ef"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/message_panel.swf",
+      "size": 1457389,
+      "sha256": "26ac4c1ccc92b939bcdef751e69dc9b87742a8364fea182f204e9744acfd60ef"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/ouroboros_theme.swf",
+      "size": 57599,
+      "sha256": "48bc42be754c38918bb98ae3f9df29da50645c333c2218f4a8e105503fc7e68c"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/prompt_plate.swf",
+      "size": 2250720,
+      "sha256": "4202ba09049b803da3744c8d9298cebed3e5ff768bbfe0172dd1626b6fa20160"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/quest_emblems.swf",
+      "size": 1746903,
+      "sha256": "c2e7f9b4469ac7c6425750e33a6cae51b07c34a652af3286a33be2f6940e5c74"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/quest_tracker_heading.swf",
+      "size": 1456968,
+      "sha256": "93ac2669c34498852cbeb32801ce77e356def56f31d5e1e2ec73b32f4bba0b38"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/selection_plate.swf",
+      "size": 525688,
+      "sha256": "8edba54e695ee1ea8b5318a5a053e2cb06d9ae45a92fd76a694d5d07dae2292a"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/loadingmenu.swf",
+      "size": 33562630,
+      "sha256": "bb12cfd424433ff85a5d55bfe19f4f2cea12919fdc5dc5ecf5a40aa516242c0e"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/startmenu.swf",
+      "size": 19848736,
+      "sha256": "c5ace681e6bd22ff81cf5ca4144606ba1d331fb0a8f1a81f9da747a8384f4d9f"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_menu_frame_v26.svg",
+      "size": 715399,
+      "sha256": "8095c07d8d255d7bd1c3d23276b191a0ed818083ea42d13d622f0a95e4993b31"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/dialogue.css",
+      "size": 6203,
+      "sha256": "580ebafe557394cd86d92dec2f7115b91f1b722e66e2635f030dd5c89a458dd8"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_control_ends_r27.png",
+      "size": 855928,
+      "sha256": "5163f28706faf0c4739f9e0476a673ee7e9906863342b3739ef959b8775b77eb"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_hooked_backdrop_r25.png",
+      "size": 2157998,
+      "sha256": "31210505c0205a2297664f8fa7cd77b79ebc28fbd8b7ea19ffc7d5966e0f4071"
+    },
+    {
+      "path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_hooked_frame_r25.png",
+      "size": 534057,
+      "sha256": "62f04cb60f1228229f6454c5d53a847a637f91448dae78da023089287ce9bd96"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/compass_crest_r30.swf",
+      "size": 4667121,
+      "sha256": "705fb41cb008941b46c2d8440e0795d7a2a7df7f01e76f5b9d394523052afc1f"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/compass_left_r30.swf",
+      "size": 4667069,
+      "sha256": "4da51e23c3e3f4c7158af2ad7ac8e0796a906ea54391fa147942f677ea81d5dd"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/compass_rail_r30.swf",
+      "size": 4667069,
+      "sha256": "aa82a6b9b10b57acc6e5df70484387e173495605874531d34e83169272b805f2"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/compass_right_r30.swf",
+      "size": 4667069,
+      "sha256": "7517343536645c298479de124d27cc872237b4904b3c27a961cfe89f2e00b35c"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/dialogue_choices.swf",
+      "size": 1528334,
+      "sha256": "ef62fef5b64f23cf85002815a6d4699b123acb1965e40943cf960bb5a2005605"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/dialogue_exit.swf",
+      "size": 2321381,
+      "sha256": "35c8a7750eeb6504a675345e81e7afdd2ce0023f608e5713d86cb20104acc477"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/dialogue_selection.swf",
+      "size": 508296,
+      "sha256": "5cf1a750371e1901dd41720e71f9ecc24b0e313b2c9e7d64a1a6c169b2cb521f"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_backpack.swf",
+      "size": 2427386,
+      "sha256": "374736ab30cc04de30c711b84475b555ec55a0fe88969eb7d8fabe9df82c90bb"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_continue.swf",
+      "size": 2430370,
+      "sha256": "37ab0da7d1294bcb9080b9981a6850d562118aeb3787e8c5e6f6a679d9b6ffdc"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_effects.swf",
+      "size": 2422740,
+      "sha256": "dc5da20fe0ec01ad67875103e9e1e31d8608961367ddabe9378c110b26e3fbcc"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_general_stats.swf",
+      "size": 2435210,
+      "sha256": "371f55c284428fd574ff8a586bb8a1029864e34471e297ffac6c68c97b9b5f35"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_inventory.swf",
+      "size": 2436664,
+      "sha256": "27ba59d9ee349452cb58359c5a74be8b365640e044e503e6b4cc8cc7816bdb59"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_journal.swf",
+      "size": 2426639,
+      "sha256": "605dba120c0ea812f0b0a2129cdd0f718c65b9d91b5840930b733e96db8ded54"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_load.swf",
+      "size": 2416541,
+      "sha256": "28a8d2c097be339221c16cacade2890fbd9ab4ab4611ed1cde5837d8d881a157"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_magic.swf",
+      "size": 2423094,
+      "sha256": "de9c0798fee3350898380b8e26315ef0716b898364fb11430e5fab452d1e985a"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_map.swf",
+      "size": 2415689,
+      "sha256": "a543259f58bf3496b2aa1ab40fe9dce56d21f09c05aa1c64f835d4e603ae0889"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_new_game.swf",
+      "size": 2431624,
+      "sha256": "356b492a591918c82150e1290aa210e79d69fec467c5405e984d51378c1eb3dd"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_powers.swf",
+      "size": 2433835,
+      "sha256": "da19da6ed0ebecb1e62e0c66b43fadcbb72d8ebf6958f63ebb37f38f46b25395"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_quit.swf",
+      "size": 2418158,
+      "sha256": "de790532869e55a647048c795940ce478c7496f1f459c983d7cab7c06f7c076a"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_shouts.swf",
+      "size": 2424927,
+      "sha256": "8205d0181d8146c961a6229b695ea4f1ef2704b1f31a9ca2b560b1c1e0c1c0cd"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_skill_tree.swf",
+      "size": 2429946,
+      "sha256": "2b7264b3511b376f336fcd4f129b54b07212025cf1c65e399267287797de2869"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_skills.swf",
+      "size": 2422216,
+      "sha256": "3dfd67969cbdfcdb6fa70188c92eedc391c9361bbf2fb716d9b55ef8968c6c8b"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_spells.swf",
+      "size": 2422000,
+      "sha256": "03be337643a610e0e9290288345e7ffeb5d83ef4fb27a2430244a0adea9d2798"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_system.swf",
+      "size": 2428801,
+      "sha256": "c8ba9ad5c98905e890cb7f08528fe48f685c332e9546137a740de4b4d0ae5ffa"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/journal_frame.swf",
+      "size": 511069,
+      "sha256": "af50606d3e85923f4f734d6d922687139841c127cb07cd11bb4345e863aeebf1"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/journal_panel.swf",
+      "size": 1528326,
+      "sha256": "5e2abd7217222eb42b62b0d5312082eb2146cbf6da03cb328f84d9acc2269e0f"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/journal_surface.swf",
+      "size": 1022233,
+      "sha256": "4b4277d7a42fc20a175a8716c04354e3b5fc1fc4f44523638e0b46e3324f50a1"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/journal_well.swf",
+      "size": 511068,
+      "sha256": "39388c461ed86b4f182dc62e0af81fe9dcba71ae9b5ca19caa3751852aeb8fe2"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/loading_backdrop_r7.swf",
+      "size": 2583686,
+      "sha256": "0cf1faebf5cb40b5ddc704704c71f4ed92f36d8d39e46a7c0798179973d173f8"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/message_panel.swf",
+      "size": 1528327,
+      "sha256": "77c59aeac2418d0899ca0bff79f45e5851a19ea58043830c7febeaacc671f93f"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/ouroboros_theme.swf",
+      "size": 57599,
+      "sha256": "48bc42be754c38918bb98ae3f9df29da50645c333c2218f4a8e105503fc7e68c"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/prompt_plate.swf",
+      "size": 2321381,
+      "sha256": "41c01050939056ae6d3be9fee68c1a2c0f562a572b2e0e31981ac2af90a0d41b"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/quest_emblems.swf",
+      "size": 1761490,
+      "sha256": "b689040bdddd24b1baa0f0182565421a2dd41b935590198d3dffa7678e023538"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/quest_tracker_heading.swf",
+      "size": 1527935,
+      "sha256": "ffc881e63d12d313525e23a5dcd5cf0faed982d7a2f465bf6f218d49263ce45e"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/selection_plate.swf",
+      "size": 508296,
+      "sha256": "5cf1a750371e1901dd41720e71f9ecc24b0e313b2c9e7d64a1a6c169b2cb521f"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/loadingmenu.swf",
+      "size": 32863154,
+      "sha256": "c774a5e7109ecae8b6b2971fcba6a863bc47e119a7e81e2222ece42787cc5e22"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/startmenu.swf",
+      "size": 19492570,
+      "sha256": "f6fac77fdcf004a6b000499a29c872860c18b8ad321f9afe1c6cab418baa146e"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_menu_frame_v26.svg",
+      "size": 730007,
+      "sha256": "7326b03f489551a243a27b2c6b071d186dd06e33cc3d39005a2a4c56576a10d9"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/dialogue.css",
+      "size": 6338,
+      "sha256": "a1ed3d978513b8be09f510c107661a2a14c4e1d5a649630af2661838617c9d02"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_control_ends_r27.png",
+      "size": 855928,
+      "sha256": "5163f28706faf0c4739f9e0476a673ee7e9906863342b3739ef959b8775b77eb"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_hooked_backdrop_r25.png",
+      "size": 1926137,
+      "sha256": "c51249d31133b94c7cb5a7e56a9ea012fcf3507e3ead019db6ebe54f29f36dd6"
+    },
+    {
+      "path": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_hooked_frame_r25.png",
+      "size": 545011,
+      "sha256": "76719cbc2cf6ddf2d944ad3bb4fc41b3399c8d7f49b3a55dd2b64c125bec40fb"
+    },
+    {
+      "path": "native/GridInventory/CMakeLists.txt",
+      "size": 17777,
+      "sha256": "f866babd29d4054d596e29ba3678922cf66e0a58d53cb9150aa8f405785da0bb"
+    },
+    {
+      "path": "native/GridInventory/src/game/OuroborosCharacterRules.h",
+      "size": 1543,
+      "sha256": "f7be462cffd2ab79f6e43a8ed6977a6a8ebee974cbb6634ceb54afe1a77b1dab"
+    },
+    {
+      "path": "native/GridInventory/src/game/OuroborosParty.cpp",
+      "size": 14727,
+      "sha256": "06a8f25d287afd6e311c5d1c5ee69d2a9d87ff54863679c10d10847bf1caee02"
+    },
+    {
+      "path": "native/GridInventory/src/game/OuroborosPlayerView.cpp",
+      "size": 9509,
+      "sha256": "52543c4945a0c2dcb013a0eba7b8827c82bbdc5944279c67dc24251184929542"
+    },
+    {
+      "path": "native/GridInventory/src/game/OuroborosPlayerView.h",
+      "size": 274,
+      "sha256": "cae274e4e6ca4ce8e7f4f47067dec59d8de744a0e7ba966793670cf866dbd4b2"
+    },
+    {
+      "path": "native/GridInventory/src/ui/Equip.cpp",
+      "size": 159551,
+      "sha256": "274eb216f88ded517683f0932eb07e4d258cfd26b03221ca40c8ab41f88a706b"
+    },
+    {
+      "path": "native/GridInventory/src/ui/Equip.h",
+      "size": 16067,
+      "sha256": "6c3ba9a9167a3aa7f4a8483bb64482af09fa85bc90640751adcc3770d6451085"
+    },
+    {
+      "path": "native/GridInventory/src/ui/Grid.cpp",
+      "size": 1056239,
+      "sha256": "a96dc5af5faf2dc735a49ba30e3659a84c7b6d16f242ac55a8f7f695b714e9e9"
+    },
+    {
+      "path": "native/GridInventory/src/ui/Grid.h",
+      "size": 75619,
+      "sha256": "735bb32849dbc730caaeef69f78cf19c1e5e8e7e0c44df27b63af6dcbcf953ba"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosActionGate.h",
+      "size": 2283,
+      "sha256": "2d313c564f221a00c35d39a0b9c6da30ae916366ff422feadc3bd54243e24fe7"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosAnimationTiming.h",
+      "size": 177,
+      "sha256": "cd4c4f6d70cb1d9680acbef8d1fe5185a857db38fa66f90904f23439d0f3551c"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosAudio.cpp",
+      "size": 22828,
+      "sha256": "88fc06948dd1302af111a0dbdece8c7e640d907b7f64b09037b439e276e8be7e"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosAudioRules.h",
+      "size": 6438,
+      "sha256": "b7427f6dcd392ea280969815ed41688b4cfe86adf60a417e9554f09136e51900"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosBookSelection.h",
+      "size": 1173,
+      "sha256": "d3612abee1e104be0192cd47b8ba3abf32700dcd9ec2d876ad4e2de15f0ceb97"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosButtonAudio.h",
+      "size": 4271,
+      "sha256": "9b7d4c25f5562263f6f432044d13b51d1fe7d83ea3a179c21e240fbe205e78e9"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosControlFrameR27.h",
+      "size": 825,
+      "sha256": "2c3aef84e63cbb4b55c97442c973844edbc68552488fced96a30ec5feb127d58"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosEquipmentArtR31.h",
+      "size": 1497,
+      "sha256": "520a20a032b64a9c16e47f811fdcb36b9c94011d6db7166a120cba54dd07879c"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosFocusModel.h",
+      "size": 1248,
+      "sha256": "31ae44a08335a1ed6cf41804343056fd9b0604aef2c3ae80237499c095384ce6"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosFogMorph.cpp",
+      "size": 24294,
+      "sha256": "d3c6deafac8b517b23006ed3a47940ada36efe4e0b7fbe4a9f8af2897f6c0486"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosFogMorph.h",
+      "size": 1754,
+      "sha256": "c74f885b7bd4f658547fae8c12770f03f00b53201959d8dfe6e1bd8df45c64ba"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosFogMorphMath.h",
+      "size": 1413,
+      "sha256": "5c121bb9da37091fdec3eb04c53e844c76ee32da454b8c9bde60858950d65e9c"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosFrameR25.h",
+      "size": 1395,
+      "sha256": "f1b21ae3946ec6a6f819858b6c10f063a38675ac623a68a586632dcea76e9abf"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosHousing.h",
+      "size": 1118,
+      "sha256": "6bcac831d08c15bf9de6d4bf911f028064e01d678d7b43f3b26f5d95dfebcbb2"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosInventoryFrameR31.h",
+      "size": 2656,
+      "sha256": "82bae594513512f7edab16774a0bb4fe9beda0db6274971eb0c581e8c6f1746d"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosLayout.h",
+      "size": 4392,
+      "sha256": "23bbfd8b74170db80664ea6ee6ade782db0704d9ef6f2871064649d716086c74"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosLevelUp.cpp",
+      "size": 15745,
+      "sha256": "a3ddef2ca9925f6b1461f667def16879130226a41b4334a6e4b7caa7830c1065"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosLevelUp.h",
+      "size": 487,
+      "sha256": "dab207dbbf9accdc5844acc4e257f04e08d28dcf4daa69b3882bdcda3633f9f7"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosLoadingBackdrop.cpp",
+      "size": 6800,
+      "sha256": "77e312060226d2984c9ed113a9655c822b4d0594c5daebbcc845f7afb637910b"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosMagicLayout.h",
+      "size": 1495,
+      "sha256": "71f0a0796896f65f2cc6c857bf2713dd952b995c29e675bc3ae33da7397c724d"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosMenuController.cpp",
+      "size": 20515,
+      "sha256": "afac234e4059203e3e681b6d1f451b6bfa733f98ac2b3b1bef6a792ecce48f8d"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosMenuTabs.cpp",
+      "size": 5602,
+      "sha256": "7b773de5c52fd39e0c685494c6184bb15db9ffecb2c34d72a2dfb6de9a873c08"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosMenuTabs.h",
+      "size": 545,
+      "sha256": "12c0f9106a411a71ac1580b71111933c9a8a51033434d93b87b3fa19895b9421"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosMenuTheme.h",
+      "size": 21095,
+      "sha256": "653867806e7a69b389f35fc241ebdff4c0ec9a3f093afded82e3cd0f69652b1b"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosPageAssets.h",
+      "size": 3567,
+      "sha256": "d6254872ffd13154402931f315cfc90475227e1f89fa772071fa73f9b3dda4de"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosPages.cpp",
+      "size": 98942,
+      "sha256": "eea48a5df5f214b29494ad44e9d901b9b66f99db4724bb1a6e4e22002e5ef4b1"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosPages.h",
+      "size": 1131,
+      "sha256": "ca05c5d2c8be20c7baa1fdda28eb86602ddeaa3ddd45779225c27d8d69d56c84"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosRaster.cpp",
+      "size": 43245,
+      "sha256": "9bc3596bbb89b47b9f034dab26239eee2c157befdc323f0da37ffd5c79b55581"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosSpellArchiveUI.cpp",
+      "size": 8833,
+      "sha256": "1a96a1d50d7b047c8deeaa54ee1d5c3f9fef5bc8000a2e954360d2d913f909c1"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosSpellArchiveUI.h",
+      "size": 253,
+      "sha256": "b8fc55935b145ae900bbb1d4c70a6cddbc919d6130adb90ce7fc46f94e82bd5e"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosStatsLayout.h",
+      "size": 1003,
+      "sha256": "c2602130f06894d5d87db690820593de48ba3f9b93078ab7b66f0635ed108471"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosStatsPanel.cpp",
+      "size": 6535,
+      "sha256": "820bff6dc5a561e4783b71f16743b50a27c50c5e51b6e6984a38ad7c592d5b34"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosTabWater.h",
+      "size": 1763,
+      "sha256": "0b01f37211ae7fc3c9c4fca01c81dcf1fbbe3f9371495ec17abdb8b97ea9b05b"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosTextureMetrics.h",
+      "size": 8463,
+      "sha256": "3af5708d4bc2c3ff2d8a707d72af9529f0790e36f4afa67eb13e291680289551"
+    },
+    {
+      "path": "native/GridInventory/src/ui/Theme.h",
+      "size": 62308,
+      "sha256": "bd763897717678b15115119d180d6e908d5910d02c57516726cde9988bde5c26"
+    },
+    {
+      "path": "native/GridInventory/src/ui/UIRoot.cpp",
+      "size": 356996,
+      "sha256": "a9dfbb2fe5f8a3a810b15a00d3091cc57302309a25ea096176d9c12213307c34"
+    },
+    {
+      "path": "native/GridInventory/src/ui/UIRoot.h",
+      "size": 23428,
+      "sha256": "69c93f5797efd09c95a85b620e05b0ad9616b9fd04d21317ded66663afc562f9"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosActionGateTests.cpp",
+      "size": 2131,
+      "sha256": "fd8b29cb15d5bbc42060d3780f068adeba140a11973bb403b1dad37a26f018a2"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosCharacterRulesTests.cpp",
+      "size": 3332,
+      "sha256": "5f03a4ca45f29c75c023f471887b1b4a7ffacfc6817c989ee15dfd020135494c"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosFogMorphTests.cpp",
+      "size": 2322,
+      "sha256": "a858a980223d9c29e6512e6dea33dfce8cc80ec6d7b2a45c201fbad05e748df2"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosHousingTests.cpp",
+      "size": 2506,
+      "sha256": "b876f6cd47fc5c0ed75ebe34366fb11e426150dcb4dc5b69acde7051bcf3b87f"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosLoadingScaleTests.cpp",
+      "size": 3666,
+      "sha256": "ceacd7e833b5e2a775b1023103c318033c095780a905685ff71c5f2ce62d52fa"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosMagicRulesTests.cpp",
+      "size": 2498,
+      "sha256": "8aae6bef77eb3e7345baeff224c026e8f1b5ad1e2e5e05b855b2a45b2e40e64b"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosNavigationTests.cpp",
+      "size": 7101,
+      "sha256": "2a09e9f437e04759d2ea3726ff640d82c0506cd372ac3a9f3f7a1c68e2ea211e"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosPackingTests.cpp",
+      "size": 3431,
+      "sha256": "4e78aa563cd111e55db6ed4eefda3a6877a5e4fa7de796bdbd961b7ad63e14c8"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosPerkPreviewTests.cpp",
+      "size": 4145,
+      "sha256": "2a2c13a4b89444ceae1e34ab8d863dfab2739d381d93ead5c3cb8f3eb15c58dd"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosProfileTests.cpp",
+      "size": 4597,
+      "sha256": "f8560da2d3ce41b2891ff9fe9b304d5033b3e9e179677f4590d19a116cd45014"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosReferenceControlsTests.cpp",
+      "size": 1693,
+      "sha256": "50e84f602ae89af50e59a6ce46f837cf310b7466b555936cbc7c366c40cf8799"
+    },
+    {
+      "path": "native/OuroborosHUD/src/NativeCompassRules.h",
+      "size": 4347,
+      "sha256": "caa8e38a8cb9a30c17f7f4fa6f182f310debc9e419b90d893b9f3db1bd9aa6c6"
+    },
+    {
+      "path": "native/OuroborosHUD/tests/native_compass.cpp",
+      "size": 3823,
+      "sha256": "bf055b7d940054712dc5be99cde7e0876428f73ec9e8d8a66ccf8e48d08ce262"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_control_ends_r27.png",
+      "size": 855928,
+      "sha256": "5163f28706faf0c4739f9e0476a673ee7e9906863342b3739ef959b8775b77eb"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_hooked_backdrop_r25.png",
+      "size": 2014894,
+      "sha256": "ccc2688ad770bb0c70fa93a56c87b31899e248a7063b4ca9b7b7f5d4da547f06"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_hooked_frame_r25.png",
+      "size": 516084,
+      "sha256": "59ded50b50b1e080d90bb1b8dfb2a4634f5f98ed3320e641014d53edb590fef5"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_nordic_relief_r31.png",
+      "size": 962337,
+      "sha256": "b475071ab6d655d675cb1fd70552fb16bf1d27ff49bfa7a2df69731c41bc6bb6"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/OuroborosButtonSounds.ini",
+      "size": 1171,
+      "sha256": "36476736ea4693e9f4160dd7fec66c82e82becb0ff9330831b1dc4d5cba8762c"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/OuroborosMenuControls.ini",
+      "size": 1019,
+      "sha256": "4b9e1183e2faab9e9e74a00b8d27f187cf68d8777b623e2b25e6cf3a66d4ce75"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/Sound/FX/OuroborosUI/Quests/README.txt",
+      "size": 2056,
+      "sha256": "562302ca01ff64d9bea96cd250e15f7ead50886f82181a216f5a01621b58a22c"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/compass_crest_r30.swf",
+      "size": 5527325,
+      "sha256": "ae8e79ece3790555c41d140145049dbd81da6023aeb5bd2bf4f683df683b1dff"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/compass_left_r30.swf",
+      "size": 5527277,
+      "sha256": "b58e3ab8fdb9ecacb001e9eab30f0ef26cb9e6a55b85e0c7703a0ffa3b739f9e"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/compass_rail_r30.swf",
+      "size": 5527276,
+      "sha256": "efbde367e40989c3c24d374c842eb9ba924e73b87a7444ceede3092d1dcd913d"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/compass_right_r30.swf",
+      "size": 5527277,
+      "sha256": "820c747d356133d4d56d69084afe2782ad9fe8f4a52c566a5649827c1ae2037c"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/dialogue_choices.swf",
+      "size": 1453502,
+      "sha256": "928a67cbecee0c70649a347a9f8610783f0cfd97727df2763f63b92aaab190cd"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/dialogue_exit.swf",
+      "size": 2246785,
+      "sha256": "027f1c75389fac195b16a0dfbf832f1390598f74b29a078cf5094547c47253f0"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/dialogue_selection.swf",
+      "size": 521783,
+      "sha256": "ec94b91541bf0937fd98dd0aa562f977635fe9fc71072818c45a7688a2efae55"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_backpack.swf",
+      "size": 2361088,
+      "sha256": "20c04a072f12672ce8177ded4b132a4b9c3678e07dc7770c11a95f92b54976b3"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_continue.swf",
+      "size": 2364655,
+      "sha256": "9964668323f7fac68d510d5e5285680e40819016d54ef9158338bb11bfe2a1e1"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_effects.swf",
+      "size": 2356130,
+      "sha256": "adddb3f1bf27b04a0566d08525630fec2bf9604ab4ef408347fdbc0ec48a6a9c"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_general_stats.swf",
+      "size": 2370872,
+      "sha256": "7a159c5399b382da3da7cda675b3ebbcda69bf6ece6c1f4f2e983fd620214bb2"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_inventory.swf",
+      "size": 2372359,
+      "sha256": "00388fb54fa6f621a188d3f148f8ea4c985e6440658232c86c33e6ac9b29a7f7"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_journal.swf",
+      "size": 2360085,
+      "sha256": "6d342c5551e4d8a2a15ec6519d5ca74786e646ff090ccb11e9131177255e85c9"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_load.swf",
+      "size": 2349110,
+      "sha256": "1149862535b484ec98f29f1b525cbdf0766bd87734f0cdfdf1af1b8eda4211d0"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_magic.swf",
+      "size": 2356297,
+      "sha256": "26095cf77e868c7dcd744573440f561f0e9ccf544642bebab953b575660a0a12"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_map.swf",
+      "size": 2348185,
+      "sha256": "f8f49146eec379f76a53116780fb288676a6c8f7f51d449ce3ea415fc02dabf6"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_new_game.swf",
+      "size": 2366441,
+      "sha256": "72245c06d0d8bc62359ad98abb0e74ecbcab826833852f7a9270a8830a248ad2"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_powers.swf",
+      "size": 2369660,
+      "sha256": "3dd5c5e8a527b4b2f58132b0984bff478db52bde5797e73e265abf86f60cbfb7"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_quit.swf",
+      "size": 2350800,
+      "sha256": "cbaaaa1fa8ccf08a5d671805206f9841a23d7b78a14813fed8d92348eebda488"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_shouts.swf",
+      "size": 2358446,
+      "sha256": "b75d7406fca38c463c062edf8ca9b5718bdf15c79bcca9cf0c62d2863e751898"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_skill_tree.swf",
+      "size": 2364334,
+      "sha256": "91d25298eb2d50eeb61709e6ec5a84d194576ed3cd1899e464810b68093dd9bd"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_skills.swf",
+      "size": 2355019,
+      "sha256": "c40df594e89c1f4d651f9c5e065c01cfe0dacf83f396d548f8c20a7aee66d5f3"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_spells.swf",
+      "size": 2354815,
+      "sha256": "9e26b92ca7dcb73d5b8290415fbcf07f33313a2b2e2dafef0638e5dc69339164"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_system.swf",
+      "size": 2362979,
+      "sha256": "db46cdc66682d9109c31184a0f6db6c9272265b74b343238931206b5f30675cf"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_frame.swf",
+      "size": 524543,
+      "sha256": "e7e89471abe1e4b60cc351af823831c76957a8798ecf2156e34dd75b86b1a039"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_panel.swf",
+      "size": 1453497,
+      "sha256": "9e1b6bf7129396d7af077e21c8dca8da86e2fdabb16ac45b4cad20f96e0484d8"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_surface.swf",
+      "size": 933857,
+      "sha256": "aff134b3aba8e78d08f00f2ca1d2a3c0ad3b99b36519e46d3fa7e57c62251cc5"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_well.swf",
+      "size": 524540,
+      "sha256": "da57bafc036ba414bdb1eb68588d05fa874756f38a8f2e211f8077a8994f4cdc"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/message_panel.swf",
+      "size": 1453498,
+      "sha256": "42a6713ebc5e844a172e3aa456b310c84859ab3839cfa4526a00689d16d80a89"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf",
+      "size": 57599,
+      "sha256": "48bc42be754c38918bb98ae3f9df29da50645c333c2218f4a8e105503fc7e68c"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/prompt_plate.swf",
+      "size": 2246785,
+      "sha256": "50a517e3a9d777a4a73a363b661c782320c997b0074732cc83c99860d854d9ca"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/quest_emblems.swf",
+      "size": 1559385,
+      "sha256": "ce0d542d89196c09b384386b89454b7ad5e677803f7e1b4ae474ac11b587da46"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/quest_tracker_heading.swf",
+      "size": 1453083,
+      "sha256": "4e163010d4379cfaa4bec94031493b7b936a0353661b54e28902565a0fdc0e6f"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/selection_plate.swf",
+      "size": 521783,
+      "sha256": "ec94b91541bf0937fd98dd0aa562f977635fe9fc71072818c45a7688a2efae55"
+    },
+    {
+      "path": "runtime/20-Main-Menu/Interface/startmenu.swf",
+      "size": 19086301,
+      "sha256": "4788948499c957fe303f448455b8635a7ce7ea1546eea1352253bc440bb8c348"
+    },
+    {
+      "path": "runtime/30-Loading-Menu/Interface/Ouroboros/loading_backdrop_r7.swf",
+      "size": 2682624,
+      "sha256": "8cf30068edd183505517d344e2e912fa9952ea6c80c0f824ca845a645ef53d00"
+    },
+    {
+      "path": "runtime/30-Loading-Menu/Interface/loadingmenu.swf",
+      "size": 35258780,
+      "sha256": "49ff1dbcc8061fd7ba31db145ba05ecccf268a377fb9d42db95d6c6c52ffb674"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_menu_frame_v26.svg",
+      "size": 691435,
+      "sha256": "bc68a7fdb0fd6cf0317685005097068afb79930f2bcc436650b868fc9478de07"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/dialogue.css",
+      "size": 6297,
+      "sha256": "cd866d0d91fb7f31812b31a83091ec5980485fcb922b6565e2c8e0d8fa373f15"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/dialogue.js",
+      "size": 3715,
+      "sha256": "a12e2c38da8f0d35b7e4e7c00e542e8b495749d7b58cd190692549414db59410"
+    },
+    {
+      "path": "tests/action-gate62.test.cjs",
+      "size": 12763,
+      "sha256": "fce0dff09247d68619440bbb569893c0ddcaa62839fd974406245ed3bf51b195"
+    },
+    {
+      "path": "tests/animation-rate-r27.cpp",
+      "size": 809,
+      "sha256": "ca795488f9eb1db989d502c9805b225e9a1d94d3eac2b27e2133a9643c91dcae"
+    },
+    {
+      "path": "tests/as2-title-harness-r17.cjs",
+      "size": 8411,
+      "sha256": "4c5df693edfabfd6046c02d30aa4d0b496cc49ff47da6dc6a8d3ce567d1e87c0"
+    },
+    {
+      "path": "tests/check-main-button-theme-r14.cjs",
+      "size": 12273,
+      "sha256": "477fb71202126f2aa60ac96b95cdd6ccfbe5912e1739367a951708d40041ac69"
+    },
+    {
+      "path": "tests/check_fog_morph_flow.py",
+      "size": 17786,
+      "sha256": "e13f0d311a7241175512d0408a9c1df89bf68a27629d924fad271ef871dc199d"
+    },
+    {
+      "path": "tests/check_hooked_frames_r25.py",
+      "size": 5173,
+      "sha256": "567861b402e495da60ce675e92bd28819cbe8259e0183b23b1f2a4f5916531f7"
+    },
+    {
+      "path": "tests/fill-fog-r26.as2.cjs",
+      "size": 3455,
+      "sha256": "e6877dda882ad05373ab307e51d582bde54301c37ae89ac868b0f7ca273a267e"
+    },
+    {
+      "path": "tests/fill-fog-r26.browser.cjs",
+      "size": 6098,
+      "sha256": "ac2e0cc127dc2a03c85601e251fcc057d5aa6cbf1642cb3b1b88d624cb7df631"
+    },
+    {
+      "path": "tests/inventory-r31.browser.cjs",
+      "size": 4958,
+      "sha256": "efd8c393d4ca3e2757bd718dcb388e48f7d2cf403a723bb7b2721a893e0d847b"
+    },
+    {
+      "path": "tests/menu-theme.test.cjs",
+      "size": 149609,
+      "sha256": "0719a44bdfdf41bf7db33bc6cf94e3b6c67ec37197a23f3d3d952674ff0546d0"
+    },
+    {
+      "path": "tests/ornate-raster-r21.cpp",
+      "size": 6281,
+      "sha256": "06ebc27046f28c115c1ec83c10bdb680ebb9011ed1c8cb97896c4e3f55588e09"
+    },
+    {
+      "path": "tests/preview-repair-r27.browser.cjs",
+      "size": 9536,
+      "sha256": "98ef031d7ce48399b434db5b5be1964268d84c0dd303b8a3c1f0c705fe8683d9"
+    },
+    {
+      "path": "tests/preview-repair-r30.browser.cjs",
+      "size": 6448,
+      "sha256": "4359aa4201dd120b316ac931f36668c820c11b824726c6bd3e9e71572a8e859b"
+    },
+    {
+      "path": "tests/preview-repair-r31.browser.cjs",
+      "size": 7521,
+      "sha256": "6776c091c37a21532174c942cdbd1034525b9a0887c0c129473ca8ea020e87ca"
+    },
+    {
+      "path": "tests/preview-repair-r32.browser.cjs",
+      "size": 9329,
+      "sha256": "bf2ca7f0fc5b6f83d81c3f28ae2b99ead2a6e1a9ce4e259e3c18c7cadf9b29e2"
+    },
+    {
+      "path": "tests/preview-repair-r33.browser.cjs",
+      "size": 14847,
+      "sha256": "5dfc8885b388ac827931e86c0e849c59536368b384e7a5f55f0db93f35e97303"
+    },
+    {
+      "path": "tests/quest-panel-r33.as2.cjs",
+      "size": 3930,
+      "sha256": "0cf9ffa0a3c4cac2f4c6e994d1380ec77a1f35ce2dfa43269c2a08a2dcc2e652"
+    },
+    {
+      "path": "tests/reference-r34.browser.cjs",
+      "size": 9977,
+      "sha256": "ef719295579efef189aa4a9f4a934584f926fe6c640b53214dc90f4606378ae8"
+    },
+    {
+      "path": "tests/repair-r28.browser.cjs",
+      "size": 6355,
+      "sha256": "8012fc8ed73eba0eb44575e91e7fc1662c83ac2673dd1e27c59831a75d1b26bb"
+    },
+    {
+      "path": "tests/still-ui-r20.cpp",
+      "size": 1455,
+      "sha256": "590e0001eaca83d125389b0d14520f41db48a3c5f11991fedca60a8bcad0c14e"
+    },
+    {
+      "path": "tests/surface-light-r28.as2.cjs",
+      "size": 2767,
+      "sha256": "392b41eb12906a24407721d2430888dc8999cda9d4a86cd46e64e2f9b4139729"
+    },
+    {
+      "path": "tests/title-audio-r18.test.cjs",
+      "size": 3002,
+      "sha256": "a2500c5a8f627c908dee1c1a9fea5c0d5f14278e0d916f7ded7941971218bdae"
+    },
+    {
+      "path": "tests/title-screen-r17.test.cjs",
+      "size": 5918,
+      "sha256": "b19249b998cd698955a09b180d0c89b70731ff8eaf57b470aadfb26438c5ec42"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "revision": 82,
+  "original_files_verified": 82,
+  "dialogue_original_files_verified": 1,
+  "compiled_movies_verified": 15,
+  "media_files_scanned": 2147,
+  "retired_paths_absent": 491,
+  "errors": [
+    "Retired artwork returned under this name: installer/fomod/images/fix62/crimson/material-crimson.png",
+    "Retired artwork returned under this name: installer/fomod/images/fix62/ultra-silver/material-ultra-silver.png",
+    "Retired artwork returned under this name: installer/fomod/images/fix62/ultra-silver/time-live.png",
+    "Retired artwork returned under this name: installer/fomod/images/fix62/ultra-silver/time-paused.png"
+  ],
+  "passed": false,
+  "browser_or_game_render_verified": false,
+  "r82_textures": 41,
+  "r82_compiled_libraries_verified": 55
+}
+

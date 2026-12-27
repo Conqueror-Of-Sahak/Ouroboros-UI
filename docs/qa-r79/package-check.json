@@ -1,0 +1,57 @@
+{
+  "revision": "R79",
+  "version": "R79 Weathered Silver",
+  "passed": true,
+  "utc": "2026-11-13T11:18:48.261545+00:00",
+  "scope": "Source package inputs, compiled-source agreement, preview embedding, installer regression and release identity before external archive compression.",
+  "verificationReport": "docs/qa-r79/verification.json",
+  "verificationSha256": "40e9b2d6eb4942f40f23697c261f85bfed31e5303aa07f560f0065909bb0aa6e",
+  "requiredRuntimeInputs": 711,
+  "suppliedRequiredRuntimeInputs": 703,
+  "declaredWindowsOutputsPending": [
+    "Interface/Ouroboros/dragon_script.swf",
+    "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI.TTF",
+    "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI_BOLD.TTF",
+    "SKSE/Plugins/GridInventory.dll",
+    "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI.TTF",
+    "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI_BOLD.TTF",
+    "SKSE/Plugins/OuroborosDialogue.dll",
+    "SKSE/Plugins/OuroborosHUD.dll"
+  ],
+  "compiledSourceInputsChecked": 124,
+  "compiledRuntimeSWFsChecked": 7,
+  "allSourceHashesCurrent": true,
+  "allCompiledOutputHashesCurrent": true,
+  "previewEditionsSynchronized": 2,
+  "parsedEmbeddedScriptBlocks": 176,
+  "sourceLauncherPreserved": true,
+  "buildEntryPoint": "BUILD-AIO.bat",
+  "launcher": "RUN-ME.bat",
+  "installerIdentityMatchesManifest": true,
+  "installerRegressionAvailableChecksPassed": true,
+  "materialAdapterResolutions": 6,
+  "identityInputHashes": {
+    "RUN-ME.bat": "fb42803f9a4d3be58d20af7dd0d93ca3fbbea6e03c3c85c1f6bbbd9dbfd60b55",
+    "BUILD-AIO.bat": "8ce9278544cd3ec7e5513beb698c94ec89bc7fb73e1d6df5968e84164b89e678",
+    "Build-AIO.ps1": "45858806cb12deb97ef7d9909cc46a0c2322db8b5af2454a56ff9d2bece689b6",
+    "build-tools/FixedPackage.json": "ec15de46ddb8c4337e73a8cd19b73196fa30716a677ad47ae717fe539b2b4464",
+    "installer/fomod/ModuleConfig.xml": "41d30328871693fb3f8a755db1cdda684101cb5a17fa2ae7aedde4b670d53257",
+    "installer/fomod/info.xml": "48efc465760d76ad3469eec9b1b6142e8f8fa1484c04c665e0395b3e134d9296"
+  },
+  "sourceManifestBookkeeping": {
+    "finalRefreshByPackager": true,
+    "expectedRequiredPackageInputs": 711,
+    "expectedSuppliedRuntimeInputs": 703,
+    "sourcePreflightReport": "docs/qa-r79/verification.json"
+  },
+  "archiveChecks": {
+    "performed": false,
+    "status": "Pending compression",
+    "crcTestPerformed": false,
+    "archiveSHA256": null,
+    "finalReportLocation": "External archive verification report created after compression; counts and hashes are not self-embedded."
+  },
+  "nativeWindowsBuilt": false,
+  "browserRendered": false,
+  "skyrimTested": false
+}

@@ -1,0 +1,30 @@
+const {chromium}=require('playwright'),path=require('path'),fs=require('fs'),assert=require('assert');
+const [previewFolder,chrome,out]=process.argv.slice(2);fs.mkdirSync(out,{recursive:true});
+(async()=>{const b=await chromium.launch({executablePath:chrome,args:['--no-sandbox','--allow-file-access-from-files']});let report=[];
+try{for(const material of ['Crimson','Silver']){const p=await b.newPage({viewport:{width:1600,height:1050}}),errors=[];p.on('pageerror',e=>{errors.push(e.message);console.log('PAGE ERROR',e.message)});
+await p.goto('file://'+path.resolve(previewFolder,`Ouroboros_${material}_Fix62_PC_Preview.html`));await p.waitForFunction(()=>window.__previewDelivery?.ready);await p.waitForFunction(()=>!OuroborosMorph62.state.active);await p.evaluate(()=>document.fonts.ready);await p.evaluate(()=>OuroborosMain50.setTime(0));
+const screen=p.locator('#viewport>#screen');
+await screen.screenshot({path:`${out}/${material}-main.png`});
+const wallpaperClip=await screen.boundingBox();const clip={x:wallpaperClip.x+wallpaperClip.width*.65,y:wallpaperClip.y+wallpaperClip.height*.2,width:wallpaperClip.width*.25,height:wallpaperClip.height*.5};
+const beforeWallpaper=await p.screenshot({clip});
+await p.evaluate(()=>{OuroborosMorph62.run();OuroborosMorph62.seek(.52)});
+assert.equal(await p.locator('#scene-main').first().evaluate(n=>getComputedStyle(n).filter),'none');assert.equal(await p.locator('#mainArt').evaluate(n=>getComputedStyle(n).filter),'brightness(0.62)');
+assert.equal(await p.locator('#mainArt[data-morph-component],.world[data-morph-component],.main50-mist[data-morph-component]').count(),0);
+await screen.screenshot({path:`${out}/${material}-main-morph.png`});
+assert(beforeWallpaper.equals(await p.screenshot({clip})),'Wallpaper pixels must remain identical during morph');
+await p.evaluate(()=>{OuroborosMorph62.stop();showScene('inventory')});await p.waitForFunction(()=>!OuroborosMorph62.state.active);await p.evaluate(()=>{invTab='MAGIC';renderInvTabs()});await p.waitForFunction(()=>!OuroborosMorph62.state.active);await p.waitForTimeout(400);
+assert.equal(await p.locator('#inventoryTabs>button').nth(2).getAttribute('aria-label'),'PERK TREE');assert.equal(await p.locator('.magic61-category').count(),8);
+await screen.screenshot({path:`${out}/${material}-magic.png`});
+await p.evaluate(()=>{showScene('hud');OuroborosMorph62.seek(.6)});assert(await p.evaluate(()=>OuroborosMorph62.state.active));
+const ghost=await p.evaluate(()=>{const s=document.querySelector('#scene-inventory');return {world:s.querySelectorAll('.world[data-morph-component],#nativeGameView[data-morph-component]').length,tabs:[...s.querySelectorAll('#inventoryTabs>button,.magic61-category')].map(n=>({icon:!!n.querySelector('.tab-icon61,.category-icon62'),water:!!n.querySelector('.tab-water62'),mask:n.closest('[data-morph-component]')?.dataset.morphComponent,filter:n.closest('[data-morph-component]')?.style.filter})),text:!!s.querySelector('[aria-label="PERK TREE"]')}});
+assert.equal(ghost.world,0);assert.equal(ghost.tabs.length,12);assert(ghost.tabs.every(t=>t.icon&&t.water&&t.mask==='out'&&t.filter));assert(ghost.text);
+await screen.screenshot({path:`${out}/${material}-magic-exit.png`});
+await p.evaluate(()=>{OuroborosMorph62.stop();showScene('main')});await p.waitForFunction(()=>!OuroborosMorph62.state.active);await p.locator('[data-main="load"]').click();await p.waitForFunction(()=>!OuroborosMorph62.state.active);await p.locator('#loadBack').click();await p.waitForTimeout(50);
+assert(await p.evaluate(()=>!document.querySelector('#mainLoad').hidden),'Back must preserve the outgoing load panel');await p.waitForFunction(()=>!OuroborosMorph62.state.active);
+for(const name of ['pause','loading']){await p.evaluate(n=>showScene(n),name);await p.waitForFunction(()=>!OuroborosMorph62.state.active);await p.waitForTimeout(160);await screen.screenshot({path:`${out}/${material}-${name}.png`});}
+await p.evaluate(()=>{OuroborosMorph62.stop();showScene('dialogue')});await p.waitForFunction(()=>!OuroborosMorph62.state.active);await p.locator('#dialogueExit').hover();await p.waitForTimeout(500);
+assert(await p.locator('#scene-dialogue .selection48-border').evaluateAll(es=>es.every(n=>getComputedStyle(n).display==='none')));
+assert.equal(await p.locator('#dialogueExit>.fit52-layer').evaluate(n=>getComputedStyle(n).filter),'brightness(1.35)');
+assert.equal(await p.locator('#inventoryTabs>button').nth(2).getAttribute('aria-label'),'PERK TREE');
+assert.deepEqual(errors,[]);report.push({material,errors,duration:await p.evaluate(()=>OuroborosMorph62.state.duration),componentOnly:true,pairedTabWaterExit:true,loadBackExit:true,wallpaperPixelsUnchanged:true,duplicateSelectionBorderRemoved:true});await p.close();}
+}finally{await b.close()}fs.writeFileSync(path.join(out,'component-report.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report));})().catch(e=>{console.error(e);process.exitCode=1});

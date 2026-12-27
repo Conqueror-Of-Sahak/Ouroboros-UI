@@ -1,0 +1,91 @@
+Ouroboros UI - Candidate 4 / Fix 48
+
+OUROBOROS UI - CANDIDATE 4 / FIX 48 - COMPLETE SOURCE
+Silver is the recommended FOMOD material. Crimson remains available.
+
+EXTRACT AND BUILD
+1. Extract all three current ZIPs into the SAME fresh folder on F:.
+   They share the Ouroboros_UI_SC4_Full_Source directory. Do not mix old parts.
+2. Open that folder and run RUN-ME.bat. No previous source kit is required.
+3. After SUCCESS, install dist\Ouroboros_UI_PC_FOMOD.zip with MO2.
+   These downloads are build sources, not an already compiled SKSE mod.
+
+Requires the existing Skyrim 1.6.1170 setup, Visual Studio 2022 C++ Build Tools,
+Windows SDK, CMake and Git. Dependencies and local game fonts are prepared by
+the builder. Existing startup, manifest and NiPointer repairs are retained.
+
+FIX 48 CHANGES
+- Loading panels use the agreed book-cover background, cropped proportionally.
+- Loading-screen models use 50% of their loaded record scale. Inventory/world
+  model sizes, translations and camera paths are unchanged.
+- The spinner is replaced by a painted female hand and Runed Iron Sword rising
+  from a lake and lowering again in a continuous 10-second loop. There is no
+  rotation. The sword painting references your Iron Swords Of Skyrim archive.
+  It is a painted adaptation, not a live NIF render. That sword mod is not a
+  runtime dependency. Subtle painted morning mist is included.
+- The brighter edited book border is used for selection highlights, including
+  Magic rows, dialogue choices, journal lists, tabs and inventory selections.
+  Corners keep their shape; rails repeat/crop without stretching the texture.
+- Loading text uses your Ouroboros font at its authored size.
+- Both preview materials include animation controls: Play, Submerged, Rising,
+  Raised and Lowering. Open Loading to use these controls.
+- Native loading actions and text-fader ownership are retained. The animation
+  uses two fixed images and transform keyframes, without real-time fluid code.
+
+RETAINED FROM FIX 47
+- Uses your latest edited black-green book-cover PNG, unchanged in colour,
+  throughout the shared menu surfaces in both material variants.
+- Backgrounds crop proportionally inside the frames. Compiled menu surfaces
+  compensate for unequal parent scaling; native panels use centred crop UVs.
+- Metal button caps and centre details retain their proportions. Plain rail
+  segments repeat instead of stretching. Metal and lettering are separate
+  from the surface, preserving their opacity.
+- Background transparency: Original, 50%, 60%, 70%, or 80%. At 80% transparency
+  the background is 20% opaque. Frames, text, icons and fluids remain opaque.
+- Dialogue choices now show A · Select and B · Exit, with keyboard prompts
+  when appropriate. Original dialogue selection and exit handlers remain.
+- Magic: LT / RMB equips left; RT / LMB equips right. E also equips right.
+  Powers and shouts use the voice slot. Two-handed spells retain their record's
+  equip slot. Separate hand-equip buttons have been removed.
+- D-pad left/right switches Spells, Powers, Shouts and Effects. LB/RB retains
+  the outer tabs. Mouse tabs remain clickable. Subtabs remain 15% smaller.
+- Journal emblems retain all eleven original category outlines and now carry
+  their metal frame and shared background. Their native ornament depth is
+  replaced after loading; category changes refresh during quest highlighting.
+- Known native decorative selection art is hidden while its replacement loads,
+  and restored if a skin fails to load. Native input/data and symbol fonts stay.
+- Square equipment positions, visible grids, locked X cells, carry-slot bonuses,
+  follower selection, character rotation, portraits, HUD and audio are retained.
+
+PREVIEW
+Open PC-Preview\START.html and choose Silver (default) or Crimson.
+Use the Background transparency selector on any scene. Dialogue has the Select
+and Exit prompts. Magic supports mouse hands and a standard gamepad. Select Xbox
+prompts manually before testing triggers/D-pad. The preview never automatically
+changes prompt mode in response to mouse or controller activity.
+Inventory remains a fixed grid. The right stick rotates/tilts the character;
+Pose is above its indicator. The mannequin, quests and stats are browser fixtures.
+Live spell models, actual equipped characters and original Dragon_script render
+in Skyrim; the browser cannot run those game renderers.
+
+VALIDATION AND LIMITS
+See docs/qa-fix48/validation-summary.json for the exact checks and limits.
+Portable native checks, AS2 controller tests, compiled loading timeline and
+mask checks, both-material browser checks, exact-background checks and the
+480 installer combinations are validated before packaging. The browser grid
+checks verify painted locked cells/items as well as the layout.
+
+The full Windows native build and Skyrim were NOT run here. These source
+archives contain no compiled SKSE DLLs; RUN-ME.bat builds them on your PC.
+In-game appearance, live captures, compatibility and FPS still need testing.
+
+3D LOADING ANTI-ALIASING IS STILL UNRESOLVED. The art retains smooth bitmap
+sampling and no added sharpening/blur. Changing SWF or browser artwork cannot
+prove or repair Skyrim's separate loading-model rendering path. No speculative
+TAA hook or global graphics-setting change is included. Test the actual model
+in Skyrim; do not treat the HTML preview as an anti-aliasing verification.
+
+CREDITS
+Existing licences and attribution are retained. Inventory Reforged is not a
+runtime requirement. The existing third-party compatibility patches and game
+requirements are unchanged; this update adds no new third-party menu patch.

@@ -1,0 +1,75 @@
+{
+  "revision": 78,
+  "date": "2026-11-10",
+  "node": {
+    "passed": 42,
+    "failed": 0,
+    "browserUsed": false
+  },
+  "pythonInstaller": {
+    "passed": 23,
+    "failed": 0,
+    "skipped": 2,
+    "skipReason": "PowerShell unavailable"
+  },
+  "nativeBuilderChecks": {
+    "passed": 45,
+    "notExecuted": 2,
+    "report": "native-builder-checks.json"
+  },
+  "additionalNativeFixtures": [
+    {
+      "test": "SculptedComposition",
+      "passed": true,
+      "output": "Native composition: original stats/party/badges, nine complete school glyphs, centered joined tabs, balanced texture commands passed (recording fixture; no rendering).\n",
+      "rendered": false
+    },
+    {
+      "test": "CharacterSelectCompatibility",
+      "passed": true,
+      "output": "",
+      "rendered": false
+    }
+  ],
+  "geometry": {
+    "fullStatLabelsMeasured": 14,
+    "viewportShapes": 7,
+    "cells": 238,
+    "cellPixels": 42.25,
+    "perkCaptionNodeOverlaps": 0
+  },
+  "scaleform": {
+    "compiler": "MTASC 1.14",
+    "compiledAdapters": 3
+  },
+  "installer": {
+    "automaticCharacterSelectDetection": true,
+    "combinationsValidated": 20160
+  },
+  "assets": {
+    "previewAssets": 1192,
+    "installerArt": 508,
+    "rasterFiles": 1885,
+    "passed": true,
+    "activeTooltipAssetChecks": true,
+    "inventoryCell": 42.25,
+    "inventoryRows": 14,
+    "maximumRasterEdge": 2560,
+    "browserRendered": false,
+    "skyrimTested": false
+  },
+  "pendingWindowsOutputs": [
+    "Interface/Ouroboros/dragon_script.swf",
+    "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI.TTF",
+    "PrismaUI/views/OuroborosHUD/assets/SKYRIM_UI_BOLD.TTF",
+    "SKSE/Plugins/GridInventory.dll",
+    "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI.TTF",
+    "SKSE/Plugins/GridInventory_fonts/SKYRIM_UI_BOLD.TTF",
+    "SKSE/Plugins/OuroborosDialogue.dll",
+    "SKSE/Plugins/OuroborosHUD.dll"
+  ],
+  "browserRendered": false,
+  "actualUIScreenshots": 0,
+  "windowsNativeBuilt": false,
+  "skyrimTested": false
+}

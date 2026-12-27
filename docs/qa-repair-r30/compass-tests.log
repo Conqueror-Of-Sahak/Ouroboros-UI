@@ -1,0 +1,14 @@
+✔ native compass is reacquired without retaining or reprojecting its movie objects (1.461821ms)
+✔ engraved journal material loads once into disabled private decoration children (0.339973ms)
+✔ material refresh stops after settling and native resizes reuse stable bounded tile IDs (0.2706ms)
+✔ old self-owned alpha is released and static RGB tint preserves both alpha terms (0.178775ms)
+✔ ornament uses only stable frame or mask bounds and respects intentional frame hiding (0.200316ms)
+✔ native visibility controls the ornament and unchanged bounds do not redraw it (0.401023ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 106.387005

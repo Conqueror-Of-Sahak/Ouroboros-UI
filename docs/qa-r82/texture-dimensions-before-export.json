@@ -1,0 +1,402 @@
+{
+  "revision": "R82 work in progress",
+  "registry": "PC-Preview/original-assets-r81.js",
+  "registry_revision": 81,
+  "original_art_count": 29,
+  "original_art_at_least_2048_on_long_axis": 14,
+  "original_art_below_2048_on_long_axis": 15,
+  "glyph_count": 10,
+  "note": "Dimensions describe the actual decoded PNG files at audit time. A 2048-pixel export alone does not prove newly generated detail or in-game sharpness. No pixels were changed.",
+  "files": [
+    {
+      "key": "banner",
+      "asset": "r81/banner.png",
+      "width": 793,
+      "height": 1983,
+      "max_dimension": 1983,
+      "at_least_2048_on_long_axis": false,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "equipment-slot",
+      "asset": "r81/equipment-slot.png",
+      "width": 1254,
+      "height": 1254,
+      "max_dimension": 1254,
+      "at_least_2048_on_long_axis": false,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "lock",
+      "asset": "r81/lock.png",
+      "width": 1024,
+      "height": 1536,
+      "max_dimension": 1536,
+      "at_least_2048_on_long_axis": false,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "menu-frame",
+      "asset": "r81/menu-frame.png",
+      "width": 1672,
+      "height": 941,
+      "max_dimension": 1672,
+      "at_least_2048_on_long_axis": false,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "menu-leather",
+      "asset": "r81/menu-leather.png",
+      "width": 1672,
+      "height": 941,
+      "max_dimension": 1672,
+      "at_least_2048_on_long_axis": false,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "nordic-divider",
+      "asset": "r81/nordic-divider.png",
+      "width": 1774,
+      "height": 887,
+      "max_dimension": 1774,
+      "at_least_2048_on_long_axis": false,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "pedestal",
+      "asset": "r81/pedestal.png",
+      "width": 2172,
+      "height": 724,
+      "max_dimension": 2172,
+      "at_least_2048_on_long_axis": true,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "portrait-frame",
+      "asset": "r81/portrait-frame.png",
+      "width": 1263,
+      "height": 1246,
+      "max_dimension": 1263,
+      "at_least_2048_on_long_axis": false,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "quest-book",
+      "asset": "r81/quest-book.png",
+      "width": 930,
+      "height": 1691,
+      "max_dimension": 1691,
+      "at_least_2048_on_long_axis": false,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "quest-brotherhood",
+      "asset": "r81/quest-brotherhood.png",
+      "width": 2172,
+      "height": 724,
+      "max_dimension": 2172,
+      "at_least_2048_on_long_axis": true,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "quest-civilwar",
+      "asset": "r81/quest-civilwar.png",
+      "width": 2172,
+      "height": 724,
+      "max_dimension": 2172,
+      "at_least_2048_on_long_axis": true,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "quest-college",
+      "asset": "r81/quest-college.png",
+      "width": 2172,
+      "height": 724,
+      "max_dimension": 2172,
+      "at_least_2048_on_long_axis": true,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "quest-companions",
+      "asset": "r81/quest-companions.png",
+      "width": 2172,
+      "height": 724,
+      "max_dimension": 2172,
+      "at_least_2048_on_long_axis": true,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "quest-daedric",
+      "asset": "r81/quest-daedric.png",
+      "width": 2172,
+      "height": 724,
+      "max_dimension": 2172,
+      "at_least_2048_on_long_axis": true,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "quest-dawnguard",
+      "asset": "r81/quest-dawnguard.png",
+      "width": 2172,
+      "height": 724,
+      "max_dimension": 2172,
+      "at_least_2048_on_long_axis": true,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "quest-dragonborn",
+      "asset": "r81/quest-dragonborn.png",
+      "width": 2172,
+      "height": 724,
+      "max_dimension": 2172,
+      "at_least_2048_on_long_axis": true,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "quest-main",
+      "asset": "r81/quest-main.png",
+      "width": 2172,
+      "height": 724,
+      "max_dimension": 2172,
+      "at_least_2048_on_long_axis": true,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "quest-side",
+      "asset": "r81/quest-side.png",
+      "width": 2172,
+      "height": 724,
+      "max_dimension": 2172,
+      "at_least_2048_on_long_axis": true,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "quest-thieves",
+      "asset": "r81/quest-thieves.png",
+      "width": 2172,
+      "height": 724,
+      "max_dimension": 2172,
+      "at_least_2048_on_long_axis": true,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "resist-frame",
+      "asset": "r81/resist-frame.png",
+      "width": 2132,
+      "height": 738,
+      "max_dimension": 2132,
+      "at_least_2048_on_long_axis": true,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "stat-frame",
+      "asset": "r81/stat-frame.png",
+      "width": 1457,
+      "height": 1080,
+      "max_dimension": 1457,
+      "at_least_2048_on_long_axis": false,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "tab-inventory",
+      "asset": "r81/tab-inventory.png",
+      "width": 1419,
+      "height": 1108,
+      "max_dimension": 1419,
+      "at_least_2048_on_long_axis": false,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "tab-journal",
+      "asset": "r81/tab-journal.png",
+      "width": 1419,
+      "height": 1108,
+      "max_dimension": 1419,
+      "at_least_2048_on_long_axis": false,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "tab-magic",
+      "asset": "r81/tab-magic.png",
+      "width": 1419,
+      "height": 1108,
+      "max_dimension": 1419,
+      "at_least_2048_on_long_axis": false,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "tab-map",
+      "asset": "r81/tab-map.png",
+      "width": 1419,
+      "height": 1108,
+      "max_dimension": 1419,
+      "at_least_2048_on_long_axis": false,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "tab-perks",
+      "asset": "r81/tab-perks.png",
+      "width": 1419,
+      "height": 1108,
+      "max_dimension": 1419,
+      "at_least_2048_on_long_axis": false,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "tab-system",
+      "asset": "r81/tab-system.png",
+      "width": 1419,
+      "height": 1108,
+      "max_dimension": 1419,
+      "at_least_2048_on_long_axis": false,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "tooltip-ink",
+      "asset": "r81/tooltip-ink.png",
+      "width": 2172,
+      "height": 724,
+      "max_dimension": 2172,
+      "at_least_2048_on_long_axis": true,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "xp-frame",
+      "asset": "r81/xp-frame.png",
+      "width": 2172,
+      "height": 724,
+      "max_dimension": 2172,
+      "at_least_2048_on_long_axis": true,
+      "original_art": true,
+      "declared_size_matches": true
+    },
+    {
+      "key": "glyph-health",
+      "asset": "r60/sigil-health.png",
+      "width": 256,
+      "height": 256,
+      "max_dimension": 256,
+      "at_least_2048_on_long_axis": false,
+      "original_art": false,
+      "declared_size_matches": true
+    },
+    {
+      "key": "glyph-magicka",
+      "asset": "r60/sigil-magicka.png",
+      "width": 256,
+      "height": 256,
+      "max_dimension": 256,
+      "at_least_2048_on_long_axis": false,
+      "original_art": false,
+      "declared_size_matches": true
+    },
+    {
+      "key": "glyph-stamina",
+      "asset": "r60/sigil-stamina.png",
+      "width": 256,
+      "height": 256,
+      "max_dimension": 256,
+      "at_least_2048_on_long_axis": false,
+      "original_art": false,
+      "declared_size_matches": true
+    },
+    {
+      "key": "glyph-armor",
+      "asset": "r60/stat-armor.png",
+      "width": 256,
+      "height": 256,
+      "max_dimension": 256,
+      "at_least_2048_on_long_axis": false,
+      "original_art": false,
+      "declared_size_matches": true
+    },
+    {
+      "key": "glyph-damage",
+      "asset": "r60/stat-damage.png",
+      "width": 256,
+      "height": 256,
+      "max_dimension": 256,
+      "at_least_2048_on_long_axis": false,
+      "original_art": false,
+      "declared_size_matches": true
+    },
+    {
+      "key": "glyph-carry",
+      "asset": "r60/stat-carry.png",
+      "width": 256,
+      "height": 256,
+      "max_dimension": 256,
+      "at_least_2048_on_long_axis": false,
+      "original_art": false,
+      "declared_size_matches": true
+    },
+    {
+      "key": "glyph-fire",
+      "asset": "r50/original-fire.png",
+      "width": 256,
+      "height": 256,
+      "max_dimension": 256,
+      "at_least_2048_on_long_axis": false,
+      "original_art": false,
+      "declared_size_matches": true
+    },
+    {
+      "key": "glyph-frost",
+      "asset": "r50/original-frost.png",
+      "width": 256,
+      "height": 256,
+      "max_dimension": 256,
+      "at_least_2048_on_long_axis": false,
+      "original_art": false,
+      "declared_size_matches": true
+    },
+    {
+      "key": "glyph-shock",
+      "asset": "r50/original-shock.png",
+      "width": 256,
+      "height": 256,
+      "max_dimension": 256,
+      "at_least_2048_on_long_axis": false,
+      "original_art": false,
+      "declared_size_matches": true
+    },
+    {
+      "key": "glyph-poison",
+      "asset": "r50/original-poison.png",
+      "width": 256,
+      "height": 256,
+      "max_dimension": 256,
+      "at_least_2048_on_long_axis": false,
+      "original_art": false,
+      "declared_size_matches": true
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+PASS: real ImGui-type draw-call check: one un-tiled texture, aspect-preserving crop, same material geometry at 25% and 100%, correct resource colours.
+PASS: original HUD texture bytes match both native material folders and preview.

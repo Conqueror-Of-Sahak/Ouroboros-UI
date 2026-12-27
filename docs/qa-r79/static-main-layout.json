@@ -1,0 +1,81 @@
+{
+  "revision": "R79",
+  "kind": "static source layout check",
+  "renderer": "Inkscape; production SVG compositor and frame geometry",
+  "browserLaunched": false,
+  "gameLaunched": false,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fixtureContent": true,
+  "productionFunctionsExecuted": [
+    "OuroborosConcept62.art",
+    "installMain plaque/title/button block",
+    "resizeMainLoad69"
+  ],
+  "nativePreviewPolygonsEqual": true,
+  "liveLoadTitleVerified": true,
+  "nativeLiveLoadTitleVerified": true,
+  "saveRowCount": 6,
+  "saveRowPitch": 100,
+  "saveViewportHeight": 603,
+  "loadParent": [
+    535,
+    90,
+    935,
+    785
+  ],
+  "sourceSha256": {
+    "authoring/render_static_main_r79.py": "da66bb25012ce19bb3e34ff762aa19bad69a5f1201331fb4af4fc8c6c0b0983c",
+    "PC-Preview/concept-art-r62.js": "93ac3fbcd1d87adb6f0a3ba9f7946c4e6c9ee76b7175317533531df9fb59c11e",
+    "PC-Preview/concept-system-r62.js": "3d158c6f68c2478670b33814b72d51043581f5580f5d731313f0a3179e6a4e67",
+    "PC-Preview/concept-system-r62.css": "f92bde7913b4e986b65f61c81e26536c414b6d247764b8edf1a8af22ea580d5e",
+    "authoring/theme/OuroborosMainLayout61.as": "78181a474559ed3d7542c58a2bd712db28d71c4c7fda16e9d3ff8bb2af83dede",
+    "authoring/theme/OuroborosMainMenu.as": "42ff1ea1c258fbbf608fee20b9d46e6394d5ac081dd673a2594821b67d4de4fd",
+    "authoring/theme/OuroborosConceptArt62.as": "56ad77fe531c64c4ce2aae822ea1ace69d85c534a51856741ca3d0650901eb5b",
+    "authoring/theme/OuroborosTitleArtwork75.as": "f100dc889ca1fb28c72e18f50305f56c1875a16f89ae9197767c43c144244a16"
+  },
+  "renders": {
+    "static-main-menu-layout": {
+      "pngSha256": "c8541ba948bddf7d17307781badb9341e1602e6d5a01bcd503a1fffcd5a62477",
+      "svgSha256": "71203f4a5fabde1831049dbbf4ea219428e7784ecaf1ec280a4c482349998223",
+      "assets": {
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/main-world-r62.png": "312a25702e0bfd20b73b08b017afa92384c471cfe72ce29ee14d8b67fb784de7",
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/black-leather-r62.png": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/main-plaque.png": "7b7d943afc2360616547ff7c5442bdf5514d578ae9faa944680d1c13d420fc26",
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/01_Main_Menu_Load.png": "6b3c9564d4b71f5b7b250f37a7bca4560dd63533cd475c6910f9cbf4f8798230",
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/divider.png": "fce172c8aad45913be9582b76ec24aeb1cea01ac4628d81f13bd0a1a6a338194"
+      }
+    },
+    "static-main-load-layout": {
+      "pngSha256": "c127640f5794578fe64b259aa511d0d4f146c6b58bb3c57facb2e505c9fbfa3a",
+      "svgSha256": "274172cfe202c1ba2ee5045ef7d8c13d93c691836a76a1fc43e0ce2a4431095f",
+      "assets": {
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/main-world-r62.png": "312a25702e0bfd20b73b08b017afa92384c471cfe72ce29ee14d8b67fb784de7",
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/black-leather-r62.png": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/main-plaque.png": "7b7d943afc2360616547ff7c5442bdf5514d578ae9faa944680d1c13d420fc26",
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/01_Main_Menu_Load.png": "6b3c9564d4b71f5b7b250f37a7bca4560dd63533cd475c6910f9cbf4f8798230",
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/divider.png": "fce172c8aad45913be9582b76ec24aeb1cea01ac4628d81f13bd0a1a6a338194",
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/main-load-chrome.png": "a63f3d40e955cfa39a0547d95085cee43ad5ff54e2de5dc5575a9f433bad69dc"
+      }
+    }
+  },
+  "limitations": [
+    "Static raster does not validate SWF/game rendering, interaction, animation or callbacks.",
+    "Live strings and save/world pictures are clearly labelled fixtures.",
+    "Text uses the installed DejaVu Serif face; SVG shaping can differ from game text.",
+    "Selection and scrollbar are fixture states; their callbacks were not executed."
+  ],
+  "visualInspection": {
+    "status": "reviewed",
+    "sourceHashFrozenAfterFinalNativeTitleFix": true,
+    "observations": [
+      "Main plaque, outline and underline appear intact at 1920x1080.",
+      "Load card shows its live title, one continuous leather ground and six complete fixture save rows.",
+      "No visible baked save/title text leaks in the positive chrome masks.",
+      "No obvious gaps or doubled rails at the two 200-unit side-extension joins."
+    ],
+    "scope": "Static source layout/art review only; no browser, native Scaleform or Skyrim session."
+  }
+}

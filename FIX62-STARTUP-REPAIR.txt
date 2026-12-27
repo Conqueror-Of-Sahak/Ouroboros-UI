@@ -1,0 +1,22 @@
+OUROBOROS FIX62 - COMPLETE SOURCE WITH MATCHED PREFLIGHT SCRIPTS (R2)
+
+This full kit includes Build-AIO.ps1, RUN-ME.bat, Stage-FixedPackage.ps1 and
+Repair-LegacyInstaller.ps1 together. No earlier kit or repair ZIP is required.
+
+Download all FOUR Ouroboros_Fix62_Full_Source_Part_*_of_4.zip files.
+Extract each into the SAME EMPTY parent folder, such as F:\Ouroboros_Fix62_Clean.
+They combine into one Ouroboros_UI_Fix62_Full_Source folder.
+Open it and run RUN-ME.bat. The console should say Fix 62 and preflight repair R2.
+After SUCCESS, install dist\Ouroboros_UI_PC_FOMOD.zip in MO2.
+
+The old version-guard failure and missing-script error were reproduced from
+retained older build scripts. The current scripts handle settings by type:
+JavaScript, INI or binary SWF. Poetry choices do not require a script property.
+An invalid or unknown option names the offending group. Build errors retain
+the original file, line and script stack instead of only the catch wrapper.
+
+All existing UI features, paintings, menus, animations, installer choices and
+preview files are included. Source and preflight tests are not a claim of live
+Windows compilation or Skyrim testing.
+
+Details: docs/qa-fix62-full-source-r2/validation-summary.json

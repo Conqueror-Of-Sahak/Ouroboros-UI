@@ -1,0 +1,172 @@
+{
+  "release": "R86",
+  "base": "R85 + F86",
+  "description": "Ouroboros UI R86: 10-column inventory grid (170 total cells, 80 usable / 90 padlocked), Character Stats column centered & aligned, fitted XP frame, decluttered 4-divider layout, outer frame hardening, and inventory footer action prompts ink-fade housing.",
+  "files": [
+    {
+      "path": "PC-Preview/Ouroboros_Crimson_Fix62_PC_Preview.html",
+      "bytes": 8699393,
+      "sha256": "f54427e263867de553a3b05d8c4b3ed3344811c444018fc28f442a2bf208420d"
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Silver_Fix62_PC_Preview.html",
+      "bytes": 9137621,
+      "sha256": "b72191f0c2fd3bc47c6b0017fd065c1c2839bda1ea65c916cadbb992ac50884f"
+    },
+    {
+      "path": "PC-Preview/character-stats-overlay.css",
+      "bytes": 14924,
+      "sha256": "624c75d949e44a07916c045f5f7a32f0aad72ba0fbd9f2c7dbeed3fb5d324a96"
+    },
+    {
+      "path": "PC-Preview/concept-inventory-r62.js",
+      "bytes": 411226,
+      "sha256": "1d3ef26ea5de3bd0b262c905f116d84fbbb81cb9b67a86b0b2364ae4bbc4a6d4"
+    },
+    {
+      "path": "PC-Preview/original-assets-r81.js",
+      "bytes": 29500,
+      "sha256": "7d1e1655672bbc8e4096f8dd1be8f1474dfd553c0311735f6f2ccdbb52a22035"
+    },
+    {
+      "path": "PC-Preview/preview-core-r45.js",
+      "bytes": 55766,
+      "sha256": "2789c4bf1b8e46e6a589fb28d4f68708b429f96d5a2d4b00edf26bafbdeaf6f7"
+    },
+    {
+      "path": "PC-Preview/reference-layout-r34.js",
+      "bytes": 80310,
+      "sha256": "54edc9c56f8ad331ec5f8a2fe2d0e26a82ff496b6b632d5c20d47f13c3fdf9d9"
+    },
+    {
+      "path": "authoring/approved-inventory-layout-r79.json",
+      "bytes": 30618,
+      "sha256": "e33bf2f92a0391cd3caf97d1f93dd3a281e77085fb1913eb1b77307e291c4e26"
+    },
+    {
+      "path": "authoring/build_approved_inventory_layout_r79.py",
+      "bytes": 7682,
+      "sha256": "5b5507b213fb09f9831922455ac5aff978d66a23705b69f90a4ec9b2b83ffa80"
+    },
+    {
+      "path": "authoring/concept-inventory-r62.json",
+      "bytes": 1393299,
+      "sha256": "704d61da843e3f32ebc04ce5f0a3953540b6d9ab1fb5bbdc0a139456c5887ce0"
+    },
+    {
+      "path": "authoring/original-assets-r81.json",
+      "bytes": 44688,
+      "sha256": "6328e91895d2483658af384f56a0fd0bce030373f806f5d10cd03b3cae875c34"
+    },
+    {
+      "path": "authoring/original-assets-r82.json",
+      "bytes": 44688,
+      "sha256": "6328e91895d2483658af384f56a0fd0bce030373f806f5d10cd03b3cae875c34"
+    },
+    {
+      "path": "authoring/publish_assets_r82.py",
+      "bytes": 17134,
+      "sha256": "7cb5ba49dd0b890b3d4be513d7b339880069b633ab64c09b1348e0467019c46f"
+    },
+    {
+      "path": "authoring/theme/OuroborosArtMetadata82.as",
+      "bytes": 7108,
+      "sha256": "2e0b96c72c8689347173eb8371b623f55ab81ad30c01210e041474a0f3c32473"
+    },
+    {
+      "path": "authoring/theme/OuroborosOriginal81.as",
+      "bytes": 1659,
+      "sha256": "fa245adfcfe1884a0d1046aa2acc82776100e9fc3f4a3c84c948c0e7cc1b001a"
+    },
+    {
+      "path": "authoring/theme/OuroborosOuterFrame79.as",
+      "bytes": 6620,
+      "sha256": "056528c42e1f2bff0d8ddbca23162a66b6b8ed350e14d0e8b89d48195cad5897"
+    },
+    {
+      "path": "authoring/theme/OuroborosR82ArtMetadata.as",
+      "bytes": 678,
+      "sha256": "dc1e5f7f49395053dd25e6fe404715f851e9ba275354187355d95d6e53796a4f"
+    },
+    {
+      "path": "authoring/theme/OuroborosSystemLayout82.as",
+      "bytes": 1766,
+      "sha256": "ecdab5bd076a1824121a362e9bd209a80a0219d5edec27db7fe1e096c23ff05f"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosApprovedReference79.h",
+      "bytes": 6802,
+      "sha256": "9fbfb14d14944f48f237cd97156a24bc56b2c4c2e316956297e408894136afcd"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosFooterHousing.h",
+      "bytes": 1562,
+      "sha256": "cc8c4e03057a1f0b07d61845a3ab84559f3add552b43f55ed1839cb464995a03"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosInventoryLayout79.h",
+      "bytes": 9038,
+      "sha256": "9fe94ec717048c9f347d20a9f8bb8980816db9fe353b71c004b881c01b8d0c50"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosOriginalAssets81.h",
+      "bytes": 7917,
+      "sha256": "381eb07d0412b223dd4e7c74621fea3689591e9570cb96be7685779fb8c61ebd"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosProfile.h",
+      "bytes": 5262,
+      "sha256": "980106c7bf3400fb97168ea5e0c71ac549e3bb62c84a81df3536b6801e69bbfb"
+    },
+    {
+      "path": "native/GridInventory/src/ui/UIRoot.cpp",
+      "bytes": 389612,
+      "sha256": "4207c2baffe98729901b242db7736593cb5d3fdf7e33122df12cf3c98a7369c1"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosBookCoverFitTests.cpp",
+      "bytes": 12315,
+      "sha256": "43764d89162f56f96fdf51943dffe216a20b6e2af05f809b8aae24329bbfeff5"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosCharacterRulesTests.cpp",
+      "bytes": 3860,
+      "sha256": "e5f5d4a9ff271d030ebaf5dfb622f54f8c8d4e996ba62c5f0779297c6a44c85a"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosCompanionNavigationTests.cpp",
+      "bytes": 1674,
+      "sha256": "bf87d42a958e9cf08223a27a615ac3f94d1685372928c55424b10771da8b0dcc"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosInventoryViewportTests.cpp",
+      "bytes": 1899,
+      "sha256": "93054e22957638557ae1d292ddf41ea97632517d906439dfadb29334a2e53449"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosLayoutTests.cpp",
+      "bytes": 9451,
+      "sha256": "614717f4c02d66654fe4ecd8b6b01869756463ad45209ae44286b9df53345a05"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosPackingTests.cpp",
+      "bytes": 4565,
+      "sha256": "43a70d28d41530b261cd9e29268e5e911155746c6de903c3fbe7c0ad567661fb"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosProfileTests.cpp",
+      "bytes": 7590,
+      "sha256": "3aafa6343343ddaf217f55a16c293e6898904a86527ba2b1dbdd24c126cb6139"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosReferenceControlsTests.cpp",
+      "bytes": 6960,
+      "sha256": "d10905c77d906e4945686a6e1f58c67ab62d185f4b70308cb6374fdb8a15ffa4"
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosTooltipLayoutTests.cpp",
+      "bytes": 15080,
+      "sha256": "ddfe24d61a15006d29173e1ea28fca6a660a094ec897ec977d04535ee4a950e8"
+    }
+  ]
+}

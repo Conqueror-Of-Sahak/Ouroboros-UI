@@ -1,0 +1,40 @@
+[
+  {
+    "stage": "runtime-assets-tests",
+    "exitCode": 0,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tests/r85-runtime-assets.test.py"
+    ],
+    "log": "docs/qa-r85/runtime-assets-tests.log"
+  },
+  {
+    "stage": "legacy-assets-tests",
+    "exitCode": 0,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tests/r81-assets.test.py"
+    ],
+    "log": "docs/qa-r85/legacy-assets-tests.log"
+  },
+  {
+    "stage": "asset-gate",
+    "exitCode": 0,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "build-tools/validate_original_assets_r81.py",
+      "--report",
+      "/workspace/scratch/dd0598cc2770/Ouroboros_UI_R85/docs/qa-r85/asset-validation.json"
+    ],
+    "log": "docs/qa-r85/asset-gate.log"
+  },
+  {
+    "stage": "package-gate",
+    "exitCode": 0,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "build-tools/validate_package.py"
+    ],
+    "log": "docs/qa-r85/package-gate.log"
+  }
+]

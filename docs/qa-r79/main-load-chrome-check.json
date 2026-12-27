@@ -1,0 +1,51 @@
+{
+  "source": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/main-load-chrome.png",
+  "sourceSha256": "a63f3d40e955cfa39a0547d95085cee43ad5ff54e2de5dc5575a9f433bad69dc",
+  "composition": "main-load-chrome.svg",
+  "raster": "main-load-chrome.png",
+  "positivePolygons": 10,
+  "forbiddenBakedRegions": {
+    "heading": [
+      580,
+      98,
+      460,
+      40
+    ],
+    "saveList": [
+      37,
+      203,
+      803,
+      666
+    ],
+    "saveScreenshot": [
+      921,
+      202,
+      620,
+      309
+    ],
+    "saveFacts": [
+      943,
+      526,
+      606,
+      355
+    ],
+    "controllerFooter": [
+      399,
+      913,
+      902,
+      64
+    ],
+    "scrollbar": [
+      837,
+      202,
+      95,
+      670
+    ]
+  },
+  "bakedRegionIntersections": 0,
+  "runtimeVerified": false,
+  "renderPurpose": "Static source-mask inspection; no claim of in-game execution.",
+  "sourcePixelsUnmodified": true,
+  "positiveMaskPixelsOutsideOwnerClip": 0,
+  "ownerClipContourPoints": 175
+}

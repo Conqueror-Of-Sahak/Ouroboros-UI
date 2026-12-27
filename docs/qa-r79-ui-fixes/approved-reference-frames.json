@@ -1,0 +1,191 @@
+{
+  "source": "authoring/reference-approved/20_inventory_tooltip.png",
+  "sourceSha256": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+  "sourceUnchanged": true,
+  "components": {
+    "outer": {
+      "quadCount": 437,
+      "retainedProbes": [
+        [
+          500,
+          143
+        ],
+        [
+          105,
+          500
+        ]
+      ],
+      "excludedProbes": [
+        [
+          800,
+          400
+        ],
+        [
+          95,
+          500
+        ],
+        [
+          200,
+          220
+        ]
+      ],
+      "target": [
+        172.462198,
+        129.956653,
+        1353.636089,
+        795.865927
+      ],
+      "patchCount": 0,
+      "result": "pass"
+    },
+    "grid": {
+      "quadCount": 352,
+      "retainedProbes": [
+        [
+          300,
+          272
+        ],
+        [
+          300,
+          938
+        ]
+      ],
+      "excludedProbes": [
+        [
+          180,
+          320
+        ],
+        [
+          260,
+          440
+        ],
+        [
+          190,
+          850
+        ]
+      ],
+      "target": [
+        199.022681,
+        251.376008,
+        420.224798,
+        648.834677
+      ],
+      "patchCount": 0,
+      "result": "pass"
+    },
+    "equipmentArch": {
+      "quadCount": 677,
+      "retainedProbes": [
+        [
+          802,
+          190
+        ],
+        [
+          625,
+          260
+        ],
+        [
+          582,
+          500
+        ]
+      ],
+      "excludedProbes": [
+        [
+          620,
+          385
+        ],
+        [
+          985,
+          390
+        ],
+        [
+          620,
+          490
+        ],
+        [
+          980,
+          490
+        ],
+        [
+          620,
+          600
+        ],
+        [
+          980,
+          600
+        ],
+        [
+          620,
+          710
+        ],
+        [
+          980,
+          710
+        ],
+        [
+          620,
+          810
+        ],
+        [
+          980,
+          810
+        ],
+        [
+          802,
+          400
+        ],
+        [
+          740,
+          865
+        ]
+      ],
+      "target": [
+        628.733367,
+        161.260081,
+        434.453629,
+        664.012097
+      ],
+      "patchCount": 0,
+      "result": "pass"
+    },
+    "equipmentBase": {
+      "quadCount": 75,
+      "retainedProbes": [
+        [
+          800,
+          900
+        ],
+        [
+          800,
+          930
+        ]
+      ],
+      "excludedProbes": [
+        [
+          740,
+          873
+        ],
+        [
+          890,
+          873
+        ],
+        [
+          800,
+          859
+        ]
+      ],
+      "target": [
+        628.733367,
+        813.889113,
+        434.453629,
+        89.167339
+      ],
+      "patchCount": 2,
+      "result": "pass"
+    }
+  },
+  "limitations": [
+    "The original1585x992 reference is the only exact design source found. UV geometry does not create new2K source detail.",
+    "Two hidden floor areas under reference boots use adjacent visible stone UV sampling; original hidden pixels cannot be recovered."
+  ]
+}

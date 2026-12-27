@@ -1,0 +1,75 @@
+{
+  "revision": 85,
+  "version": "R85 Recessed Inventory and Menu Parity",
+  "passed": true,
+  "controller": {
+    "bytes": 181649,
+    "sha256": "6ecdb9f21cccc6c5cf694128d2863ae37194e2b40aeaeebbf87c1e2ae2221135",
+    "compiled": true,
+    "installed": true,
+    "atomicReplacement": true,
+    "sourceInputsStillMatchBuild": true
+  },
+  "buildRecipesSha256": {
+    "authoring/export_textures_r82.py": "b4ab1ec543a006c1d3940a056d4ab37b758d8032cc5dc14601d511dae17b67ac",
+    "authoring/publish_assets_r82.py": "f913cc61e67ed3b0f414cf852761431249aa9c31cf0162c7507ee7edab6606de",
+    "authoring/build_assets_r82.py": "ae3e416bc171292155b7db35c38e42ab683801f23e6a53b3615cc628fd18cc72",
+    "authoring/compile_theme_r82.py": "55a43966cd59c05c3572a73e7bab0d79ac8ee5b03253d560005dc1210ea2b3b8"
+  },
+  "imageLibraries": 57,
+  "legacyMovies": 15,
+  "registered2KTextures": 43,
+  "runtimePngCopiesVerified": 86,
+  "dialoguePngCopiesVerified": 1,
+  "protectedBaselines": [
+    {
+      "revision": "R83",
+      "filesChecked": 59,
+      "changedFiles": [],
+      "unchanged": true
+    },
+    {
+      "revision": "R84",
+      "filesChecked": 60,
+      "changedFiles": [],
+      "unchanged": true
+    }
+  ],
+  "focusedTests": {
+    "assetPipeline": 7,
+    "currentRuntimeGate": 5,
+    "legacyRuntimeGate": 6,
+    "failed": 0
+  },
+  "packageValidation": {
+    "passed": true,
+    "requiredPaths": 778,
+    "installerCombinations": 576,
+    "allInstallationsValid": true,
+    "pendingWindowsBuildOrGameFontExtraction": [
+      "skse/plugins/gridinventory_fonts/skyrim_ui.ttf",
+      "skse/plugins/gridinventory_fonts/skyrim_ui_bold.ttf",
+      "skse/plugins/gridinventory.dll",
+      "interface/ouroboros/dragon_script.swf",
+      "skse/plugins/ouroboroshud.dll",
+      "prismaui/views/ouroboroshud/assets/skyrim_ui.ttf",
+      "prismaui/views/ouroboroshud/assets/skyrim_ui_bold.ttf",
+      "skse/plugins/ouroborosdialogue.dll"
+    ],
+    "report": "docs/FIXED-PACKAGE-VALIDATION.json"
+  },
+  "evidence": [
+    "docs/qa-r85/runtime-build-commands.json",
+    "docs/qa-r85/runtime-gate-commands.json",
+    "docs/qa-r85/native-theme-build.json",
+    "docs/qa-r85/runtime-binary-verification.json",
+    "docs/qa-r85/asset-validation.json",
+    "docs/qa-r85/fomod-metadata-generation.json"
+  ],
+  "limits": {
+    "nativeDllCompiled": false,
+    "skyrimScaleformExecutionVerified": false,
+    "powerShellGuardExecuted": false,
+    "installReadyClaimed": false
+  }
+}

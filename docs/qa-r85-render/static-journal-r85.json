@@ -1,0 +1,428 @@
+{
+  "mode": "journal",
+  "dimensions": [
+    2048,
+    1152
+  ],
+  "browserRendered": false,
+  "skyrimTested": false,
+  "sourceFunctions": [
+    "renderPause",
+    "journal"
+  ],
+  "limitations": "Static source geometry with block/flex translation; no browser event/CSS engine, no native game. Original asset pixels intact. Interactive states, CSS pseudo-element effects, animation and live models are not executed. Legacy paint calls occur only in hidden owners or the separately drawn whole world fixture. Shipping TTF with DejaVu Sans fallback only for absent symbols. R85 reads the installed Liberation Serif regular/italic faces; Arial controller text uses local Liberation Sans. Text and box shadows remain omitted. Simple linear-gradient direction and round button backgrounds are represented.",
+  "sources": {
+    "PC-Preview/concept-inventory-r62.js": "73eaede61816e4d84eef3d3db5efcc1c8be267c311c08f0a26cb247efa1aa0c4",
+    "PC-Preview/concept-system-r62.css": "dffa6121282b48f1ca73d6dd7f9c8fa253c15bc98108d6051455d675ee8583b8",
+    "PC-Preview/concept-system-r62.js": "0e0398b1137b4b727b5165da1d6c5a8ed7e9b15450a90940e504e2eb892d6de9",
+    "PC-Preview/concept-world-r62.css": "487ba691523b1d6da0fd38fae2f4b6038f32d8d9e150cee5a08e391858178ac3",
+    "PC-Preview/concept-world-r62.js": "dedea55b20cdc384d6b77c7997f7b87e3afa0cbd1ebdc27010a914540c4d1e93",
+    "PC-Preview/nordic-frame-r71.js": "05d028a64c2fa7470d792b191acadf1a3c715dbb8e09c7dec64a95906a30e2d5",
+    "PC-Preview/original-assets-r81.js": "821d5e74c3a14ae193e98f1e2f39e727c168646ac4e10392b7f6c2e8e2f8e45f",
+    "PC-Preview/preview-core-r45.js": "c163404e610059e25e2f0945e40eeeb1cdf0b713c96d1f9574fd5529220b1c66",
+    "authoring/approved-inventory-layout-r79.json": "302340fa789248efba163ca778bfc8c62b1708115b1765bdd478d2d53451ed14",
+    "authoring/original-assets-r81.json": "b2002c9d5cf9a5ed1024867f141b49156273e4ee5de0b8d279fada1c648eac9b",
+    "authoring/record_menu_contents_r82.cjs": "b2fbad623c72fd1c1d2993e9f1bb9c9f6a7c31e34ad20e25735909c568327fd9",
+    "authoring/record_source_layout_r82.cjs": "fb0302ceb13da78ef29a7fff82fa0c4720f06998e7318670d2d7e0f9cd2936ea",
+    "authoring/render_menu_contents_r82.py": "ca253baecf9c50d04643985d52ad288ce8f6a3ac477478f6832aafdbfa23ffdc",
+    "authoring/render_source_layout_r82.py": "f2a2a35e39edaccfbfae7cb885bb5d31b3cdb0a488ca92a89415d1e44ea350ed",
+    "authoring/shared-menu-layout-r79.json": "c853bb4fb81f43944f12a8fd7f3e5f2a0e927ed887363e297dcbf12ea57e8e46",
+    "authoring/source_dom_r82.cjs": "7327dee75385c7fbbeda299996f6ac4ad2cb8a6295e2450f6ba64389f9e770c2",
+    "authoring/render_menu_contents_r85.py": "1403723556532162163c492bb19d4c64c58962e424899b005ea254f21187aa24"
+  },
+  "assets": {
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/hall-world-r75.png": "ed8aadb2a489504ebb9a35fdd75aff63639cfde7a2947a4dea459739e483abd1",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-leather.png": "5ee9f913bf35500cd71a13f2690e1856ab2959e3afd66f8205bc49ca88e78ade",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-frame.png": "541562e02089bffd95a3d035991755489b4a0a125c0269733f4b3b3093f6d314",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-detail-main.png": "54f729a85b3e454d288849175642fd829b524536d2d7cdb5e6e0e860811d6746",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r85/sculpted-divider.png": "13f0165488bff48f961e1d5539754956b33c3a44a500dfc415b9c3b522e26c91",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-main.png": "6345584ef22d92ea826bdd6a1c904e5ba71f4ad904dd52e3996261861651420d",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-college.png": "c25d78122fd2e48d0085bce713b67b43354dfbd7093dc4395e17ecd8d18c4441",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-companions.png": "8a19cc74d9f07c17aa5f1d9aaacb083e80ab50c8f3b422a1b0bf7542558ee5dd",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-thieves.png": "ef8debf9e324e5eabcfcaee130ef33b36efac6d19df0d05c342463c56ccb044c",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-brotherhood.png": "c75ced1607c18eff9f9a208fc7476ceb3ffd1146979f51c818821b995b64aba0",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-daedric.png": "b8e6314fb6dc71e31330dadfe13655c22156f00449131349909bb51ea4e09759",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-civilwar.png": "27b52ea7fb8bb4a526c87b96258e4a299a7de9aa500b8dc8f8aae3a5f10da082",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-dawnguard.png": "7c02cb08bebac50f2d58737135185b4c9392615a0c64eaddc3595382bc0e4d41",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-dragonborn.png": "aed7cbcd2d2a17dc015d4e2c6840d890d04f697d4d8e1862ca44b1cbdd604bb6",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-side.png": "44eefa8d0c4adef458a941d1c4d41f58b205ad4cfe8a76c3114869b9c97c0a8b",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/nordic-divider.png": "2d2bb753ae320c02085864817d7f11b632d4491df897f46ffc32762f82e0977a",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/banner.png": "3e137ddd7a2a0fe18e00a18a1f388b687493be3499c902a9e49b5a32db41ead1",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-inventory.png": "f15f5cb0c8fc11f8f9591465bdb4378a9becffe4b340cadab6f72872ba23a7ba",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-magic.png": "3cb4cf1ff1835213cea80894305ce219763d9c9d869b27cb634cbbe2a55dc941",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-perks.png": "1653dd3a1c9b05fd932070b0d09019702a93a84ba2cc54a3dcbf93dd60425ffa",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-map.png": "de37b418aef55d58d1deb7704ce54765c59ccc43b83568e29574a9f263e18bf1",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-journal.png": "7d8882e5f203700e464cf0a6a27c780a92b5b3524b5a95b0d941c25efc284347",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-system.png": "945866c18356d9381ee91e0bc3f03f095004b2126442820bc54ae17d437a46f5"
+  },
+  "textRecords": [
+    {
+      "text": "17th of Last Seed, 4E 201",
+      "box": [
+        985.2631578947369,
+        101.81818181818181,
+        202.87081339712918,
+        19.980861244019138
+      ],
+      "size": 13.779904306220097,
+      "advance": 143.13471889952152,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "8:42 PM",
+      "box": [
+        985.2631578947369,
+        121.79904306220095,
+        202.87081339712918,
+        19.980861244019138
+      ],
+      "size": 13.779904306220097,
+      "advance": 47.85959928229665,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Before the Storm",
+      "box": [
+        568.8038277511962,
+        95.69377990430623,
+        327.6555023923445,
+        29.397129186602868
+      ],
+      "size": 24.497607655502392,
+      "advance": 168.7200956937799,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "\u25c6 Talk to the Jarl of Whiterun",
+      "box": [
+        550.4306220095694,
+        310.04784688995215,
+        523.6363636363636,
+        23.57894736842105
+      ],
+      "size": 16.842105263157894,
+      "advance": 204.70394736842115,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Riverwood is in danger. The Jarl needs to hear what happened",
+      "box": [
+        547.3684210526317,
+        185.26315789473682,
+        428.7081339712919,
+        23.57894736842105
+      ],
+      "size": 16.842105263157894,
+      "advance": 419.5148026315793,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "at Helgen.",
+      "box": [
+        547.3684210526317,
+        208.84210526315786,
+        428.7081339712919,
+        23.57894736842105
+      ],
+      "size": 16.842105263157894,
+      "advance": 69.21052631578947,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Objectives",
+      "box": [
+        545.8373205741627,
+        258.755980861244,
+        326.8899521531101,
+        26.947368421052634
+      ],
+      "size": 24.497607655502392,
+      "advance": 104.76076555023921,
+      "fits": true,
+      "sourceId": "questObjectives80",
+      "sourceClass": ""
+    },
+    {
+      "text": "Tracked",
+      "box": [
+        577.9904306220096,
+        346.0287081339713,
+        489.95215311004785,
+        19.29186602870813
+      ],
+      "size": 16.076555023923444,
+      "advance": 52.680547248803826,
+      "fits": true,
+      "sourceId": "questTracking82",
+      "sourceClass": ""
+    },
+    {
+      "text": "Main Quest",
+      "box": [
+        86.50717703349282,
+        152.11483253588517,
+        365.933014354067,
+        21.129186602870814
+      ],
+      "size": 17.607655502392344,
+      "advance": 82.64765251196172,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "quest82-family-label"
+    },
+    {
+      "text": "Before the Storm",
+      "box": [
+        106.41148325358851,
+        186.79425837320574,
+        349.09090909090907,
+        17.607655502392344
+      ],
+      "size": 15.311004784688995,
+      "advance": 105.45005980861244,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "\u25c6",
+      "box": [
+        471.5225029904306,
+        187.78947368421052,
+        10.008597488038278,
+        15.617224880382775
+      ],
+      "size": 13.014354066985646,
+      "advance": 10.008597488038278,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "quest82-track"
+    },
+    {
+      "text": "Bleak Falls Barrow",
+      "box": [
+        106.41148325358851,
+        210.52631578947367,
+        349.09090909090907,
+        17.607655502392344
+      ],
+      "size": 15.311004784688995,
+      "advance": 119.063995215311,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "College of Winterhold",
+      "box": [
+        86.50717703349282,
+        241.68421052631578,
+        365.933014354067,
+        21.129186602870814
+      ],
+      "size": 17.607655502392344,
+      "advance": 158.4259120813397,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "quest82-family-label"
+    },
+    {
+      "text": "Companions",
+      "box": [
+        86.50717703349282,
+        283.7894736842105,
+        365.933014354067,
+        21.129186602870814
+      ],
+      "size": 17.607655502392344,
+      "advance": 89.01839114832535,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "quest82-family-label"
+    },
+    {
+      "text": "Thieves Guild",
+      "box": [
+        86.50717703349282,
+        325.89473684210526,
+        365.933014354067,
+        21.129186602870814
+      ],
+      "size": 17.607655502392344,
+      "advance": 100.24671052631578,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "quest82-family-label"
+    },
+    {
+      "text": "Dark Brotherhood",
+      "box": [
+        86.50717703349282,
+        368.0,
+        365.933014354067,
+        21.129186602870814
+      ],
+      "size": 17.607655502392344,
+      "advance": 128.601226076555,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "quest82-family-label"
+    },
+    {
+      "text": "Daedric Quests",
+      "box": [
+        86.50717703349282,
+        410.10526315789474,
+        365.933014354067,
+        21.129186602870814
+      ],
+      "size": 17.607655502392344,
+      "advance": 108.05322966507177,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "quest82-family-label"
+    },
+    {
+      "text": "Civil War",
+      "box": [
+        86.50717703349282,
+        452.2105263157895,
+        365.933014354067,
+        21.129186602870814
+      ],
+      "size": 17.607655502392344,
+      "advance": 69.923370215311,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "quest82-family-label"
+    },
+    {
+      "text": "Dawnguard",
+      "box": [
+        86.50717703349282,
+        494.3157894736842,
+        365.933014354067,
+        21.129186602870814
+      ],
+      "size": 17.607655502392344,
+      "advance": 82.14040071770334,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "quest82-family-label"
+    },
+    {
+      "text": "Dragonborn",
+      "box": [
+        86.50717703349282,
+        536.4210526315788,
+        365.933014354067,
+        21.129186602870814
+      ],
+      "size": 17.607655502392344,
+      "advance": 85.08074162679425,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "quest82-family-label"
+    },
+    {
+      "text": "Side Quests",
+      "box": [
+        86.50717703349282,
+        578.5263157894736,
+        365.933014354067,
+        21.129186602870814
+      ],
+      "size": 17.607655502392344,
+      "advance": 83.63636363636364,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": "quest82-family-label"
+    },
+    {
+      "text": "Track quest",
+      "box": [
+        557.3788875598087,
+        646.1244019138755,
+        71.84509569377991,
+        18.373205741626794
+      ],
+      "size": 15.311004784688995,
+      "advance": 71.84509569377991,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "Show on map",
+      "box": [
+        679.7502990430622,
+        646.1244019138755,
+        84.21052631578948,
+        18.373205741626794
+      ],
+      "size": 15.311004784688995,
+      "advance": 84.21052631578948,
+      "fits": true,
+      "sourceId": null,
+      "sourceClass": null
+    },
+    {
+      "text": "13 quests",
+      "box": [
+        86.50717703349282,
+        623.1578947368421,
+        403.444976076555,
+        18.373205741626794
+      ],
+      "size": 15.311004784688995,
+      "advance": 57.41626794258372,
+      "fits": true,
+      "sourceId": "questCount82",
+      "sourceClass": ""
+    },
+    {
+      "text": "Quests",
+      "box": [
+        90.33492822966507,
+        89.56937799043062,
+        390.4306220095694,
+        26.947368421052634
+      ],
+      "size": 24.497607655502392,
+      "advance": 66.68660287081339,
+      "fits": true,
+      "sourceId": "questBookTitle79",
+      "sourceClass": ""
+    }
+  ],
+  "legacyPaintCalls": [],
+  "paintGeometry": [],
+  "revision": 85,
+  "fonts85": {
+    "regular": {
+      "file": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/ConceptSystemRoman-Regular.ttf",
+      "sha256": "058ea80864aef09a23f45cbec2bb5400bc3dfbdea01c3f10538a21fcb497fb74"
+    },
+    "italic": {
+      "file": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/ConceptSystemRoman-Italic.ttf",
+      "sha256": "0e3dea9f8d613e006ccfa62201f33e265d19167bd0907725c3e145368b04fc2e"
+    },
+    "control": {
+      "file": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+      "sha256": "bade59d822652f76e6941aa87b40a87c13d1cc70db98ededb5011127efafd1d3"
+    }
+  },
+  "pngSha256": "495626a55979ea775193d1618008eed4f75e3bfa3019d784ef5d0a923ee563cb"
+}

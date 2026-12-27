@@ -1,0 +1,1 @@
+class ConceptSmoke62 { static function main(root:MovieClip):Void { OuroborosConceptArt62.attach(root,"02_Inventory",{x:0,y:0,w:1672,h:941},{x:0,y:0,w:1280,h:720},[[230,100,90,100]],[]); }}

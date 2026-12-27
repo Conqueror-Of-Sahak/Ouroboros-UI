@@ -1,0 +1,21 @@
+{
+  "release": "R73 2K Weathered Silver",
+  "previousSourceBytes": 2394428602,
+  "currentSourceBytesBeforeManifest": 2393167195,
+  "parts": 5,
+  "display": [
+    2560,
+    1440
+  ],
+  "ownedTextureLimit": 2560,
+  "frameAtlas": [
+    2048,
+    2048
+  ],
+  "inventoryCellPixels": 42.25,
+  "inventoryRows": 14,
+  "nodeTestsPassed": 165,
+  "nativeWindowsBuilt": false,
+  "browserRendered": false,
+  "skyrimTested": false
+}

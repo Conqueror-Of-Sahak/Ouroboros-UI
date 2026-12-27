@@ -1,0 +1,46 @@
+{
+  "revision": 82,
+  "startHashes": {
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf": "c395a4ee962fc696c7a1043fd540b1b6166981589cf04c4a993ae6f9c593c15c",
+    "build-tools/R81RuntimeAssets.json": "9e433bfc7039fd837f9e43c108b4c7385aaa587e58fdd345837d79b1a1213ff7",
+    "build-tools/R82AuthoredAssets.json": "636fa5e7d20d3e7857603694e7df81dab638ffba6634c9bd3fc70eaae28150a0",
+    "authoring/original-assets-r81.json": "fbdfe7076e443581bb8625a09a4b971329e2610a36cfadab955db0158f482480",
+    "authoring/original-assets-r82.json": "fbdfe7076e443581bb8625a09a4b971329e2610a36cfadab955db0158f482480",
+    "build-tools/FixedPackage.json": "456f5b77296b2c640e06313f70996e725f5ccea80e7e912d0d97034cd99b3df1"
+  },
+  "confirmedFinalThemeAndManifestInstalled": true,
+  "powerShellExecutable": null,
+  "finalBuildStartHashes": {
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf": "b35de4a7afe317aba1cffd0cf58f35c47fc8c2d49ca39db8dce21e55af3f6c32",
+    "build-tools/R81RuntimeAssets.json": "262b819ec8661d973884ba73db183177712002e9524478b090f4b22fe60454b7",
+    "build-tools/R82AuthoredAssets.json": "636fa5e7d20d3e7857603694e7df81dab638ffba6634c9bd3fc70eaae28150a0",
+    "authoring/original-assets-r81.json": "fbdfe7076e443581bb8625a09a4b971329e2610a36cfadab955db0158f482480",
+    "authoring/original-assets-r82.json": "fbdfe7076e443581bb8625a09a4b971329e2610a36cfadab955db0158f482480",
+    "build-tools/FixedPackage.json": "456f5b77296b2c640e06313f70996e725f5ccea80e7e912d0d97034cd99b3df1"
+  },
+  "finalGateStartedUTC": "2026-11-14T22:05:42.017415+00:00",
+  "finalBuildEndHashes": {
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf": "b35de4a7afe317aba1cffd0cf58f35c47fc8c2d49ca39db8dce21e55af3f6c32",
+    "build-tools/R81RuntimeAssets.json": "262b819ec8661d973884ba73db183177712002e9524478b090f4b22fe60454b7",
+    "build-tools/R82AuthoredAssets.json": "636fa5e7d20d3e7857603694e7df81dab638ffba6634c9bd3fc70eaae28150a0",
+    "authoring/original-assets-r81.json": "fbdfe7076e443581bb8625a09a4b971329e2610a36cfadab955db0158f482480",
+    "authoring/original-assets-r82.json": "fbdfe7076e443581bb8625a09a4b971329e2610a36cfadab955db0158f482480",
+    "build-tools/FixedPackage.json": "456f5b77296b2c640e06313f70996e725f5ccea80e7e912d0d97034cd99b3df1"
+  },
+  "finalBuildHashesUnchangedDuringGates": true,
+  "finalGateFinishedUTC": "2026-11-14T22:05:56.229908+00:00",
+  "priorFinalBuildHashes": [
+    {
+      "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf": "63d0071fcd513e550de27c34cd3ef6ea8914ae5847d59c1041ab221484cdc233",
+      "build-tools/R81RuntimeAssets.json": "ad0e0704edb1534a268895815c2e7c126fb51b93c0824bacf172763ca9181bdf",
+      "build-tools/R82AuthoredAssets.json": "636fa5e7d20d3e7857603694e7df81dab638ffba6634c9bd3fc70eaae28150a0",
+      "authoring/original-assets-r81.json": "fbdfe7076e443581bb8625a09a4b971329e2610a36cfadab955db0158f482480",
+      "authoring/original-assets-r82.json": "fbdfe7076e443581bb8625a09a4b971329e2610a36cfadab955db0158f482480",
+      "build-tools/FixedPackage.json": "456f5b77296b2c640e06313f70996e725f5ccea80e7e912d0d97034cd99b3df1"
+    }
+  ],
+  "finalPreviewHtmlHashes": {
+    "Silver": "ad03281da335b19c4c40453b59b4c7236efe429dcfa3b2ee92f9eb8d7e61ff0c",
+    "Crimson": "d473c29dc12ba8305ebfa25f7562b24bee65eb590e013d22c7f05ba291825242"
+  }
+}

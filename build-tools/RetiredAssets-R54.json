@@ -1,0 +1,21 @@
+{
+  "schema": "R54 pause cleanup v1",
+  "baseline": "R53",
+  "assets": {
+    "PC-Preview/art-r53/ledger.jpg": {
+      "sha256": "5358989d3261650d49b894436f1db0f068f375d5eacb0c5b8b5bc0e76bc3322e",
+      "bytes": 1096933,
+      "reason": "Former Stats-only published texture"
+    },
+    "authoring/theme/OuroborosLeaf53.as": {
+      "sha256": "7e0b3eade367b4a12aca0d26dd9680aee4a61e027bbedbc2c9fa4bbe4a147abe",
+      "bytes": 1625,
+      "reason": "Former two-page background controller"
+    },
+    "tests/journal_paper_r53.as2.cjs": {
+      "sha256": "3f9d9fa415e051eb46ca4832bea71084d579bc4739b12745053845ff2c995a64",
+      "bytes": 2003,
+      "reason": "Test for the retired controller"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "node",
+    "--test",
+    "tests/preview-route-r81.test.cjs",
+    "tests/shared-navigation-r79.test.cjs"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 0.375,
+  "stdoutLog": "docs/qa-r82/preview-route-navigation.stdout.log",
+  "stderrLog": "docs/qa-r82/preview-route-navigation.stderr.log",
+  "tests": 10,
+  "passed": 10,
+  "failed": 0,
+  "skipped": 0,
+  "browserExecuted": false
+}

@@ -1,0 +1,1129 @@
+{
+  "revision": 85,
+  "wholeImages": true,
+  "files": [
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/menu-assets.swf",
+      "bytes": 3285687,
+      "sha256": "c5e4ecc2f55c38e2847d7d5d63b872a6a15baca5613788adc4194d2c29d09879",
+      "assets": [
+        {
+          "key": "menu-frame",
+          "png": "r82/menu-frame.png",
+          "sha256": "541562e02089bffd95a3d035991755489b4a0a125c0269733f4b3b3093f6d314",
+          "size": [
+            2048,
+            1152
+          ]
+        },
+        {
+          "key": "menu-leather",
+          "png": "r82/menu-leather.png",
+          "sha256": "5ee9f913bf35500cd71a13f2690e1856ab2959e3afd66f8205bc49ca88e78ade",
+          "size": [
+            2048,
+            1152
+          ]
+        }
+      ],
+      "exports": [
+        "OuterWhole81",
+        "MenuLeather81"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/menu-material.swf",
+      "bytes": 2577840,
+      "sha256": "ef4f56c46cf328d5f05faabfc96dd32bab36c17aa1ea6ceaa42da9554f26d51e",
+      "assets": [
+        {
+          "key": "menu-leather",
+          "png": "r82/menu-leather.png",
+          "sha256": "5ee9f913bf35500cd71a13f2690e1856ab2959e3afd66f8205bc49ca88e78ade",
+          "size": [
+            2048,
+            1152
+          ]
+        }
+      ],
+      "exports": [
+        "ConceptAtlas"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/banner.swf",
+      "bytes": 2206120,
+      "sha256": "0bc95970de42af9a737b7aa46f4a7926dfeca86c0d3dafc869032103802e3549",
+      "assets": [
+        {
+          "key": "banner",
+          "png": "r82/banner.png",
+          "sha256": "3e137ddd7a2a0fe18e00a18a1f388b687493be3499c902a9e49b5a32db41ead1",
+          "size": [
+            819,
+            2048
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r85/equipment-slot.swf",
+      "bytes": 5215201,
+      "sha256": "28f2f0223a83bb3dd6f5fcc5a2246de5778fb7898f7e851baf12f696b214ff5d",
+      "assets": [
+        {
+          "key": "equipment-slot",
+          "png": "r85/equipment-slot.png",
+          "sha256": "18fb75d6625c4af1b4d632a413f9aebfb9b9937242cf579e7b748110f2212258",
+          "size": [
+            1657,
+            2048
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r85/grid-cell.swf",
+      "bytes": 5505879,
+      "sha256": "35c166dd5c85fdce12780409cb17ecc9c779292851a3227ba639a09374be5df5",
+      "assets": [
+        {
+          "key": "grid-cell",
+          "png": "r85/grid-cell.png",
+          "sha256": "f8391d97b54843ee0bbfa514089017d14bbbe22c2c05330a804f60bbdc12761c",
+          "size": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-detail-main.swf",
+      "bytes": 4495699,
+      "sha256": "eba9fc43ab8d87ef01ed00b39341c1cd7d272d4469ffe4f1ca85b6120f497241",
+      "assets": [
+        {
+          "key": "journal-detail-main",
+          "png": "r82/journal-detail-main.png",
+          "sha256": "54f729a85b3e454d288849175642fd829b524536d2d7cdb5e6e0e860811d6746",
+          "size": [
+            2048,
+            1365
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-brotherhood.swf",
+      "bytes": 949483,
+      "sha256": "c9223aed925e92d7ec1b9b90769c4fcf76785d644bdec02aebffc2fe1cdd3126",
+      "assets": [
+        {
+          "key": "journal-strip-brotherhood",
+          "png": "r82/journal-strip-brotherhood.png",
+          "sha256": "c75ced1607c18eff9f9a208fc7476ceb3ffd1146979f51c818821b995b64aba0",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-civilwar.swf",
+      "bytes": 1143484,
+      "sha256": "a7bd436cc61d5f6a4de5b767d3a4c67f914733ce8a7e317883a24b285c307686",
+      "assets": [
+        {
+          "key": "journal-strip-civilwar",
+          "png": "r82/journal-strip-civilwar.png",
+          "sha256": "27b52ea7fb8bb4a526c87b96258e4a299a7de9aa500b8dc8f8aae3a5f10da082",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-college.swf",
+      "bytes": 1085047,
+      "sha256": "fe0cf94ac5773420f1b07010d5e7e2cc4c4fe51d9ee7e8a138a130eb1aa37bf4",
+      "assets": [
+        {
+          "key": "journal-strip-college",
+          "png": "r82/journal-strip-college.png",
+          "sha256": "c25d78122fd2e48d0085bce713b67b43354dfbd7093dc4395e17ecd8d18c4441",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-companions.swf",
+      "bytes": 1322596,
+      "sha256": "d875a77f52856b81f684eb5d9e2a0d93c50559b09b2d88039281ecd1361fcaf6",
+      "assets": [
+        {
+          "key": "journal-strip-companions",
+          "png": "r82/journal-strip-companions.png",
+          "sha256": "8a19cc74d9f07c17aa5f1d9aaacb083e80ab50c8f3b422a1b0bf7542558ee5dd",
+          "size": [
+            2048,
+            965
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-daedric.swf",
+      "bytes": 1014174,
+      "sha256": "8134a9e99b9d14c65a79fa378a6b133717225dfb556a6201e8e6cf5f25dd0c88",
+      "assets": [
+        {
+          "key": "journal-strip-daedric",
+          "png": "r82/journal-strip-daedric.png",
+          "sha256": "b8e6314fb6dc71e31330dadfe13655c22156f00449131349909bb51ea4e09759",
+          "size": [
+            2048,
+            965
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-dawnguard.swf",
+      "bytes": 1026847,
+      "sha256": "38e801699f106b29ea759a0610a7cd087c1a6952d1ba6b74104bf0efaad7dd8a",
+      "assets": [
+        {
+          "key": "journal-strip-dawnguard",
+          "png": "r82/journal-strip-dawnguard.png",
+          "sha256": "7c02cb08bebac50f2d58737135185b4c9392615a0c64eaddc3595382bc0e4d41",
+          "size": [
+            2048,
+            965
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-dragonborn.swf",
+      "bytes": 953959,
+      "sha256": "72d5089ee6c3776f7548facf1427eee3cd952a6116d59b634e72761e68213551",
+      "assets": [
+        {
+          "key": "journal-strip-dragonborn",
+          "png": "r82/journal-strip-dragonborn.png",
+          "sha256": "aed7cbcd2d2a17dc015d4e2c6840d890d04f697d4d8e1862ca44b1cbdd604bb6",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-main.swf",
+      "bytes": 1015905,
+      "sha256": "95e6c4a1d6d16635e4eac9d9ee946936819323429e75784e33c603736feac0f3",
+      "assets": [
+        {
+          "key": "journal-strip-main",
+          "png": "r82/journal-strip-main.png",
+          "sha256": "6345584ef22d92ea826bdd6a1c904e5ba71f4ad904dd52e3996261861651420d",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-side.swf",
+      "bytes": 1461964,
+      "sha256": "3bf362c92fab5d365fdaee5c7298e1d5f6cebb00e1cab22a2afa48dae32d0595",
+      "assets": [
+        {
+          "key": "journal-strip-side",
+          "png": "r82/journal-strip-side.png",
+          "sha256": "44eefa8d0c4adef458a941d1c4d41f58b205ad4cfe8a76c3114869b9c97c0a8b",
+          "size": [
+            2048,
+            965
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-thieves.swf",
+      "bytes": 1002875,
+      "sha256": "7cdb98086f362e720634fc92ef3373ecf6d0064cb80b40f6d5ce77272bf20f7a",
+      "assets": [
+        {
+          "key": "journal-strip-thieves",
+          "png": "r82/journal-strip-thieves.png",
+          "sha256": "ef8debf9e324e5eabcfcaee130ef33b36efac6d19df0d05c342463c56ccb044c",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/lock.swf",
+      "bytes": 3313392,
+      "sha256": "88e107569b22ab0a5edd6b9885ab230e25603118b22517c1608a98bd8c39674a",
+      "assets": [
+        {
+          "key": "lock",
+          "png": "r82/lock.png",
+          "sha256": "988234f39b0e95e87045fb5330eea560b2261e55a2335eed887a19ec43c83082",
+          "size": [
+            1365,
+            2048
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-frame.swf",
+      "bytes": 707758,
+      "sha256": "9dc3258a42473bd52244fac716dc8b6ef9c1e75fac874ceb512ce997bc20d637",
+      "assets": [
+        {
+          "key": "menu-frame",
+          "png": "r82/menu-frame.png",
+          "sha256": "541562e02089bffd95a3d035991755489b4a0a125c0269733f4b3b3093f6d314",
+          "size": [
+            2048,
+            1152
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-leather.swf",
+      "bytes": 2577838,
+      "sha256": "4ad7b9d6ee515769e014b8268e828d107ecefd9b24c971140fa503845372ab73",
+      "assets": [
+        {
+          "key": "menu-leather",
+          "png": "r82/menu-leather.png",
+          "sha256": "5ee9f913bf35500cd71a13f2690e1856ab2959e3afd66f8205bc49ca88e78ade",
+          "size": [
+            2048,
+            1152
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/nordic-divider.swf",
+      "bytes": 233225,
+      "sha256": "d2bc955a6015919c3ebd2c8e0069814464b0ef4db4830c89461b8d759664f119",
+      "assets": [
+        {
+          "key": "nordic-divider",
+          "png": "r82/nordic-divider.png",
+          "sha256": "2d2bb753ae320c02085864817d7f11b632d4491df897f46ffc32762f82e0977a",
+          "size": [
+            2048,
+            1024
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/pedestal.swf",
+      "bytes": 1309040,
+      "sha256": "ff9b3adb3f89d5a67d94e93c39b5298ba301a34338d54ebe96bf73983fc8a95c",
+      "assets": [
+        {
+          "key": "pedestal",
+          "png": "r82/pedestal.png",
+          "sha256": "988e5880f4522de139cee0c9874b85490052af193748762eb65fa3d2f0d03491",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/portrait-frame.swf",
+      "bytes": 1073648,
+      "sha256": "399adc4e35a20bf96dd6037177bcb66ad25a417ef0b46c1a689c69f01b5cdf32",
+      "assets": [
+        {
+          "key": "portrait-frame",
+          "png": "r82/portrait-frame.png",
+          "sha256": "72fc6661dc27473d088eda8b5f3d222424dcea6d330653ff2e2d4e006e81d700",
+          "size": [
+            2048,
+            2020
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/quest-book.swf",
+      "bytes": 3058269,
+      "sha256": "c650a831b46308c174803f515a4b8d5c0519f32941d5a7e854a08c941922e905",
+      "assets": [
+        {
+          "key": "quest-book",
+          "png": "r82/quest-book.png",
+          "sha256": "c8f91eee21752ffb914534bfc9a85a0e634e6addab7f4c49976cba79cce6463e",
+          "size": [
+            1126,
+            2048
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/quest-brotherhood.swf",
+      "bytes": 3463820,
+      "sha256": "5f5c2f26e8d3e2d833bee0706e22938182179c376046ded508ddc01186d5fa12",
+      "assets": [
+        {
+          "key": "quest-brotherhood",
+          "png": "r82/quest-brotherhood.png",
+          "sha256": "f88706b8617d94993cf2e3c2c711d10786acb121ef716162778e529a69a7446b",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-brotherhood.swf",
+      "bytes": 3463820,
+      "sha256": "614ec0a5ec18816000fafb7e3b7f583ed572a96422302c7f25fee76d6ccd86cf",
+      "assets": [
+        {
+          "key": "quest-brotherhood",
+          "png": "r82/quest-brotherhood.png",
+          "sha256": "f88706b8617d94993cf2e3c2c711d10786acb121ef716162778e529a69a7446b",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original81"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/quest-civilwar.swf",
+      "bytes": 3303544,
+      "sha256": "54898bbc55ac4f054ed3355ccc411176422b9edc34ecf3162de05ee09b313e53",
+      "assets": [
+        {
+          "key": "quest-civilwar",
+          "png": "r82/quest-civilwar.png",
+          "sha256": "487e62f13042180602828a34ff621aaac278d934f554f5bedcdd844e117456d9",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-civilwar.swf",
+      "bytes": 3303544,
+      "sha256": "bd10c95e43a73b8674281f098fc1a1fca7df3c89d8d9cbee1386cc3da9d60120",
+      "assets": [
+        {
+          "key": "quest-civilwar",
+          "png": "r82/quest-civilwar.png",
+          "sha256": "487e62f13042180602828a34ff621aaac278d934f554f5bedcdd844e117456d9",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original81"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/quest-college.swf",
+      "bytes": 3622070,
+      "sha256": "11dc109e5c2399539d260e075f67cd641c70d46935658200eb675e03b3f05816",
+      "assets": [
+        {
+          "key": "quest-college",
+          "png": "r82/quest-college.png",
+          "sha256": "6b0c72b41045ff613570d6ca01dfb64c311b725ec4c852825a2ba3b89ddab625",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-college.swf",
+      "bytes": 3622071,
+      "sha256": "adb0c3ee042bacb6bd38edc4fb279a129af18812a274465991fafc4fd9cf7f4e",
+      "assets": [
+        {
+          "key": "quest-college",
+          "png": "r82/quest-college.png",
+          "sha256": "6b0c72b41045ff613570d6ca01dfb64c311b725ec4c852825a2ba3b89ddab625",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original81"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/quest-companions.swf",
+      "bytes": 3869931,
+      "sha256": "c4dfc569076138b50787843f22570d4642c8e26984744ede46394642a14ca5ff",
+      "assets": [
+        {
+          "key": "quest-companions",
+          "png": "r82/quest-companions.png",
+          "sha256": "3f1cc96d66246fc518ef739803112443c6e999671cbb50bb0095b7bef6795336",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-companions.swf",
+      "bytes": 3869931,
+      "sha256": "a5bd4cd3ac07a870c14b6efc4ec4eb1876920c9545ebd6be44c159c9b0767d9f",
+      "assets": [
+        {
+          "key": "quest-companions",
+          "png": "r82/quest-companions.png",
+          "sha256": "3f1cc96d66246fc518ef739803112443c6e999671cbb50bb0095b7bef6795336",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original81"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/quest-daedric.swf",
+      "bytes": 3257500,
+      "sha256": "80240ccebd6ac0af7c783ab28cb3bdf02301a255db92a4dbd50338602fdccc9e",
+      "assets": [
+        {
+          "key": "quest-daedric",
+          "png": "r82/quest-daedric.png",
+          "sha256": "6e9185d2ebf55a8c0fd756720598ab572fd557cb4164b16983ff6c8c5b0d6e0e",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-daedric.swf",
+      "bytes": 3257498,
+      "sha256": "c6814a7a533a93aba222c37d9402185cc521508349f5d6ef6e9574722fd49b0a",
+      "assets": [
+        {
+          "key": "quest-daedric",
+          "png": "r82/quest-daedric.png",
+          "sha256": "6e9185d2ebf55a8c0fd756720598ab572fd557cb4164b16983ff6c8c5b0d6e0e",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original81"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/quest-dawnguard.swf",
+      "bytes": 3700880,
+      "sha256": "c7048b0345373d2a7bd2e932d94aaff0c27e705af4550f57bcafd8320c80044d",
+      "assets": [
+        {
+          "key": "quest-dawnguard",
+          "png": "r82/quest-dawnguard.png",
+          "sha256": "2c42db481e199987ce476ba8ee25f23b92e4e0b2ec22e708be0550b17e6217e7",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-dawnguard.swf",
+      "bytes": 3700876,
+      "sha256": "5c483faf133092f23076996eb77e027e502729dd754acaceefcec6827ba44d4f",
+      "assets": [
+        {
+          "key": "quest-dawnguard",
+          "png": "r82/quest-dawnguard.png",
+          "sha256": "2c42db481e199987ce476ba8ee25f23b92e4e0b2ec22e708be0550b17e6217e7",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original81"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/quest-dragonborn.swf",
+      "bytes": 3324585,
+      "sha256": "b5e704f1171c850da466bef9789aa7ac0306f742e67a005916e3debb577174d2",
+      "assets": [
+        {
+          "key": "quest-dragonborn",
+          "png": "r82/quest-dragonborn.png",
+          "sha256": "b4d2414be4195c7be2ba25584a8808b9efddd59eecb1b7a59363b19a43676555",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-dragonborn.swf",
+      "bytes": 3324585,
+      "sha256": "ce05877ac21a523cf5a0f638de8cc4e4a1fc1cb2fe7ead39624ce3d966939b5c",
+      "assets": [
+        {
+          "key": "quest-dragonborn",
+          "png": "r82/quest-dragonborn.png",
+          "sha256": "b4d2414be4195c7be2ba25584a8808b9efddd59eecb1b7a59363b19a43676555",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original81"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/quest-main.swf",
+      "bytes": 3655017,
+      "sha256": "d4818db4c48de7fb4fc18b82954314b91504542ab5261fe063df42cf3c87e0be",
+      "assets": [
+        {
+          "key": "quest-main",
+          "png": "r82/quest-main.png",
+          "sha256": "f7b79431421ddd8a7889804c16069fe77760279ee0f5b8d790bd13b2663f763b",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-main.swf",
+      "bytes": 3655017,
+      "sha256": "95c0f86eb92de410cfd39ca02216fd430dfcc560cc044904183b279a98a14cc4",
+      "assets": [
+        {
+          "key": "quest-main",
+          "png": "r82/quest-main.png",
+          "sha256": "f7b79431421ddd8a7889804c16069fe77760279ee0f5b8d790bd13b2663f763b",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original81"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/quest-side.swf",
+      "bytes": 3818259,
+      "sha256": "fde8763e71d79fc502c31a1b5695c0e6e0bb0bd1180013e61668aca1008e06a3",
+      "assets": [
+        {
+          "key": "quest-side",
+          "png": "r82/quest-side.png",
+          "sha256": "241e42ebe37b4f9169b971eaed3973be98095b200cded339fd3143b505892e42",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-side.swf",
+      "bytes": 3818259,
+      "sha256": "83a31db558abebe25a6dfba0e49df227387dab73005c0b9d3c74b53bb4123d86",
+      "assets": [
+        {
+          "key": "quest-side",
+          "png": "r82/quest-side.png",
+          "sha256": "241e42ebe37b4f9169b971eaed3973be98095b200cded339fd3143b505892e42",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original81"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/quest-thieves.swf",
+      "bytes": 3323474,
+      "sha256": "8d91b6f4bcafa2a784a6464c88a7167f90b6aea257e0153bbb60581763b044be",
+      "assets": [
+        {
+          "key": "quest-thieves",
+          "png": "r82/quest-thieves.png",
+          "sha256": "7fd200d657807ca1c563965b493d99269501ed101135b0c95a33d3225aa36fd1",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-thieves.swf",
+      "bytes": 3323473,
+      "sha256": "d937b241c5b00c10e858a9302a38fde3485aa301861bdf02fa6e0c2819b2b35b",
+      "assets": [
+        {
+          "key": "quest-thieves",
+          "png": "r82/quest-thieves.png",
+          "sha256": "7fd200d657807ca1c563965b493d99269501ed101135b0c95a33d3225aa36fd1",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original81"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/resist-frame.swf",
+      "bytes": 466452,
+      "sha256": "f57e7f0d1c8ef448096c0254bb227985bc551f49dee3ff8b5d10c95cc4628008",
+      "assets": [
+        {
+          "key": "resist-frame",
+          "png": "r82/resist-frame.png",
+          "sha256": "bd17ee23dc0194ee61571891d66a919ac2e091dff55c5c25a5848cf3e14f2ddf",
+          "size": [
+            2048,
+            709
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r85/sculpted-divider.swf",
+      "bytes": 162187,
+      "sha256": "efbb5f3521b5ec5f738ffef9679f19d1bc5c52c32085abbec16892181fbd27ac",
+      "assets": [
+        {
+          "key": "sculpted-divider",
+          "png": "r85/sculpted-divider.png",
+          "sha256": "13f0165488bff48f961e1d5539754956b33c3a44a500dfc415b9c3b522e26c91",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/stat-frame.swf",
+      "bytes": 1896594,
+      "sha256": "d7bfe393d8e990d02289fee7872ec28202f0d4b9ba3188e14a2b23a614cb86a9",
+      "assets": [
+        {
+          "key": "stat-frame",
+          "png": "r82/stat-frame.png",
+          "sha256": "2a0e245d32c8b2396b5a0947a0c8118ca6277f38c5464dafbb73324cf35315be",
+          "size": [
+            2048,
+            1518
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/system-standing-stone.swf",
+      "bytes": 2391897,
+      "sha256": "3e1e133f74cf216762564db69164dedeb9deb006d76d4aa9513f2d6ca753ab83",
+      "assets": [
+        {
+          "key": "system-standing-stone",
+          "png": "r82/system-standing-stone.png",
+          "sha256": "dfeb55139d272a42a7827b1090ec0ab0cc7eaeb07f594695dfa78fea6e542eed",
+          "size": [
+            2048,
+            1365
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-inventory.swf",
+      "bytes": 4921537,
+      "sha256": "b4d6a026f9f2587279975808d9e4e340fda9ddca7a9d5b307d048852bc65a564",
+      "assets": [
+        {
+          "key": "tab-inventory",
+          "png": "r82/tab-inventory.png",
+          "sha256": "f15f5cb0c8fc11f8f9591465bdb4378a9becffe4b340cadab6f72872ba23a7ba",
+          "size": [
+            2048,
+            1599
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-journal.swf",
+      "bytes": 5005161,
+      "sha256": "0275f816c092f37322a188700770d39056bcad882de4ed8130cb6d1598e42cb0",
+      "assets": [
+        {
+          "key": "tab-journal",
+          "png": "r82/tab-journal.png",
+          "sha256": "7d8882e5f203700e464cf0a6a27c780a92b5b3524b5a95b0d941c25efc284347",
+          "size": [
+            2048,
+            1599
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-magic.swf",
+      "bytes": 4276630,
+      "sha256": "248fe043f270795c5efb42fc616126b40f26aa45f7cce877a8ff59de101cf00c",
+      "assets": [
+        {
+          "key": "tab-magic",
+          "png": "r82/tab-magic.png",
+          "sha256": "3cb4cf1ff1835213cea80894305ce219763d9c9d869b27cb634cbbe2a55dc941",
+          "size": [
+            2048,
+            1599
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-map.swf",
+      "bytes": 4927603,
+      "sha256": "c8560da439dcd0ec58bbda468f506c7c72052934f0b6f85421fe598c7d4cdffa",
+      "assets": [
+        {
+          "key": "tab-map",
+          "png": "r82/tab-map.png",
+          "sha256": "de37b418aef55d58d1deb7704ce54765c59ccc43b83568e29574a9f263e18bf1",
+          "size": [
+            2048,
+            1599
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-perks.swf",
+      "bytes": 4136274,
+      "sha256": "b4c203c25eb486680d6cb2364fa022419d86bc097952890191b74c4993e7a6aa",
+      "assets": [
+        {
+          "key": "tab-perks",
+          "png": "r82/tab-perks.png",
+          "sha256": "1653dd3a1c9b05fd932070b0d09019702a93a84ba2cc54a3dcbf93dd60425ffa",
+          "size": [
+            2048,
+            1599
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tab-system.swf",
+      "bytes": 4684374,
+      "sha256": "e6c4320378ff5ae39378c3df6358965861e8e3a63ccc03140a3faa2e6b1637f1",
+      "assets": [
+        {
+          "key": "tab-system",
+          "png": "r82/tab-system.png",
+          "sha256": "945866c18356d9381ee91e0bc3f03f095004b2126442820bc54ae17d437a46f5",
+          "size": [
+            2048,
+            1599
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/tooltip-ink.swf",
+      "bytes": 852851,
+      "sha256": "3815d452ca739b1e86e997834d48ce724896e026d9b1a5e51829681624e840d4",
+      "assets": [
+        {
+          "key": "tooltip-ink",
+          "png": "r82/tooltip-ink.png",
+          "sha256": "c61704058fd18d118cbd0431792aee50eba8f9d461fa33ca4c0781e968f52562",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/xp-frame.swf",
+      "bytes": 537288,
+      "sha256": "17be9364ed04a547fc4453c480c85f652110378a8c407a77f1d06c0640cdb7c2",
+      "assets": [
+        {
+          "key": "xp-frame",
+          "png": "r82/xp-frame.png",
+          "sha256": "a3132dab37621ff74b5512a5a43102abfc422023a97575975a0a11b843bc63bf",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Original82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/system-chrome.swf",
+      "bytes": 8486098,
+      "sha256": "7ee9592f9c9b64afa6f9d024c871d8e09ca54d5daa4a2535157cd87b4d95d6c0",
+      "assets": [
+        {
+          "key": "banner",
+          "png": "r82/banner.png",
+          "sha256": "3e137ddd7a2a0fe18e00a18a1f388b687493be3499c902a9e49b5a32db41ead1",
+          "size": [
+            819,
+            2048
+          ]
+        },
+        {
+          "key": "nordic-divider",
+          "png": "r82/nordic-divider.png",
+          "sha256": "2d2bb753ae320c02085864817d7f11b632d4491df897f46ffc32762f82e0977a",
+          "size": [
+            2048,
+            1024
+          ]
+        },
+        {
+          "key": "system-standing-stone",
+          "png": "r82/system-standing-stone.png",
+          "sha256": "dfeb55139d272a42a7827b1090ec0ab0cc7eaeb07f594695dfa78fea6e542eed",
+          "size": [
+            2048,
+            1365
+          ]
+        },
+        {
+          "key": "quest-main",
+          "png": "r82/quest-main.png",
+          "sha256": "f7b79431421ddd8a7889804c16069fe77760279ee0f5b8d790bd13b2663f763b",
+          "size": [
+            2048,
+            683
+          ]
+        }
+      ],
+      "exports": [
+        "Banner82",
+        "Divider82",
+        "StandingStone82",
+        "Landscape82"
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/ash-silver.swf",
+      "bytes": 2588132,
+      "sha256": "75f67ad1be677f772347ea971443a6f7ef068a856a6a092da66ae273480b9d54",
+      "assets": [
+        {
+          "key": "menu-leather",
+          "png": "r82/menu-leather.png",
+          "sha256": "5ee9f913bf35500cd71a13f2690e1856ab2959e3afd66f8205bc49ca88e78ade",
+          "size": [
+            2048,
+            1152
+          ]
+        }
+      ],
+      "exports": [
+        "Material"
+      ]
+    }
+  ]
+}

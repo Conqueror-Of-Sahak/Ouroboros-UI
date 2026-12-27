@@ -1,0 +1,20 @@
+{
+  "previewAssets": 1192,
+  "installerArt": 508,
+  "rasterFiles": 1933,
+  "passed": true,
+  "activeTooltipAssetChecks": true,
+  "inventoryCell": 42.25,
+  "inventoryRows": 14,
+  "maximumRasterEdge": 3840,
+  "legacyMaximumRasterEdge": 2560,
+  "approved4KFrames": [
+    "authoring/approved-silver-r79/frame-inner.png",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r77/frame-inner.png",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png",
+    "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r77/frame-inner.png"
+  ],
+  "sharedFrameCopiesIdentical": true,
+  "browserRendered": false,
+  "skyrimTested": false
+}

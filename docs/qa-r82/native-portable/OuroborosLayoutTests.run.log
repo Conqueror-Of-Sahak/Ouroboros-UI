@@ -1,0 +1,1 @@
+OuroborosLayoutTests: /tmp/ouroboros-r82-dd0598cc2770/Ouroboros_UI_R82/native/GridInventory/tests/OuroborosLayoutTests.cpp:92: main()::<lambda(FUI::OuroborosLayout::Rect, FUI::OuroborosLayout::Rect)>: Assertion `Near(actual.x,ox+expected.x*fit)&&Near(actual.y,oy+expected.y*fit)' failed.

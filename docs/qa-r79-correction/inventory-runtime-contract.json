@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "followerItems": 502,
+  "followerDrawBoundsPassed": true,
+  "fixedCellSizePassed": true,
+  "scope": "Compiled production Grid.cpp fixed-grid drawing/storage and OuroborosParty.cpp DrawInventory with input/draw recorders",
+  "source": "native/GridInventory/src/ui/Grid.cpp",
+  "sha256": "58f25e33ec6773e3a5a8894cce0f98eedf45fc94c53df0df01d87addf9c51edb",
+  "sources": {
+    "native/GridInventory/src/ui/OuroborosInventoryViewport.h": "503ee65cfb28635db513be08f97b2311176ef1ec7db8a9a7c889465d715b3b7d",
+    "native/GridInventory/src/ui/OuroborosFocusModel.h": "edd88fb81e4aac7f010561a0c425a166dfa57bbb062d997c4b6e074b57d6e01e",
+    "native/GridInventory/src/ui/OuroborosProfile.h": "74c2499a82c1fbecf23edbd5f70ef9528c69036bfdd2055166bd388d924e7c11",
+    "native/GridInventory/src/game/OuroborosParty.cpp": "64b620f1caa4076e218c356883141e9975ee6bdf4433713a7926cddecc3a327b",
+    "native/GridInventory/src/game/OuroborosPartyRules.h": "4a3afe48744f5d3cac5bb14e4a03546e3b61b28d563d21596b85cb80e88c66b0"
+  },
+  "windowsDllBuilt": false,
+  "gameTested": false,
+  "output": "Production player/follower/Quest/Keys rendering retains fixed cell sizes and bounds; no paging or scrolling; excess records retained without being claimed as visible."
+}

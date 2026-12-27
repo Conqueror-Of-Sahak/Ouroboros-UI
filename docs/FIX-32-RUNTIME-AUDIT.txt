@@ -1,0 +1,206 @@
+CRIMSON RELIC OUROBOROS — FIX 32 ENGINEERING AUDIT
+Prepared 22 October 2026 (Australia/Brisbane)
+Target: Skyrim 1.6.1170 / MO2 / build drive F:
+
+STATUS
+Source and authored runtime changes are prepared. Native Windows compilation
+and in-game verification remain required. No FPS improvement has been measured
+here, and the user's performance problem is not declared solved.
+
+1. HUD PERFORMANCE: CONFIRMED BLOCKING CODE PATH
+The supplied HitchHunter_Report_With_Fixes(2).log was independently parsed:
+1,006 OuroborosHUD.dll task records, median 15.3 ms, maximum 58.8 ms,
+minimum 3.5 ms, summed task time 16,377.5 ms. The report has 1,279 mentions of
+PrismaUI waiting for another thread. These are selected slow frames, not an
+unbiased all-frame average.
+
+Fix31 captures context from the game capture, a UI precheck, and UpdateUI.
+Each path calls HasAnyActiveFocus. The official PrismaUI implementation
+submits that query to its Ultralight executor and blocks in future.get().
+Multiple browser-thread waits therefore sit inside frequent SKSE tasks. This
+fits the profiler symptom. It does not establish that this is the sole cause
+or quantify its contribution in the user's installed Prisma binary.
+
+Fix32 native 0.4.16 moves the synchronous focus query onto one dedicated
+worker. Game/UI tasks read a cached focus result that fails closed when stale
+or from an old menu epoch. A single latest-frame mailbox coalesces owned JSON
+and optional potion-image data. Native capture and native UI lanes each allow
+only one queued/running task. Intermediate browser frames are replaced rather
+than accumulating. Duplicate state is not sent, redundant heartbeats are
+removed, and input-label translation is cached with device/menu invalidation.
+
+Game actor reads and GFx work remain on their existing native lanes. Paused
+inventory retains the last safely captured resource state. HUD updates/hides
+carry visibility epochs so old queued work cannot restore a pre-menu HUD.
+Worker storage and both modules have process lifetime; there is no shutdown
+join on an uncancellable focus future and no hot-unload support.
+
+[Layout] PerformanceLog=1 logs count/average/max timing every ten seconds for
+capture, native UI, serialization, browser sending, focus-worker waiting and
+native suppression, with coalescing/staleness counters. The worker wait can
+remain measurable without blocking the game/UI task that formerly called it.
+
+2. VANILLA-HUD FLASH AND STYLE WORK
+Chained HUDMenu AdvanceMovie/ProcessMessage hooks reapply suppression only to
+the known replaced native indicator children after native updates. They use
+the current movie, exclude loading/main-menu states and require frontend
+readiness. They do not change input handling or blanket-hide the native HUD.
+Subtitles, names and navigation are not removed where no active replacement
+owns them.
+
+The native theme bridge distinguishes loading from ready and requires Fix32,
+preventing repeated loadMovie requests while the first is in flight. Known
+native presentation callbacks are chained, then styled in the same call.
+Native navigation, key, wheel, gamepad and selection handlers remain intact.
+Known fields refresh directly; unchanged masks/rails reuse their artwork, and
+full discovery is slower than the old every-third-frame recursive sweep.
+
+Equivalent system-list rows use one stable list size, covering the oversized
+PHOTO MODE symptom without flattening body/title/MCM hierarchy. White text and
+final sizes are baked into authored main/loading states before theme attachment.
+Mapped-button state/clear changes retire obsolete plates promptly. Nested
+decorative line children no longer receive a duplicate parent replacement.
+
+3. PAUSE/JOURNAL SCROLLING
+Our created and loaded decorations now use hitTestDisable and do not receive
+focus/tab input. Scaleform's alpha-zero art otherwise still participates in hit
+testing. SkyUI wheel routing depends on the topmost entity's ancestry, so an
+added decorative holder can obstruct the native list route even when enabled
+and tabEnabled are false.
+
+This targets an identified obstruction without replacing native controls.
+It does not prove every keyboard/gamepad up/down symptom is resolved. The
+actual MO2 winning journal movie and live navigation still require verification.
+The supplied SkyUI archive and its imported ConfigPanel were inspected.
+Bounded discovery now reaches exact-geometry journal frames at alternate
+depths; specific short MCM title/help plates and the missed decorNormal rail
+are skinned. These are concrete fixes, not proof of the physical file winner.
+The raw gray objectives-heading flourishes remain an explicit unresolved
+visual item. See FIX-32-JOURNAL-CANDIDATE-AUDIT.txt and its optional diagnostic.
+
+4. MATERIALS, HIERARCHY AND SCREENSHOT FINDINGS
+The crimson potion housing 7620897c0cba250e2f8c94c8.png is the authority:
+dark crimson coating, worn neutral steel highlights, charcoal stone and sharp
+engraving. The other gold/bronze image is not used as a silver reference.
+The deterministic material pass preserves authored outlines and logical
+coordinates, removes repeated red multipliers over already-colored art,
+replaces brown leather with the reference stone, and preserves the relief/rune
+composition in carved panels. Thin rails and cap geometry remain.
+
+The inventory lattice formerly drew a flat pink line over the actual carved
+rail. Its backing now draws first and the carved rail remains visible.
+Spell-panel material, neutral white text and crimson selection fills are
+updated; resource/resistance/school meaning and stamina locks remain.
+The close medallion uses the same material and follows the active page frame;
+its callback is unchanged and the accepted level-up indicator color is retained.
+
+The journal art now has one centered medallion with two thin vines on each
+side. Eleven small native category insignia remain distinct. The authored
+550x100 treatment is centered on the live title field, leaving native title
+geometry intact.
+
+Loading tip copy increases from approximately 10.8 to 17.279785 stage pixels.
+Measured bounds x884.996254–1210.990201 and y299.001007–412.399597 fit the
+existing frame x848–1248, y276–419. Location text is 20 px, LEVEL 18 px and its
+number 24 px. Main footer states are 14 px before and after attachment.
+
+The screenshot review also found the following:
+- Load/quit confirmation text is faint but inside the measured prompt bounds;
+  it was not falsely treated as a clipped-dialog problem.
+- MCM long mod labels overflow the inner frame; safe-inset text fitting was
+  added without moving native row handlers.
+- Gray journal/MCM chrome and footer alignment need the actual installed
+  movie hierarchy; additional supplied SkyUI evidence is recorded separately.
+- Loading Q/R badges touch the frame edge. Their native controls remain
+  unchanged; final screen-level fit still requires an in-game check.
+- The large partial compass framing may involve the installed navigation
+  stack. No unsupported replacement of another mod's compass controls is made.
+- Purple guard armor is a separate mesh/texture issue, not proof of a UI
+  palette failure. No armor assets were modified.
+- A tiny bottom-center gameplay element and floating close medallion were
+  also visible; only the owned close medallion was confidently identified.
+- The existing missing martial-perk atlas continues to use its original glyph
+  fallback; a new unrelated icon set was not invented.
+
+5. 4K EXPORTS WITHOUT UNBOUNDED NATIVE UPLOADS
+Every active-package PNG has a 4096-pixel long edge with its aspect preserved.
+There are 120 default runtime PNGs and 59 silver PNG replacements. Fonts and
+vector shapes remain resolution independent. Embedded menu skins use those
+same material exports. Legacy excluded Slim-HUD assets are not staged.
+
+The original art/reference was lower resolution. Resampling does not invent
+new painted detail. This is a 4096 export pipeline over preserved source art,
+not a claim that every detail was newly hand-authored at 4K.
+
+Uploading every tiny static icon at full 4K would introduce a severe new cost.
+The native loader now selects:
+  min(4096, ceil(authoredLongEdge * max(1, viewportWidth /1920)))
+Only owned static Ouroboros art uses this policy. WIC scales premultiplied pixels
+then restores straight alpha before the existing mean/mip/upload path.
+Normalized atlas UVs and authored slice dimensions are unchanged. Game-model,
+inventory-item and potion captures are not altered by this texture policy.
+
+Calculated RGBA plus full-mip storage for all 40 source-referenced packaged
+static assets is 2168.81 MiB unbounded, 78.48 MiB at 1920-wide, 139.57 MiB at 2560-wide,
+or 310.44 MiB at 3840-wide. These are data-size estimates, not measured VRAM or FPS.
+Lazy loading means not every asset is necessarily resident. First-use source
+decode still occurs; browser/Scaleform assets and driver overhead are excluded.
+Restart after changing rendering resolution to rebuild static atlas density.
+
+6. INSTALLER AND DELIVERABLES
+Crimson is default; CRIMSON SILVER is an independent material choice alongside
+two HUD layouts and three character choices. There are 12 combinations.
+Silver consists of 79 deterministic material replacements (59 PNG, 19 SWF, 1 SVG),
+plus its settings. It does not override DLLs, native controls, layout scripts
+or character-selection scripts. Existing controller colors remain meaningful.
+
+The matching 0.4.16 native HUD and 0.4.16-ui-fix32 frontend must ship together.
+The full Windows build compiles all three modified native targets and makes
+dist/Ouroboros_UI_AIO_v0.1_UI_Fix_32_FOMOD.zip. Source archives cannot
+be installed directly in MO2. The previous Fix31 runtime hotfix must not win
+over the rebuilt frontend.
+
+The small preview keeps all eight scenes, inventory/HUD views and their
+controls. Display-resolution raster derivatives reduce download size; the
+installed mod textures remain 4K. Native-menu previews are simulations.
+The environment's Chromium download endpoint was unavailable; static rendering
+and source checks cannot establish browser interaction or Skyrim correctness.
+
+7. VALIDATION AND EVIDENCE
+- HUD: all 12 JavaScript test files passed; native_rules.cpp compiled and passed.
+- Native texture policy: portable C++ test compiled and passed, including
+  tiny sprites, aspect/UV dimensions, 4K ceiling and invalid/unknown inputs.
+- Menu controller: all 80 behavior cases passed, actual mtasc compile and
+  swfmill decode passed.
+- Main/loading: native actions, exports and symbol references preserved,
+ 184 main animation matrices checked, 58 main and 5 loading authored text
+ definitions white, 60 safe-area and 83 AVM1 visibility cases passed.
+- All 179 default/silver PNG exports passed full pixel decoding and 4096
+ dimension checks. Manifest hashes were checked after complete writes.
+- Installer: 17 Python cases and 16 Node checks passed, covering defaults,
+  selection, reselection and all 12 combinations. Source package validation
+  passed with the seven Windows-built DLL/font slots explicitly pending.
+- All 19 Silver menu movies retain the default movies' actions, placements,
+  labels, exports and headers byte-for-byte; only their artwork differs.
+- Windows DLL compilation, WIC/D3D execution and Skyrim tests were unavailable.
+
+Primary sources and reproducible detail:
+native/OuroborosHUD/FIX32-PERFORMANCE-NOTES.txt
+native/GridInventory/FIX32-STATIC-TEXTURES.txt
+authoring/FIX-32-MATERIAL-ASSETS.json
+docs/SWF-VALIDATION.json and current layout/installer validation reports
+https://github.com/PrismaUI-SKSE/framework/blob/main/src/PrismaUI/ViewManager.cpp
+https://github.com/PrismaUI-SKSE/framework/blob/main/src/PrismaUI/Communication.cpp
+https://github.com/PrismaUI-SKSE/framework/blob/main/src/Utils/SingleThreadExecutor.h
+https://help.autodesk.com/cloudhelp/ENU/Scaleform-Help/scaleform_help/as2_reference/movieclip_extensions.html
+https://learn.microsoft.com/en-us/windows/win32/api/wincodec/nf-wincodec-iwicbitmapscaler-initialize
+
+NEXT IN-GAME COMPARISON
+After the Windows build, confirm matching native/frontend versions and test
+the same scene with identical settings. Compare Hitch Hunter task durations
+and new timing stages; test rapid inventory/journal/message transitions,
+up/down/wheel navigation, long MCM labels, footer controls, both materials,
+all desired HUD/character choices, resource changes, item/potion previews,
+loading and a new game. These checks decide whether the reported failures
+are resolved on the user's winning mod stack.
+

@@ -1,0 +1,33 @@
+R35 FUNCTIONALITY AUDIT
+
+Source paths reviewed:
+- OuroborosPlayerView / OuroborosCharacterScene / OuroborosCharacterCopy:
+  selected actor -> Get3D -> body clone -> gear fingerprint/rebuild -> scene
+  render. No replacement of the in-game actor with the browser illustration.
+  Ordinary popovers and a held item now preserve the clone; Inspect still gates
+  the shared preview scene. Rotation input retains its modal/input guards.
+- Equip::RequestUndress / ProcessPending:
+  selected-actor validation, player Costume/DualRing handling, worn armor only,
+  follower ActorEquipManager path, equipment/model refresh. No RemoveItem call.
+- OuroborosSpellPreview / OuroborosPages:
+  selected TESForm, MagicDisplayObject, live capture cache, equipment hands,
+  favorites, voice/shout entries, forget/archive and details remain connected.
+- OuroborosMenuTabs / MenuController:
+  real native perk/map routing remains; browser placeholders describe the limit.
+- Grid:
+  all 264 progression slots count exactly; packing still checks real masks and
+  ownership. Only main-board simulations use the 132-cell partial-row capacity;
+  independent bags retain their own dimensions. Saved positions are validated
+  through the existing overlap/out-of-bounds recovery, and overflow stays visible.
+- UIRoot:
+  action/equipment menus remain wired; duplicate disabled scopes removed so
+  modal controls and the intended navigation scope are not disabled by nesting.
+
+Evidence limits:
+Portable tests exercise real rule code, not a simulated claim of Skyrim play.
+AS2 tests execute the shipped controller methods with display/loader doubles.
+Raster smoke compilation uses real ImGui headers, but does not link the DLL.
+Browser tests cover presentation and sample interactions only. Native actor
+rendering, equipped meshes, idle animations, installed-mod compatibility and
+gamepad hardware still require an in-game smoke test after the Windows build.
+No claim that every engine operation is intact is made without that check.

@@ -1,0 +1,3181 @@
+{
+  "label": "Static source execution of actual menu functions and shipped sample records; not browser/Skyrim",
+  "mode": "journal",
+  "unit": 0.7655502392344498,
+  "sources": [
+    "PC-Preview/preview-core-r45.js",
+    "PC-Preview/concept-world-r62.js",
+    "PC-Preview/concept-world-r62.css",
+    "PC-Preview/concept-system-r62.js",
+    "PC-Preview/concept-system-r62.css",
+    "PC-Preview/original-assets-r81.js",
+    "authoring/shared-menu-layout-r79.json"
+  ],
+  "dom": {
+    "tag": "div",
+    "attrs": {
+      "class": "frame pause-shell",
+      "data-world-journal82-active": "true",
+      "data-concept62": "world"
+    },
+    "style": {
+      "border": "0",
+      "border-image": "none",
+      "box-shadow": "none",
+      "position": "absolute",
+      "left": "0px",
+      "top": "0px",
+      "width": "1280px",
+      "height": "720.3827751196172px",
+      "margin": "0",
+      "transform": "none",
+      "inset": "auto",
+      "background": "none",
+      "overflow": "visible",
+      "max-height": "none",
+      "clip-path": "none",
+      "mask": "none"
+    },
+    "text": "",
+    "children": [
+      {
+        "tag": "img",
+        "attrs": {
+          "class": "pause-skin",
+          "data-asset": "journal_panel.svg",
+          "alt": "",
+          "aria-hidden": "true"
+        },
+        "style": {
+          "display": "none"
+        },
+        "text": "",
+        "children": []
+      },
+      {
+        "tag": "img",
+        "attrs": {
+          "class": "pause-frame44",
+          "data-asset": "journal_frame.svg",
+          "alt": "",
+          "aria-hidden": "true"
+        },
+        "style": {
+          "position": "absolute",
+          "inset": "0",
+          "width": "100%",
+          "height": "100%",
+          "pointer-events": "none",
+          "z-index": "5",
+          "display": "none"
+        },
+        "text": "",
+        "children": []
+      },
+      {
+        "tag": "img",
+        "attrs": {
+          "class": "pause-footer44",
+          "data-asset": "journal_footer.svg",
+          "alt": "",
+          "aria-hidden": "true"
+        },
+        "style": {
+          "position": "absolute",
+          "left": "-24px",
+          "top": "577px",
+          "width": "1280px",
+          "height": "18px",
+          "pointer-events": "none",
+          "z-index": "4",
+          "display": "none"
+        },
+        "text": "",
+        "children": []
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "pause-head"
+        },
+        "style": {
+          "position": "absolute",
+          "left": "991.3875598086124px",
+          "top": "138.5645933014354px",
+          "width": "202.87081339712918px",
+          "height": "44.40191387559808px",
+          "margin": "0",
+          "transform": "none",
+          "inset": "auto",
+          "display": "block",
+          "background": "none",
+          "padding": "0"
+        },
+        "text": "",
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "pause-tabs",
+              "id": "pauseTabs"
+            },
+            "style": {
+              "display": "none",
+              "font-family": "var(--concept62-type)"
+            },
+            "text": "",
+            "children": [
+              {
+                "tag": "button",
+                "attrs": {
+                  "class": "plate active",
+                  "aria-selected": "true"
+                },
+                "style": {
+                  "font-family": "var(--concept62-type)"
+                },
+                "text": "QUESTS",
+                "children": []
+              },
+              {
+                "tag": "button",
+                "attrs": {
+                  "class": "plate",
+                  "aria-selected": "false"
+                },
+                "style": {
+                  "font-family": "var(--concept62-type)"
+                },
+                "text": "GENERAL STATS",
+                "children": []
+              },
+              {
+                "tag": "button",
+                "attrs": {
+                  "class": "plate",
+                  "aria-selected": "false"
+                },
+                "style": {
+                  "font-family": "var(--concept62-type)"
+                },
+                "text": "SYSTEM",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "data-original-time82": "17th of Last Seed, 4E 201   \u00b7   8:42 PM"
+            },
+            "style": {
+              "position": "absolute",
+              "left": "0px",
+              "top": "0px",
+              "width": "202.87081339712918px",
+              "height": "44.40191387559808px",
+              "margin": "0",
+              "transform": "none",
+              "inset": "auto",
+              "font-family": "var(--concept62-type)",
+              "font-size": "13.779904306220097px",
+              "line-height": "1.45",
+              "font-weight": "400",
+              "letter-spacing": "0",
+              "color": "var(--concept62-ink)",
+              "text-align": "right",
+              "white-space": "pre-line",
+              "background": "none"
+            },
+            "text": "17th of Last Seed, 4E 201\n8:42 PM",
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "pause-content",
+          "data-concept62": "world"
+        },
+        "style": {
+          "position": "absolute",
+          "left": "0px",
+          "top": "0px",
+          "width": "1280px",
+          "height": "720.3827751196172px",
+          "margin": "0",
+          "transform": "none",
+          "inset": "auto",
+          "border": "0",
+          "border-image": "none",
+          "box-shadow": "none",
+          "background": "none",
+          "overflow": "visible"
+        },
+        "text": "",
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "pause-right",
+              "id": "pauseRight",
+              "data-concept62": "world"
+            },
+            "style": {
+              "position": "absolute",
+              "left": "545.8373205741627px",
+              "top": "97.99043062200957px",
+              "width": "650.7177033492823px",
+              "height": "518.2775119617224px",
+              "margin": "0",
+              "transform": "none",
+              "inset": "auto",
+              "border": "0",
+              "border-image": "none",
+              "box-shadow": "none",
+              "background": "none",
+              "padding": "0",
+              "overflow": "visible",
+              "display": "block",
+              "isolation": "isolate"
+            },
+            "text": "",
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "quest-heading"
+                },
+                "style": {
+                  "position": "absolute",
+                  "left": "22.20095693779904px",
+                  "top": "39.80861244019139px",
+                  "width": "327.6555023923445px",
+                  "height": "32.15311004784689px",
+                  "margin": "0",
+                  "transform": "none",
+                  "inset": "auto",
+                  "display": "block",
+                  "background": "none",
+                  "font-family": "var(--concept62-type)"
+                },
+                "text": "",
+                "children": [
+                  {
+                    "tag": "img",
+                    "attrs": {
+                      "src": ""
+                    },
+                    "style": {
+                      "display": "none"
+                    },
+                    "text": "",
+                    "children": []
+                  },
+                  {
+                    "tag": "h2",
+                    "attrs": {},
+                    "style": {
+                      "position": "absolute",
+                      "left": "0px",
+                      "top": "0px",
+                      "width": "327.6555023923445px",
+                      "height": "32.15311004784689px",
+                      "margin": "0",
+                      "transform": "none",
+                      "inset": "auto",
+                      "font-family": "var(--concept62-type)",
+                      "font-size": "21.43540669856459px",
+                      "line-height": "1.2",
+                      "font-weight": "400",
+                      "letter-spacing": "0",
+                      "color": "var(--concept62-ink)",
+                      "text-transform": "none",
+                      "text-align": "left",
+                      "background": "none",
+                      "white-space": "normal",
+                      "overflow-wrap": "anywhere"
+                    },
+                    "text": "Before the Storm",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "attrs": {},
+                "style": {
+                  "font-weight": "400",
+                  "position": "absolute",
+                  "left": "4.5933014354066986px",
+                  "top": "212.05741626794259px",
+                  "width": "523.6363636363636px",
+                  "height": "72.72727272727273px",
+                  "margin": "0",
+                  "transform": "none",
+                  "inset": "auto",
+                  "font-family": "var(--concept62-type)",
+                  "font-size": "16.842105263157894px",
+                  "line-height": "1.4",
+                  "letter-spacing": "0",
+                  "color": "var(--concept62-ink)",
+                  "text-transform": "none"
+                },
+                "text": "\u25c6  Talk to the Jarl of Whiterun",
+                "children": []
+              },
+              {
+                "tag": "p",
+                "attrs": {},
+                "style": {
+                  "position": "absolute",
+                  "left": "0px",
+                  "top": "93.39712918660287px",
+                  "width": "444.01913875598086px",
+                  "height": "72.72727272727273px",
+                  "margin": "0",
+                  "transform": "none",
+                  "inset": "auto",
+                  "font-family": "var(--concept62-type)",
+                  "font-size": "16.842105263157894px",
+                  "line-height": "1.4",
+                  "font-weight": "400",
+                  "letter-spacing": "0",
+                  "color": "var(--concept62-ink)",
+                  "overflow-y": "auto"
+                },
+                "text": "Riverwood is in danger. The Jarl needs to hear what happened at Helgen.",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "id": "questObjectives80",
+                  "class": ""
+                },
+                "style": {
+                  "position": "absolute",
+                  "left": "0px",
+                  "top": "165.35885167464116px",
+                  "width": "326.8899521531101px",
+                  "height": "27.559808612440193px",
+                  "margin": "0",
+                  "transform": "none",
+                  "inset": "auto",
+                  "font-family": "var(--concept62-type)",
+                  "font-size": "21.43540669856459px",
+                  "line-height": "1.2",
+                  "font-weight": "400",
+                  "letter-spacing": "0",
+                  "color": "var(--concept62-ink)",
+                  "display": "block"
+                },
+                "text": "Objectives",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "id": "questTracking82",
+                  "class": ""
+                },
+                "style": {
+                  "position": "absolute",
+                  "left": "32.15311004784689px",
+                  "top": "248.03827751196172px",
+                  "width": "489.95215311004785px",
+                  "height": "26.028708133971293px",
+                  "margin": "0",
+                  "transform": "none",
+                  "inset": "auto",
+                  "font-family": "var(--concept62-type)",
+                  "font-size": "16.076555023923444px",
+                  "line-height": "1.2",
+                  "font-weight": "400",
+                  "letter-spacing": "0",
+                  "color": "#93c3d0",
+                  "display": "block",
+                  "font-style": "italic"
+                },
+                "text": "Tracked",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "id": "questScenery80",
+                  "class": "world82-original",
+                  "aria-hidden": "true"
+                },
+                "style": {
+                  "position": "absolute",
+                  "left": "0px",
+                  "top": "84.21052631578948px",
+                  "width": "673.6842105263158px",
+                  "height": "434.066985645933px",
+                  "margin": "0",
+                  "transform": "none",
+                  "inset": "auto",
+                  "display": "block",
+                  "pointer-events": "none",
+                  "overflow": "visible",
+                  "filter": "none",
+                  "background": "none",
+                  "z-index": "-1",
+                  "opacity": ".5",
+                  "font-family": "var(--concept62-type)"
+                },
+                "text": "",
+                "children": [
+                  {
+                    "tag": "svg",
+                    "attrs": {
+                      "data-original-asset81": "journal-detail-main",
+                      "preserveAspectRatio": "xMidYMid meet",
+                      "aria-hidden": "true",
+                      "data-fit81": "journal-detail-main:673.6842105263158:434.066985645933",
+                      "viewBox": "0 0 673.6842105263158 434.066985645933"
+                    },
+                    "style": {
+                      "position": "absolute",
+                      "inset": "0",
+                      "width": "100%",
+                      "height": "100%",
+                      "overflow": "visible",
+                      "pointer-events": "none",
+                      "display": "block"
+                    },
+                    "text": "",
+                    "children": [
+                      {
+                        "tag": "image",
+                        "attrs": {
+                          "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-detail-main.png",
+                          "x": "-41.227456753772564",
+                          "y": "-33.737578211262424",
+                          "width": "712.315053367685",
+                          "height": "474.7607655502393",
+                          "preserveAspectRatio": "xMidYMid meet",
+                          "data-original81": "journal-detail-main"
+                        },
+                        "style": {},
+                        "text": "",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "id": "journalObjectivesRule82",
+                  "class": "world82-original",
+                  "aria-hidden": "true"
+                },
+                "style": {
+                  "position": "absolute",
+                  "left": "0px",
+                  "top": "192.1531100478469px",
+                  "width": "326.8899521531101px",
+                  "height": "6.889952153110048px",
+                  "margin": "0",
+                  "transform": "none",
+                  "inset": "auto",
+                  "display": "block",
+                  "pointer-events": "none",
+                  "overflow": "visible",
+                  "filter": "none",
+                  "background": "none",
+                  "font-family": "var(--concept62-type)"
+                },
+                "text": "",
+                "children": [
+                  {
+                    "tag": "svg",
+                    "attrs": {
+                      "data-original-asset81": "nordic-divider",
+                      "preserveAspectRatio": "xMidYMid meet",
+                      "aria-hidden": "true",
+                      "data-fit81": "nordic-divider:326.8899521531101:6.889952153110048",
+                      "viewBox": "0 0 326.8899521531101 6.889952153110048"
+                    },
+                    "style": {
+                      "position": "absolute",
+                      "inset": "0",
+                      "width": "100%",
+                      "height": "100%",
+                      "overflow": "visible",
+                      "pointer-events": "none",
+                      "display": "block"
+                    },
+                    "text": "",
+                    "children": [
+                      {
+                        "tag": "image",
+                        "attrs": {
+                          "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/nordic-divider.png",
+                          "x": "16.5311004784689",
+                          "y": "-70.76555023923444",
+                          "width": "293.9712918660287",
+                          "height": "146.98564593301435",
+                          "preserveAspectRatio": "xMidYMid meet",
+                          "data-original81": "nordic-divider"
+                        },
+                        "style": {},
+                        "text": "",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "fix36-scroll-shell",
+              "data-concept62": "world"
+            },
+            "style": {
+              "position": "absolute",
+              "left": "86.50717703349282px",
+              "top": "176.07655502392345px",
+              "width": "403.444976076555px",
+              "height": "409.5693779904306px",
+              "margin": "0",
+              "transform": "none",
+              "inset": "auto",
+              "border": "0",
+              "border-image": "none",
+              "box-shadow": "none",
+              "background": "none",
+              "overflow": "visible"
+            },
+            "text": "",
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "pause-sidebar",
+                  "id": "pauseSide",
+                  "data-pages": "[\"Before the Storm\",\"Bleak Falls Barrow\",\"Good Intentions\",\"Loud and Clear\",\"Innocence Lost\",\"Take Up Arms\",\"A Few Words with You\",\"The Black Star\",\"The Golden Claw\",\"Miscellaneous\",\"Joining the Legion\",\"Awakening\",\"Dragonborn\"]"
+                },
+                "style": {
+                  "display": "none",
+                  "overflow-x": "hidden"
+                },
+                "text": "",
+                "children": [
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "selectable active",
+                      "aria-selected": "true"
+                    },
+                    "style": {
+                      "font-family": "var(--concept62-type)",
+                      "padding-right": "40px"
+                    },
+                    "text": "Before the Storm",
+                    "children": []
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "selectable",
+                      "aria-selected": "false"
+                    },
+                    "style": {
+                      "font-family": "var(--concept62-type)",
+                      "padding-right": "40px"
+                    },
+                    "text": "Bleak Falls Barrow",
+                    "children": []
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "selectable",
+                      "aria-selected": "false"
+                    },
+                    "style": {
+                      "font-family": "var(--concept62-type)",
+                      "padding-right": "40px"
+                    },
+                    "text": "Good Intentions",
+                    "children": []
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "selectable",
+                      "aria-selected": "false"
+                    },
+                    "style": {
+                      "font-family": "var(--concept62-type)",
+                      "padding-right": "40px"
+                    },
+                    "text": "Loud and Clear",
+                    "children": []
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "selectable",
+                      "aria-selected": "false"
+                    },
+                    "style": {
+                      "font-family": "var(--concept62-type)",
+                      "padding-right": "40px"
+                    },
+                    "text": "Innocence Lost",
+                    "children": []
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "selectable",
+                      "aria-selected": "false"
+                    },
+                    "style": {
+                      "font-family": "var(--concept62-type)",
+                      "padding-right": "40px"
+                    },
+                    "text": "Take Up Arms",
+                    "children": []
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "selectable",
+                      "aria-selected": "false"
+                    },
+                    "style": {
+                      "font-family": "var(--concept62-type)",
+                      "padding-right": "40px"
+                    },
+                    "text": "A Few Words with You",
+                    "children": []
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "selectable",
+                      "aria-selected": "false"
+                    },
+                    "style": {
+                      "font-family": "var(--concept62-type)",
+                      "padding-right": "40px"
+                    },
+                    "text": "The Black Star",
+                    "children": []
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "selectable",
+                      "aria-selected": "false"
+                    },
+                    "style": {
+                      "font-family": "var(--concept62-type)",
+                      "padding-right": "40px"
+                    },
+                    "text": "The Golden Claw",
+                    "children": []
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "selectable",
+                      "aria-selected": "false"
+                    },
+                    "style": {
+                      "font-family": "var(--concept62-type)",
+                      "padding-right": "40px"
+                    },
+                    "text": "Miscellaneous",
+                    "children": []
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "selectable",
+                      "aria-selected": "false"
+                    },
+                    "style": {
+                      "font-family": "var(--concept62-type)",
+                      "padding-right": "40px"
+                    },
+                    "text": "Joining the Legion",
+                    "children": []
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "selectable",
+                      "aria-selected": "false"
+                    },
+                    "style": {
+                      "font-family": "var(--concept62-type)",
+                      "padding-right": "40px"
+                    },
+                    "text": "Awakening",
+                    "children": []
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "selectable",
+                      "aria-selected": "false"
+                    },
+                    "style": {
+                      "font-family": "var(--concept62-type)",
+                      "padding-right": "40px"
+                    },
+                    "text": "Dragonborn",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "id": "questAccordion80",
+                  "class": "",
+                  "data-stamp": "Before the Storm|Main|Before the Storm"
+                },
+                "style": {
+                  "--journal82-unit": "0.7655502392344498px",
+                  "position": "absolute",
+                  "left": "0px",
+                  "top": "0px",
+                  "width": "403.444976076555px",
+                  "height": "409.5693779904306px",
+                  "margin": "0",
+                  "transform": "none",
+                  "inset": "auto",
+                  "display": "block",
+                  "overflow-x": "hidden",
+                  "overflow-y": "auto",
+                  "scrollbar-width": "thin",
+                  "overscroll-behavior": "contain",
+                  "scrollbar-color": "#767a71 transparent",
+                  "scrollbar-gutter": "auto"
+                },
+                "text": "",
+                "children": [
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "quest82-family",
+                      "aria-expanded": "true",
+                      "data-family82": "main"
+                    },
+                    "style": {
+                      "position": "relative",
+                      "display": "block",
+                      "width": "100%",
+                      "min-width": "0",
+                      "min-height": "0",
+                      "margin": "0",
+                      "padding": "0",
+                      "border": "0",
+                      "border-bottom": "1px solid #72776d66",
+                      "border-radius": "0",
+                      "box-shadow": "none",
+                      "background": "transparent",
+                      "color": "#e6e1d5",
+                      "text-align": "left",
+                      "font-family": "var(--concept62-type)",
+                      "font-weight": "400",
+                      "text-transform": "none",
+                      "isolation": "isolate",
+                      "height": "calc(47.5 * var(--journal82-unit))",
+                      "font-size": "calc(23 * var(--journal82-unit))",
+                      "line-height": "1.2"
+                    },
+                    "text": "",
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "quest82-family-label"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(478 * var(--journal82-unit))",
+                          "z-index": "2",
+                          "text-shadow": "0 1px #101312"
+                        },
+                        "text": "Main Quest",
+                        "children": []
+                      },
+                      {
+                        "tag": "svg",
+                        "attrs": {
+                          "class": "quest82-family-mark",
+                          "viewBox": "0 0 22 14",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "right": "calc(11 * var(--journal82-unit))",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(22 * var(--journal82-unit))",
+                          "height": "calc(14 * var(--journal82-unit))",
+                          "z-index": "2"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "path",
+                            "attrs": {
+                              "d": "M2 11 L11 3 L20 11",
+                              "fill": "none",
+                              "stroke": "#cccfc5",
+                              "stroke-width": "1.8",
+                              "stroke-linecap": "round",
+                              "stroke-linejoin": "round"
+                            },
+                            "style": {},
+                            "text": "",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "id": "journalStrip82_main",
+                          "class": "world82-original",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0px",
+                          "top": "0px",
+                          "width": "403.444976076555px",
+                          "height": "36.36363636363637px",
+                          "margin": "0",
+                          "transform": "none",
+                          "inset": "auto",
+                          "display": "block",
+                          "pointer-events": "none",
+                          "overflow": "visible",
+                          "filter": "none",
+                          "background": "none",
+                          "z-index": "0"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": {
+                              "data-original-asset81": "journal-strip-main",
+                              "preserveAspectRatio": "xMidYMid meet",
+                              "aria-hidden": "true",
+                              "data-fit81": "journal-strip-main:403.444976076555:36.36363636363637",
+                              "viewBox": "0 0 403.444976076555 36.36363636363637"
+                            },
+                            "style": {
+                              "position": "absolute",
+                              "inset": "0",
+                              "width": "100%",
+                              "height": "100%",
+                              "overflow": "visible",
+                              "pointer-events": "none",
+                              "display": "block"
+                            },
+                            "text": "",
+                            "children": [
+                              {
+                                "tag": "image",
+                                "attrs": {
+                                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-main.png",
+                                  "x": "69.29264192422083",
+                                  "y": "-37.67403767403768",
+                                  "width": "335.4627354627355",
+                                  "height": "111.87551187551189",
+                                  "preserveAspectRatio": "xMidYMid meet",
+                                  "data-original81": "journal-strip-main"
+                                },
+                                "style": {},
+                                "text": "",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "quest82-entry",
+                      "data-quest82": "Before the Storm",
+                      "aria-current": "true",
+                      "aria-label": "Before the Storm \u2014 tracked"
+                    },
+                    "style": {
+                      "position": "relative",
+                      "display": "block",
+                      "width": "100%",
+                      "min-width": "0",
+                      "min-height": "0",
+                      "margin": "0",
+                      "padding": "0",
+                      "border": "0",
+                      "border-bottom": "1px solid #72776d66",
+                      "border-radius": "0",
+                      "box-shadow": "none",
+                      "background": "linear-gradient(90deg,#294653bb,#29465344)",
+                      "color": "#e6e1d5",
+                      "text-align": "left",
+                      "font-family": "var(--concept62-type)",
+                      "font-weight": "400",
+                      "text-transform": "none",
+                      "isolation": "isolate",
+                      "height": "calc(30 * var(--journal82-unit))",
+                      "font-size": "calc(20 * var(--journal82-unit))",
+                      "line-height": "1.15"
+                    },
+                    "text": "",
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "style": {
+                          "position": "absolute",
+                          "left": "calc(26 * var(--journal82-unit))",
+                          "right": "calc(45 * var(--journal82-unit))",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "white-space": "normal",
+                          "overflow-wrap": "anywhere"
+                        },
+                        "text": "Before the Storm",
+                        "children": []
+                      },
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "quest82-track",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "right": "calc(11 * var(--journal82-unit))",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "color": "#a3b3ad",
+                          "font-size": "calc(17 * var(--journal82-unit))"
+                        },
+                        "text": "\u25c6",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "quest82-entry",
+                      "data-quest82": "Bleak Falls Barrow",
+                      "aria-current": "false",
+                      "aria-label": "Bleak Falls Barrow"
+                    },
+                    "style": {
+                      "position": "relative",
+                      "display": "block",
+                      "width": "100%",
+                      "min-width": "0",
+                      "min-height": "0",
+                      "margin": "0",
+                      "padding": "0",
+                      "border": "0",
+                      "border-bottom": "1px solid #72776d66",
+                      "border-radius": "0",
+                      "box-shadow": "none",
+                      "background": "transparent",
+                      "color": "#e6e1d5",
+                      "text-align": "left",
+                      "font-family": "var(--concept62-type)",
+                      "font-weight": "400",
+                      "text-transform": "none",
+                      "isolation": "isolate",
+                      "height": "calc(30 * var(--journal82-unit))",
+                      "font-size": "calc(20 * var(--journal82-unit))",
+                      "line-height": "1.15"
+                    },
+                    "text": "",
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "style": {
+                          "position": "absolute",
+                          "left": "calc(26 * var(--journal82-unit))",
+                          "right": "calc(45 * var(--journal82-unit))",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "white-space": "normal",
+                          "overflow-wrap": "anywhere"
+                        },
+                        "text": "Bleak Falls Barrow",
+                        "children": []
+                      },
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "quest82-track",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "right": "calc(11 * var(--journal82-unit))",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "color": "#a3b3ad",
+                          "font-size": "calc(17 * var(--journal82-unit))"
+                        },
+                        "text": "",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "quest82-family",
+                      "aria-expanded": "false",
+                      "data-family82": "college"
+                    },
+                    "style": {
+                      "position": "relative",
+                      "display": "block",
+                      "width": "100%",
+                      "min-width": "0",
+                      "min-height": "0",
+                      "margin": "0",
+                      "padding": "0",
+                      "border": "0",
+                      "border-bottom": "1px solid #72776d66",
+                      "border-radius": "0",
+                      "box-shadow": "none",
+                      "background": "transparent",
+                      "color": "#e6e1d5",
+                      "text-align": "left",
+                      "font-family": "var(--concept62-type)",
+                      "font-weight": "400",
+                      "text-transform": "none",
+                      "isolation": "isolate",
+                      "height": "calc(47.5 * var(--journal82-unit))",
+                      "font-size": "calc(23 * var(--journal82-unit))",
+                      "line-height": "1.2"
+                    },
+                    "text": "",
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "quest82-family-label"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(478 * var(--journal82-unit))",
+                          "z-index": "2",
+                          "text-shadow": "0 1px #101312"
+                        },
+                        "text": "College of Winterhold",
+                        "children": []
+                      },
+                      {
+                        "tag": "svg",
+                        "attrs": {
+                          "class": "quest82-family-mark",
+                          "viewBox": "0 0 22 14",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "right": "calc(11 * var(--journal82-unit))",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(22 * var(--journal82-unit))",
+                          "height": "calc(14 * var(--journal82-unit))",
+                          "z-index": "2"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "path",
+                            "attrs": {
+                              "d": "M2 3 L11 11 L20 3",
+                              "fill": "none",
+                              "stroke": "#cccfc5",
+                              "stroke-width": "1.8",
+                              "stroke-linecap": "round",
+                              "stroke-linejoin": "round"
+                            },
+                            "style": {},
+                            "text": "",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "id": "journalStrip82_college",
+                          "class": "world82-original",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0px",
+                          "top": "0px",
+                          "width": "403.444976076555px",
+                          "height": "36.36363636363637px",
+                          "margin": "0",
+                          "transform": "none",
+                          "inset": "auto",
+                          "display": "block",
+                          "pointer-events": "none",
+                          "overflow": "visible",
+                          "filter": "none",
+                          "background": "none",
+                          "z-index": "0"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": {
+                              "data-original-asset81": "journal-strip-college",
+                              "preserveAspectRatio": "xMidYMid meet",
+                              "aria-hidden": "true",
+                              "data-fit81": "journal-strip-college:403.444976076555:36.36363636363637",
+                              "viewBox": "0 0 403.444976076555 36.36363636363637"
+                            },
+                            "style": {
+                              "position": "absolute",
+                              "inset": "0",
+                              "width": "100%",
+                              "height": "100%",
+                              "overflow": "visible",
+                              "pointer-events": "none",
+                              "display": "block"
+                            },
+                            "text": "",
+                            "children": [
+                              {
+                                "tag": "image",
+                                "attrs": {
+                                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-college.png",
+                                  "x": "92.97897149290334",
+                                  "y": "-33.91902215431627",
+                                  "width": "312.9106187929718",
+                                  "height": "104.35446906035142",
+                                  "preserveAspectRatio": "xMidYMid meet",
+                                  "data-original81": "journal-strip-college"
+                                },
+                                "style": {},
+                                "text": "",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "quest82-family",
+                      "aria-expanded": "false",
+                      "data-family82": "companions"
+                    },
+                    "style": {
+                      "position": "relative",
+                      "display": "block",
+                      "width": "100%",
+                      "min-width": "0",
+                      "min-height": "0",
+                      "margin": "0",
+                      "padding": "0",
+                      "border": "0",
+                      "border-bottom": "1px solid #72776d66",
+                      "border-radius": "0",
+                      "box-shadow": "none",
+                      "background": "transparent",
+                      "color": "#e6e1d5",
+                      "text-align": "left",
+                      "font-family": "var(--concept62-type)",
+                      "font-weight": "400",
+                      "text-transform": "none",
+                      "isolation": "isolate",
+                      "height": "calc(47.5 * var(--journal82-unit))",
+                      "font-size": "calc(23 * var(--journal82-unit))",
+                      "line-height": "1.2"
+                    },
+                    "text": "",
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "quest82-family-label"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(478 * var(--journal82-unit))",
+                          "z-index": "2",
+                          "text-shadow": "0 1px #101312"
+                        },
+                        "text": "Companions",
+                        "children": []
+                      },
+                      {
+                        "tag": "svg",
+                        "attrs": {
+                          "class": "quest82-family-mark",
+                          "viewBox": "0 0 22 14",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "right": "calc(11 * var(--journal82-unit))",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(22 * var(--journal82-unit))",
+                          "height": "calc(14 * var(--journal82-unit))",
+                          "z-index": "2"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "path",
+                            "attrs": {
+                              "d": "M2 3 L11 11 L20 3",
+                              "fill": "none",
+                              "stroke": "#cccfc5",
+                              "stroke-width": "1.8",
+                              "stroke-linecap": "round",
+                              "stroke-linejoin": "round"
+                            },
+                            "style": {},
+                            "text": "",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "id": "journalStrip82_companions",
+                          "class": "world82-original",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0px",
+                          "top": "0px",
+                          "width": "403.444976076555px",
+                          "height": "36.36363636363637px",
+                          "margin": "0",
+                          "transform": "none",
+                          "inset": "auto",
+                          "display": "block",
+                          "pointer-events": "none",
+                          "overflow": "visible",
+                          "filter": "none",
+                          "background": "none",
+                          "z-index": "0"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": {
+                              "data-original-asset81": "journal-strip-companions",
+                              "preserveAspectRatio": "xMidYMid meet",
+                              "aria-hidden": "true",
+                              "data-fit81": "journal-strip-companions:403.444976076555:36.36363636363637",
+                              "viewBox": "0 0 403.444976076555 36.36363636363637"
+                            },
+                            "style": {
+                              "position": "absolute",
+                              "inset": "0",
+                              "width": "100%",
+                              "height": "100%",
+                              "overflow": "visible",
+                              "pointer-events": "none",
+                              "display": "block"
+                            },
+                            "text": "",
+                            "children": [
+                              {
+                                "tag": "image",
+                                "attrs": {
+                                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-companions.png",
+                                  "x": "130.3797513384678",
+                                  "y": "-48.12436633997972",
+                                  "width": "276.8502872592092",
+                                  "height": "130.44947617438325",
+                                  "preserveAspectRatio": "xMidYMid meet",
+                                  "data-original81": "journal-strip-companions"
+                                },
+                                "style": {},
+                                "text": "",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "quest82-family",
+                      "aria-expanded": "false",
+                      "data-family82": "thieves"
+                    },
+                    "style": {
+                      "position": "relative",
+                      "display": "block",
+                      "width": "100%",
+                      "min-width": "0",
+                      "min-height": "0",
+                      "margin": "0",
+                      "padding": "0",
+                      "border": "0",
+                      "border-bottom": "1px solid #72776d66",
+                      "border-radius": "0",
+                      "box-shadow": "none",
+                      "background": "transparent",
+                      "color": "#e6e1d5",
+                      "text-align": "left",
+                      "font-family": "var(--concept62-type)",
+                      "font-weight": "400",
+                      "text-transform": "none",
+                      "isolation": "isolate",
+                      "height": "calc(47.5 * var(--journal82-unit))",
+                      "font-size": "calc(23 * var(--journal82-unit))",
+                      "line-height": "1.2"
+                    },
+                    "text": "",
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "quest82-family-label"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(478 * var(--journal82-unit))",
+                          "z-index": "2",
+                          "text-shadow": "0 1px #101312"
+                        },
+                        "text": "Thieves Guild",
+                        "children": []
+                      },
+                      {
+                        "tag": "svg",
+                        "attrs": {
+                          "class": "quest82-family-mark",
+                          "viewBox": "0 0 22 14",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "right": "calc(11 * var(--journal82-unit))",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(22 * var(--journal82-unit))",
+                          "height": "calc(14 * var(--journal82-unit))",
+                          "z-index": "2"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "path",
+                            "attrs": {
+                              "d": "M2 3 L11 11 L20 3",
+                              "fill": "none",
+                              "stroke": "#cccfc5",
+                              "stroke-width": "1.8",
+                              "stroke-linecap": "round",
+                              "stroke-linejoin": "round"
+                            },
+                            "style": {},
+                            "text": "",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "id": "journalStrip82_thieves",
+                          "class": "world82-original",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0px",
+                          "top": "0px",
+                          "width": "403.444976076555px",
+                          "height": "36.36363636363637px",
+                          "margin": "0",
+                          "transform": "none",
+                          "inset": "auto",
+                          "display": "block",
+                          "pointer-events": "none",
+                          "overflow": "visible",
+                          "filter": "none",
+                          "background": "none",
+                          "z-index": "0"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": {
+                              "data-original-asset81": "journal-strip-thieves",
+                              "preserveAspectRatio": "xMidYMid meet",
+                              "aria-hidden": "true",
+                              "data-fit81": "journal-strip-thieves:403.444976076555:36.36363636363637",
+                              "viewBox": "0 0 403.444976076555 36.36363636363637"
+                            },
+                            "style": {
+                              "position": "absolute",
+                              "inset": "0",
+                              "width": "100%",
+                              "height": "100%",
+                              "overflow": "visible",
+                              "pointer-events": "none",
+                              "display": "block"
+                            },
+                            "text": "",
+                            "children": [
+                              {
+                                "tag": "image",
+                                "attrs": {
+                                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-thieves.png",
+                                  "x": "80.63795853269534",
+                                  "y": "-37.00159489633174",
+                                  "width": "326.6347687400319",
+                                  "height": "108.93141945773526",
+                                  "preserveAspectRatio": "xMidYMid meet",
+                                  "data-original81": "journal-strip-thieves"
+                                },
+                                "style": {},
+                                "text": "",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "quest82-family",
+                      "aria-expanded": "false",
+                      "data-family82": "brotherhood"
+                    },
+                    "style": {
+                      "position": "relative",
+                      "display": "block",
+                      "width": "100%",
+                      "min-width": "0",
+                      "min-height": "0",
+                      "margin": "0",
+                      "padding": "0",
+                      "border": "0",
+                      "border-bottom": "1px solid #72776d66",
+                      "border-radius": "0",
+                      "box-shadow": "none",
+                      "background": "transparent",
+                      "color": "#e6e1d5",
+                      "text-align": "left",
+                      "font-family": "var(--concept62-type)",
+                      "font-weight": "400",
+                      "text-transform": "none",
+                      "isolation": "isolate",
+                      "height": "calc(47.5 * var(--journal82-unit))",
+                      "font-size": "calc(23 * var(--journal82-unit))",
+                      "line-height": "1.2"
+                    },
+                    "text": "",
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "quest82-family-label"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(478 * var(--journal82-unit))",
+                          "z-index": "2",
+                          "text-shadow": "0 1px #101312"
+                        },
+                        "text": "Dark Brotherhood",
+                        "children": []
+                      },
+                      {
+                        "tag": "svg",
+                        "attrs": {
+                          "class": "quest82-family-mark",
+                          "viewBox": "0 0 22 14",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "right": "calc(11 * var(--journal82-unit))",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(22 * var(--journal82-unit))",
+                          "height": "calc(14 * var(--journal82-unit))",
+                          "z-index": "2"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "path",
+                            "attrs": {
+                              "d": "M2 3 L11 11 L20 3",
+                              "fill": "none",
+                              "stroke": "#cccfc5",
+                              "stroke-width": "1.8",
+                              "stroke-linecap": "round",
+                              "stroke-linejoin": "round"
+                            },
+                            "style": {},
+                            "text": "",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "id": "journalStrip82_brotherhood",
+                          "class": "world82-original",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0px",
+                          "top": "0px",
+                          "width": "403.444976076555px",
+                          "height": "36.36363636363637px",
+                          "margin": "0",
+                          "transform": "none",
+                          "inset": "auto",
+                          "display": "block",
+                          "pointer-events": "none",
+                          "overflow": "visible",
+                          "filter": "none",
+                          "background": "none",
+                          "z-index": "0"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": {
+                              "data-original-asset81": "journal-strip-brotherhood",
+                              "preserveAspectRatio": "xMidYMid meet",
+                              "aria-hidden": "true",
+                              "data-fit81": "journal-strip-brotherhood:403.444976076555:36.36363636363637",
+                              "viewBox": "0 0 403.444976076555 36.36363636363637"
+                            },
+                            "style": {
+                              "position": "absolute",
+                              "inset": "0",
+                              "width": "100%",
+                              "height": "100%",
+                              "overflow": "visible",
+                              "pointer-events": "none",
+                              "display": "block"
+                            },
+                            "text": "",
+                            "children": [
+                              {
+                                "tag": "image",
+                                "attrs": {
+                                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-brotherhood.png",
+                                  "x": "55.14682872627492",
+                                  "y": "-40.67212408444637",
+                                  "width": "352.9513140887549",
+                                  "height": "117.70788453252909",
+                                  "preserveAspectRatio": "xMidYMid meet",
+                                  "data-original81": "journal-strip-brotherhood"
+                                },
+                                "style": {},
+                                "text": "",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "quest82-family",
+                      "aria-expanded": "false",
+                      "data-family82": "daedric"
+                    },
+                    "style": {
+                      "position": "relative",
+                      "display": "block",
+                      "width": "100%",
+                      "min-width": "0",
+                      "min-height": "0",
+                      "margin": "0",
+                      "padding": "0",
+                      "border": "0",
+                      "border-bottom": "1px solid #72776d66",
+                      "border-radius": "0",
+                      "box-shadow": "none",
+                      "background": "transparent",
+                      "color": "#e6e1d5",
+                      "text-align": "left",
+                      "font-family": "var(--concept62-type)",
+                      "font-weight": "400",
+                      "text-transform": "none",
+                      "isolation": "isolate",
+                      "height": "calc(47.5 * var(--journal82-unit))",
+                      "font-size": "calc(23 * var(--journal82-unit))",
+                      "line-height": "1.2"
+                    },
+                    "text": "",
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "quest82-family-label"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(478 * var(--journal82-unit))",
+                          "z-index": "2",
+                          "text-shadow": "0 1px #101312"
+                        },
+                        "text": "Daedric Quests",
+                        "children": []
+                      },
+                      {
+                        "tag": "svg",
+                        "attrs": {
+                          "class": "quest82-family-mark",
+                          "viewBox": "0 0 22 14",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "right": "calc(11 * var(--journal82-unit))",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(22 * var(--journal82-unit))",
+                          "height": "calc(14 * var(--journal82-unit))",
+                          "z-index": "2"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "path",
+                            "attrs": {
+                              "d": "M2 3 L11 11 L20 3",
+                              "fill": "none",
+                              "stroke": "#cccfc5",
+                              "stroke-width": "1.8",
+                              "stroke-linecap": "round",
+                              "stroke-linejoin": "round"
+                            },
+                            "style": {},
+                            "text": "",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "id": "journalStrip82_daedric",
+                          "class": "world82-original",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0px",
+                          "top": "0px",
+                          "width": "403.444976076555px",
+                          "height": "36.36363636363637px",
+                          "margin": "0",
+                          "transform": "none",
+                          "inset": "auto",
+                          "display": "block",
+                          "pointer-events": "none",
+                          "overflow": "visible",
+                          "filter": "none",
+                          "background": "none",
+                          "z-index": "0"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": {
+                              "data-original-asset81": "journal-strip-daedric",
+                              "preserveAspectRatio": "xMidYMid meet",
+                              "aria-hidden": "true",
+                              "data-fit81": "journal-strip-daedric:403.444976076555:36.36363636363637",
+                              "viewBox": "0 0 403.444976076555 36.36363636363637"
+                            },
+                            "style": {
+                              "position": "absolute",
+                              "inset": "0",
+                              "width": "100%",
+                              "height": "100%",
+                              "overflow": "visible",
+                              "pointer-events": "none",
+                              "display": "block"
+                            },
+                            "text": "",
+                            "children": [
+                              {
+                                "tag": "image",
+                                "attrs": {
+                                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-daedric.png",
+                                  "x": "94.73764964770956",
+                                  "y": "-56.92366705024933",
+                                  "width": "314.23091676256234",
+                                  "height": "148.06290755657844",
+                                  "preserveAspectRatio": "xMidYMid meet",
+                                  "data-original81": "journal-strip-daedric"
+                                },
+                                "style": {},
+                                "text": "",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "quest82-family",
+                      "aria-expanded": "false",
+                      "data-family82": "civilwar"
+                    },
+                    "style": {
+                      "position": "relative",
+                      "display": "block",
+                      "width": "100%",
+                      "min-width": "0",
+                      "min-height": "0",
+                      "margin": "0",
+                      "padding": "0",
+                      "border": "0",
+                      "border-bottom": "1px solid #72776d66",
+                      "border-radius": "0",
+                      "box-shadow": "none",
+                      "background": "transparent",
+                      "color": "#e6e1d5",
+                      "text-align": "left",
+                      "font-family": "var(--concept62-type)",
+                      "font-weight": "400",
+                      "text-transform": "none",
+                      "isolation": "isolate",
+                      "height": "calc(47.5 * var(--journal82-unit))",
+                      "font-size": "calc(23 * var(--journal82-unit))",
+                      "line-height": "1.2"
+                    },
+                    "text": "",
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "quest82-family-label"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(478 * var(--journal82-unit))",
+                          "z-index": "2",
+                          "text-shadow": "0 1px #101312"
+                        },
+                        "text": "Civil War",
+                        "children": []
+                      },
+                      {
+                        "tag": "svg",
+                        "attrs": {
+                          "class": "quest82-family-mark",
+                          "viewBox": "0 0 22 14",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "right": "calc(11 * var(--journal82-unit))",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(22 * var(--journal82-unit))",
+                          "height": "calc(14 * var(--journal82-unit))",
+                          "z-index": "2"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "path",
+                            "attrs": {
+                              "d": "M2 3 L11 11 L20 3",
+                              "fill": "none",
+                              "stroke": "#cccfc5",
+                              "stroke-width": "1.8",
+                              "stroke-linecap": "round",
+                              "stroke-linejoin": "round"
+                            },
+                            "style": {},
+                            "text": "",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "id": "journalStrip82_civilwar",
+                          "class": "world82-original",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0px",
+                          "top": "0px",
+                          "width": "403.444976076555px",
+                          "height": "36.36363636363637px",
+                          "margin": "0",
+                          "transform": "none",
+                          "inset": "auto",
+                          "display": "block",
+                          "pointer-events": "none",
+                          "overflow": "visible",
+                          "filter": "none",
+                          "background": "none",
+                          "z-index": "0"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": {
+                              "data-original-asset81": "journal-strip-civilwar",
+                              "preserveAspectRatio": "xMidYMid meet",
+                              "aria-hidden": "true",
+                              "data-fit81": "journal-strip-civilwar:403.444976076555:36.36363636363637",
+                              "viewBox": "0 0 403.444976076555 36.36363636363637"
+                            },
+                            "style": {
+                              "position": "absolute",
+                              "inset": "0",
+                              "width": "100%",
+                              "height": "100%",
+                              "overflow": "visible",
+                              "pointer-events": "none",
+                              "display": "block"
+                            },
+                            "text": "",
+                            "children": [
+                              {
+                                "tag": "image",
+                                "attrs": {
+                                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-civilwar.png",
+                                  "x": "105.61648877438347",
+                                  "y": "-35.627530364372475",
+                                  "width": "301.509017298491",
+                                  "height": "100.55207949944793",
+                                  "preserveAspectRatio": "xMidYMid meet",
+                                  "data-original81": "journal-strip-civilwar"
+                                },
+                                "style": {},
+                                "text": "",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "quest82-family",
+                      "aria-expanded": "false",
+                      "data-family82": "dawnguard"
+                    },
+                    "style": {
+                      "position": "relative",
+                      "display": "block",
+                      "width": "100%",
+                      "min-width": "0",
+                      "min-height": "0",
+                      "margin": "0",
+                      "padding": "0",
+                      "border": "0",
+                      "border-bottom": "1px solid #72776d66",
+                      "border-radius": "0",
+                      "box-shadow": "none",
+                      "background": "transparent",
+                      "color": "#e6e1d5",
+                      "text-align": "left",
+                      "font-family": "var(--concept62-type)",
+                      "font-weight": "400",
+                      "text-transform": "none",
+                      "isolation": "isolate",
+                      "height": "calc(47.5 * var(--journal82-unit))",
+                      "font-size": "calc(23 * var(--journal82-unit))",
+                      "line-height": "1.2"
+                    },
+                    "text": "",
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "quest82-family-label"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(478 * var(--journal82-unit))",
+                          "z-index": "2",
+                          "text-shadow": "0 1px #101312"
+                        },
+                        "text": "Dawnguard",
+                        "children": []
+                      },
+                      {
+                        "tag": "svg",
+                        "attrs": {
+                          "class": "quest82-family-mark",
+                          "viewBox": "0 0 22 14",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "right": "calc(11 * var(--journal82-unit))",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(22 * var(--journal82-unit))",
+                          "height": "calc(14 * var(--journal82-unit))",
+                          "z-index": "2"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "path",
+                            "attrs": {
+                              "d": "M2 3 L11 11 L20 3",
+                              "fill": "none",
+                              "stroke": "#cccfc5",
+                              "stroke-width": "1.8",
+                              "stroke-linecap": "round",
+                              "stroke-linejoin": "round"
+                            },
+                            "style": {},
+                            "text": "",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "id": "journalStrip82_dawnguard",
+                          "class": "world82-original",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0px",
+                          "top": "0px",
+                          "width": "403.444976076555px",
+                          "height": "36.36363636363637px",
+                          "margin": "0",
+                          "transform": "none",
+                          "inset": "auto",
+                          "display": "block",
+                          "pointer-events": "none",
+                          "overflow": "visible",
+                          "filter": "none",
+                          "background": "none",
+                          "z-index": "0"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": {
+                              "data-original-asset81": "journal-strip-dawnguard",
+                              "preserveAspectRatio": "xMidYMid meet",
+                              "aria-hidden": "true",
+                              "data-fit81": "journal-strip-dawnguard:403.444976076555:36.36363636363637",
+                              "viewBox": "0 0 403.444976076555 36.36363636363637"
+                            },
+                            "style": {
+                              "position": "absolute",
+                              "inset": "0",
+                              "width": "100%",
+                              "height": "100%",
+                              "overflow": "visible",
+                              "pointer-events": "none",
+                              "display": "block"
+                            },
+                            "text": "",
+                            "children": [
+                              {
+                                "tag": "image",
+                                "attrs": {
+                                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-dawnguard.png",
+                                  "x": "119.41549204707097",
+                                  "y": "-52.36925236925237",
+                                  "width": "287.53948753948754",
+                                  "height": "135.48613548613548",
+                                  "preserveAspectRatio": "xMidYMid meet",
+                                  "data-original81": "journal-strip-dawnguard"
+                                },
+                                "style": {},
+                                "text": "",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "quest82-family",
+                      "aria-expanded": "false",
+                      "data-family82": "dragonborn"
+                    },
+                    "style": {
+                      "position": "relative",
+                      "display": "block",
+                      "width": "100%",
+                      "min-width": "0",
+                      "min-height": "0",
+                      "margin": "0",
+                      "padding": "0",
+                      "border": "0",
+                      "border-bottom": "1px solid #72776d66",
+                      "border-radius": "0",
+                      "box-shadow": "none",
+                      "background": "transparent",
+                      "color": "#e6e1d5",
+                      "text-align": "left",
+                      "font-family": "var(--concept62-type)",
+                      "font-weight": "400",
+                      "text-transform": "none",
+                      "isolation": "isolate",
+                      "height": "calc(47.5 * var(--journal82-unit))",
+                      "font-size": "calc(23 * var(--journal82-unit))",
+                      "line-height": "1.2"
+                    },
+                    "text": "",
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "quest82-family-label"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(478 * var(--journal82-unit))",
+                          "z-index": "2",
+                          "text-shadow": "0 1px #101312"
+                        },
+                        "text": "Dragonborn",
+                        "children": []
+                      },
+                      {
+                        "tag": "svg",
+                        "attrs": {
+                          "class": "quest82-family-mark",
+                          "viewBox": "0 0 22 14",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "right": "calc(11 * var(--journal82-unit))",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(22 * var(--journal82-unit))",
+                          "height": "calc(14 * var(--journal82-unit))",
+                          "z-index": "2"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "path",
+                            "attrs": {
+                              "d": "M2 3 L11 11 L20 3",
+                              "fill": "none",
+                              "stroke": "#cccfc5",
+                              "stroke-width": "1.8",
+                              "stroke-linecap": "round",
+                              "stroke-linejoin": "round"
+                            },
+                            "style": {},
+                            "text": "",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "id": "journalStrip82_dragonborn",
+                          "class": "world82-original",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0px",
+                          "top": "0px",
+                          "width": "403.444976076555px",
+                          "height": "36.36363636363637px",
+                          "margin": "0",
+                          "transform": "none",
+                          "inset": "auto",
+                          "display": "block",
+                          "pointer-events": "none",
+                          "overflow": "visible",
+                          "filter": "none",
+                          "background": "none",
+                          "z-index": "0"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": {
+                              "data-original-asset81": "journal-strip-dragonborn",
+                              "preserveAspectRatio": "xMidYMid meet",
+                              "aria-hidden": "true",
+                              "data-fit81": "journal-strip-dragonborn:403.444976076555:36.36363636363637",
+                              "viewBox": "0 0 403.444976076555 36.36363636363637"
+                            },
+                            "style": {
+                              "position": "absolute",
+                              "inset": "0",
+                              "width": "100%",
+                              "height": "100%",
+                              "overflow": "visible",
+                              "pointer-events": "none",
+                              "display": "block"
+                            },
+                            "text": "",
+                            "children": [
+                              {
+                                "tag": "image",
+                                "attrs": {
+                                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-dragonborn.png",
+                                  "x": "73.8893299289806",
+                                  "y": "-37.50509580105993",
+                                  "width": "333.958418263351",
+                                  "height": "111.37382796575622",
+                                  "preserveAspectRatio": "xMidYMid meet",
+                                  "data-original81": "journal-strip-dragonborn"
+                                },
+                                "style": {},
+                                "text": "",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "class": "quest82-family",
+                      "aria-expanded": "false",
+                      "data-family82": "side"
+                    },
+                    "style": {
+                      "position": "relative",
+                      "display": "block",
+                      "width": "100%",
+                      "min-width": "0",
+                      "min-height": "0",
+                      "margin": "0",
+                      "padding": "0",
+                      "border": "0",
+                      "border-bottom": "1px solid #72776d66",
+                      "border-radius": "0",
+                      "box-shadow": "none",
+                      "background": "transparent",
+                      "color": "#e6e1d5",
+                      "text-align": "left",
+                      "font-family": "var(--concept62-type)",
+                      "font-weight": "400",
+                      "text-transform": "none",
+                      "isolation": "isolate",
+                      "height": "calc(47.5 * var(--journal82-unit))",
+                      "font-size": "calc(23 * var(--journal82-unit))",
+                      "line-height": "1.2"
+                    },
+                    "text": "",
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "quest82-family-label"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(478 * var(--journal82-unit))",
+                          "z-index": "2",
+                          "text-shadow": "0 1px #101312"
+                        },
+                        "text": "Side Quests",
+                        "children": []
+                      },
+                      {
+                        "tag": "svg",
+                        "attrs": {
+                          "class": "quest82-family-mark",
+                          "viewBox": "0 0 22 14",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "right": "calc(11 * var(--journal82-unit))",
+                          "top": "50%",
+                          "transform": "translateY(-50%)",
+                          "width": "calc(22 * var(--journal82-unit))",
+                          "height": "calc(14 * var(--journal82-unit))",
+                          "z-index": "2"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "path",
+                            "attrs": {
+                              "d": "M2 3 L11 11 L20 3",
+                              "fill": "none",
+                              "stroke": "#cccfc5",
+                              "stroke-width": "1.8",
+                              "stroke-linecap": "round",
+                              "stroke-linejoin": "round"
+                            },
+                            "style": {},
+                            "text": "",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "id": "journalStrip82_side",
+                          "class": "world82-original",
+                          "aria-hidden": "true"
+                        },
+                        "style": {
+                          "position": "absolute",
+                          "left": "0px",
+                          "top": "0px",
+                          "width": "403.444976076555px",
+                          "height": "36.36363636363637px",
+                          "margin": "0",
+                          "transform": "none",
+                          "inset": "auto",
+                          "display": "block",
+                          "pointer-events": "none",
+                          "overflow": "visible",
+                          "filter": "none",
+                          "background": "none",
+                          "z-index": "0"
+                        },
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": {
+                              "data-original-asset81": "journal-strip-side",
+                              "preserveAspectRatio": "xMidYMid meet",
+                              "aria-hidden": "true",
+                              "data-fit81": "journal-strip-side:403.444976076555:36.36363636363637",
+                              "viewBox": "0 0 403.444976076555 36.36363636363637"
+                            },
+                            "style": {
+                              "position": "absolute",
+                              "inset": "0",
+                              "width": "100%",
+                              "height": "100%",
+                              "overflow": "visible",
+                              "pointer-events": "none",
+                              "display": "block"
+                            },
+                            "text": "",
+                            "children": [
+                              {
+                                "tag": "image",
+                                "attrs": {
+                                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/journal-strip-side.png",
+                                  "x": "146.2294643155887",
+                                  "y": "-43.8652256834075",
+                                  "width": "260.3941513032422",
+                                  "height": "122.69548633184996",
+                                  "preserveAspectRatio": "xMidYMid meet",
+                                  "data-original81": "journal-strip-side"
+                                },
+                                "style": {},
+                                "text": "",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "pause-foot"
+        },
+        "style": {
+          "position": "absolute",
+          "left": "444.78468899521533px",
+          "top": "615.5023923444976px",
+          "width": "398.0861244019139px",
+          "height": "27.559808612440193px",
+          "margin": "0",
+          "transform": "none",
+          "inset": "auto",
+          "background": "none",
+          "min-height": "0",
+          "overflow": "visible",
+          "border": "0",
+          "box-shadow": "none"
+        },
+        "text": "",
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "keyline"
+            },
+            "style": {
+              "gap": "21.43540669856459px",
+              "font-family": "var(--concept62-type)",
+              "display": "flex",
+              "flex-flow": "row nowrap",
+              "align-items": "center",
+              "justify-content": "center",
+              "border": "0",
+              "box-shadow": "none",
+              "max-width": "none"
+            },
+            "text": "",
+            "children": [
+              {
+                "tag": "button",
+                "attrs": {
+                  "id": "pauseSelect"
+                },
+                "style": {
+                  "display": "none",
+                  "font-family": "var(--concept62-type)",
+                  "border-radius": "0",
+                  "min-height": "0",
+                  "text-transform": "none",
+                  "letter-spacing": "0",
+                  "white-space": "nowrap",
+                  "overflow": "visible"
+                },
+                "text": "",
+                "children": [
+                  {
+                    "tag": "span",
+                    "attrs": {
+                      "class": "key",
+                      "data-keyboard": "Enter",
+                      "data-gamepad": "A",
+                      "data-pad-face": "A",
+                      "aria-label": "Controller A"
+                    },
+                    "style": {
+                      "color": "",
+                      "font-family": "Arial,sans-serif",
+                      "position": "relative",
+                      "inset": "auto",
+                      "display": "inline-flex",
+                      "align-items": "center",
+                      "justify-content": "center",
+                      "width": "auto",
+                      "min-width": "22px",
+                      "height": "22px",
+                      "margin": "0",
+                      "padding": "0 4px",
+                      "box-sizing": "border-box",
+                      "background": "none",
+                      "background-image": "none",
+                      "box-shadow": "none",
+                      "border": "1px solid currentColor",
+                      "border-radius": "50%",
+                      "font": "15px/1 Arial,sans-serif",
+                      "transform": "none"
+                    },
+                    "text": "A",
+                    "children": []
+                  },
+                  {
+                    "tag": "#text",
+                    "attrs": {},
+                    "style": {},
+                    "text": "Select",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "button",
+                "attrs": {
+                  "id": "pauseExit"
+                },
+                "style": {
+                  "display": "none",
+                  "font-family": "var(--concept62-type)",
+                  "border-radius": "0",
+                  "min-height": "0",
+                  "text-transform": "none",
+                  "letter-spacing": "0",
+                  "white-space": "nowrap",
+                  "overflow": "visible"
+                },
+                "text": "",
+                "children": [
+                  {
+                    "tag": "span",
+                    "attrs": {
+                      "class": "key",
+                      "data-keyboard": "Tab",
+                      "data-gamepad": "B",
+                      "data-pad-face": "B",
+                      "aria-label": "Controller B"
+                    },
+                    "style": {
+                      "color": "",
+                      "font-family": "Arial,sans-serif",
+                      "position": "relative",
+                      "inset": "auto",
+                      "display": "inline-flex",
+                      "align-items": "center",
+                      "justify-content": "center",
+                      "width": "auto",
+                      "min-width": "22px",
+                      "height": "22px",
+                      "margin": "0",
+                      "padding": "0 4px",
+                      "box-sizing": "border-box",
+                      "background": "none",
+                      "background-image": "none",
+                      "box-shadow": "none",
+                      "border": "1px solid currentColor",
+                      "border-radius": "50%",
+                      "font": "15px/1 Arial,sans-serif",
+                      "transform": "none"
+                    },
+                    "text": "B",
+                    "children": []
+                  },
+                  {
+                    "tag": "#text",
+                    "attrs": {},
+                    "style": {},
+                    "text": "Return",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "button",
+                "attrs": {
+                  "id": "journalTrack82",
+                  "data-journal82": "true",
+                  "aria-label": "A: Track quest"
+                },
+                "style": {
+                  "display": "inline-flex",
+                  "gap": "5.358851674641148px",
+                  "align-items": "center",
+                  "padding": "0",
+                  "border": "0",
+                  "background": "none",
+                  "font-family": "var(--concept62-type)",
+                  "font-size": "17.607655502392344px",
+                  "line-height": "1.2",
+                  "font-weight": "400",
+                  "letter-spacing": "0",
+                  "color": "var(--concept62-ink)",
+                  "min-height": "0",
+                  "text-transform": "none",
+                  "white-space": "nowrap",
+                  "overflow": "visible"
+                },
+                "text": "",
+                "children": [
+                  {
+                    "tag": "span",
+                    "attrs": {
+                      "class": "key",
+                      "data-gamepad": "A",
+                      "data-keyboard": "Enter",
+                      "aria-hidden": "true",
+                      "data-cap82": "A"
+                    },
+                    "style": {
+                      "padding": "0",
+                      "width": "22.966507177033492px",
+                      "height": "22.966507177033492px",
+                      "min-width": "0",
+                      "background": "none",
+                      "border": "0",
+                      "border-radius": "0",
+                      "font-family": "Arial,sans-serif",
+                      "position": "relative",
+                      "inset": "auto",
+                      "display": "inline-flex",
+                      "align-items": "center",
+                      "justify-content": "center",
+                      "margin": "0",
+                      "box-sizing": "border-box",
+                      "box-shadow": "none",
+                      "font": "15px/1 Arial,sans-serif",
+                      "transform": "none"
+                    },
+                    "text": "",
+                    "children": [
+                      {
+                        "tag": "svg",
+                        "attrs": {
+                          "viewBox": "0 0 32 32",
+                          "width": "100%",
+                          "height": "100%"
+                        },
+                        "style": {},
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "circle",
+                            "attrs": {
+                              "cx": "16",
+                              "cy": "16",
+                              "r": "14",
+                              "fill": "#264a17",
+                              "stroke": "#b7bfb5",
+                              "stroke-width": "1.6"
+                            },
+                            "style": {},
+                            "text": "",
+                            "children": []
+                          },
+                          {
+                            "tag": "circle",
+                            "attrs": {
+                              "cx": "16",
+                              "cy": "16",
+                              "r": "11.5",
+                              "fill": "none",
+                              "stroke": "#588d30",
+                              "stroke-width": "1"
+                            },
+                            "style": {},
+                            "text": "",
+                            "children": []
+                          },
+                          {
+                            "tag": "text",
+                            "attrs": {
+                              "x": "16",
+                              "y": "22",
+                              "fill": "#f1f2ed",
+                              "font-family": "Arial,sans-serif",
+                              "font-size": "18",
+                              "text-anchor": "middle"
+                            },
+                            "style": {},
+                            "text": "A",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "span",
+                    "attrs": {},
+                    "style": {
+                      "font-family": "var(--concept62-type)"
+                    },
+                    "text": "Track quest",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "button",
+                "attrs": {
+                  "id": "journalMap82",
+                  "data-journal82": "true",
+                  "aria-label": "X: Show on map"
+                },
+                "style": {
+                  "display": "inline-flex",
+                  "gap": "5.358851674641148px",
+                  "align-items": "center",
+                  "padding": "0",
+                  "border": "0",
+                  "background": "none",
+                  "font-family": "var(--concept62-type)",
+                  "font-size": "17.607655502392344px",
+                  "line-height": "1.2",
+                  "font-weight": "400",
+                  "letter-spacing": "0",
+                  "color": "var(--concept62-ink)",
+                  "min-height": "0",
+                  "text-transform": "none",
+                  "white-space": "nowrap",
+                  "overflow": "visible"
+                },
+                "text": "",
+                "children": [
+                  {
+                    "tag": "span",
+                    "attrs": {
+                      "class": "key",
+                      "data-gamepad": "X",
+                      "data-keyboard": "M",
+                      "aria-hidden": "true",
+                      "data-cap82": "X"
+                    },
+                    "style": {
+                      "padding": "0",
+                      "width": "22.966507177033492px",
+                      "height": "22.966507177033492px",
+                      "min-width": "0",
+                      "background": "none",
+                      "border": "0",
+                      "border-radius": "0",
+                      "font-family": "Arial,sans-serif",
+                      "position": "relative",
+                      "inset": "auto",
+                      "display": "inline-flex",
+                      "align-items": "center",
+                      "justify-content": "center",
+                      "margin": "0",
+                      "box-sizing": "border-box",
+                      "box-shadow": "none",
+                      "font": "15px/1 Arial,sans-serif",
+                      "transform": "none"
+                    },
+                    "text": "",
+                    "children": [
+                      {
+                        "tag": "svg",
+                        "attrs": {
+                          "viewBox": "0 0 32 32",
+                          "width": "100%",
+                          "height": "100%"
+                        },
+                        "style": {},
+                        "text": "",
+                        "children": [
+                          {
+                            "tag": "circle",
+                            "attrs": {
+                              "cx": "16",
+                              "cy": "16",
+                              "r": "14",
+                              "fill": "#0f4262",
+                              "stroke": "#b7bfb5",
+                              "stroke-width": "1.6"
+                            },
+                            "style": {},
+                            "text": "",
+                            "children": []
+                          },
+                          {
+                            "tag": "circle",
+                            "attrs": {
+                              "cx": "16",
+                              "cy": "16",
+                              "r": "11.5",
+                              "fill": "none",
+                              "stroke": "#287cad",
+                              "stroke-width": "1"
+                            },
+                            "style": {},
+                            "text": "",
+                            "children": []
+                          },
+                          {
+                            "tag": "text",
+                            "attrs": {
+                              "x": "16",
+                              "y": "22",
+                              "fill": "#f1f2ed",
+                              "font-family": "Arial,sans-serif",
+                              "font-size": "18",
+                              "text-anchor": "middle"
+                            },
+                            "style": {},
+                            "text": "X",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "span",
+                    "attrs": {},
+                    "style": {
+                      "font-family": "var(--concept62-type)"
+                    },
+                    "text": "Show on map",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "span",
+            "attrs": {
+              "class": "pause-level"
+            },
+            "style": {
+              "display": "none",
+              "font-family": "var(--concept62-type)"
+            },
+            "text": "",
+            "children": [
+              {
+                "tag": "#text",
+                "attrs": {},
+                "style": {},
+                "text": "Level 24",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "questBookTitle79",
+          "class": ""
+        },
+        "style": {
+          "position": "absolute",
+          "left": "88.03827751196172px",
+          "top": "137.79904306220095px",
+          "width": "393.49282296650716px",
+          "height": "27.559808612440193px",
+          "margin": "0",
+          "transform": "none",
+          "inset": "auto",
+          "font-family": "var(--concept62-type)",
+          "font-size": "21.43540669856459px",
+          "line-height": "1.2",
+          "font-weight": "400",
+          "letter-spacing": "0",
+          "color": "var(--concept62-ink)",
+          "display": "block",
+          "text-align": "left",
+          "pointer-events": "none",
+          "z-index": "2"
+        },
+        "text": "Quests",
+        "children": []
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "questCount82",
+          "class": ""
+        },
+        "style": {
+          "position": "absolute",
+          "left": "86.50717703349282px",
+          "top": "600.1913875598086px",
+          "width": "403.444976076555px",
+          "height": "22.20095693779904px",
+          "margin": "0",
+          "transform": "none",
+          "inset": "auto",
+          "font-family": "var(--concept62-type)",
+          "font-size": "16.842105263157894px",
+          "line-height": "1.2",
+          "font-weight": "400",
+          "letter-spacing": "0",
+          "color": "var(--concept62-ink)",
+          "display": "block",
+          "text-align": "center"
+        },
+        "text": "13 quests",
+        "children": []
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "journalListRule82",
+          "class": "world82-original",
+          "aria-hidden": "true"
+        },
+        "style": {
+          "position": "absolute",
+          "left": "88.03827751196172px",
+          "top": "165.35885167464116px",
+          "width": "393.49282296650716px",
+          "height": "6.889952153110048px",
+          "margin": "0",
+          "transform": "none",
+          "inset": "auto",
+          "display": "block",
+          "pointer-events": "none",
+          "overflow": "visible",
+          "filter": "none",
+          "background": "none"
+        },
+        "text": "",
+        "children": [
+          {
+            "tag": "svg",
+            "attrs": {
+              "data-original-asset81": "nordic-divider",
+              "preserveAspectRatio": "xMidYMid meet",
+              "aria-hidden": "true",
+              "data-fit81": "nordic-divider:393.49282296650716:6.889952153110048",
+              "viewBox": "0 0 393.49282296650716 6.889952153110048"
+            },
+            "style": {
+              "position": "absolute",
+              "inset": "0",
+              "width": "100%",
+              "height": "100%",
+              "overflow": "visible",
+              "pointer-events": "none",
+              "display": "block"
+            },
+            "text": "",
+            "children": [
+              {
+                "tag": "image",
+                "attrs": {
+                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/nordic-divider.png",
+                  "x": "49.832535885167445",
+                  "y": "-70.76555023923444",
+                  "width": "293.9712918660287",
+                  "height": "146.98564593301435",
+                  "preserveAspectRatio": "xMidYMid meet",
+                  "data-original81": "nordic-divider"
+                },
+                "style": {},
+                "text": "",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "journalTitleRule82",
+          "class": "world82-original",
+          "aria-hidden": "true"
+        },
+        "style": {
+          "position": "absolute",
+          "left": "568.0382775119617px",
+          "top": "165.35885167464116px",
+          "width": "327.6555023923445px",
+          "height": "6.889952153110048px",
+          "margin": "0",
+          "transform": "none",
+          "inset": "auto",
+          "display": "block",
+          "pointer-events": "none",
+          "overflow": "visible",
+          "filter": "none",
+          "background": "none"
+        },
+        "text": "",
+        "children": [
+          {
+            "tag": "svg",
+            "attrs": {
+              "data-original-asset81": "nordic-divider",
+              "preserveAspectRatio": "xMidYMid meet",
+              "aria-hidden": "true",
+              "data-fit81": "nordic-divider:327.6555023923445:6.889952153110048",
+              "viewBox": "0 0 327.6555023923445 6.889952153110048"
+            },
+            "style": {
+              "position": "absolute",
+              "inset": "0",
+              "width": "100%",
+              "height": "100%",
+              "overflow": "visible",
+              "pointer-events": "none",
+              "display": "block"
+            },
+            "text": "",
+            "children": [
+              {
+                "tag": "image",
+                "attrs": {
+                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/nordic-divider.png",
+                  "x": "16.913875598086108",
+                  "y": "-70.76555023923444",
+                  "width": "293.9712918660287",
+                  "height": "146.98564593301435",
+                  "preserveAspectRatio": "xMidYMid meet",
+                  "data-original81": "nordic-divider"
+                },
+                "style": {},
+                "text": "",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "journalBanner82_0",
+          "class": "world82-original",
+          "aria-hidden": "true"
+        },
+        "style": {
+          "position": "absolute",
+          "left": "494.54545454545456px",
+          "top": "57.13665489994972px",
+          "width": "47.464114832535884px",
+          "height": "125.55023923444976px",
+          "margin": "0",
+          "transform": "none",
+          "inset": "auto",
+          "display": "block",
+          "pointer-events": "none",
+          "overflow": "visible",
+          "filter": "none",
+          "background": "none"
+        },
+        "text": "",
+        "children": [
+          {
+            "tag": "svg",
+            "attrs": {
+              "data-original-asset81": "banner",
+              "preserveAspectRatio": "xMidYMid meet",
+              "aria-hidden": "true",
+              "data-fit81": "banner:47.464114832535884:125.55023923444976",
+              "viewBox": "0 0 47.464114832535884 125.55023923444976"
+            },
+            "style": {
+              "position": "absolute",
+              "inset": "0",
+              "width": "100%",
+              "height": "100%",
+              "overflow": "visible",
+              "pointer-events": "none",
+              "display": "block"
+            },
+            "text": "",
+            "children": [
+              {
+                "tag": "image",
+                "attrs": {
+                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/banner.png",
+                  "x": "-2.097946530859798",
+                  "y": "-2.0209294041762464",
+                  "width": "51.72316193813599",
+                  "height": "129.33948186728023",
+                  "preserveAspectRatio": "xMidYMid meet",
+                  "data-original81": "banner"
+                },
+                "style": {},
+                "text": "",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "journalBanner82_1",
+          "class": "world82-original",
+          "aria-hidden": "true"
+        },
+        "style": {
+          "position": "absolute",
+          "left": "920.1913875598086px",
+          "top": "57.13665489994972px",
+          "width": "47.464114832535884px",
+          "height": "125.55023923444976px",
+          "margin": "0",
+          "transform": "none",
+          "inset": "auto",
+          "display": "block",
+          "pointer-events": "none",
+          "overflow": "visible",
+          "filter": "none",
+          "background": "none"
+        },
+        "text": "",
+        "children": [
+          {
+            "tag": "svg",
+            "attrs": {
+              "data-original-asset81": "banner",
+              "preserveAspectRatio": "xMidYMid meet",
+              "aria-hidden": "true",
+              "data-fit81": "banner:47.464114832535884:125.55023923444976",
+              "viewBox": "0 0 47.464114832535884 125.55023923444976"
+            },
+            "style": {
+              "position": "absolute",
+              "inset": "0",
+              "width": "100%",
+              "height": "100%",
+              "overflow": "visible",
+              "pointer-events": "none",
+              "display": "block"
+            },
+            "text": "",
+            "children": [
+              {
+                "tag": "image",
+                "attrs": {
+                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/banner.png",
+                  "x": "-2.097946530859798",
+                  "y": "-2.0209294041762464",
+                  "width": "51.72316193813599",
+                  "height": "129.33948186728023",
+                  "preserveAspectRatio": "xMidYMid meet",
+                  "data-original81": "banner"
+                },
+                "style": {},
+                "text": "",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "layout": {
+    "list": [
+      113,
+      230,
+      527,
+      535
+    ],
+    "familyHeight": 47.5,
+    "questHeight": 30,
+    "detail": [
+      713,
+      128,
+      850,
+      677
+    ],
+    "date": [
+      1295,
+      181,
+      265,
+      58
+    ],
+    "banners": [
+      [
+        646,
+        113,
+        62,
+        164
+      ],
+      [
+        1202,
+        113,
+        62,
+        164
+      ]
+    ]
+  },
+  "omittedLegacyPaintCalls": []
+}

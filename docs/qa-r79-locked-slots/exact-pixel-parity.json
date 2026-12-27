@@ -1,0 +1,16 @@
+{
+  "source": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/02_Inventory.png",
+  "sourceSha256": "eee4a59e8831e22041953858fc603273ede3f011b4a9f33c4a9fbb14cd4fce8b",
+  "crop": [
+    87,
+    757,
+    23,
+    29
+  ],
+  "decodedPixelsMatchSourceRegion": true,
+  "sourceRgbaSha256": "2c6b9656b6b5713aef0c15b075a3dfd4035e0828b17e7b9bf5fc8efd853790bf",
+  "cachedRgbaSha256": "2c6b9656b6b5713aef0c15b075a3dfd4035e0828b17e7b9bf5fc8efd853790bf",
+  "cacheLocation": "Embedded once in the proof SVG only; no runtime or authoring image file created",
+  "markerReferences": 85,
+  "allAspectRatiosMatch": true
+}

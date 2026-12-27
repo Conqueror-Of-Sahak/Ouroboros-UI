@@ -1,0 +1,20 @@
+✔ close clears stale inline display, pending work, model and accessibility ownership; reopening is allowed only in inventory (3.01962ms)
+✔ late artwork load from a closed card cannot reposition it or interfere with a newly opened card (0.969762ms)
+✔ scheduled fitting exits before mutating closed or detached cards (1.061719ms)
+✔ whole short labels fit beside natural-width values; narrow/long fields stack without reducing text size (0.826048ms)
+✔ active card styling leaves visibility to hidden and removes fact-container divider and numeric-column shrink (2.289535ms)
+✔ live tier compositor resolves every image, including the consolidated backing plate (27.991849ms)
+✔ all five tier borders survive hover, comparison, compaction and repeat layout (9.48106ms)
+✔ the silhouette has opaque backing before textures decode, clipped below original relief (3.737348ms)
+✔ a failed material load reports failure but leaves card lifecycle and opaque fallback active (2.363775ms)
+✔ native tooltips also preserve their own borders and material fallback (0.702835ms)
+✔ content-sized slim shells preserve corner and crest proportions with no divider pieces (7.386926ms)
+✔ compact hover keeps readable approved relief and replaces the previous tier instead of stacking frames (2.935656ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 120.890897

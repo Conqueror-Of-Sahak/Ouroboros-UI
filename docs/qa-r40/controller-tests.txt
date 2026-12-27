@@ -1,0 +1,29 @@
+✔ native irradiance advances and crossfades the same 20-second loop without moving its coordinates (171.206226ms)
+✔ hidden lighting stops; resume is bounded and crimson is preserved (112.888808ms)
+✔ metal receives the same field at its actual position, with no independent sparkle clock (111.358288ms)
+✔ each native screen chooses its aligned material and matching metal receiver (298.704089ms)
+✔ audio waits for lettering; a stalled or jumping playback clock cannot drift (338.602368ms)
+✔ skipping seeks sound and picture together and retries pending audio startup (11.003722ms)
+✔ missing music falls back, completed soundtrack does not freeze the prompt (404.261555ms)
+✔ game and browser evaluate the identical cue envelopes across the whole recording (15.5876ms)
+✔ reference backdrop stays steady during logo reveal; ambient reflection is independent of morph timing (77.864748ms)
+✔ changing title backdrop exits with the logo, and new fog ends at the menu handoff (644.704528ms)
+✔ actual AS2 title hides native controls before its first paint, preserves the menu fog owner (8.686982ms)
+✔ title keeps reference placement and stays fixed while fog forms it over four seconds; prompt appears at six (108.624989ms)
+✔ held start key, repeats and release are consumed; native controls appear through their own entry morph (680.159307ms)
+✔ early press skips animation only; controller button starts after release, analog motion does not (28.361295ms)
+✔ failed title artwork keeps a readable fallback and mouse can still open the menu; unload cleans listeners (576.237201ms)
+✔ releasing a second key cannot unlock while the start key is held (630.901002ms)
+✔ the title adopts first-paint visibility and remembers controls made ready later by the native timeline (6.356283ms)
+✔ real fog and navigation input decorators remain one stable chain through hundreds of title/menu frames (9.188202ms)
+✔ a rendering hitch cannot lengthen the six-second intro (8.301414ms)
+✔ Ouroboros forms only after Skyrim; the prompt waits for both (359.762853ms)
+✔ title gamepad prompt follows connectivity without changing native input bindings (325.799961ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3613.328964

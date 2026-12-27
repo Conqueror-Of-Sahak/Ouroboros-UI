@@ -1,0 +1,9 @@
+UI Fix 06
+- Live menu-open attachment for journal, pause/System and MCM, including replacement movie URLs.
+- Smaller Ouroboros lettering; non-enumerable menu anchors and late-loaded pages are styled.
+- Original decorative shapes gain crimson colour and a stronger outline.
+- Black dialogue/speech backgrounds, white readable dialogue, thicker crimson Ouroboros frames.
+- Crimson and thicker existing inventory/HUD/main/loading chrome; proportional items retained.
+- Fixed Data-root AIO, no FOMOD or option presets. Full Ouroboros HUD and portrait dialogue included.
+- True Flasks NG CreateView interception removed. No blank True Flasks widget or hotkey takeover.
+- F: build/cache and D: temporary storage unchanged.

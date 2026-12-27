@@ -1,0 +1,21 @@
+{
+  "release": "R72 2K Compact Source",
+  "previousSourceBytes": 4151624335,
+  "currentSourceBytes": 2394854739,
+  "reductionBytes": 1756769596,
+  "reductionPercent": 42.3,
+  "previousParts": 10,
+  "currentParts": 5,
+  "display": [
+    2560,
+    1440
+  ],
+  "ownedTextureLimit": 2560,
+  "artworkResampled": false,
+  "inventoryCellPixels": 42.25,
+  "inventoryRows": 14,
+  "nodeTestsPassed": 164,
+  "nativeWindowsBuilt": false,
+  "browserRendered": false,
+  "skyrimTested": false
+}

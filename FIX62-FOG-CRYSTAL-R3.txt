@@ -1,0 +1,60 @@
+OUROBOROS UI — FIX62 R3 / FOG & CRYSTAL
+
+If you already have the complete Fix62 source:
+1. Close the running builder.
+2. Extract Ouroboros_Fix62_R3_Fog_Crystal_Update.zip directly INTO your existing
+   source folder (the folder that contains RUN-ME.bat). Overwrite its files.
+3. Run RUN-ME.bat. Existing .build dependency and compiler caches can stay.
+4. After SUCCESS, install the newly built dist\Ouroboros_UI_PC_FOMOD.zip in MO2.
+   Choose Black fog (recommended) or White fog on the new installer page.
+
+For a fresh full-source installation:
+Extract all FOUR full-source ZIP parts into the same empty parent folder on F:.
+Open their shared Ouroboros_UI_Fix62_Full_Source folder and run RUN-ME.bat.
+The four full-source parts already include this R3 update. Do not add the old
+Fix62/R2 patch on top of them. No previous source is required.
+
+Preview without building: open PC-Preview\START.html.
+The preview uses sample data; it is not a Skyrim recording.
+
+CHANGES
+- One-second menu transitions, reduced from two seconds. Surviving artwork
+  stays sharp and stationary; holes spread like burning paper. Burn edges
+  release rising black fog, with white fog as an independent FOMOD choice.
+- Lower Magic school tabs participate in entry and outgoing captures. They
+  dissolve with the old page when switching to Inventory, Skills or Map.
+  The top destination tabs and pointer remain sharp and usable.
+- Native Scaleform menu artwork reveals through a bounded vector burn mask
+  on opening and page changes: main/load, pause/journal/general stats/save,
+  and loading. No duplicated interactive controls or screenshot API dependency.
+- Selected/hovered tab icons and main-menu buttons grow by 20% over 220 ms.
+  Hit boxes stay fixed. Main-menu hit positions no longer follow changing
+  artwork bounds. Preview controls have independent rendering layers.
+- Three stronger expanding ripple layers per selected tab; mist still rises
+  from the painted pool. Water can cross plate edges, but not label areas.
+- Loading progress is a separate dark ruby/crystal bar, with almost-black red
+  empty space and no surrounding frame. Its native progress timeline remains.
+- Loading container frames use proportional pieces of the supplied book cover,
+  retaining inner background fill. Borders are repeated/cropped, not stretched.
+- Inventory Health, Magicka, Stamina and XP use fixed crystal facets. Health
+  stays red, Magicka blue, Stamina green; filling changes the crop, not the art.
+- Dialogue portrait arch shifts slightly left, clear of the speech frame.
+- Main background uses black book leather and embossed screen-edge borders,
+  retaining the Skyrim emblem. The exported texture is 3840x2160. The image
+  generator returned 1672x941; the 4K file is an aspect-preserving upscale,
+  not newly generated native-4K detail. Source and provenance are included.
+- Both material-specific fog previews and all poetry previews are refreshed.
+  Existing material-first installer behavior, HUD choices and UI art remain.
+
+CHECKS / LIMITS
+Both Scaleform themes and both start/loading movies compiled. Original loading
+progress frames, masks and native AVM1 actions were verified unchanged.
+Native fog/raster translation units passed C++ syntax checks against real ImGui
+headers with platform declarations. Shader entry points compiled with DXC as
+Shader Model 6 syntax checks; Windows builds still use D3DCompile/Shader Model 5.
+Fog capture/retarget/cleanup tests passed; there are no idle capture passes.
+All 5,760 installer combinations and current startup/legacy repair checks pass.
+Browser checks cover both materials, four display sizes, lower-tab capture,
+black/white fog, fixed crystal geometry and unchanged neighboring hover pixels.
+Windows DLL compilation, Skyrim rendering/input and in-game FPS were NOT run
+here. Rebuild on your Windows PC; this archive is source, not an installed mod.

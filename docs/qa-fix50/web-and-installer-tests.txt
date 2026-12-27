@@ -1,0 +1,34 @@
+✔ duplicate packets do not restart reveal; late packets do not overwrite a new line (10.537984ms)
+✔ new sessions accept low line numbers and reject the previous session (0.216003ms)
+✔ instant mode, explicit reveal, close and unicode remain readable (0.227705ms)
+✔ subtitle markup remains literal text; arbitrary portrait URLs are not loaded (1.490048ms)
+✔ speaker changes clear the old portrait before a new one arrives (1.187591ms)
+✔ closing cancels animation; loss of native heartbeat hides the panel (1.161287ms)
+✔ text-only mode omits the frame and a heartbeat preserves the current line (1.086514ms)
+✔ a recovered heartbeat can resume a timeout, but cannot undo an explicit close (0.724083ms)
+✔ FOMOD installs bars + dragon + crimson independently (6.138588ms)
+✔ FOMOD installs bars + dragon + crimson-silver independently (3.48069ms)
+✔ FOMOD installs bars + paladin + crimson independently (3.981188ms)
+✔ FOMOD installs bars + paladin + crimson-silver independently (3.285919ms)
+✔ FOMOD installs bars + kawa + crimson independently (3.895201ms)
+✔ FOMOD installs bars + kawa + crimson-silver independently (3.057227ms)
+✔ FOMOD installs orb + dragon + crimson independently (2.875599ms)
+✔ FOMOD installs orb + dragon + crimson-silver independently (2.650051ms)
+✔ FOMOD installs orb + paladin + crimson independently (3.787643ms)
+✔ FOMOD installs orb + paladin + crimson-silver independently (2.546293ms)
+✔ FOMOD installs orb + kawa + crimson independently (2.642377ms)
+✔ FOMOD installs orb + kawa + crimson-silver independently (2.066356ms)
+✔ base settings retain the recommended bars + dragon + crimson defaults (1.113656ms)
+✔ reselecting layout preserves the selected artwork (0.587591ms)
+✔ reselecting artwork preserves the selected layout (0.639642ms)
+✔ reselecting material preserves both HUD choices and custom settings (0.638273ms)
+✔ portraits wait three seconds, refresh after seven follower levels and keep identities separate (0.768221ms)
+✔ player retains five-level milestones and invalid captures do not advance cadence (0.14297ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 135.669554

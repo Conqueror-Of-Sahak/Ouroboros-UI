@@ -1,0 +1,179 @@
+{
+  "revision": "Fix62 R7 / R14 main-menu buttons / R15 preview startup repair",
+  "kind": "Small repair for an existing full-source extraction; also included in all four current source parts",
+  "apply_at": "Folder containing RUN-ME.bat",
+  "requires_native_rebuild": false,
+  "validation": "docs/qa-preview-startup-r15/verification.json",
+  "files": [
+    {
+      "path": "PC-Preview/Ouroboros_Crimson_Fix62_PC_Preview.html",
+      "bytes": 5887340,
+      "sha256": "c40cf40cc5b1024157cbadf643ac32f07a4e6b83a13adc63cf4898071ea71de7"
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Silver_Fix62_PC_Preview.html",
+      "bytes": 6029853,
+      "sha256": "e8fe0e295ec11f3a95e75f5266f69e35ae2550762d4bf96ffa46992098e598bc"
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Ultra_Silver_Fix62_PC_Preview.html",
+      "bytes": 6331047,
+      "sha256": "202f075f6c5bf847154061e986d0bd6b0acb937db208072387ec815aead84bca"
+    },
+    {
+      "path": "PC-Preview/PREVIEW-MANIFEST.json",
+      "bytes": 186696,
+      "sha256": "798a5c27364cdc7975e4e53b6b42a66a515b0e2aa937ac458fcd26496b11145c"
+    },
+    {
+      "path": "PC-Preview/READ-ME.txt",
+      "bytes": 855,
+      "sha256": "658d88b50ae7c9d23f6fe56f83a2c736179540c6ea5796eeb4f0e81976d90459"
+    },
+    {
+      "path": "PC-Preview/START.html",
+      "bytes": 2674,
+      "sha256": "608fc5c92941425b4015f9ad743477abae5836acc82e60dbe906746eb5a35c89"
+    },
+    {
+      "path": "PC-Preview/fix62-fog-morph.js",
+      "bytes": 14450,
+      "sha256": "0f28b87f04e2dd6f5afb609a60ce40615c0a8d072dfa2c030d8bb57620304603"
+    },
+    {
+      "path": "PC-Preview/main-sunlight-r14.js",
+      "bytes": 9234,
+      "sha256": "e019175140348df2429ed04a883c38aca7931cf9b10a073e7ee582031c080864"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-14acda1b0a652d0910814568.png",
+      "bytes": 62105,
+      "sha256": "14acda1b0a652d0910814568b879b4c359d1bb98260c9866596bea8353a3a097"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-2cf4c934d0f86de7bf2decc5.png",
+      "bytes": 69269,
+      "sha256": "2cf4c934d0f86de7bf2decc53598a8a0455a1de1af131e0246deec1f85f61807"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-3257d29e1cd05811b85a22f5.png",
+      "bytes": 74629,
+      "sha256": "3257d29e1cd05811b85a22f504e3a9418565f78a3e9f10c093c70ad0d615bdf0"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-3ff395b0e134fe08b43e868c.png",
+      "bytes": 70441,
+      "sha256": "3ff395b0e134fe08b43e868c8a89a94fb49bc49c6ff4eb102204f79a20d8f682"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-64c27480a9f182d0407bea1b.png",
+      "bytes": 62442,
+      "sha256": "64c27480a9f182d0407bea1b041410e3a88be50314e394123516084780de8a30"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-7bf0dc524c5e14afe16e8189.png",
+      "bytes": 73455,
+      "sha256": "7bf0dc524c5e14afe16e8189f69504fb3b493cd74db157da673761e4de8dd7bc"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-8ae8366eef6ff43227b643f8.png",
+      "bytes": 65968,
+      "sha256": "8ae8366eef6ff43227b643f8c3fee5dd7c1f8be3c570cd9c4a435edcc3ee984b"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-92ef4bba7ee6e8ea0310fdf5.png",
+      "bytes": 61390,
+      "sha256": "92ef4bba7ee6e8ea0310fdf59cc1c7c25d86b1e1c5a929e71d7e49e91b50c9a6"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-98fb0cb075f975ea13b64888.png",
+      "bytes": 66323,
+      "sha256": "98fb0cb075f975ea13b64888970331267366e4b12c7f88be8c76c998c52ac37b"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-b90ae221321fb952eb4dd336.png",
+      "bytes": 61761,
+      "sha256": "b90ae221321fb952eb4dd336d74eb569bfefce99a4e890dfc7a4a4fa73ed8833"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-fdcbbdc21daf381819d03296.png",
+      "bytes": 71171,
+      "sha256": "fdcbbdc21daf381819d032967fb3420a7334426cbc31ec7423cc08a9ee6350af"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-fe0e70f17a337f26d0776477.png",
+      "bytes": 70065,
+      "sha256": "fe0e70f17a337f26d0776477f8baafa2637c22e528472382df7e8e7f3cd44d25"
+    },
+    {
+      "path": "README-PREVIEW-REPAIR-R15.txt",
+      "bytes": 1616,
+      "sha256": "8d3cce1f2cc928be0b06fbb55404fc5ee5b98efdd18f14a25de4d29a7b1e3608"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 3219,
+      "sha256": "9c16adf07774107a86a1e6df61f314fd00d2881ff70d3eeb0a55ccd67cf82c13"
+    },
+    {
+      "path": "READ_ME_FIRST.txt",
+      "bytes": 3219,
+      "sha256": "9c16adf07774107a86a1e6df61f314fd00d2881ff70d3eeb0a55ccd67cf82c13"
+    },
+    {
+      "path": "SOURCE-FILES-SHA256.json",
+      "bytes": 675584,
+      "sha256": "bf2fed6596c1769c86c66d7455309b4bfa7fb28fb7441f01a97c12d54322b438"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "bytes": 733570,
+      "sha256": "040f824a35543998b270285c0d40a507434b89add60193b45069c25abd728c79"
+    },
+    {
+      "path": "START-HERE.txt",
+      "bytes": 3219,
+      "sha256": "9c16adf07774107a86a1e6df61f314fd00d2881ff70d3eeb0a55ccd67cf82c13"
+    },
+    {
+      "path": "authoring/main_buttons_r14.py",
+      "bytes": 14444,
+      "sha256": "bda3451e7001762eeb2bfd7affbbc7d67c8b972a4e9857e3d37cfa26cbc8cdbd"
+    },
+    {
+      "path": "docs/qa-preview-startup-r15/assets.json",
+      "bytes": 2890,
+      "sha256": "ac12bb9e2e14606ebbc9110118bed4e0b597864d87ba7c986ed07f9ee203e1ed"
+    },
+    {
+      "path": "docs/qa-preview-startup-r15/browser-report.json",
+      "bytes": 9007,
+      "sha256": "f251c9aebbaf793283272b3b484bdfe31608519c57c6e21e7c1c104d05ff141d"
+    },
+    {
+      "path": "docs/qa-preview-startup-r15/keyboard-regression.json",
+      "bytes": 5055,
+      "sha256": "db6f9b28c669496affa8a0d63c019f8e2c933170377ce98f3d21045fb6f607a0"
+    },
+    {
+      "path": "docs/qa-preview-startup-r15/lifecycle.json",
+      "bytes": 985,
+      "sha256": "8803ee83a30f039b40b93aaba200a6b8bb5737cd09b11699cf0bf2958d4eb8a6"
+    },
+    {
+      "path": "docs/qa-preview-startup-r15/verification.json",
+      "bytes": 969,
+      "sha256": "34a5b9ffbd55638c7539f3f27aed08fe38bdcb1f38b24345882f2813108421fd"
+    },
+    {
+      "path": "tests/check-preview-assets-r15.py",
+      "bytes": 1813,
+      "sha256": "c4ac8a4e63e8e34a5b4a1728970185f89d65bfa2eb63f55d3f568bc0152936d9"
+    },
+    {
+      "path": "tests/preview-startup-r15.browser.cjs",
+      "bytes": 5690,
+      "sha256": "6079f9953bbce6e4cbb5f36ee1178119f3e2e4b675e64bb519f689558d995112"
+    }
+  ]
+}

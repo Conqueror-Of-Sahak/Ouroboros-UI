@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-11-15T02:45:51.764167+00:00",
+  "sourceRoot": "/workspace/scratch/dd0598cc2770/Ouroboros_UI_R85",
+  "manifestTrackedFiles": 5031,
+  "sourceManifests": 2,
+  "assembledFiles": 5033,
+  "trackedBytes": 2703381442,
+  "uniquePhysicalFilesHashed": 4738,
+  "hashIssues": [],
+  "untrackedNonCacheFiles": [],
+  "ignoredCacheFiles": 15,
+  "combinedUpdatePaths": 151,
+  "combinedUpdateMismatches": [],
+  "claudePaths": 25,
+  "claudeMissingFromMergedSourceOrUpdate": [],
+  "passed": true
+}

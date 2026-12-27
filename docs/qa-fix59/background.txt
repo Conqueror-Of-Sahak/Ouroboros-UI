@@ -1,0 +1,9 @@
+test_authored_and_native_metrics_match_the_actual_approved_image (test_approved_background.ApprovedBackground.test_authored_and_native_metrics_match_the_actual_approved_image) ... ok
+test_compiled_pause_dialogue_and_message_panels_contain_the_image (test_approved_background.ApprovedBackground.test_compiled_pause_dialogue_and_message_panels_contain_the_image) ... ok
+test_preview_and_dialogue_iframe_use_the_same_file (test_approved_background.ApprovedBackground.test_preview_and_dialogue_iframe_use_the_same_file) ... ok
+test_runtime_and_material_aliases_are_exact_supplied_bytes (test_approved_background.ApprovedBackground.test_runtime_and_material_aliases_are_exact_supplied_bytes) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.752s
+
+OK

@@ -1,0 +1,48 @@
+✔ native irradiance advances and crossfades the same 20-second loop without moving its coordinates (116.121324ms)
+✔ hidden lighting stops; resume is bounded and crimson is preserved (99.544617ms)
+✔ metal receives the same field at its actual position, with no independent sparkle clock (98.08057ms)
+✔ each native screen chooses its aligned material and matching metal receiver (234.32614ms)
+✔ upper book reflection tracks both original interpolation frames and is dormant on Loading (302.82453ms)
+✔ current artwork uses fitted receivers without lighting the retired loading rim (436.442951ms)
+✔ duplicate packets do not restart reveal; late packets do not overwrite a new line (11.779669ms)
+✔ new sessions accept low line numbers and reject the previous session (0.246206ms)
+✔ instant mode, explicit reveal, close and unicode remain readable (0.256111ms)
+✔ subtitle markup remains literal text; arbitrary portrait URLs are not loaded (1.59295ms)
+✔ speaker changes clear the old portrait before a new one arrives (0.790777ms)
+✔ closing cancels animation; loss of native heartbeat hides the panel (0.898337ms)
+✔ text-only mode omits the frame and a heartbeat preserves the current line (0.788093ms)
+✔ a recovered heartbeat can resume a timeout, but cannot undo an explicit close (0.696347ms)
+PASS: CNO repeat updates, long/short title fitting, hidden decorative tail, compass-only font scope and unchanged HUD meter face
+✔ tests/hud-readability-r70.test.cjs (120.39782ms)
+✔ five rarity identities retain the existing score-based palette without tempering labels (1.506882ms)
+✔ variable cards retain each complete authored header/footer at one uniform width scale (1.025145ms)
+✔ the variable body samples only the declared quiet material once (0.518461ms)
+✔ plain rails join different authored cap widths with a continuous taper (0.152377ms)
+✔ screen-edge placement flips before clamping and keeps the entire measured card visible (0.307147ms)
+✔ invalid or undersized geometry cannot crop an ornamental piece or draw outside its source (0.30276ms)
+✔ the shipped catalog embeds all five exact assets and source rectangles (10.871007ms)
+✔ audio waits for lettering; a stalled or jumping playback clock cannot drift (86.46149ms)
+✔ skipping seeks sound and picture together and retries pending audio startup (9.689629ms)
+✔ missing music falls back, completed soundtrack does not freeze the prompt (105.144111ms)
+✔ game and browser evaluate the identical cue envelopes across the whole recording (14.73127ms)
+✔ reference backdrop stays steady during logo reveal; ambient reflection is independent of morph timing (39.688389ms)
+✔ registered intro exposure crossfades; title and portal stay out of the exit mask (108.7125ms)
+✔ actual AS2 title hides native controls before its first paint, preserves the menu fog owner (8.909547ms)
+✔ title keeps reference placement and stays fixed while fog forms it over four seconds; prompt appears at six (38.682472ms)
+✔ held start key, repeats and release are consumed; native controls appear through their own entry morph (132.357806ms)
+✔ early press skips animation only; controller button starts after release, analog motion does not (12.944882ms)
+✔ failed title artwork keeps a readable fallback and mouse can still open the menu; unload cleans listeners (98.156894ms)
+✔ releasing a second key cannot unlock while the start key is held (135.512109ms)
+✔ the title adopts first-paint visibility and remembers controls made ready later by the native timeline (7.492519ms)
+✔ real fog and navigation input decorators remain one stable chain through hundreds of title/menu frames (10.271084ms)
+✔ a rendering hitch cannot lengthen the six-second intro (8.170468ms)
+✔ Ouroboros forms only after Skyrim; the prompt waits for both (95.954236ms)
+✔ title gamepad prompt follows connectivity without changing native input bindings (92.063905ms)
+ℹ tests 39
+ℹ suites 0
+ℹ pass 39
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1384.978045

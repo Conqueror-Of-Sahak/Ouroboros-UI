@@ -1,0 +1,3 @@
+Native dependency manifest names verified: 3.
+Native dependency manifest names verified: 3.
+PASS: valid manifests, repeat validation, uppercase names in two targets, reserved name, malformed JSON and missing file.

@@ -1,0 +1,8 @@
+Fix39: tab-order-labels-device-prompts-1
+
+INVENTORY, MAGIC, EFFECTS, SKILL TREE, MAP.
+Native Skill Tree -> StatsMenu, Map -> MapMenu. No custom skill tree renderer.
+Automatic keyboard Num 5/8 and gamepad LB/RB tab-side icons.
+Five native rendered tabs, including the fifth Map artwork slot.
+All Fix38 and older reports are historical. Current tests are under FIX39-*.
+Native DLL compilation and actual Skyrim execution require the Windows build.

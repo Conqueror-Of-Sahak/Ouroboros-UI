@@ -1,0 +1,253 @@
+✖ opaque world stays below the isolated panel on every route reinstall (3.407679ms)
+✖ the foreground owner, not just its children, sits above the full-scene image (5.880087ms)
+✖ a repeated item hover cannot show a native title over the authored tooltip (1.816322ms)
+✖ equipment refresh preserves accessibility without reinstating a tooltip title (2.640829ms)
+✖ removing hover scrollbar chrome preserves access to overflowing item text (1.618618ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 0
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 87.62249
+
+✖ failing tests:
+
+test at tests/visibility-r76.test.cjs:27:1
+✖ opaque world stays below the isolated panel on every route reinstall (3.407679ms)
+  AssertionError [ERR_ASSERTION]: 07_General_Stats puts opaque art before the panel
+  + actual - expected
+  ... Skipped lines
+  
+  + <ref *1> Element {
+  +   attrs: {},
+  - <ref *2> Element {
+  -   attrs: {
+  -     'aria-label': 'Offline world artwork fixture. The installed menu reveals the current game world.',
+  -     role: 'img'
+  -   },
+      children: [],
+      classList: {
+        contains: [Function: contains],
+        remove: [Function: remove],
+        toggle: [Function: toggle]
+      },
+  +   className: 'frame pause-shell',
+      dataset: {},
+      hidden: false,
+      isConnected: true,
+  +   parentElement: <ref *2> Element {
+  -   parentElement: <ref *1> Element {
+        attrs: {},
+        children: [
+  +       [Circular *1],
+          Element {
+  +         attrs: {
+  +           'aria-label': 'Offline world artwork fixture. The installed menu reveals the current game world.',
+  +           role: 'img'
+  +         },
+  -         attrs: {},
+            children: [],
+            classList: {
+              contains: [Function: contains],
+              remove: [Function: remove],
+              toggle: [Function: toggle]
+            },
+  -         className: 'frame pause-shell',
+            dataset: {},
+            hidden: false,
+            isConnected: true,
+  +         parentElement: [Circular *2],
+  +         rect: [
+  +           0,
+  +           0,
+  +           1672,
+  +           941
+  +         ],
+  -         parentElement: [Circular *1],
+            style: {
+              getPropertyValue: [Function: getPropertyValue],
+              setProperty: [Function: setProperty]
+            },
+            tagName: 'div',
+            textContent: ''
+          },
+  -       [Circular *2]
+        ],
+        classList: {
+          contains: [Function: contains],
+          remove: [Function: remove],
+          toggle: [Function: toggle]
+  ...
+      },
+  -   rect: [
+  -     0,
+  -     0,
+  -     1672,
+  -     941
+  -   ],
+      style: {
+        getPropertyValue: [Function: getPropertyValue],
+        setProperty: [Function: setProperty]
+      },
+      tagName: 'div',
+  
+      at TestContext.<anonymous> (/workspace/scratch/5b01bb8b4e0d/work/Ouroboros_UI_R76_Visibility_Repair/tests/visibility-r76.test.cjs:36:11)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [Element],
+    expected: [Element],
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/visibility-r76.test.cjs:45:1
+✖ the foreground owner, not just its children, sits above the full-scene image (5.880087ms)
+  AssertionError [ERR_ASSERTION]: both isolated owners need an explicit foreground layer
+      at TestContext.<anonymous> (/workspace/scratch/5b01bb8b4e0d/work/Ouroboros_UI_R76_Visibility_Repair/tests/visibility-r76.test.cjs:48:2)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: null,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/visibility-r76.test.cjs:70:1
+✖ a repeated item hover cannot show a native title over the authored tooltip (1.816322ms)
+  AssertionError [ERR_ASSERTION]: same-anchor refresh suppresses titles too
+      at TestContext.<anonymous> (/workspace/scratch/5b01bb8b4e0d/work/Ouroboros_UI_R76_Visibility_Repair/tests/visibility-r76.test.cjs:75:43)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/visibility-r76.test.cjs:80:1
+✖ equipment refresh preserves accessibility without reinstating a tooltip title (2.640829ms)
+  AssertionError [ERR_ASSERTION]: party/stat update cannot resurrect Amulet browser label
+      at TestContext.<anonymous> (/workspace/scratch/5b01bb8b4e0d/work/Ouroboros_UI_R76_Visibility_Repair/tests/visibility-r76.test.cjs:86:2)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/visibility-r76.test.cjs:93:1
+✖ removing hover scrollbar chrome preserves access to overflowing item text (1.618618ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /#inventoryInspect57\[data-concept63-tooltip\] \.inspect-body\{scrollbar-width:none!important\}/. Input:
+  
+  '/* The reference cards own their full, measured relief. Old thin frame canvases\n' +
+    '   are retired here; item identities, effects and model providers remain live. */\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) {\n' +
+    ' position:relative!important;isolation:isolate!important;\n' +
+    ' border:0!important;border-radius:0!important;box-shadow:none!important;filter:none!important;\n' +
+    ' color:#e7e1d2!important;line-height:1.15!important;\n' +
+    '}\n' +
+    'html[data-tooltip-reference63] #viewport #inventoryInspect57[hidden][data-concept63-tooltip] {display:none!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip])>.tooltip63-art {\n' +
+    ' position:absolute!important;inset:0!important;width:100%!important;height:100%!important;\n' +
+    ' z-index:0!important;pointer-events:none!important;overflow:visible!important;\n' +
+    '}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip])>:is(.inspect-art,.modern-metal,.book-material-canvas,.book-frame-canvas) {display:none!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) :is(.inspect-name,.inspect-rarity,.inspect-category,.inspect-model,.inspect-body,.inspect-score,.inspect-facts>.inspect-fact) {\n' +
+    ' position:absolute!important;z-index:1!important;box-sizing:border-box!important;min-width:0!important;\n' +
+    ' min-height:0!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;\n' +
+    ' line-height:1.15!important;letter-spacing:0!important;font-weight:400!important;grid-area:auto!important;\n' +
+    '}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-name {\n' +
+    ' color:#eee7d7!important;text-transform:uppercase!important;text-align:left!important;\n' +
+    ' overflow:hidden!important;text-overflow:clip!important;overflow-wrap:anywhere!important;text-wrap:wrap!important;\n' +
+    '}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-rarity {color:transparent!important;text-shadow:none!important;text-align:left!important;overflow:hidden!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-category {color:#e9e2d3!important;text-align:left!important;overflow:hidden!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-facts>.inspect-fact {\n' +
+    ' align-items:center!important;justify-content:flex-start!important;white-space:nowrap!important;gap:.28em!important;\n' +
+    ' color:#e9e2d3!important;overflow:hidden!important;\n' +
+    '}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-fact :is(span,b) {font:inherit!important;color:inherit!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-facts>.inspect-fact>span {display:none!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-facts>.inspect-fact[data-fact=value] {justify-content:flex-start!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-body {\n' +
+    ' overflow:auto!important;overscroll-behavior:contain!important;scrollbar-width:thin!important;\n' +
+    ' scrollbar-color:var(--tooltip63-colour) #111!important;background:none!important;text-align:left!important;\n' +
+    '}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-body :is(p,li,h3,div,span,b) {font-size:inherit!important;line-height:inherit!important;font-weight:400!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-body :is(.inspect-effects,.inspect-qualifiers,.inspect-description) {position:relative!important;margin:0!important;padding:0!important;border:0!important;background:none!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-effects h3 {display:none!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-effects ul {list-style:none!important;margin:0!important;padding:0!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-effects li {\n' +
+    ' position:relative!important;min-height:var(--tooltip63-row-pitch)!important;margin:0!important;\n' +
+    ' padding:0 0 0 var(--tooltip63-bullet-offset)!important;box-sizing:border-box!important;\n' +
+    ' color:#e8e1d3!important;overflow-wrap:anywhere!important;\n' +
+    '}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-effects li::before {display:none!important;content:none!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .tooltip63-bullet {\n' +
+    ' position:absolute!important;left:0!important;top:.3em!important;width:var(--tooltip63-bullet)!important;height:var(--tooltip63-bullet)!important;\n' +
+    ' overflow:hidden!important;pointer-events:none!important;\n' +
+    '}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .tooltip63-extra {margin:0 0 .35em!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .tooltip63-extra:empty {display:none!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .tooltip63-extra .inspect-fact {display:inline-flex!important;position:static!important;margin:0 .8em .2em 0!important;padding:0!important;gap:.25em!important;height:auto!important;width:auto!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .tooltip63-full-name {margin:0 0 .5em!important;color:#eee7d7!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .tooltip63-no-enchantment {margin:0!important;font:inherit!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .tooltip63-no-enchantment[hidden] {display:none!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-qualifiers p,\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-description {margin:0 0 .4em!important;color:#d6d0c3!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-score {display:none!important;}\n' +
+    'html[data-tooltip-reference63] [data-concept63-tooltip=common] .inspect-score {justify-content:flex-start!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-reading-hint {display:none!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-model {background:none!important;overflow:hidden!important;}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-model-placeholder {\n' +
+    ' position:absolute!important;inset:0!important;display:grid!important;place-content:center!important;\n' +
+    ' padding:8%!important;border:0!important;border-radius:0!important;background:none!important;\n' +
+    ' color:#aaa99f!important;font-size:calc(41px * var(--tooltip63-source-scale))!important;line-height:1.25!important;text-align:center!important;\n' +
+    '}\n' +
+    'html[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-model-placeholder small {font-size:.68em!important;line-height:1.3!important;margin-top:.5em!important;}\n' +
+    'html[data-tooltip-reference63] #screen #popup.item-details61[data-concept63-tooltip-modal] {gap:22px!important;border:0!important;box-shadow:none!important;overflow:visible!important;}\n' +
+    'html[data-tooltip-reference63] #screen #popup.item-details61[data-concept63-tooltip-modal]>.modern-metal {display:none!important;}\n' +
+    'html[data-tooltip-reference63] #screen #popup.item-details61[data-concept63-tooltip-modal] .inspect-card {flex:none!important;}\n' +
+    'html[data-tooltip-reference63] #screen #popup.item-details61[data-concept63-tooltip-modal] .inspect-card-kind {position:absolute!important;left:1%!important;margin:0!important;z-index:3!important;}\n' +
+    'html[data-to'... 2186 more characters
+  
+      at TestContext.<anonymous> (/workspace/scratch/5b01bb8b4e0d/work/Ouroboros_UI_R76_Visibility_Repair/tests/visibility-r76.test.cjs:101:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '/* The reference cards own their full, measured relief. Old thin frame canvases\n   are retired here; item identities, effects and model providers remain live. */\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) {\n position:relative!important;isolation:isolate!important;\n border:0!important;border-radius:0!important;box-shadow:none!important;filter:none!important;\n color:#e7e1d2!important;line-height:1.15!important;\n}\nhtml[data-tooltip-reference63] #viewport #inventoryInspect57[hidden][data-concept63-tooltip] {display:none!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip])>.tooltip63-art {\n position:absolute!important;inset:0!important;width:100%!important;height:100%!important;\n z-index:0!important;pointer-events:none!important;overflow:visible!important;\n}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip])>:is(.inspect-art,.modern-metal,.book-material-canvas,.book-frame-canvas) {display:none!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) :is(.inspect-name,.inspect-rarity,.inspect-category,.inspect-model,.inspect-body,.inspect-score,.inspect-facts>.inspect-fact) {\n position:absolute!important;z-index:1!important;box-sizing:border-box!important;min-width:0!important;\n min-height:0!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;\n line-height:1.15!important;letter-spacing:0!important;font-weight:400!important;grid-area:auto!important;\n}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-name {\n color:#eee7d7!important;text-transform:uppercase!important;text-align:left!important;\n overflow:hidden!important;text-overflow:clip!important;overflow-wrap:anywhere!important;text-wrap:wrap!important;\n}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-rarity {color:transparent!important;text-shadow:none!important;text-align:left!important;overflow:hidden!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-category {color:#e9e2d3!important;text-align:left!important;overflow:hidden!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-facts>.inspect-fact {\n align-items:center!important;justify-content:flex-start!important;white-space:nowrap!important;gap:.28em!important;\n color:#e9e2d3!important;overflow:hidden!important;\n}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-fact :is(span,b) {font:inherit!important;color:inherit!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-facts>.inspect-fact>span {display:none!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-facts>.inspect-fact[data-fact=value] {justify-content:flex-start!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-body {\n overflow:auto!important;overscroll-behavior:contain!important;scrollbar-width:thin!important;\n scrollbar-color:var(--tooltip63-colour) #111!important;background:none!important;text-align:left!important;\n}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-body :is(p,li,h3,div,span,b) {font-size:inherit!important;line-height:inherit!important;font-weight:400!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-body :is(.inspect-effects,.inspect-qualifiers,.inspect-description) {position:relative!important;margin:0!important;padding:0!important;border:0!important;background:none!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-effects h3 {display:none!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-effects ul {list-style:none!important;margin:0!important;padding:0!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-effects li {\n position:relative!important;min-height:var(--tooltip63-row-pitch)!important;margin:0!important;\n padding:0 0 0 var(--tooltip63-bullet-offset)!important;box-sizing:border-box!important;\n color:#e8e1d3!important;overflow-wrap:anywhere!important;\n}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-effects li::before {display:none!important;content:none!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .tooltip63-bullet {\n position:absolute!important;left:0!important;top:.3em!important;width:var(--tooltip63-bullet)!important;height:var(--tooltip63-bullet)!important;\n overflow:hidden!important;pointer-events:none!important;\n}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .tooltip63-extra {margin:0 0 .35em!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .tooltip63-extra:empty {display:none!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .tooltip63-extra .inspect-fact {display:inline-flex!important;position:static!important;margin:0 .8em .2em 0!important;padding:0!important;gap:.25em!important;height:auto!important;width:auto!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .tooltip63-full-name {margin:0 0 .5em!important;color:#eee7d7!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .tooltip63-no-enchantment {margin:0!important;font:inherit!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .tooltip63-no-enchantment[hidden] {display:none!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-qualifiers p,\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-description {margin:0 0 .4em!important;color:#d6d0c3!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-score {display:none!important;}\nhtml[data-tooltip-reference63] [data-concept63-tooltip=common] .inspect-score {justify-content:flex-start!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-reading-hint {display:none!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-model {background:none!important;overflow:hidden!important;}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-model-placeholder {\n position:absolute!important;inset:0!important;display:grid!important;place-content:center!important;\n padding:8%!important;border:0!important;border-radius:0!important;background:none!important;\n color:#aaa99f!important;font-size:calc(41px * var(--tooltip63-source-scale))!important;line-height:1.25!important;text-align:center!important;\n}\nhtml[data-tooltip-reference63] :is(#viewport #inventoryInspect57[data-concept63-tooltip],#screen #popup.item-details61 [data-concept63-tooltip]) .inspect-model-placeholder small {font-size:.68em!important;line-height:1.3!important;margin-top:.5em!important;}\nhtml[data-tooltip-reference63] #screen #popup.item-details61[data-concept63-tooltip-modal] {gap:22px!important;border:0!important;box-shadow:none!important;overflow:visible!important;}\nhtml[data-tooltip-reference63] #screen #popup.item-details61[data-concept63-tooltip-modal]>.modern-metal {display:none!important;}\nhtml[data-tooltip-reference63] #screen #popup.item-details61[data-concept63-tooltip-modal] .inspect-card {flex:none!important;}\nhtml[data-tooltip-reference63] #screen #popup.item-details61[data-concept63-tooltip-modal] .inspect-card-kind {position:absolute!important;left:1%!important;margin:0!important;z-index:3!important;}\nhtml[data-to'... 2186 more characters,
+    expected: /#inventoryInspect57\[data-concept63-tooltip\] \.inspect-body\{scrollbar-width:none!important\}/,
+    operator: 'match',
+    diff: 'simple'
+  }

@@ -1,0 +1,19 @@
+{
+  "revision": 79,
+  "test": "OuroborosTextureMetricsTests",
+  "compiler": "g++ -std=c++23 -O2 -UNDEBUG",
+  "compileExit": 0,
+  "runExit": 0,
+  "silverFrameMasterExtent": 3840,
+  "legacyTextureCeiling": 2560,
+  "explicit4KAssets": [
+    "r77/frame-inner.png"
+  ],
+  "pathVariantsTested": 4,
+  "viewportCasesPerPath": 10,
+  "authoredDimensionsPreserved": true,
+  "messageFrame4KExemptionRemoved": true,
+  "messageFramePhysicalDimensions": [1671,941],
+  "nativeWindowsBuilt": false,
+  "skyrimTested": false
+}

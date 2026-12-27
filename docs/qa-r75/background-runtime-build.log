@@ -1,0 +1,94 @@
+{
+  "revision": 75,
+  "originalTierFramesUnchanged": true,
+  "records": [
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/ash-silver.swf",
+      "sha256": "2c8d045a952d8ce76d47f269d5f8093ede639f9f465824cfedc334d0556acaff",
+      "bitmaps": [
+        [
+          1672,
+          941
+        ]
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/broken-umber.swf",
+      "sha256": "69b4a31ee71b197173f056a45c18a02b6e1c521496ad359ad79cd58a147c74fc",
+      "bitmaps": [
+        [
+          1672,
+          941
+        ]
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/carved-walnut.swf",
+      "sha256": "8adc11246ebdd3560fe9ecf4532be95e0c327eb3d8512c953a23b5d212a1f248",
+      "bitmaps": [
+        [
+          1672,
+          941
+        ]
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/moss-emerald.swf",
+      "sha256": "827bc069e640a9bc90ae8e68e771f02bcf4d7932ba9e29879101279b8259e0bf",
+      "bitmaps": [
+        [
+          1672,
+          941
+        ]
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/storm-slate.swf",
+      "sha256": "89b8217293d95cf89dc1b39d0c79fd8a9998001a80f29e558af984218ea7d9da",
+      "bitmaps": [
+        [
+          1672,
+          941
+        ],
+        [
+          2117,
+          743
+        ]
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/ember-codex.swf",
+      "sha256": "f108469000bf09648e1b42940728b6ed17bddcfe51029bd28bcbbb9a4859c3db",
+      "bitmaps": [
+        [
+          1672,
+          941
+        ],
+        [
+          2117,
+          743
+        ]
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/dusk-parchment.swf",
+      "sha256": "87d6919ce567b1b6e43dc3dc21ded47e71e4e59b5383c92af8bbf25fca1a3e02",
+      "bitmaps": [
+        [
+          1672,
+          941
+        ]
+      ]
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/black-leather-r62.swf",
+      "sha256": "b8bd18db6b740e7793d19e196c23c3d5c710e65790e446b9b649cfd2a0df45a7",
+      "bitmaps": [
+        [
+          1672,
+          941
+        ]
+      ]
+    }
+  ]
+}

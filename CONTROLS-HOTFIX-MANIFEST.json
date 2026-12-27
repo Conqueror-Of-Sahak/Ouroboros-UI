@@ -1,0 +1,109 @@
+{
+  "revision": "Fix62 R7 Controls Hotfix",
+  "kind": "Small update over the saved complete R7 release",
+  "base": "Complete Fix62 source plus R7 cumulative source update",
+  "native_windows_build_required": true,
+  "native_windows_built_here": false,
+  "skyrim_tested": false,
+  "files": [
+    {
+      "path": "PC-Preview/PREVIEW-MANIFEST.json",
+      "bytes": 157870,
+      "sha256": "07b7f7366ce6340b001028d13d3fee98c1d6dfb95876844dc3e6fd2582504553",
+      "previous_sha256": "d512890e851211bcbc28f1d2d76032dc4b5bfff1afb6f1f614ead27fe58b1853"
+    },
+    {
+      "path": "PC-Preview/READ-ME.txt",
+      "bytes": 3111,
+      "sha256": "d5406ec1e4cfadca3e22f1d425efba15fa808f68c6d3fcf6816248be4e2b7a58",
+      "previous_sha256": "8d2c5f2d6323c2eb16ba803a48dc02f005dced92cd1e6e1c399c754f56f67501"
+    },
+    {
+      "path": "PC-Preview/START.html",
+      "bytes": 2253,
+      "sha256": "71695aefdb5b7d621b82b1062f6c6fe3bb0db29b6710dfc02aa3c08ea5314d6b",
+      "previous_sha256": "2083b87c7ce81df82a0dc53642b7a2b44adad980fca5d90bc153c4a7eee9b014"
+    },
+    {
+      "path": "PC-Preview/review-r7.js",
+      "bytes": 15024,
+      "sha256": "6b190e456e160dc5abaf0366b2b8aaadcf6a6b4c743b199061af8b7372ec7931",
+      "previous_sha256": "2eaf80565161db2def5f349e7ad521b8f0f8f83afd771f27df80a89c8b6156c9"
+    },
+    {
+      "path": "README-CONTROLS-HOTFIX.txt",
+      "bytes": 2234,
+      "sha256": "443f50ffb317cd0d86d3d2633218d25988cc735bb066930d8426d25de237ee4a",
+      "previous_sha256": null
+    },
+    {
+      "path": "README.md",
+      "bytes": 32343,
+      "sha256": "ec743388fb673b0cf145469a3e6db4abdafb5970cefba7a444dd03163f285fdd",
+      "previous_sha256": "47d3dc24008091249825ff6f9cf0a3112256c27138e6854af38351e9dadcd369"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "bytes": 685850,
+      "sha256": "8f08d320abd3a6d7c12388fa21257f24541babc8e4e2add3d0b25f3ab28dca81",
+      "previous_sha256": "387b9bd1c70051cfaca7652ac91686eb513d51437c030b30446cda9f02b08a12"
+    },
+    {
+      "path": "docs/qa-fix62-r7-controls/preview-input-prompts.json",
+      "bytes": 1952,
+      "sha256": "b30bcbc206869257be558302f01b9a4bc760a58033648c4bdc170a50853c3409",
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/qa-fix62-r7-controls/validation-summary.json",
+      "bytes": 2669,
+      "sha256": "772ba69a919e5fe1dc36513e9db8cbcd43bc7856c85304df40c38e0f90b79fbf",
+      "previous_sha256": null
+    },
+    {
+      "path": "native/GridInventory/src/main.cpp",
+      "bytes": 194463,
+      "sha256": "54f785d1037b06d2c691d844b0dad1eb3243e53111bed611717948f4e6c5be4c",
+      "previous_sha256": "5f643697f4fafefff484d6c85d59e214295d4df42bb87d6e5053d8151c5e3578"
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosMenuController.cpp",
+      "bytes": 20392,
+      "sha256": "6ec96bfae00ad104f29999141f1ee3f0e046cddabd981345c82134850d2c93c9",
+      "previous_sha256": "5b6c23b8c31e29eff64431164da6d945204f207a4f7f8a0a2f9de285b1cb8f27"
+    },
+    {
+      "path": "native/GridInventory/src/ui/UIRoot.cpp",
+      "bytes": 346951,
+      "sha256": "4fb63c37eef32beaef56e1e1aad30815748bb8efa1ef7a46e3a43f0d1f663d78",
+      "previous_sha256": "725aafe091973dd2be69a0cbc60e1c379888e2376cbbbdc5b555df4b41ca910d"
+    },
+    {
+      "path": "native/GridInventory/src/ui/UIRoot.h",
+      "bytes": 23396,
+      "sha256": "af513892433beedaf31c84a236b0d5d656f69052647011cdd31b2ef220c2f1d0",
+      "previous_sha256": "cdc04828ffc0bfb53e68362b476bf4cdba184cc0cd114727c6120c888cd71162"
+    },
+    {
+      "path": "runtime/00-Documentation/Docs/OuroborosUI/FIX62-R7-CONTROLS-HOTFIX.txt",
+      "bytes": 2234,
+      "sha256": "443f50ffb317cd0d86d3d2633218d25988cc735bb066930d8426d25de237ee4a",
+      "previous_sha256": null
+    },
+    {
+      "path": "tests/check_inventory_r7.py",
+      "bytes": 13612,
+      "sha256": "d23da11d72b760b4dfb1eab0411640a7e3a465acd771e8917e5057543e26db27",
+      "previous_sha256": "68782ad8a20d9180b13e325225d926a2b7fb62b8f4e8cfb71e4aa9b2a9992bde"
+    },
+    {
+      "path": "tests/preview-input-prompts-r8.browser.cjs",
+      "bytes": 7969,
+      "sha256": "29b84cc1babb5ffb1dcabe7cfaf2b714f4a89042014949afd0bf1e26150dd99c",
+      "previous_sha256": null
+    }
+  ],
+  "removed_files": [],
+  "artwork_changed": [],
+  "preview_base": "Complete R7 PC preview, both parts already extracted"
+}

@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "cases": 50,
+  "scope": "Compiled production DrawPair with recorded draw commands across five viewports, five routes and short/long content",
+  "fittedHoverScalePassed": true,
+  "otherMenuScalePreserved": true,
+  "longContentClippingPassed": true,
+  "gameTested": false,
+  "gpuRendered": false,
+  "sources": {
+    "tests/tooltip-hover-scale-r79.py": "4f187fe14decb4b0d5cebf45677602dc29fb45f0627a893a48c7fc3535447cf2",
+    "tests/tooltip-native-r79.py": "6779b54d303372715d8b41f7dd907de784eb6fc7a4394faa41083b6208a206bc",
+    "native/GridInventory/src/ui/OuroborosItemTooltip.cpp": "1b1e57fd724c4d3b616a09501d50a5ccabbef9afed23695a9076c48f5eacd48f",
+    "native/GridInventory/src/ui/OuroborosTooltipLayout.h": "6c5f004df81ce2d54a50011fa2f9dd532181b769318d5ae16cb589b6b3e631f6",
+    "native/GridInventory/src/ui/OuroborosTooltipContent79.h": "6fddee779506a13a08f7520c449dfd1dd362e5091da22b87f46707eab5238e11",
+    "native/GridInventory/src/ui/OuroborosTooltipStyle79.h": "41e6a9ecb7bfe6b419ad5573ce80ff233e4fdc08e2ccf4d0bf6ce759dffeee36",
+    "native/GridInventory/src/ui/OuroborosLayout.h": "169bc424a8f1710c3dbb9bc1e3f2a48c716e42e94520c2d0a2fcba6235b02947",
+    "native/GridInventory/src/ui/OuroborosInventoryLayout79.h": "afa4716858c31b21a4459a10beaa8ebfcc3af4952068035bf1f8f8f3d01e951c",
+    "native/GridInventory/src/ui/OuroborosInventoryFit79.h": "a410e7f6362347a2c067ee3330fe36d5378babff2cdb4f9bab5aac2d19e5ada0"
+  },
+  "output": "50 production DrawPair routes passed: fitted hover fonts/padding/frame, unchanged Full Details/barter/other-menu units, bounded long-content scroll."
+}

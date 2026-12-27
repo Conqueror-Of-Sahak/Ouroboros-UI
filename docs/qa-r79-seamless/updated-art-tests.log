@@ -1,0 +1,88 @@
+TAP version 13
+# Subtest: ordinary internal frames retain their textured material, with main menu excluded
+ok 1 - ordinary internal frames retain their textured material, with main menu excluded
+  ---
+  duration_ms: 27.578131
+  type: 'test'
+  ...
+# Subtest: resizing preserves corner proportions and uses eight nonrepeating bounded crops
+ok 2 - resizing preserves corner proportions and uses eight nonrepeating bounded crops
+  ---
+  duration_ms: 178.450539
+  type: 'test'
+  ...
+# Subtest: continuous material is below source artwork and inventory aperture retains its owner
+ok 3 - continuous material is below source artwork and inventory aperture retains its owner
+  ---
+  duration_ms: 9.77863
+  type: 'test'
+  ...
+# Subtest: frame rebuild preserves the corrected R79 square inventory cells and approved grid bounds
+ok 4 - frame rebuild preserves the corrected R79 square inventory cells and approved grid bounds
+  ---
+  duration_ms: 4.359487
+  type: 'test'
+  ...
+# Subtest: message boxes use the four-corner symbol image and do not change main-menu art
+ok 5 - message boxes use the four-corner symbol image and do not change main-menu art
+  ---
+  duration_ms: 6.569465
+  type: 'test'
+  ...
+# Subtest: message borders preserve four triquetra corners at 35 units from the approved ornate source
+ok 6 - message borders preserve four triquetra corners at 35 units from the approved ornate source
+  ---
+  duration_ms: 17.105512
+  type: 'test'
+  ...
+# Subtest: large menu shells use the exact supplied bitmap and measured sealed ground
+ok 7 - large menu shells use the exact supplied bitmap and measured sealed ground
+  ---
+  duration_ms: 9.151697
+  type: 'test'
+  ...
+# Subtest: outer rails retain natural braid periods and reuse cached bounded geometry
+ok 8 - outer rails retain natural braid periods and reuse cached bounded geometry
+  ---
+  duration_ms: 2.685596
+  type: 'test'
+  ...
+# Subtest: active tooltip loads the four supplied PNGs unchanged in native and preview
+ok 9 - active tooltip loads the four supplied PNGs unchanged in native and preview
+  ---
+  duration_ms: 44.377878
+  type: 'test'
+  ...
+# Subtest: slim shells preserve original corner and gem proportions for short and tall cards
+ok 10 - slim shells preserve original corner and gem proportions for short and tall cards
+  ---
+  duration_ms: 33.926201
+  type: 'test'
+  ...
+# Subtest: rarity switches retain the supplied gem color without stacking old shells
+ok 11 - rarity switches retain the supplied gem color without stacking old shells
+  ---
+  duration_ms: 6.287066
+  type: 'test'
+  ...
+# Subtest: opaque shaped interior survives a missing frame without reviving hidden cards
+ok 12 - opaque shaped interior survives a missing frame without reviving hidden cards
+  ---
+  duration_ms: 6.892613
+  type: 'test'
+  ...
+# Subtest: native tooltip uses the gem painter while content owns the single title divider
+ok 13 - native tooltip uses the gem painter while content owns the single title divider
+  ---
+  duration_ms: 0.413318
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 327.581179

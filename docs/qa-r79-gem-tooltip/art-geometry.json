@@ -1,0 +1,60 @@
+{
+  "status": "pass",
+  "sourceChecks": [
+    {
+      "tier": "common",
+      "copies": 3,
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "sha256": "8a8179b5691ee15439d7642266748c48ac7807abf1c98d03f10d6adf10dfa09c",
+      "removedCornerCorePixels": 0,
+      "retainedBakedDividerPixels": 0
+    },
+    {
+      "tier": "uncommon",
+      "copies": 3,
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "sha256": "74ce474b8a1508521a4f151c7d6873480ccdbc26a9e89c479e84391ce529c8a4",
+      "removedCornerCorePixels": 0,
+      "retainedBakedDividerPixels": 0
+    },
+    {
+      "tier": "rare",
+      "copies": 3,
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "sha256": "0dd82cfc726cc415376d3822f6caffe23b6a134d7c4bc3ecbb9cc13c6390fa15",
+      "removedCornerCorePixels": 0,
+      "retainedBakedDividerPixels": 0
+    },
+    {
+      "tier": "gold",
+      "copies": 3,
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "sha256": "e5cb24b232ecceca4803d9e1fb16e637a6e8ef4370495094c049d8d5e9d9cfff",
+      "removedCornerCorePixels": 0,
+      "retainedBakedDividerPixels": 0
+    }
+  ],
+  "fixtures": 25,
+  "nativePreviewUVPiecesCompared": 2338,
+  "maximumFramePieces": 159,
+  "maximumSourceCoordinateDifferencePixels": 0.0028936666726622207,
+  "maximumDestinationCoordinateDifferencePixels": 0.0002534737231520978,
+  "maximumFrameAspectRatioError": 1.1070033778537436e-12,
+  "singleTitleDividerPieces": 5,
+  "singleUnionBackingFill": true,
+  "newArtworkGenerated": false,
+  "originalPNGsUnmodified": true,
+  "limitations": "Geometry/byte identity tests; not an in-game GPU capture."
+}

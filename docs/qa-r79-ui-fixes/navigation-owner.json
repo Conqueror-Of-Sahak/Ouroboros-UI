@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "productionFunction": "JournalHeader",
+  "legacyControls": 5,
+  "originalVisibilityRestored": true,
+  "repeatedHidePreservesSavedState": true,
+  "unrelatedContentUnchanged": true,
+  "missingOptionalClipsTolerated": true,
+  "fixture": "Minimal GFx member storage; no runtime rendering",
+  "windowsNativeBuilt": false,
+  "skyrimTested": false
+}

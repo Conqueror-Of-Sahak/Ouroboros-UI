@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "protectedPlayerHudFiles": 175,
+  "layoutAndPreviewFiles": 983,
+  "layoutAndPreviewChanged": 0,
+  "protectedPlayerHudChanged": 0,
+  "runtimeChanged": [
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r77/frame-inner.png",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/metal-library.swf",
+    "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r77/frame-inner.png"
+  ],
+  "installerChanged": 0,
+  "baseline": "Recovered R79 version-2 five-part source archives"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "R55 fog cleanup v1",
+  "baseline": "R54",
+  "assets": {
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/panel-fog.png": {
+      "sha256": "ae11b62ecadb8b339f9090fba3ac608c9ca8710fc5987b7e057edc7478bed4ba",
+      "bytes": 84195,
+      "reason": "Former Inventory and Magic pre-rendered transition strip; superseded by the Journal renderer"
+    },
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/panel-vapor.png": {
+      "sha256": "9598854d76d006cdb7aefee9c3ad2ff789938b44f31b535c9ca0895cb6662026",
+      "bytes": 216885,
+      "reason": "Former Inventory and Magic pre-rendered transition strip; superseded by the Journal renderer"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "modules": [
+    {
+      "file": "concept-system-r62.js",
+      "syntaxExit": 0,
+      "output": "",
+      "sha256": "6a9233371585b9b145909ffe41c3e7a8ab184e2d173a8b50a87f2fc3bfdca181"
+    },
+    {
+      "file": "concept-tooltip-r63.js",
+      "syntaxExit": 0,
+      "output": "",
+      "sha256": "905e57b649b1208c7d3f36160e2a6f82173f34031b0d3287f4d7d8decb98298e"
+    },
+    {
+      "file": "concept-inventory-r62.js",
+      "syntaxExit": 0,
+      "output": "",
+      "sha256": "b32fe7bef532b45331c8d996908c498d74009d1db61b13550141a4d7a80168fb"
+    },
+    {
+      "file": "nordic-frame-r71.js",
+      "syntaxExit": 0,
+      "output": "",
+      "sha256": "9f76375a42f40dc796bd82de59c14ca70fdee8b9a8d63e003dfd0bf1cb5f3967"
+    },
+    {
+      "file": "item-model-bridge.js",
+      "syntaxExit": 0,
+      "output": "",
+      "sha256": "73eb60d35bf6a3525657a34c8fd8bdccb530dd1b94c3169e092029f54813704c"
+    },
+    {
+      "file": "preview-core-r45.js",
+      "syntaxExit": 0,
+      "output": "",
+      "sha256": "38c055896d6dd83c28de2c76341e245b2217f36c1f4c8a1eb253c85176d6eb1e"
+    },
+    {
+      "file": "inventory-inspect-r57.js",
+      "syntaxExit": 0,
+      "output": "",
+      "sha256": "52e7f0cba56123b5489c186be2408843d5c171684ebbd1deb8081cb210666549"
+    },
+    {
+      "file": "item-details-r61.js",
+      "syntaxExit": 0,
+      "output": "",
+      "sha256": "da563c082674d1b984795d71c85f3b477921ce9197dd8012b6ed9d4ac295a0d0"
+    },
+    {
+      "file": "concept-art-r62.js",
+      "syntaxExit": 0,
+      "output": "",
+      "sha256": "b71d805b831a2b5d1fec666ad03a5f61f472898f0a77a919ef3adfbf0bd0697a"
+    },
+    {
+      "file": "reference-layout-r34.js",
+      "syntaxExit": 0,
+      "output": "",
+      "sha256": "2d2decff94e82032a34239d5d564435fa916e580adfcd6b8b6d5a3576420a859"
+    },
+    {
+      "file": "concept-world-r62.js",
+      "syntaxExit": 0,
+      "output": "",
+      "sha256": "863686c9880c81c305775cb8082a24152d97920d670a8044ba0eef9861b79fd4"
+    }
+  ],
+  "bothCompletePreviewsMatchChangedModules": true,
+  "browserVerified": false
+}

@@ -1,0 +1,13 @@
+Ouroboros UI
+
+Visual direction, supplied artwork and custom engraved font: Amanj.
+Original Crimson Relic HUD/interface work: GuerrillaZ / Crimson Relic.
+Grid Inventory: Smooth and contributors listed in the retained CREDITS.md.
+Start Menu Redesigned architecture: lecdabster (supplied source).
+SKSE, CommonLibSSE-NG, alandtse/CommonLibVR, PrismaUI, Dear ImGui, DirectXTK,
+fmt, spdlog and rapidcsv: their respective authors; original notices retained.
+
+The supplied engraved font's outlines and metrics are unchanged. Name-table
+metadata is updated for Ouroboros UI. Runtime lookup aliases are preserved.
+Native source and build inputs are supplied in native/ and build-tools/.
+The code's license does not relicense third-party artwork or game resources.

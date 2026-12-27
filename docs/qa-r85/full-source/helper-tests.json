@@ -1,0 +1,50 @@
+{
+  "revision": 85,
+  "checkedAt": "2026-11-15T02:53:12.278255+00:00",
+  "pythonTests": {
+    "command": "python3 test_prepare_source_r85.py",
+    "passed": 11,
+    "failed": 0,
+    "cases": [
+      "successful copy and complete verification",
+      "idempotence preserves existing files",
+      "missing canonical stops before any copy",
+      "corrupt source stops before any copy",
+      "modified destination stops before any copy",
+      "path traversal and unsafe Windows names rejected",
+      "case-insensitive destination collision rejected",
+      "linked canonical source rejected",
+      "linked destination parent rejected",
+      "concurrent destination never overwritten",
+      "conflicting alias metadata rejected"
+    ]
+  },
+  "powerShellExecuted": false,
+  "powerShellExecutionLimit": "Neither pwsh nor powershell is installed in this environment. Windows helper was statically reviewed; Windows runtime execution is not claimed.",
+  "design": {
+    "noExternalDownloads": true,
+    "allCanonicalAndExistingDestinationHashesBeforeCopies": true,
+    "noReplacementOfExistingFiles": true,
+    "atomicCommit": "PowerShell File.Move; Python Windows os.rename or POSIX os.link",
+    "symlinkAndReparseTraversalRejected": true,
+    "idempotent": true
+  },
+  "files": {
+    "PREPARE-SOURCE.bat": {
+      "bytes": 1137,
+      "sha256": "89006571089378565733d9db2de971f3d41fbe14b2cb2961a2e3c1cac20edf4e"
+    },
+    "prepare-source-r85.ps1": {
+      "bytes": 13102,
+      "sha256": "164f9b06f899693a23348c64070cd7b658ca2149c879a8a2a45070dc067f95f2"
+    },
+    "prepare_source_r85.py": {
+      "bytes": 10936,
+      "sha256": "b0c6351fac877b02fd838f22ab20b752893541aad1ea1cacc946edcbdd0f603f"
+    },
+    "test_prepare_source_r85.py": {
+      "bytes": 6779,
+      "sha256": "a5614958efa4e02dcfce5d253cd63156fbc4ea15bc738d3950a29602398491d3"
+    }
+  }
+}

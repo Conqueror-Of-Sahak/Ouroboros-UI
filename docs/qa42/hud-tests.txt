@@ -1,0 +1,100 @@
+✔ one enchantment rail preserves hand values for bars/dragon/keyboard (9.480908ms)
+✔ one enchantment rail preserves hand values for bars/dragon/gamepad (4.542813ms)
+✔ one enchantment rail preserves hand values for bars/paladin/keyboard (3.477613ms)
+✔ one enchantment rail preserves hand values for bars/paladin/gamepad (5.651668ms)
+✔ one enchantment rail preserves hand values for bars/kawa/keyboard (3.028092ms)
+✔ one enchantment rail preserves hand values for bars/kawa/gamepad (2.668632ms)
+✔ one enchantment rail preserves hand values for orb/dragon/keyboard (3.442432ms)
+✔ one enchantment rail preserves hand values for orb/dragon/gamepad (3.014291ms)
+✔ one enchantment rail preserves hand values for orb/paladin/keyboard (3.44132ms)
+✔ one enchantment rail preserves hand values for orb/paladin/gamepad (4.183559ms)
+✔ one enchantment rail preserves hand values for orb/kawa/keyboard (2.389781ms)
+✔ one enchantment rail preserves hand values for orb/kawa/gamepad (2.498612ms)
+✔ extras switch and hidden gameplay suppress the complete rail without merging charges (2.897709ms)
+✔ unchanged charge packets preserve the HUD no-repaint contract (11.838604ms)
+✔ selected potion consumption glows only on an equip-event sequence (1.292253ms)
+✔ shared cooldown gates readiness without emptying inventory-backed potion art (0.305049ms)
+✔ extra potion liquid follows its remaining stack and retains capacity across inventory pauses (0.143271ms)
+✔ an initial snapshot never triggers a consumption or refill flash (0.921097ms)
+✔ confirmed consumption glows, including the last charge (0.225452ms)
+✔ the next charge refills only to authoritative progress and never invent a charge (0.249878ms)
+✔ paused regeneration and repeated packets do not drift or repeat glow (2.321751ms)
+✔ save changes and capacity changes are not consumption events (0.196129ms)
+✔ four native indices match health, stamina, magicka, and other (3.265531ms)
+✔ disabled, malformed and hostile packets cannot produce invalid CSS fill or charges (0.259432ms)
+✔ an explicitly disabled flask cannot glow or present a ready charge (0.139486ms)
+✔ partial refills animate while other ready charges remain (0.228016ms)
+✔ three real charges drain by thirds and only the final use empties the body (0.234516ms)
+Ouroboros HUD rejected malformed data SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+✔ production script loading and native packets keep compass and clock scoped to gameplay (13.337561ms)
+✔ whole-model potion slots retain external empty, partial and full charge states (6.493577ms)
+✔ fallback type icons retain explicit zero and unavailable state instead of inventing charges (8.558475ms)
+✔ both layouts use native health totals, preserve zero and over-max values, and hide invalid totals (4.905708ms)
+✔ orb fill, texture clips and halos follow actual resource values while phantom and survival stay separate (5.032534ms)
+✔ TrueHUD supplies exact animated drain and penalty fractions (0.974646ms)
+✔ missing TrueHUD still shows real health and a delayed damage trail (0.363866ms)
+✔ healing and reloading cannot leave a false damage trail (0.120788ms)
+✔ paused packets do not advance the fallback trail; native state resumes directly (0.290247ms)
+✔ bad packets retain last good resources and clamp percentages (0.141689ms)
+✔ orb uses authoritative remaining fraction and flashes only on completion (0.152254ms)
+✔ save changes cannot flash the shout socket (0.124303ms)
+✔ menu visibility defaults to hidden for missing or invalid surface data (1.408205ms)
+✔ Backpack permits resources but never compass, flasks or ammo (0.204471ms)
+✔ gameplay respects explicit resource preference and exposes navigation (0.394091ms)
+✔ flask liquid uses its full body aperture and never exceeds the glass (0.237751ms)
+✔ painted potion reveal leaves an opaque base and only clips the colour layer (0.148479ms)
+✔ HUD shows live remapped controller letters and preserves all four face colours (14.451779ms)
+✔ unknown controller bindings never become fake rotate/drink/hotkey prompts (4.629771ms)
+✔ unchanged gamepad prompt packets retain the HUD no-repaint contract (14.655082ms)
+✔ camera impulse propagates a bounded wave and conserves its mean surface area (17.267662ms)
+✔ motion settles when the camera stops and pathological frames remain finite (1.729268ms)
+✔ both orbital resources remain attached to their lower terminals while draining (2.827386ms)
+✔ physics consumes camera telemetry, stops when hidden or paused, and adds one timer only (15.541979ms)
+✔ native compass is reacquired without retaining or reprojecting its movie objects (0.979653ms)
+✔ engraved journal material loads once into disabled private decoration children (0.328013ms)
+✔ material refresh stops after settling and native resizes reuse stable bounded tile IDs (0.410024ms)
+✔ old self-owned alpha is released and static RGB tint preserves both alpha terms (0.183351ms)
+✔ ornament uses only stable frame or mask bounds and respects intentional frame hiding (0.402653ms)
+✔ native visibility controls the ornament and unchanged bounds do not redraw it (0.205512ms)
+✔ clock follows game time through midnight and handles missing samples (2.363943ms)
+✔ day and night blend at dawn and dusk without using real-world time (0.517282ms)
+✔ ring bearings cross north continuously and use a true circular Prisma track (1.251083ms)
+✔ every marker remains inside the clear annulus at maximum size (4.432741ms)
+✔ stationary HUD packets do not invalidate DOM styles, labels, or attributes (40.60771ms)
+✔ native camera/marker movement does not cause Prisma compass painting (30.266995ms)
+✔ fallback drain finishes even when the native bridge omits duplicate packets (8.025434ms)
+✔ clock and fixed potions stay independent of compass linkage while remaining gameplay gated (3.141949ms)
+✔ a delayed pre-menu renderer packet cannot show the HUD after a newer hide (5.623175ms)
+PASS Runtime shows truthful type icons while exact model captures are pending
+PASS External charge line alone follows bounded live fill and availability
+PASS Unchanged render packets add no DOM writes or work queue
+PASS A bounded fresh PNG is loaded before it replaces the fallback icon
+PASS Charge movement and ordinary HUD reset retain natural whole-model imagery
+PASS Old generations and duplicate revisions cannot replace a newer capture
+PASS A late image callback cannot overwrite a replaced slot or new session
+PASS Malformed or duplicated slot snapshots fail atomically
+PASS PNG signature and IHDR dimensions are checked before image allocation
+PASS Remote URLs, static asset claims, oversized images, and invalid metadata are rejected
+PASS Decode failures and mismatching dimensions retain a labeled fallback icon
+PASS Offline sample mode is explicit, initialized before load, and never accepted as native provenance
+PASS Source names are plain accessible text and never alter the three type captions
+PASS Large opaque generation identifiers compare exactly without Number rounding
+14 installed-potion display safety checks passed
+✔ native/OuroborosHUD/tests/potion-models.test.cjs (92.075882ms)
+✔ production HUD uses no SVG masks or gradient strokes that fail in the game renderer (7.060383ms)
+✔ all six options resolve real shipped art, and orb clearance is not a CSS fragment reference (4.724972ms)
+✔ zero, short and full resource bands have finite explicit geometry without repeated dashes (2.447836ms)
+✔ missing bridge heartbeat hides every Prisma HUD part without a game update (8.391805ms)
+✔ paused inventory can stay visible through UI heartbeats and never exposes the compass (3.690047ms)
+✔ three potions stay fixed and only observed uses move the last-used selector (4.781755ms)
+✔ radial shout progress covers clockwise quarters, with unambiguous full and empty states (3.656838ms)
+✔ pickup rows preserve counts and literal names, update once, and disappear in menus (6.482662ms)
+✔ a resumed heartbeat recovers a stalled view but cannot undo an explicit menu hide (4.700305ms)
+ℹ tests 76
+ℹ suites 0
+ℹ pass 76
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 305.941117

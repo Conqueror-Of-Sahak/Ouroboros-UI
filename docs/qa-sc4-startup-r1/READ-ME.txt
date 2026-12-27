@@ -1,0 +1,19 @@
+SC4-R1 COMPLETE SOURCE VALIDATION
+
+The updater path default no longer evaluates Split-Path during parameter binding.
+The full source kit starts Build-AIO.ps1 directly through RUN-ME.bat.
+No updater payload is needed. Build paths resolve from the executing file.
+
+Checks: source and installer inputs (179 supplied runtime inputs), PowerShell
+syntax, all five repaired parameter blocks, 10 updater integration scenarios,
+11 legacy installer repair scenarios, vcpkg manifests, five character source
+contracts and all explicitly listed native CMake sources. The Windows builder
+also compiles and runs the new character rules regression executable.
+
+PowerShell tests ran using PowerShell 7 on Linux, including the supplied error
+as a synthetic empty-root binding case. Windows PowerShell 5.1, MSVC DLL builds
+and Skyrim runtime/performance have not been executed in this environment.
+Prior Candidate 4 character/browser checks are retained in qa-character-view-45.
+
+No prebuilt DLLs or vanilla game fonts are bundled. The builder creates three
+SKSE DLLs and extracts the five required font outputs from the local game.

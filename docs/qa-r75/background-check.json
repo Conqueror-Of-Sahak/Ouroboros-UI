@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "newFullImageBackgrounds": 10,
+  "imageDimensions": [
+    1672,
+    941
+  ],
+  "resampled": false,
+  "titleAxis": 177.5,
+  "tierFrames": "checked separately against R74 original masters",
+  "actualScreenshotsCaptured": false,
+  "browserRendered": false,
+  "nativeWindowsBuilt": false,
+  "skyrimTested": false
+}

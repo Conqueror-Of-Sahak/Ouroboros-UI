@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "-c",
+    "import sys,json;sys.path.insert(0,'build-tools');from validate_package import validate;print(json.dumps(validate(),indent=2))"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 1.872,
+  "stdoutLog": "docs/qa-r82/package.stdout.log",
+  "stderrLog": "docs/qa-r82/package.stderr.log"
+}

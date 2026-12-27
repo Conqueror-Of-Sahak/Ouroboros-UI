@@ -1,0 +1,20 @@
+[
+  {
+    "version": "R80",
+    "exitCode": 1,
+    "failureDetails": [
+      "    at Object.<anonymous> (/workspace/scratch/8c8e2f4df367/qa-r80/direct-extraction-five-r80/Ouroboros_UI_R80/tests/action-gate62.test.cjs:36:59)",
+      "  actual: 2,",
+      "  expected: 0,"
+    ]
+  },
+  {
+    "version": "R81",
+    "exitCode": 1,
+    "failureDetails": [
+      "    at Object.<anonymous> (/workspace/scratch/8c8e2f4df367/implementation-r80/Ouroboros_UI_R80/tests/action-gate62.test.cjs:36:59)",
+      "  actual: 2,",
+      "  expected: 0,"
+    ]
+  }
+]

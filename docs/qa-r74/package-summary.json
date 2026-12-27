@@ -1,0 +1,21 @@
+{
+  "release": "R74 2K Restored Tier Frames",
+  "previousSourceBytes": 2393171158,
+  "currentSourceBytesBeforeManifest": 2380486579,
+  "parts": 5,
+  "display": [
+    2560,
+    1440
+  ],
+  "ownedTextureLimit": 2560,
+  "frameAtlas": [
+    2048,
+    2048
+  ],
+  "inventoryCellPixels": 42.25,
+  "inventoryRows": 14,
+  "nodeTestsPassed": 170,
+  "nativeWindowsBuilt": false,
+  "browserRendered": false,
+  "skyrimTested": false
+}

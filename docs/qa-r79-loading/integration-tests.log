@@ -1,0 +1,412 @@
+TAP version 13
+# Subtest: retained nine-slice primitive samples contiguous patches with intact corners
+ok 1 - retained nine-slice primitive samples contiguous patches with intact corners
+  ---
+  duration_ms: 2.753494
+  type: 'test'
+  ...
+# Subtest: 153 total cells keep the exact cell size with half padlocked
+ok 2 - 153 total cells keep the exact cell size with half padlocked
+  ---
+  duration_ms: 2.054115
+  type: 'test'
+  ...
+# Subtest: fixed capacity renders all owned slots with no paging state
+ok 3 - fixed capacity renders all owned slots with no paging state
+  ---
+  duration_ms: 14.241488
+  type: 'test'
+  ...
+# Subtest: excess items are retained and counted without shrinking or growing a surface
+ok 4 - excess items are retained and counted without shrinking or growing a surface
+  ---
+  duration_ms: 22.774908
+  type: 'test'
+  ...
+# Subtest: fitting uses the fixed dimensions, independent of item count
+ok 5 - fitting uses the fixed dimensions, independent of item count
+  ---
+  duration_ms: 11.677325
+  type: 'test'
+  ...
+# Subtest: wheel, page keys and directional movement cannot reveal more rows
+ok 6 - wheel, page keys and directional movement cannot reveal more rows
+  ---
+  duration_ms: 12.001408
+  type: 'test'
+  ...
+# Subtest: loading background fits uniformly and leaves the native model and water clock untouched
+ok 7 - loading background fits uniformly and leaves the native model and water clock untouched
+  ---
+  duration_ms: 4.84222
+  type: 'test'
+  ...
+# Subtest: all modal sizes use the approved Message frame and cache stationary chrome
+ok 8 - all modal sizes use the approved Message frame and cache stationary chrome
+  ---
+  duration_ms: 2.772183
+  type: 'test'
+  ...
+# Subtest: quest titles retain readable fixed type when long content wraps
+ok 9 - quest titles retain readable fixed type when long content wraps
+  ---
+  duration_ms: 2.107604
+  type: 'test'
+  ...
+# Subtest: main crescent is uniformly inset and save title rows wrap instead of sliding
+ok 10 - main crescent is uniformly inset and save title rows wrap instead of sliding
+  ---
+  duration_ms: 4.37101
+  type: 'test'
+  ...
+# Subtest: main-panel differential transitions exclude frames, water and ground
+ok 11 - main-panel differential transitions exclude frames, water and ground
+  ---
+  duration_ms: 0.317712
+  type: 'test'
+  ...
+# Subtest: shipping grid exposes 76 true locks among 153 slots on one fixed grid without padding
+ok 12 - shipping grid exposes 76 true locks among 153 slots on one fixed grid without padding
+  ---
+  duration_ms: 7.789002
+  type: 'test'
+  ...
+# Subtest: live and static lock painter uses the original silver glyph with native aspect-correct fit
+ok 13 - live and static lock painter uses the original silver glyph with native aspect-correct fit
+  ---
+  duration_ms: 15.196738
+  type: 'test'
+  ...
+# Subtest: shipping D-pad focus reaches every locked cell without moving the page or scrolling
+ok 14 - shipping D-pad focus reaches every locked cell without moving the page or scrolling
+  ---
+  duration_ms: 4.834019
+  type: 'test'
+  ...
+# Subtest: 17 by 9 grid has no ornamental frame or empty lower panel; original cells stay fixed
+ok 15 - 17 by 9 grid has no ornamental frame or empty lower panel; original cells stay fixed
+  ---
+  duration_ms: 12.934845
+  type: 'test'
+  ...
+# Subtest: selection raises portrait without resizing its photo
+ok 16 - selection raises portrait without resizing its photo
+  ---
+  duration_ms: 0.153949
+  type: 'test'
+  ...
+# Subtest: System option and Back execute the existing native tab callback, including keyboard focus
+ok 17 - System option and Back execute the existing native tab callback, including keyboard focus
+  ---
+  duration_ms: 2.029218
+  type: 'test'
+  ...
+# Subtest: both fog paths leave framed ancestors and stationary artwork out of their animation targets
+ok 18 - both fog paths leave framed ancestors and stationary artwork out of their animation targets
+  ---
+  duration_ms: 1.177631
+  type: 'test'
+  ...
+# Subtest: ordinary internal frames retain their textured material, with main menu excluded
+ok 19 - ordinary internal frames retain their textured material, with main menu excluded
+  ---
+  duration_ms: 37.137005
+  type: 'test'
+  ...
+# Subtest: resizing preserves corner proportions and uses eight nonrepeating bounded crops
+ok 20 - resizing preserves corner proportions and uses eight nonrepeating bounded crops
+  ---
+  duration_ms: 242.938077
+  type: 'test'
+  ...
+# Subtest: continuous material is below source artwork and inventory aperture retains its owner
+ok 21 - continuous material is below source artwork and inventory aperture retains its owner
+  ---
+  duration_ms: 4.096597
+  type: 'test'
+  ...
+# Subtest: frame rebuild preserves the corrected R79 square inventory cells and approved grid bounds
+ok 22 - frame rebuild preserves the corrected R79 square inventory cells and approved grid bounds
+  ---
+  duration_ms: 11.709669
+  type: 'test'
+  ...
+# Subtest: message boxes use the four-corner symbol image and do not change main-menu art
+ok 23 - message boxes use the four-corner symbol image and do not change main-menu art
+  ---
+  duration_ms: 5.547143
+  type: 'test'
+  ...
+# Subtest: message borders preserve four triquetra corners at 64 units from the approved ornate source
+ok 24 - message borders preserve four triquetra corners at 64 units from the approved ornate source
+  ---
+  duration_ms: 5.285093
+  type: 'test'
+  ...
+# Subtest: large menu shells use the exact supplied bitmap and measured sealed ground
+ok 25 - large menu shells use the exact supplied bitmap and measured sealed ground
+  ---
+  duration_ms: 5.000991
+  type: 'test'
+  ...
+# Subtest: outer rails retain natural braid periods and reuse cached bounded geometry
+ok 26 - outer rails retain natural braid periods and reuse cached bounded geometry
+  ---
+  duration_ms: 3.077193
+  type: 'test'
+  ...
+# Subtest: right portrait uses the original aperture at current translated and resized frame geometry
+ok 27 - right portrait uses the original aperture at current translated and resized frame geometry
+  ---
+  duration_ms: 4.935008
+  type: 'test'
+  ...
+# Subtest: only the left player selector uses the original snake and face cache remains intact
+ok 28 - only the left player selector uses the original snake and face cache remains intact
+  ---
+  duration_ms: 1.530335
+  type: 'test'
+  ...
+# Subtest: all routes raise only the selected tab and preserve the common bottom edge
+ok 29 - all routes raise only the selected tab and preserve the common bottom edge
+  ---
+  duration_ms: 12.502462
+  type: 'test'
+  ...
+# Subtest: shared renderer restores visible clickable tabs, selected state and both prompt styles on every route
+ok 30 - shared renderer restores visible clickable tabs, selected state and both prompt styles on every route
+  ---
+  duration_ms: 102.291686
+  type: 'test'
+  ...
+# Subtest: original tab heads, icons and bottom stems remain unchanged across selection
+ok 31 - original tab heads, icons and bottom stems remain unchanged across selection
+  ---
+  duration_ms: 26.242224
+  type: 'test'
+  ...
+# Subtest: reference navigation sends each route to the same renderer, including System and MCM
+ok 32 - reference navigation sends each route to the same renderer, including System and MCM
+  ---
+  duration_ms: 1.652425
+  type: 'test'
+  ...
+# Subtest: keyboard navigation focuses the visible destination icon, with all original handlers preserved
+ok 33 - keyboard navigation focuses the visible destination icon, with all original handlers preserved
+  ---
+  duration_ms: 1.429003
+  type: 'test'
+  ...
+# Subtest: player portrait fallback is an actual face and capture never reinstates the old full panel
+ok 34 - player portrait fallback is an actual face and capture never reinstates the old full panel
+  ---
+  duration_ms: 1.437556
+  type: 'test'
+  ...
+# Subtest: shared tray headings switch fixed collections with zero scrolling
+ok 35 - shared tray headings switch fixed collections with zero scrolling
+  ---
+  duration_ms: 5.352429
+  type: 'test'
+  ...
+# Subtest: right stick continues rotating the character while a special grid has focus; it never scrolls a grid
+ok 36 - right stick continues rotating the character while a special grid has focus; it never scrolls a grid
+  ---
+  duration_ms: 6.772872
+  type: 'test'
+  ...
+# Subtest: one D-pad route reaches all equipment slots and returns to every storage area
+ok 37 - one D-pad route reaches all equipment slots and returns to every storage area
+  ---
+  duration_ms: 7.043133
+  type: 'test'
+  ...
+# Subtest: browsing skips the current item; empty cells and held-item placement advance one cell
+ok 38 - browsing skips the current item; empty cells and held-item placement advance one cell
+  ---
+  duration_ms: 1.850762
+  type: 'test'
+  ...
+# Subtest: equipment actions use the focused socket, and placement can return to the backpack
+ok 39 - equipment actions use the focused socket, and placement can return to the backpack
+  ---
+  duration_ms: 3.709175
+  type: 'test'
+  ...
+# Subtest: large collections keep fixed cells and expose a retained excess count
+ok 40 - large collections keep fixed cells and expose a retained excess count
+  ---
+  duration_ms: 10.730727
+  type: 'test'
+  ...
+# Subtest: added stats follow the selected actor, preserving zero values and clearing absent data
+ok 41 - added stats follow the selected actor, preserving zero values and clearing absent data
+  ---
+  duration_ms: 13.451269
+  type: 'test'
+  ...
+# Subtest: thumb size communicates visible proportion; edges and invalid offsets stay bounded
+ok 42 - thumb size communicates visible proportion; edges and invalid offsets stay bounded
+  ---
+  duration_ms: 2.809598
+  type: 'test'
+  ...
+# Subtest: live thumb tracks real content, hides without overflow, and keeps a single scroll subscription
+ok 43 - live thumb tracks real content, hides without overflow, and keeps a single scroll subscription
+  ---
+  duration_ms: 1.720889
+  type: 'test'
+  ...
+# Subtest: dragging a handle preserves the grab offset and reaches both ends; keyboard pages
+ok 44 - dragging a handle preserves the grab offset and reaches both ends; keyboard pages
+  ---
+  duration_ms: 1.423076
+  type: 'test'
+  ...
+# Subtest: hover size and position follow the fitted character area across aspect ratios and content lengths
+ok 45 - hover size and position follow the fitted character area across aspect ratios and content lengths
+  ---
+  duration_ms: 9.041375
+  type: 'test'
+  ...
+# Subtest: hover without a fitted inventory stage retains its viewport reading scale
+ok 46 - hover without a fitted inventory stage retains its viewport reading scale
+  ---
+  duration_ms: 1.50684
+  type: 'test'
+  ...
+# Subtest: 153 total slots preserve cell size with77 usable and76 padlocked
+ok 47 - 153 total slots preserve cell size with77 usable and76 padlocked
+  ---
+  duration_ms: 9.42185
+  type: 'test'
+  ...
+# Subtest: item counts cannot grow or resize the fixed board
+ok 48 - item counts cannot grow or resize the fixed board
+  ---
+  duration_ms: 1.273604
+  type: 'test'
+  ...
+# Subtest: Quest/Keys opens only for player browsing and closes to the saved main-grid focus
+ok 49 - Quest/Keys opens only for player browsing and closes to the saved main-grid focus
+  ---
+  duration_ms: 4.403508
+  type: 'test'
+  ...
+# Subtest: tooltip shrinks for short content and grows for long content without scaling type or adding cavities
+ok 50 - tooltip shrinks for short content and grows for long content without scaling type or adding cavities
+  ---
+  duration_ms: 1.305381
+  type: 'test'
+  ...
+# Subtest: approved inventory leaves the stone pedestal clear and restores other-menu controls
+ok 51 - approved inventory leaves the stone pedestal clear and restores other-menu controls
+  ---
+  duration_ms: 18.178083
+  type: 'test'
+  ...
+# Subtest: native inventory leaves the pedestal clear while retaining guarded keyboard and controller actions
+ok 52 - native inventory leaves the pedestal clear while retaining guarded keyboard and controller actions
+  ---
+  duration_ms: 6.638655
+  type: 'test'
+  ...
+# Subtest: close clears stale inline display, pending work, model and accessibility ownership; reopening is allowed only in inventory
+ok 53 - close clears stale inline display, pending work, model and accessibility ownership; reopening is allowed only in inventory
+  ---
+  duration_ms: 5.616101
+  type: 'test'
+  ...
+# Subtest: late artwork load from a closed card cannot reposition it or interfere with a newly opened card
+ok 54 - late artwork load from a closed card cannot reposition it or interfere with a newly opened card
+  ---
+  duration_ms: 2.960091
+  type: 'test'
+  ...
+# Subtest: scheduled fitting exits before mutating closed or detached cards
+ok 55 - scheduled fitting exits before mutating closed or detached cards
+  ---
+  duration_ms: 2.42151
+  type: 'test'
+  ...
+# Subtest: approved reference renderer exclusively owns active positioning, frame loading and painting
+ok 56 - approved reference renderer exclusively owns active positioning, frame loading and painting
+  ---
+  duration_ms: 2.910047
+  type: 'test'
+  ...
+# Subtest: whole short labels fit beside natural-width values; narrow/long fields stack without reducing text size
+ok 57 - whole short labels fit beside natural-width values; narrow/long fields stack without reducing text size
+  ---
+  duration_ms: 1.744034
+  type: 'test'
+  ...
+# Subtest: intrinsic sizing ignores empty fields, keeps zero, and wraps long content without shrinking type
+ok 58 - intrinsic sizing ignores empty fields, keeps zero, and wraps long content without shrinking type
+  ---
+  duration_ms: 6.635027
+  type: 'test'
+  ...
+# Subtest: preparation places one divider immediately after title and omits empty rows while expanding Full Details metadata
+ok 59 - preparation places one divider immediately after title and omits empty rows while expanding Full Details metadata
+  ---
+  duration_ms: 5.480979
+  type: 'test'
+  ...
+# Subtest: active card styling leaves visibility to hidden and removes fact-container divider and numeric-column shrink
+ok 60 - active card styling leaves visibility to hidden and removes fact-container divider and numeric-column shrink
+  ---
+  duration_ms: 2.88744
+  type: 'test'
+  ...
+# Subtest: active tooltip loads the four supplied PNGs unchanged in native and preview
+ok 61 - active tooltip loads the four supplied PNGs unchanged in native and preview
+  ---
+  duration_ms: 42.828878
+  type: 'test'
+  ...
+# Subtest: slim shells preserve original corner and gem proportions for short and tall cards
+ok 62 - slim shells preserve original corner and gem proportions for short and tall cards
+  ---
+  duration_ms: 31.931358
+  type: 'test'
+  ...
+# Subtest: rarity switches retain the supplied gem color without stacking old shells
+ok 63 - rarity switches retain the supplied gem color without stacking old shells
+  ---
+  duration_ms: 6.882186
+  type: 'test'
+  ...
+# Subtest: opaque shaped interior survives a missing frame without reviving hidden cards
+ok 64 - opaque shaped interior survives a missing frame without reviving hidden cards
+  ---
+  duration_ms: 8.860295
+  type: 'test'
+  ...
+# Subtest: native tooltip uses the gem painter while content owns the single title divider
+ok 65 - native tooltip uses the gem painter while content owns the single title divider
+  ---
+  duration_ms: 3.694138
+  type: 'test'
+  ...
+# Subtest: R44 cycles every tab and uses the original page renderer in both directions
+ok 66 - R44 cycles every tab and uses the original page renderer in both directions
+  ---
+  duration_ms: 12.011937
+  type: 'test'
+  ...
+# Subtest: both shipping themes embed the navigation and map the 2K atlas to its logical regions
+ok 67 - both shipping themes embed the navigation and map the 2K atlas to its logical regions
+  ---
+  duration_ms: 118.87253
+  type: 'test'
+  ...
+1..67
+# tests 67
+# suites 0
+# pass 67
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 452.340665

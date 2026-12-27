@@ -1,0 +1,84 @@
+CRIMSON RELIC OUROBOROS - UI FIX 20
+Includes all Fix19, Fix18 and earlier changes.
+
+HUD MATERIALS AND CONSTRUCTION
+The HUD now uses separate high-resolution material PNGs for the blood,
+smoky convex glass, flowing magic, worn metal, orb cage and potion rack.
+The three entirely marble figures have darker faded grey-taupe stone,
+mineral variation, worn edges and deeper carved shadows. Kawa's armor,
+clothing and sun remain stone, as do the paladin's armor and sword.
+
+The frame uses aged graphite and subdued bronze with narrow crimson
+inlays. Thick cross-supports sit over the blue magicka and green stamina
+channels. The cage artwork is clipped to the exact live openings so its
+decorative metal cannot fill or cover a resource gauge. Blood and glass
+are separate layers: the actual health mask controls the liquid while
+the cloudy reflection stays on the outer glass.
+
+The three potion wells are taller, with substantial decorated vessels,
+deep recessed interiors and a connected lower frame. Their counters and
+labels remain live Ouroboros text. The fixed health, magicka and stamina
+positions and existing last-used glow are retained. The new HUD bottles
+have their own filenames; the original inventory potion artwork is kept.
+
+Source PNGs are preserved without raster resizing or repainting after
+generation. Character and bottle sprites are 1024 x 1536; material and
+cage layers are 1254 x 1254; the rack is 2007 x 784. The artwork cache
+retains Fix19's source-bounded high-quality sampling with no cache blur.
+Localized liquid glow and subtle texture motion are decorative layers.
+
+LAYOUT OPTIONS AND LIVE BEHAVIOR
+The FOMOD still has two independent choices: Crystal Bars or Orb, followed
+by Marble Dragon, Marble Paladin or Marble Kawa. All six combinations
+include the complete mod. Crystal Bars + Marble Dragon remains default.
+The figure stays to the left with a slight overlap in the orb layout.
+
+Health uses the Ouroboros Carolingia font in current/max form, such as
+104/230. The orb displays this caption inside the glass. Magicka and
+stamina have no numeric labels. Actual zero and health above maximum
+remain valid; invalid raw values hide the caption. Normalized gauge
+fills, survival penalties and mounted stamina keep their existing logic.
+
+True Flasks NG retains control ownership. The glowing marker follows
+the existing actual count-drop use signal; it does not rotate the slots
+or add a new input binding. Refills, capacity changes and wheel motion
+alone do not select a potion. New sessions clear the prior selection.
+The existing independent gameplay visibility setting is preserved.
+
+The native C++ implementation, resource reads, state reducers, input
+handlers, options and artwork-cache implementation are byte-identical
+to Fix19. Decorative motion pauses with the established hidden/paused
+HUD behavior and respects reduced motion. Shout, charge, poison, ammo,
+favorites prompts, controller letters and colors, clock and compass
+marker alignment retain their existing behavior.
+
+ALL PREVIOUS UI FIXES INCLUDED
+Inventory, journal, pause, magic, loading and dialogue retain their
+previous fixes: connected ornaments, proportional equipment frames,
+small ring slots, helmet above the cuirass, the single darker translucent
+journal medallion, sharper artwork, Ouroboros text and colored controller
+letters. Actual current/required XP and its percent fallback, darker
+glossy inventory X marks, and the black grid backing at 20% opacity /
+80% transparency remain included. The menu SWFs are unchanged from Fix19.
+
+BUILD AND INSTALL
+Extract this complete update into your existing build-kit folder on F:.
+Replace matching files and keep .build and its caches. Run RUN-ME.bat.
+After successful Windows builds and validation, install this ZIP in MO2:
+dist\Ouroboros_UI_AIO_v0.1_UI_Fix_20_FOMOD.zip
+Choose the layout and marble figure in the installer. To change them
+later, reinstall that same FOMOD with different choices. Disable older
+Ouroboros UI AIO/fix mods; keep True Flasks NG and OuroborosStartMenu.esp
+enabled. F: build/cache and D: temporary handling remain unchanged.
+The installer templates are included; the Windows build needs no Python.
+
+This archive contains the complete source and native build inputs.
+RUN-ME.bat must produce all three native Windows DLLs and validate their
+hashes before it creates the installable FOMOD. Windows compilation,
+MO2 installation and in-game testing were not performed here. See
+UI-FIX-20-VALIDATION.json for the completed source, frontend, installer
+and preview checks, and TEST-IN-GAME.txt for the in-game checks.
+
+The self-contained Fix20 HTML preview uses sample values only. Its
+controls and sample packets never write to the game. Internal QA
+screenshots are excluded from the deliverables.

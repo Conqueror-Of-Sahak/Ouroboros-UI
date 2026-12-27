@@ -1,0 +1,129 @@
+{
+  "revision": 82,
+  "createdUTC": "2026-11-14T22:31:33.501484+00:00",
+  "approvedFramePreserved": true,
+  "sharedFrameMenus": [
+    "Inventory",
+    "Magic",
+    "Journal",
+    "System",
+    "Stats"
+  ],
+  "textureExports": 41,
+  "textureLongEdge": 2048,
+  "frameSize": [
+    2048,
+    1152
+  ],
+  "sourceMastersAtLeast2K": 33,
+  "sourceMastersBelow2KResampled": 8,
+  "originalRuntimeCopiesVerified": 82,
+  "dialogueCopyVerified": true,
+  "compiledImageLibrariesVerified": 55,
+  "compatibilityMoviesVerified": 15,
+  "compiledTheme": {
+    "bytes": 179822,
+    "sha256": "b35de4a7afe317aba1cffd0cf58f35c47fc8c2d49ca39db8dce21e55af3f6c32",
+    "version": 8,
+    "inflatedBytes": 484704,
+    "exports": [
+      "__Packages.OuroborosMenuLayout",
+      "__Packages.OuroborosNordicFrame71",
+      "__Packages.OuroborosThemeLive",
+      "__Packages.OuroborosFogReveal",
+      "__Packages.OuroborosSystemLayout82",
+      "__Packages.OuroborosLoadingLayout61",
+      "__Packages.OuroborosTitleScreen",
+      "__Packages.OuroborosConceptWorld62",
+      "__Packages.OuroborosWaterRestore70",
+      "__Packages.OuroborosLedger80",
+      "__Packages.OuroborosQuestLedger80",
+      "__Packages.OuroborosSystemSidebar80",
+      "__Packages.OuroborosSharedMenuLayout79",
+      "__Packages.OuroborosSystemMaskMcm63",
+      "__Packages.OuroborosQuestTracking",
+      "__Packages.OuroborosTheme",
+      "__Packages.OuroborosSystemMaskMessage63",
+      "__Packages.OuroborosConceptSystem62",
+      "__Packages.OuroborosSurfaceLightDataR28",
+      "__Packages.OuroborosTitleArtwork75",
+      "__Packages.OuroborosSurfaceOutlines64",
+      "__Packages.OuroborosR82ArtMetadata",
+      "__Packages.OuroborosArtMetadata82",
+      "__Packages.OuroborosSystemMaskStats63",
+      "__Packages.OuroborosMainLayout61",
+      "__Packages.OuroborosEngravedLabels",
+      "__Packages.OuroborosSystemChrome82",
+      "__Packages.OuroborosThemeAssets",
+      "__Packages.OuroborosTypographyR38",
+      "__Packages.OuroborosReferenceEdges64",
+      "__Packages.OuroborosSystemMaskSystem63",
+      "__Packages.OuroborosSystemMaskMain63",
+      "__Packages.OuroborosLoadingRevealR42",
+      "__Packages.OuroborosConceptArt62",
+      "__Packages.OuroborosMainMenu",
+      "__Packages.OuroborosQuestNotifications",
+      "__Packages.OuroborosTitleCues",
+      "__Packages.OuroborosOriginal81",
+      "__Packages.OuroborosSystemMaskLoading63",
+      "__Packages.OuroborosOuterFrame79",
+      "__Packages.OuroborosButtonSounds",
+      "__Packages.OuroborosSystemGlyphs63",
+      "__Packages.OuroborosSurfaceLightR28"
+    ]
+  },
+  "portableNativePassed": 48,
+  "nativeNotRun": [
+    {
+      "name": "OuroborosBackdropTests",
+      "reason": "imgui.h dependency unavailable"
+    },
+    {
+      "name": "OuroborosJournalShaderTests",
+      "reason": "Windows d3dcompiler.h dependency unavailable"
+    }
+  ],
+  "packageRegressions": {
+    "tests": 59,
+    "passed": 57,
+    "failed": 0,
+    "skipped": 2
+  },
+  "installerCombinationsVerified": 576,
+  "requiredInputs": 772,
+  "requiredInputsPresent": 764,
+  "pendingWindowsOutputs": [
+    "skse/plugins/gridinventory_fonts/skyrim_ui.ttf",
+    "skse/plugins/gridinventory_fonts/skyrim_ui_bold.ttf",
+    "skse/plugins/gridinventory.dll",
+    "interface/ouroboros/dragon_script.swf",
+    "skse/plugins/ouroboroshud.dll",
+    "prismaui/views/ouroboroshud/assets/skyrim_ui.ttf",
+    "prismaui/views/ouroboroshud/assets/skyrim_ui_bold.ttf",
+    "skse/plugins/ouroborosdialogue.dll"
+  ],
+  "standalonePreviewScriptsParsed": 102,
+  "embeddedScriptsParsedPerEdition": [
+    89,
+    89
+  ],
+  "staticSourceMenusReviewed": [
+    "inventory",
+    "magic",
+    "journal",
+    "system",
+    "stats"
+  ],
+  "retiredPathsAbsent": 491,
+  "windowsDllBuilt": false,
+  "browserRendered": false,
+  "skyrimTested": false,
+  "evidence": [
+    "docs/qa-r82/delivery-validation-summary.json",
+    "docs/qa-r82/native-theme-build.json",
+    "docs/qa-r82/portable-regressions.json",
+    "docs/qa-r82/preview-script-checks.json",
+    "docs/qa-r82/world-layout-validation.json",
+    "docs/qa-r82-render/review-r82.json"
+  ]
+}

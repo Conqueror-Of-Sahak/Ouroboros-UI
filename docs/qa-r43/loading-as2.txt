@@ -1,0 +1,22 @@
+{
+  "revision": "R43",
+  "execution": "Actual shipped AS2 methods through the existing project display-list harness",
+  "passed": 10,
+  "failed": 0,
+  "checks": [
+    "layout settles before content masks; water and native indicator stay outside",
+    "literal 1075ms headers, 1075ms lore, and full1075ms frame fog",
+    "frame phase is spatial fog with solid source pixels, never a whole-frame opacity fade",
+    "completed notes and other frames stay fully visible outside caustic light",
+    "quintic full-duration progress is shared by content and frame masks",
+    "original native frame callbacks run and asynchronous glints cannot bypass the masks",
+    "reset immediately masks every reused frame and glint before another advance",
+    "hidden entry remains pending and begins at zero when visible",
+    "real loading completion remains immediate and removes frame/content masks",
+    "separate backdrop masks outer frame and late glints with the same progress, then stays solid"
+  ],
+  "limitations": [
+    "No AVM1 raster renderer or Skyrim engine was executed.",
+    "Windows plugin compilation is not available in this environment."
+  ]
+}

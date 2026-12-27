@@ -1,0 +1,12 @@
+UI FIX 12 - includes all earlier fixes
+
+Pause, journal, stats, system and MCM now share the inventory's
+engraved background, crimson Ouroboros frames and white Carolingia text.
+Native dark fill clips are replaced only after the texture loads.
+The supplied Ouroboros artwork is reused; no generated replacement art.
+
+Existing menu controls and True Flasks NG functionality are preserved.
+Build/cache: F:. Temporary files: D:. No FOMOD choices.
+
+Controller compiled and 37 tests passed. Desktop/phone preview checked.
+Windows build and in-game verification remain.

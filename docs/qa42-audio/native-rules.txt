@@ -1,0 +1,4 @@
+runtime/10-Ouroboros-Inventory/Sound/FX/OuroborosUI/Buttons/default.wav: 1.0135 seconds
+runtime/10-Ouroboros-Inventory/Sound/FX/OuroborosUI/Events/load_save.wav: 6.7735 seconds
+runtime/10-Ouroboros-Inventory/Music/OuroborosUI/main_menu.wav: 118.773 seconds
+WAV bounds, metadata, cue safety, duplicate clicks, menu lifecycle and load cancellation passed

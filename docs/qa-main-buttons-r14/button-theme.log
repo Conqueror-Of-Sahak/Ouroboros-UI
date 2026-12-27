@@ -1,0 +1,10 @@
+✔ R14 embedded canopy buttons retain native theme focus and avoid legacy art reload (false) (8.411572ms)
+✔ R14 embedded canopy buttons retain native theme focus and avoid legacy art reload (true) (3.977675ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 105.834139

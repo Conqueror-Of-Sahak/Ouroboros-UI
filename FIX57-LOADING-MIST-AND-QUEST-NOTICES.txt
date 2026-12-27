@@ -1,0 +1,32 @@
+OUROBOROS UI - FIX 57
+
+LOADING INDICATOR
+The existing painted hand and sword stay raised at every frame. No rising,
+lowering, rotation or water-base movement. Two translucent mist layers drift
+left/right just above the water, with two faint expanding/fading ripple rings.
+The whole indicator is 50 percent of the previous width and height, anchored
+in the bottom-right with a 16px logical margin inside the native safe area.
+The original images are reused without stretching or replacing the artwork.
+Native animation uses a 12-second SWF timeline, with no per-frame asset loads.
+
+QUEST NOTICES
+The status (Completed or Started) is the larger centered heading. The full
+quest name appears centered underneath. The joining colon is removed;
+punctuation belonging to an actual quest name is preserved. Existing emblems,
+compact placement, native sounds, queue and completion callbacks remain.
+Native animated letter objects retain their timelines; their visible sentence
+is replaced by two passive text fields that follow the native fade.
+
+INSTALL
+For an existing complete Fix56 source folder, extract the Fix56-to-Fix57
+update ZIP beside Ouroboros_UI_SC4_Full_Source and allow overwriting. Then run
+RUN-ME.bat and install the rebuilt dist\Ouroboros_UI_PC_FOMOD.zip with MO2.
+Alternatively extract all three current full-source ZIPs together and build.
+These are source packages, not ready-built SKSE DLLs.
+
+VALIDATION
+Both complete previews checked at three resolutions, all sample quest names
+and both statuses. Loading animation checked at six times including the wrap.
+Compiled loading movies retain all native actions and every existing symbol
+except the indicator timeline and its default placement. Native XP remains
+unchanged. Game themes compiled for both materials. Live Skyrim was unavailable.

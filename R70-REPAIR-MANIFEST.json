@@ -1,0 +1,981 @@
+{
+  "revision": "R70",
+  "status": "source repair candidate",
+  "baseline": "R68.1 complete source",
+  "previewInputs": [
+    "PC-Preview/caustics-r37.js",
+    "PC-Preview/compass-r30.js",
+    "PC-Preview/concept-art-r62.js",
+    "PC-Preview/concept-system-r62.css",
+    "PC-Preview/concept-system-r62.js",
+    "PC-Preview/concept-tooltip-r63.js",
+    "PC-Preview/concept-world-r62.css",
+    "PC-Preview/concept-world-r62.js",
+    "PC-Preview/edge-review-r64.js",
+    "PC-Preview/fix42-quests.js",
+    "PC-Preview/fix61-preview-launch.js",
+    "PC-Preview/item-model-bridge.js",
+    "PC-Preview/load-portal-r51.js",
+    "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/modern-dialogue.css"
+  ],
+  "windowsNativeBuild": false,
+  "skyrimVerified": false,
+  "browserRendered": false,
+  "changedFiles": [
+    {
+      "path": "BUILD-AIO.bat",
+      "status": "modified",
+      "baselineSha256": "9f6be56f5188279bfd5b3b0a8f3e5bf251a0fac43d4f5091593137d0251af5e9",
+      "sha256": "f8ff181263104723b4c3e3fbe3e76e74362be8dd815b804e38bb17b756b1b67e",
+      "bytes": 4719
+    },
+    {
+      "path": "Build-AIO.ps1",
+      "status": "modified",
+      "baselineSha256": "cdd0f19f95e70dcaa0c81247b0cff17d15b35c1bc194afb943157e3dee95043f",
+      "sha256": "e6989387aa3d98022941160266b7e89c04f776bd61c423d9850a30f33916e8e3",
+      "bytes": 18696
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Crimson_Fix62_PC_Preview.html",
+      "status": "modified",
+      "baselineSha256": "b69fbcb28abdf1f405fe94876f67f13b618dc8325557d25700d0ca586aacdd65",
+      "sha256": "546a1e341600723ed66b6a151926519eab155f1c0616f74c1d423e381d0f696b",
+      "bytes": 8344432
+    },
+    {
+      "path": "PC-Preview/Ouroboros_Silver_Fix62_PC_Preview.html",
+      "status": "modified",
+      "baselineSha256": "1c195e750361d4a102ac739a078a0c50e0cfe3d527184de5a3818a7de52e77f7",
+      "sha256": "58aa6ac0a0d664179ca9bd9ce0a148f0493646737d707de89576a756c4407123",
+      "bytes": 8784846
+    },
+    {
+      "path": "PC-Preview/START.html",
+      "status": "modified",
+      "baselineSha256": "1380c9439cd75c021eb2004489bfdc0aed4bfae32ca0700caa030789916163e3",
+      "sha256": "04263b23a19e645608d1467715db0aa8d503243a3e3f5933a2035de1f9909272",
+      "bytes": 3079
+    },
+    {
+      "path": "PC-Preview/caustics-r37.js",
+      "status": "modified",
+      "baselineSha256": "f594bb4461e5e1210dce585a5a62e6a1f4e35a406e4c7c893decb5e9ffc2f2e5",
+      "sha256": "a83a0a67666812aae4dc6e7a4e99592ffaa63f69ce9a8bc887518c1752c2721a",
+      "bytes": 12417
+    },
+    {
+      "path": "PC-Preview/compass-r30.js",
+      "status": "modified",
+      "baselineSha256": "c3d5dab5f4672300dbf395849c08f09d152b5c8f20b45bae6ba318aa16fe20c7",
+      "sha256": "1f4c63bdd857c77bd5e71d23673b7a70d084ed3b0f1b3ccb4c35a75488f247ba",
+      "bytes": 2688
+    },
+    {
+      "path": "PC-Preview/concept-art-r62.js",
+      "status": "modified",
+      "baselineSha256": "541b674b7d7eaa34036f403f4a7f5b023db4b86e1640e56aebd557cc2ababd61",
+      "sha256": "05d121fc1475a74af97bec8c7e2c3a399059df22f7e2d959698841cf3212c5d1",
+      "bytes": 138678
+    },
+    {
+      "path": "PC-Preview/concept-system-r62.css",
+      "status": "modified",
+      "baselineSha256": "2f6dd53df2eaf06ff764731d05182fb5481faf9f205175d48dbeb7e2b5936d95",
+      "sha256": "b7c46bc2a95fe7606a206ddcb01f4a058a69e76bbba1db3d9f4b1dbe98777e1a",
+      "bytes": 60514
+    },
+    {
+      "path": "PC-Preview/concept-system-r62.js",
+      "status": "modified",
+      "baselineSha256": "df3c9e073d7a4992d907d778e37a58aa727b043a392c3350d32af1f83f72eec0",
+      "sha256": "2f2d614c3f416b809cfedc0c30662fc7f7467cbca90fa70d00e69695d416cc61",
+      "bytes": 251027
+    },
+    {
+      "path": "PC-Preview/concept-tooltip-r63.js",
+      "status": "modified",
+      "baselineSha256": "b99f0070f50ae0789f9de8a98071d96dac77463bf6ef7cd1ea76488383cf7534",
+      "sha256": "89ea7e410d936c5a1cfc6503273bccb9ed0ee1c870c036d2c10a6b7f7692b020",
+      "bytes": 174255
+    },
+    {
+      "path": "PC-Preview/concept-world-r62.css",
+      "status": "modified",
+      "baselineSha256": "8beebeb1cd7287eac299547c1c226d1f314a4cb5202ff3bb1391d03cd0e4e5d0",
+      "sha256": "64896413634f0d0130bae4c1719eb45045cdc9f7e7073caf04441a9ec0e0746c",
+      "bytes": 9947
+    },
+    {
+      "path": "PC-Preview/concept-world-r62.js",
+      "status": "modified",
+      "baselineSha256": "50b9a42c353371368acf3dfa30b966dd03356a72a94e85745d02df6ea8920cdc",
+      "sha256": "ac05a996d0673c81b3c6d8927db15bffdc7e58894cf40ba7d3bb23597983a660",
+      "bytes": 100308
+    },
+    {
+      "path": "PC-Preview/edge-review-r64.js",
+      "status": "modified",
+      "baselineSha256": "5266a438184b4fe76457249bcda3905f69e8d85ffc8e503f9f2ac9b13c8b4808",
+      "sha256": "af3a553bf6c21c582d2f26d185704889aceb1557e6b62db42c610a2456f56f21",
+      "bytes": 2861
+    },
+    {
+      "path": "PC-Preview/fix42-quests.js",
+      "status": "modified",
+      "baselineSha256": "72878e8b4f3db703b42f1365e3ad0e1301f1451b7de24cb30c6b3834bb82d524",
+      "sha256": "a083743deeecfde1e80636ef1286f69f0b473eb543c95a754c2af41e16e9f058",
+      "bytes": 8202
+    },
+    {
+      "path": "PC-Preview/fix61-preview-launch.js",
+      "status": "modified",
+      "baselineSha256": "3e24d3f7f7980c22793ff74ee72d809fa62f74c22d7f0ebcc63f846eb633b46d",
+      "sha256": "7d9c46e8bfb7a5d6939ce52f37ae5b10e4f1c1bd9dc390e82d6fdd490d760781",
+      "bytes": 3615
+    },
+    {
+      "path": "PC-Preview/item-model-bridge.js",
+      "status": "modified",
+      "baselineSha256": "fc32cbbb34bea103a9524b6d9a0ba8a31873ffde62d1ddbcedd39e5e2ed45eaf",
+      "sha256": "4555e449294413215acd8862f478f32fcc958e3c10d2ea6fbbaa51110619ed2f",
+      "bytes": 3020
+    },
+    {
+      "path": "PC-Preview/load-portal-r51.js",
+      "status": "modified",
+      "baselineSha256": "5eeba808a5f5d7abcd60fcdda8a1d4da2bb642a499a11edab8cef8b16cdcdbec",
+      "sha256": "9d2f0f11b2ea5581ae7d26c70e6d15526611a5a5dff6188e1034d880086a8a01",
+      "bytes": 12656
+    },
+    {
+      "path": "README-R70.md",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "435599b3c4a6ff925314ecc86a7e6ec4b5bfcecac6afce34bc9b980ca49d4350",
+      "bytes": 4425
+    },
+    {
+      "path": "README.md",
+      "status": "modified",
+      "baselineSha256": "5656103cd5e414c494afee32516804dde21d86d7b546c0637a73a05bd4d6125e",
+      "sha256": "e857d5450e9eca0814215adadf25337cdac4a1baac8497601419732779f029eb",
+      "bytes": 9201
+    },
+    {
+      "path": "README.txt",
+      "status": "modified",
+      "baselineSha256": "ddc067d4ec922b20b82cd7e8b7e68f27e440d2f2da2b3279648f217f61b4058f",
+      "sha256": "14f0dd3483e855ab9f4ccd5a77f4a4fc9fef243487438e7f0e8b1be476e8855b",
+      "bytes": 4212
+    },
+    {
+      "path": "READ_ME_FIRST.txt",
+      "status": "modified",
+      "baselineSha256": "cc5329b9d1c30e70230db75367d97b08e689bb8b8edbd09e9d55b6a70cf70bf8",
+      "sha256": "fc87e70dad41e7b39bfaf89bc1e22860144ad4d1c13c0cd9d6e95f3e1585a407",
+      "bytes": 459
+    },
+    {
+      "path": "RUN-ME.bat",
+      "status": "modified",
+      "baselineSha256": "e17aaf0a6f440b9af148e63fa0af2a6073ca22c80466cb26d1125b9535ab3aea",
+      "sha256": "b4ec5b5df41eb55730ec91591b67471c559032f27ba4149b658707b19dc95a2f",
+      "bytes": 1650
+    },
+    {
+      "path": "START-HERE.txt",
+      "status": "modified",
+      "baselineSha256": "8deb7614655439aca4ec4b2ae602d421738e491c9c16dd108c2c8a23e939c835",
+      "sha256": "fc87e70dad41e7b39bfaf89bc1e22860144ad4d1c13c0cd9d6e95f3e1585a407",
+      "bytes": 459
+    },
+    {
+      "path": "authoring/build_compass_r70.py",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "5f4f437690698022e2fbca0aa2399f0e035bd7a4dabc0c8b61d1d85014ecf783",
+      "bytes": 1118
+    },
+    {
+      "path": "authoring/build_intro_r70.py",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "b5af28fa74403dee52aced777013ab345e9ebf17e61cc266ccbd8ba2170425e7",
+      "bytes": 4476
+    },
+    {
+      "path": "authoring/build_reference_navigation_r63.py",
+      "status": "modified",
+      "baselineSha256": "df39ddd6efd8468e7c69b7067fa6c47ebd96394e4fb26c0b173b4d4e95434105",
+      "sha256": "eb82a7f5ef62cf304f5e5da927e8ffc99fd86a6f31621ee5b357520812fbd5ba",
+      "bytes": 17715
+    },
+    {
+      "path": "authoring/build_repair_r30.py",
+      "status": "modified",
+      "baselineSha256": "616204d284744fa1d9a23868e652f1e5714989838ae7284c90df299a802df055",
+      "sha256": "2ed6104af5aa4aced6c86b6f74a446d546749513aa017458d715ecf666bd1fe6",
+      "bytes": 3242
+    },
+    {
+      "path": "authoring/build_repair_r70.py",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "c69461db0e8c452eaf5498bed1dc039e8a39853c87e6e9b0a1a679fc7963b9ff",
+      "bytes": 2929
+    },
+    {
+      "path": "authoring/reference-navigation-r63.json",
+      "status": "modified",
+      "baselineSha256": "ee1aab943aff71194de3d4c43a6776aceeebf9c420e45efb51a771d92c799af3",
+      "sha256": "dfdbd910a980d573977ac5be57508d2b51fa42f55d9b45620aa4ba09607bba89",
+      "bytes": 572854
+    },
+    {
+      "path": "authoring/reference_menu_edges_r64.py",
+      "status": "modified",
+      "baselineSha256": "5b0b691d91fe17d61df78653741828eeef45e22c89dacf39d85d3ca64e1e30fd",
+      "sha256": "a4e067f854c38296d363188dcb62b40063af657ced8ccd37f1c0b1a578e219d6",
+      "bytes": 4351
+    },
+    {
+      "path": "authoring/restore_water_r70.py",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "554baf066b1426bd582b01cadfcc6c371565922c17b1a4b3d49ec411fadb6327",
+      "bytes": 7563
+    },
+    {
+      "path": "authoring/sync_repair_r70.py",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "6f443593656342c5cd83ee2bead069dc2b8bfe964c66d069bae6f22f62710fc6",
+      "bytes": 4700
+    },
+    {
+      "path": "authoring/theme/OuroborosBookCoverLoading.as",
+      "status": "modified",
+      "baselineSha256": "ca969383a308444bc6caa5facdf05345940ae11fa4a3dfe77ecc7f3fe0d9b1a8",
+      "sha256": "06700129fb93a3fbd14518523eecc49a9d46f9919b658d478104ac2563beaf8c",
+      "bytes": 984
+    },
+    {
+      "path": "authoring/theme/OuroborosCausticsMovie37.as",
+      "status": "modified",
+      "baselineSha256": "0b8068f46ae2ef2a5089a28fe7fceeb35de4ae7b2e1753dcbad594b8e8d00959",
+      "sha256": "d4d113399277d7d2d2fc8b58d7b36e7d6a7a3061ef630a98b04f42facd6fdb63",
+      "bytes": 4949
+    },
+    {
+      "path": "authoring/theme/OuroborosConceptBackdrop62.as",
+      "status": "modified",
+      "baselineSha256": "842cdecabdc39380699e0c83d17343bef130f133cca5b7c7ff1579f6afd39aa4",
+      "sha256": "89a1b976e087e68a0eb2005738dd401d6728705513f5b2d980fab5f4fb6e7d9e",
+      "bytes": 1278
+    },
+    {
+      "path": "authoring/theme/OuroborosConceptSystem62.as",
+      "status": "modified",
+      "baselineSha256": "f0a01f9222b59fa7106f729cc5ff91e14aacc876c4f4c07c1a7a4e5ecdf376a2",
+      "sha256": "61d3a6ad6ab3389b200034acf1a68cda5d4a31ffe36b83d7d9b8533e2146a84a",
+      "bytes": 30727
+    },
+    {
+      "path": "authoring/theme/OuroborosConceptWorld62.as",
+      "status": "modified",
+      "baselineSha256": "12afb3f871d71ee53af43f27615041316aeaa9dec64ef6076ac13584224a5411",
+      "sha256": "eaab9413cb2ed1863a22b984a1c93e4384a53d290d0cdc32d609e6fbdbd71b13",
+      "bytes": 19945
+    },
+    {
+      "path": "authoring/theme/OuroborosLoadingLayout61.as",
+      "status": "modified",
+      "baselineSha256": "2c688999f675fd5c72752d5782cb609c2ea8ae00deeb6c15422c9dfeb5e82ecd",
+      "sha256": "3581c08e758a4ff13dba9a54ca6c7195f73c2a90589635c02119f39e4414a2ae",
+      "bytes": 11632
+    },
+    {
+      "path": "authoring/theme/OuroborosMainLayout61.as",
+      "status": "modified",
+      "baselineSha256": "bee3cd1a2ad1e0d0d37becf7a674eae90e606357a20db97745f00c90b1840102",
+      "sha256": "fa214f812293fc886187dc19cca88d72563d7936f7d3a1ff67fb5c6e0c3cfb82",
+      "bytes": 20985
+    },
+    {
+      "path": "authoring/theme/OuroborosQuestTracking.as",
+      "status": "modified",
+      "baselineSha256": "8d7aa15c73588551219461d88730838b7ab8415df4b1567ad9f9c6f31ac74e8e",
+      "sha256": "4b5f3708bfdd0b2022956119522bd392c4881723729a77b29fd97b44cbc70fa3",
+      "bytes": 12263
+    },
+    {
+      "path": "authoring/theme/OuroborosReferenceEdges64.as",
+      "status": "modified",
+      "baselineSha256": "0c308e98f3bed67d9a1a50d28bfae8cd75bf85067c316c8c9269b228f256564a",
+      "sha256": "d35d08c922a0c29932bfcf9fb3359c2489c972175c652031f5cc958f11deee60",
+      "bytes": 7788
+    },
+    {
+      "path": "authoring/theme/OuroborosTheme.as",
+      "status": "modified",
+      "baselineSha256": "3053332843394a90b6c42886cd37dcc386b538270081e5131c7f2b163628ca0a",
+      "sha256": "f471edbb3e6bec2f9ebcfee8533739fa388afaf560aa2e4dbc7c4cdba7f3541a",
+      "bytes": 61089
+    },
+    {
+      "path": "authoring/theme/OuroborosThemeLive.as",
+      "status": "modified",
+      "baselineSha256": "360c692e51412ae20ce94ab3dbd32cde5e127aad3382b9d939c8db6654410460",
+      "sha256": "15059cfce3efa9d75f82aed91d656c54267a761e05fde1a1609b53ec7b0ed337",
+      "bytes": 41067
+    },
+    {
+      "path": "authoring/theme/OuroborosTitleScreen.as",
+      "status": "modified",
+      "baselineSha256": "9326347654e2395cad308e8c28209dc428b9148855e04b21daa239303cd78ae6",
+      "sha256": "b262edfc7cd5eaa9e4aa9b620bfccdad100246e156e454bd6f6c2f5b48de2eef",
+      "bytes": 13178
+    },
+    {
+      "path": "authoring/theme/OuroborosWaterRestore70.as",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "14c3b4774d5133b88459a1ef3a66f4fee6d5c5f1641daf0223240b80aaa2a20a",
+      "bytes": 1510
+    },
+    {
+      "path": "build-tools/FixedPackage.json",
+      "status": "modified",
+      "baselineSha256": "1ac84aab04b5636131759a70d6febb98353218b4b65257b4008c91cb74ce1b3a",
+      "sha256": "b866155061a8684f06100d189138162fe7cfd0a53547d66cf09cfaa10752a8d8",
+      "bytes": 121362
+    },
+    {
+      "path": "docs/qa-r70/delivery-check.json",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "e983a5568f70b5c263db22c23f6001b2d578b1e21eaee1c68d1965fa487862b2",
+      "bytes": 1363
+    },
+    {
+      "path": "docs/qa-r70/dialogue-preview-payload.json",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "6948d34e43bdfe774bd0746d41c6749ae28e3ba2ca1c41df9f025b9690bb86a4",
+      "bytes": 660
+    },
+    {
+      "path": "docs/qa-r70/hud-repairs.json",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "39a630460dff9d3b770138ffa490d772f4fe58164d1911e1e45bef0ff68adc6b",
+      "bytes": 4486
+    },
+    {
+      "path": "docs/qa-r70/integration-tests.json",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "2c270060e25f829374df3b031a95011fc475b94dcd3d2bb8f4cfc2ff85987d6d",
+      "bytes": 2202
+    },
+    {
+      "path": "docs/qa-r70/intro-art.json",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "f91c90bb676c1ce2aba365059d26bddea1d3905023d500c67f27445781be2d64",
+      "bytes": 1904
+    },
+    {
+      "path": "docs/qa-r70/intro-repairs.json",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "d36e8c363cc421a8c35e8c0d8259484a61ab171af34cda90533320829b9e89d6",
+      "bytes": 1643
+    },
+    {
+      "path": "docs/qa-r70/preservation-cpp.json",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "7dd92c6de463dd750da85f24d1a242fedf78ba9e904ed87c38b6df7e90785788",
+      "bytes": 1546
+    },
+    {
+      "path": "docs/qa-r70/preview-sync.json",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "c003690e5a8384a73c69fd55cf3cba74cb4e891bb5ae57739eff817f62486b25",
+      "bytes": 1158
+    },
+    {
+      "path": "docs/qa-r70/scaleform-build.json",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "fbe139079f1c8c9e2ef96a190aea58ed43af970be5a2e3c42a86c782d23707d3",
+      "bytes": 16997
+    },
+    {
+      "path": "docs/qa-r70/tooltip-dialogue.json",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "4d95f4ce7b779a983cd8e6f6f41bb3b5bd5bb11829bc06fc0a529f962c67055e",
+      "bytes": 3338
+    },
+    {
+      "path": "docs/qa-r70/validation-1.log",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "d6d207960c5219f444b2bcdf065ddd8d3a10d8b878d41c9d8f16ca3d4b9f6fbd",
+      "bytes": 4060
+    },
+    {
+      "path": "docs/qa-r70/validation-2.log",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "b6768c044b006dd26d6070f75310f9c97dcf56131fdf36de7c1b03c0376d4e9b",
+      "bytes": 228
+    },
+    {
+      "path": "docs/qa-r70/validation-3.log",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "b877cb7059477a5c0206d0bb1abd2ce2d0a57b16c5c7623c75f9d313e5a3d75f",
+      "bytes": 156
+    },
+    {
+      "path": "docs/qa-r70/validation-4.log",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "02e2533748f520031fb5dddddac19905c1212b4b8d2c1d60d00ce3369474d521",
+      "bytes": 271
+    },
+    {
+      "path": "docs/qa-r70/validation-5.log",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "970355cb6cd2c1bc56b2101b3b56979d058ba0e27065808049d208c678036ef2",
+      "bytes": 107
+    },
+    {
+      "path": "docs/qa-r70/validation-6.log",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "docs/qa-r70/validation-7.log",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "62a194b20da25de76ef001c4e0dd60296879e9aa7fbc60d14bd85d2aa893ccc1",
+      "bytes": 219
+    },
+    {
+      "path": "docs/qa-r70/water-restoration.json",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "2ad38d76ec298f9f2bdfb2c5b411a216bcce7925ce8eeb27388052c24dd2e408",
+      "bytes": 6470
+    },
+    {
+      "path": "docs/qa-r70-water/report.json",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "3d0d9f1c653c6d9ea5315275fe45d8d037bc4bdd3a1fd01f7319e94bc96b2d89",
+      "bytes": 2751
+    },
+    {
+      "path": "installer/fomod/ModuleConfig.xml",
+      "status": "modified",
+      "baselineSha256": "abdd30613384a952fa6d4dce7ae0cc46a4b014ac9df7257e96041a9f7f1e9de5",
+      "sha256": "8be345660b9674e09c8dc3c5cc2ac4880d37df9622962139abcc74f11b628f49",
+      "bytes": 62821
+    },
+    {
+      "path": "installer/fomod/info.xml",
+      "status": "modified",
+      "baselineSha256": "e9a2e6bb730079c8c9fb6f27cc13364ff9076aa501f2685b8f8b2b7539418cec",
+      "sha256": "1305c707d2d38ab7097365b6dd46d4c94eeae1a1188095c855512f50ce689e9c",
+      "bytes": 1562
+    },
+    {
+      "path": "installer/options/material-crimson/Interface/Ouroboros/compass_crest_r30.swf",
+      "status": "modified",
+      "baselineSha256": "6e68fa0236a130f7c1fd8d18bd3cd6436c960b105c8b580343eec03668788ba0",
+      "sha256": "94c17973496b6f8bbd6da39302bd031f3042cc42e491cbe68ae66c555893ab50",
+      "bytes": 4857111
+    },
+    {
+      "path": "installer/options/material-crimson/Interface/Ouroboros/compass_left_r30.swf",
+      "status": "modified",
+      "baselineSha256": "8a941ed767cfa91e5ccd7a490403bc2a8b4246e4fa3d4e14420961130a8bdb00",
+      "sha256": "b7eea47a3fab1c062dcee937b0c74a02d9e6cd3826604da138f4a07d6aa7721a",
+      "bytes": 4857056
+    },
+    {
+      "path": "installer/options/material-crimson/Interface/Ouroboros/compass_rail_r30.swf",
+      "status": "modified",
+      "baselineSha256": "b1d71ebd571696c7a0d4ab333cad9f36d8dd7e92fef4792e42dbf2c0fbb0c9a6",
+      "sha256": "df590fb5186ae766ae44539fae208ac54461cc9d2974f9b9936edd2e417dc2ac",
+      "bytes": 107966
+    },
+    {
+      "path": "installer/options/material-crimson/Interface/Ouroboros/compass_right_r30.swf",
+      "status": "modified",
+      "baselineSha256": "27748bddc1108a9887e23781bdbf183507e3212d4d64a82119786d390d3c4cff",
+      "sha256": "594b4cb72a3be36004c795a570b3df06f748b967c12b984e34ef269ba2e892e8",
+      "bytes": 4857056
+    },
+    {
+      "path": "installer/options/material-crimson/Interface/Ouroboros/intro_brand_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "aa79f7a7d44fb525176c92285e2be5d6269e8dd7d723e8ea8a25886e7362d8b5",
+      "bytes": 3598532
+    },
+    {
+      "path": "installer/options/material-crimson/Interface/Ouroboros/intro_title_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "9269a99e87a4191e497ea5b83429209c20d2ef5bdad7b1eefc0eed040c03c7c0",
+      "bytes": 3598532
+    },
+    {
+      "path": "installer/options/material-crimson/Interface/Ouroboros/loading_backdrop_r7.swf",
+      "status": "modified",
+      "baselineSha256": "6b75a75dfe8fb6aa9fc8b2524f558c7ff51a4da773ad9bb346d543dd6d1240d7",
+      "sha256": "1ed2ec6dc2eba570d6df412d10b25018681182012ed5f695031e751c20d38ffd",
+      "bytes": 514
+    },
+    {
+      "path": "installer/options/material-crimson/Interface/Ouroboros/ouroboros_theme.swf",
+      "status": "modified",
+      "baselineSha256": "f3b15672260313bd5bbefe79608674a66c5d5d87b031c52af3c8466de545eb96",
+      "sha256": "51f9fe9950be390629febd7c561845b3d310a0b5b6e2d55681ba188650c543a8",
+      "bytes": 179505
+    },
+    {
+      "path": "installer/options/material-crimson/Interface/Ouroboros/portal_intro_r49.swf",
+      "status": "modified",
+      "baselineSha256": "dec7664aeaab35e71ac0dfb8e5ff96f4daa41e41a71157fbcf4bcd3c150a72d6",
+      "sha256": "0ffcb2f48dc83229f06bea408ed8345dd3881fa11dd74bc13403bab516b257ab",
+      "bytes": 8196232
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/compass_rail_r30.swf",
+      "status": "modified",
+      "baselineSha256": "1212ed24be1cd9bb0753d09690082381cb96faabf7a504cc4d7692aa487038b6",
+      "sha256": "1709502f31db10659c51295d5c2c234faf7fac47170b6aa2e40c46b0ac6558b7",
+      "bytes": 335684
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/light_intro_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "49183987211b96956d7646d01692eced36e4eab87fbf1866542816d043c9785c",
+      "bytes": 73923
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/light_level_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "e3472ca1d122ee020c2aea3795ade901b8fcbdeb400aeb056afb44de3a7f5a14",
+      "bytes": 7896
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/light_location_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "ce3a60130f741f01692a8787180ec6ed9c5c939a935abaa13ad402e6d1074334",
+      "bytes": 10439
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/light_main_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "49183987211b96956d7646d01692eced36e4eab87fbf1866542816d043c9785c",
+      "bytes": 73923
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/light_tip_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "06f41f33d8e0716a6251934a283b1ef8c8bfd4c1aef21d1ca36c0ee866e5d3bf",
+      "bytes": 56357
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/loading_backdrop_r7.swf",
+      "status": "modified",
+      "baselineSha256": "6b75a75dfe8fb6aa9fc8b2524f558c7ff51a4da773ad9bb346d543dd6d1240d7",
+      "sha256": "1ed2ec6dc2eba570d6df412d10b25018681182012ed5f695031e751c20d38ffd",
+      "bytes": 514
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/ouroboros_theme.swf",
+      "status": "modified",
+      "baselineSha256": "f3b15672260313bd5bbefe79608674a66c5d5d87b031c52af3c8466de545eb96",
+      "sha256": "51f9fe9950be390629febd7c561845b3d310a0b5b6e2d55681ba188650c543a8",
+      "bytes": 179505
+    },
+    {
+      "path": "installer/options/material-crimson-silver/Interface/Ouroboros/water_caustics_r37.swf",
+      "status": "modified",
+      "baselineSha256": "33b51002248a6b8d9d0e63c1c1137800935f67563eeac39d7f67b6929decf5fe",
+      "sha256": "2eab47ec8702f50a897250fd654ee94da8565bd9cdca2d760a72d510d9276f11",
+      "bytes": 6124110
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/compass_crest_r30.swf",
+      "status": "modified",
+      "baselineSha256": "6eec79ff2ffc038de0421de5aaa2ace2227f7388362d7c482f56e049f5c95cee",
+      "sha256": "0361cb996e6de2e02d19e8ae597d3fb1b6a5f74e06c17a488d5311c9ab640918",
+      "bytes": 4472248
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/compass_left_r30.swf",
+      "status": "modified",
+      "baselineSha256": "6ebd09e5283cde899f083acb8ff24751062a03fb544f951cd3eebda240262ab9",
+      "sha256": "27de2db2ba2162c7c5ef3574be46990dd1c968364dac3a14590ab329e592ad55",
+      "bytes": 4472201
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/compass_rail_r30.swf",
+      "status": "modified",
+      "baselineSha256": "6598a1912a7832e798a422eb2e9244853fae9c9cc149d7b3d7a5876305030464",
+      "sha256": "e7d3c52d2d341b9ad090c96d9a0b93085dafe92008b73355e2540bbe26d99491",
+      "bytes": 275035
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/compass_right_r30.swf",
+      "status": "modified",
+      "baselineSha256": "4cc191e040b39f44b6b137108f07f07226eaa62d873ed6762bd3c8d32af11de8",
+      "sha256": "7bb024acc46a44bdb011dd26f97b6ac9409c40dfde27583fd496ce521e874968",
+      "bytes": 4472201
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/light_intro_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "49183987211b96956d7646d01692eced36e4eab87fbf1866542816d043c9785c",
+      "bytes": 73923
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/light_level_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "e3472ca1d122ee020c2aea3795ade901b8fcbdeb400aeb056afb44de3a7f5a14",
+      "bytes": 7896
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/light_location_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "ce3a60130f741f01692a8787180ec6ed9c5c939a935abaa13ad402e6d1074334",
+      "bytes": 10439
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/light_main_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "49183987211b96956d7646d01692eced36e4eab87fbf1866542816d043c9785c",
+      "bytes": 73923
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/light_tip_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "06f41f33d8e0716a6251934a283b1ef8c8bfd4c1aef21d1ca36c0ee866e5d3bf",
+      "bytes": 56357
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/loading_backdrop_r7.swf",
+      "status": "modified",
+      "baselineSha256": "6b75a75dfe8fb6aa9fc8b2524f558c7ff51a4da773ad9bb346d543dd6d1240d7",
+      "sha256": "1ed2ec6dc2eba570d6df412d10b25018681182012ed5f695031e751c20d38ffd",
+      "bytes": 514
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/ouroboros_theme.swf",
+      "status": "modified",
+      "baselineSha256": "f3b15672260313bd5bbefe79608674a66c5d5d87b031c52af3c8466de545eb96",
+      "sha256": "51f9fe9950be390629febd7c561845b3d310a0b5b6e2d55681ba188650c543a8",
+      "bytes": 179505
+    },
+    {
+      "path": "installer/options/material-ultra-silver/Interface/Ouroboros/water_caustics_r37.swf",
+      "status": "modified",
+      "baselineSha256": "864d939339f8b39a8c500e06dcc7dd5fdbbc066b42fc86d0bacefa8fcca43b40",
+      "sha256": "a7a26e38115607da576f1545d106734d36081e9aa3e194058cac4d701c5f09f1",
+      "bytes": 6102925
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosItemTooltip.cpp",
+      "status": "modified",
+      "baselineSha256": "e7f5e7619b148c3410b0737624ef7cffadffcf83cef97a6a34cad588c9e677c8",
+      "sha256": "3e642d8f0fa922d2f8648c0275f60eaafa1844d98e7ce0f64cf3c71f1e4172ab",
+      "bytes": 22865
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosReferenceNavigationData63.h",
+      "status": "modified",
+      "baselineSha256": "52927682e938fe2235c95028181b6bc7da90cf8426015b624b35f0b3ef88b480",
+      "sha256": "886ecb3d9888b400860d8fc4024f05e2de6750312b8bffd3e99b7ac6249c49eb",
+      "bytes": 98492
+    },
+    {
+      "path": "native/GridInventory/src/ui/OuroborosTooltipLayout.h",
+      "status": "modified",
+      "baselineSha256": "b9d05975075f4f7d6d606b22eddd86e1fa202a0911279ed66aaab74ec2c5b1aa",
+      "sha256": "324933dfc98bcfa9e593c4672b30fce89e117e381753d72ba9a4a3ff0f9268dc",
+      "bytes": 16500
+    },
+    {
+      "path": "native/GridInventory/tests/OuroborosTooltipLayoutTests.cpp",
+      "status": "modified",
+      "baselineSha256": "2d9d2152001b6c8a5c09544df121d5655f65f2cb22f53b395d6d3e9bc8005691",
+      "sha256": "a6b8db189ecbaf17dee954938b6d99fecee6323c2c42e666a565c027db4f8793",
+      "bytes": 14993
+    },
+    {
+      "path": "native/GridInventory/tests/check_controller.py",
+      "status": "modified",
+      "baselineSha256": "d63406373091095f9e436dcaf53b8306ead43dff6133dda32ba69995488ed309",
+      "sha256": "cc787549a664b083d69f9fd8c371097faa2f9f6cec0028ee7d0c654f81aaedcc",
+      "bytes": 13624
+    },
+    {
+      "path": "native/OuroborosHUD/src/NativeCompassRules.h",
+      "status": "modified",
+      "baselineSha256": "caa8e38a8cb9a30c17f7f4fa6f182f310debc9e419b90d893b9f3db1bd9aa6c6",
+      "sha256": "f12b8ff3391140ee17a790e7e5e04a0c220c6de181eabc10ef510acc40374351",
+      "bytes": 4652
+    },
+    {
+      "path": "native/OuroborosHUD/tests/native_compass.cpp",
+      "status": "modified",
+      "baselineSha256": "bf055b7d940054712dc5be99cde7e0876428f73ec9e8d8a66ccf8e48d08ce262",
+      "sha256": "71db4c43913b774589597f4e7d12fd7ced57e53db6b44c6d7f989b46d336ab78",
+      "bytes": 3976
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r70-water/intro-response.png",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "50493d86b1bf8610d5367300c100c447f82cdc0e452324dfa1fbc5eef02f9b62",
+      "bytes": 91050
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r70-water/intro.png",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "b2cdcb4fbe48d89d273e8a1eba266fb7365d88abc00c59709d4286f2b70044e8",
+      "bytes": 72192
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r70-water/level.png",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "ce24cadfbdf3020e5e259fba7dd3541255d98dab4fc76ffb817468628c8b5606",
+      "bytes": 5373
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r70-water/location.png",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "24957748b491eeffe7190ec0a2f3fe2abcf72b27cda17fce6f9f8374cfd52c8e",
+      "bytes": 7443
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r70-water/main-response.png",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "50493d86b1bf8610d5367300c100c447f82cdc0e452324dfa1fbc5eef02f9b62",
+      "bytes": 91050
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r70-water/main.png",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "b2cdcb4fbe48d89d273e8a1eba266fb7365d88abc00c59709d4286f2b70044e8",
+      "bytes": 72192
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r70-water/tip.png",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "a6a3165add066f1e89d2da86d5155e6cfd5886af4b5210384e15492da7781dad",
+      "bytes": 52816
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book_cover_loading.swf",
+      "status": "modified",
+      "baselineSha256": "9a565ec0d3d4ea2ff2dc4eefadd447508ed1ec299567e63606df96e958a97655",
+      "sha256": "f481f756e4880e96a67e4abbdf31c4d7e6f139cff454ca3fcdaf3c44108c073e",
+      "bytes": 21095
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/compass_crest_r30.swf",
+      "status": "modified",
+      "baselineSha256": "11d79d603fd5b09077527de7f57c44f612696a8bd547a42b502824f801aec380",
+      "sha256": "5fb81f7ab4cbf10a7a0c1a483df87acaf8b212562090daf4519110be7e54db7e",
+      "bytes": 4472475
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/compass_left_r30.swf",
+      "status": "modified",
+      "baselineSha256": "2a9638346ac821c299879074253daf86578e8bd41b357cb06081078418087112",
+      "sha256": "763a130e6505ccc435c1a29a458c81ae212174969bab2b35a782436c13d1f6aa",
+      "bytes": 4472418
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/compass_rail_r30.swf",
+      "status": "modified",
+      "baselineSha256": "a0bf96ffb3272fadb24da1dc4b1fdf13bbe49ea166a6b6e317568ed1f837afa0",
+      "sha256": "18e85273582283d1cbb45e84adc7d3a8ff88de9d82c2e9d2cb95004452996323",
+      "bytes": 108637
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/compass_right_r30.swf",
+      "status": "modified",
+      "baselineSha256": "7993bd97ff99c2035a50b5578db4628b0697075011bd849feeaae8b2d4fcae89",
+      "sha256": "71324e35bb1362b7f7ec05c7b6c44d17cbdeb7e274aacdfc34101a7f8b107f07",
+      "bytes": 4472418
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/intro_brand_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "aa79f7a7d44fb525176c92285e2be5d6269e8dd7d723e8ea8a25886e7362d8b5",
+      "bytes": 3598532
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/intro_title_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "9269a99e87a4191e497ea5b83429209c20d2ef5bdad7b1eefc0eed040c03c7c0",
+      "bytes": 3598532
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_intro_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "49183987211b96956d7646d01692eced36e4eab87fbf1866542816d043c9785c",
+      "bytes": 73923
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_level_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "e3472ca1d122ee020c2aea3795ade901b8fcbdeb400aeb056afb44de3a7f5a14",
+      "bytes": 7896
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_location_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "ce3a60130f741f01692a8787180ec6ed9c5c939a935abaa13ad402e6d1074334",
+      "bytes": 10439
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_main_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "49183987211b96956d7646d01692eced36e4eab87fbf1866542816d043c9785c",
+      "bytes": 73923
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/light_tip_r70.swf",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "06f41f33d8e0716a6251934a283b1ef8c8bfd4c1aef21d1ca36c0ee866e5d3bf",
+      "bytes": 56357
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf",
+      "status": "modified",
+      "baselineSha256": "f3b15672260313bd5bbefe79608674a66c5d5d87b031c52af3c8466de545eb96",
+      "sha256": "51f9fe9950be390629febd7c561845b3d310a0b5b6e2d55681ba188650c543a8",
+      "bytes": 179505
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/portal_intro_r49.swf",
+      "status": "modified",
+      "baselineSha256": "a0640b099a5e15f7c5ef3b7d09de306cbf7d10e48b4a309d040a9132c6bf3acb",
+      "sha256": "0ffcb2f48dc83229f06bea408ed8345dd3881fa11dd74bc13403bab516b257ab",
+      "bytes": 8196232
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/water_caustics_r37.swf",
+      "status": "modified",
+      "baselineSha256": "935033c48d4d6f04adbf5234fac57083b316abc41baaa9e7bf8214403604d279",
+      "sha256": "debbb66fd629397887b0df57615329be628ed4b99096363b80f86ac8a32ecb6e",
+      "bytes": 6124108
+    },
+    {
+      "path": "runtime/30-Loading-Menu/Interface/Ouroboros/loading_backdrop_r7.swf",
+      "status": "modified",
+      "baselineSha256": "6b75a75dfe8fb6aa9fc8b2524f558c7ff51a4da773ad9bb346d543dd6d1240d7",
+      "sha256": "1ed2ec6dc2eba570d6df412d10b25018681182012ed5f695031e751c20d38ffd",
+      "bytes": 514
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/modern-dialogue.css",
+      "status": "modified",
+      "baselineSha256": "d2f5a1377e5291c4b6cbd9a995fd6332e10e7a217517affba379db9f4dbf4b86",
+      "sha256": "53874a077a4fb738a1b9795d62fcfafa31d1c03492d8748641f65c4e6cbda1db",
+      "bytes": 4228
+    },
+    {
+      "path": "tests/caustics-r40.as2.cjs",
+      "status": "modified",
+      "baselineSha256": "11fc81c23f08e7b2de103a605646ea93a48443d3fc937a11bcbeb3a9cc6d4e7c",
+      "sha256": "c096697fe31b4cf9ccb8c5f9d0fea7a4404822525321a4c89b6c3a1f7cc74261",
+      "bytes": 6109
+    },
+    {
+      "path": "tests/check_header_corners_r70.py",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "afa30a5f388aa59a67dbb7982a4b4fd817935dfd648c2d5aa3aa0c097e9dec20",
+      "bytes": 3615
+    },
+    {
+      "path": "tests/hud-readability-r70.test.cjs",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "2f5ace9ebe66f0399714123b7c69aac0279be8787266b6ea3c17ccc6165051d0",
+      "bytes": 3499
+    },
+    {
+      "path": "tests/system_layout_r70.cjs",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "a872a51285940bf2b5b1c60beb4cecced2cae8972ff3fef20c86a2d22b3bfc01",
+      "bytes": 9204
+    },
+    {
+      "path": "tests/verify_r70_delivery.py",
+      "status": "new",
+      "baselineSha256": null,
+      "sha256": "c048302866c12f2d6eee72e0f864be464702768d76d0806d27e29834f9abfc04",
+      "bytes": 4850
+    }
+  ],
+  "originalFilesMissing": [],
+  "originalFileCount": 6638,
+  "nativeHudChanges": [
+    "native/OuroborosHUD/src/NativeCompassRules.h",
+    "native/OuroborosHUD/tests/native_compass.cpp"
+  ],
+  "productionPotionHudUnchanged": true,
+  "verificationReports": [
+    "docs/qa-r70/delivery-check.json",
+    "docs/qa-r70/integration-tests.json",
+    "docs/qa-r70/preservation-cpp.json",
+    "docs/qa-r70/scaleform-build.json",
+    "docs/qa-r70/tooltip-dialogue.json",
+    "docs/qa-r70/hud-repairs.json",
+    "docs/qa-r70/water-restoration.json",
+    "docs/qa-r70/intro-repairs.json"
+  ]
+}

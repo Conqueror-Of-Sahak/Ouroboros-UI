@@ -1,0 +1,50 @@
+OUROBOROS UI - FIX 55 - MENU CLEARANCE AND BACKGROUND
+
+CURRENT CHANGES
+- Hover/focus/selection outlines sit inside the existing carved button frames.
+  Main menu, journal tabs and native Inventory/Magic engraved tabs agree.
+- Quest announcements fit a smaller 440 x 80 reference-stage area, clear of
+  the Orb potion rack and Crystal Bars housing. Native letters, queue, sounds
+  and completion callbacks remain in use; other announcements retain placement.
+- Dialogue Select/Exit prompts are centred below the choice frame, with taller
+  plaques and centred glyph/text. Native Exit input moves with its visible label.
+- Background transparency choices are 10, 15, 20, 25 and 30 percent; default 10.
+  Legacy settings above the range clamp to 30 percent. Text and frames stay opaque.
+- Main-menu artwork uses the supplied Skyrim wallpaper edited with image_gen.
+  Its single emblem sits above the load panel. The old frieze, title text and
+  separate logo are removed from the live main menu. Both mist layers still move.
+- System has no separate right-hand box, matching Journal and General Stats.
+- Journal/Stats preview scrollbars are restored to a clear inner gutter and
+  stay visible on short lists. Native scrollbar discovery includes casing variants;
+  original native wheel, drag and keyboard ownership remains intact.
+- Loading level/location book fills meet the inner frame edge. XP progress,
+  native location alignment and the existing sword/water animation remain.
+
+BACKGROUND RESOLUTION LIMIT
+The image generator returned 1672 x 941 pixels despite a 3840 x 2160 request.
+The replacement is integrated, but the requested true higher-resolution output
+has NOT been achieved. Original 1920 x 1080 source and both prompts are retained
+under authoring/approved-art-source; see background-v055-provenance.json.
+
+INSTALL / BUILD
+For an existing complete Fix54 source folder, extract the Fix54-to-Fix55 update
+into its parent and allow matching files to be replaced. Do not install this
+source update as an MO2 mod. For a fresh source folder, extract ALL THREE current
+full-source ZIPs into the SAME folder; do not mix versions.
+Run RUN-ME.bat to rebuild the native renderer and package the new menu movies.
+After SUCCESS, install dist\Ouroboros_UI_PC_FOMOD.zip in MO2. Select your material,
+HUD layout, artwork and transparency. Restart Skyrim after reinstalling.
+
+VALIDATION
+231 JavaScript/controller/HUD tests passed. Installer tests: 19 passed, two
+Windows PowerShell checks skipped. All 480 real installer combinations validate.
+The complete native raster translation unit compiled against real ImGui 1.92.8
+headers. Geometry checks verified 10,920 proportional crop rectangles and 20
+engraved-button sizes. Both full previews passed interaction/clearance checks
+at 1280, 1600 and 2560 viewport widths, using mouse and keyboard/gamepad prompts.
+Both materials' AS2 themes, selectors, main-menu and loading movies were built.
+The Windows SKSE DLL build and in-game Skyrim verification remain unperformed.
+
+All Fix54 source files are retained. Existing custom fonts, original quest
+ornament contours, brighter quest borders, compact journal cards, Orb quest
+placement and calmer Magicka/Stamina glow remain. See docs/qa-fix55.

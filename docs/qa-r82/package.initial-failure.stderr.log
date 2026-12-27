@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/tmp/ouroboros-r82-dd0598cc2770/Ouroboros_UI_R82/build-tools/validate_package.py", line 299, in validate
+    check(artwork['passed'], 'R81 artwork gate: ' + '; '.join(artwork['errors']))
+  File "/tmp/ouroboros-r82-dd0598cc2770/Ouroboros_UI_R82/build-tools/validate_package.py", line 37, in check
+    raise AssertionError(message)
+AssertionError: R81 artwork gate: Retired artwork returned under this name: installer/fomod/images/fix62/crimson/material-crimson.png; Retired artwork returned under this name: installer/fomod/images/fix62/ultra-silver/material-ultra-silver.png; Retired artwork returned under this name: installer/fomod/images/fix62/ultra-silver/time-live.png; Retired artwork returned under this name: installer/fomod/images/fix62/ultra-silver/time-paused.png

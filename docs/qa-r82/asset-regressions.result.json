@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "tests/r81-assets.test.py",
+    "-v"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 0.112,
+  "stdoutLog": "docs/qa-r82/asset-regressions.stdout.log",
+  "stderrLog": "docs/qa-r82/asset-regressions.stderr.log"
+}

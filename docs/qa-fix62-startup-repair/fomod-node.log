@@ -1,0 +1,26 @@
+✔ the shipped builder and launcher accept the same version as the actual runtime manifest (2.450772ms)
+✔ each FOMOD layout installs matching passive Scaleform metadata, independent of both materials (2.747948ms)
+✔ FOMOD installs bars + dragon + crimson independently (6.67318ms)
+✔ FOMOD installs bars + dragon + crimson-silver independently (7.246486ms)
+✔ FOMOD installs bars + paladin + crimson independently (5.4386ms)
+✔ FOMOD installs bars + paladin + crimson-silver independently (5.61117ms)
+✔ FOMOD installs bars + kawa + crimson independently (11.130783ms)
+✔ FOMOD installs bars + kawa + crimson-silver independently (10.810305ms)
+✔ FOMOD installs orb + dragon + crimson independently (7.033291ms)
+✔ FOMOD installs orb + dragon + crimson-silver independently (13.731269ms)
+✔ FOMOD installs orb + paladin + crimson independently (15.399355ms)
+✔ FOMOD installs orb + paladin + crimson-silver independently (11.744263ms)
+✔ FOMOD installs orb + kawa + crimson independently (12.197706ms)
+✔ FOMOD installs orb + kawa + crimson-silver independently (11.648841ms)
+✔ base settings retain the recommended bars + dragon + crimson defaults (2.701088ms)
+✔ reselecting layout preserves the selected artwork (1.514335ms)
+✔ reselecting artwork preserves the selected layout (1.473994ms)
+✔ reselecting material preserves both HUD choices and custom settings (1.388456ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 271.229499

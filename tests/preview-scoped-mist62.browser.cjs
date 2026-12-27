@@ -1,0 +1,46 @@
+const {chromium}=require('playwright'),path=require('path'),fs=require('fs'),assert=require('assert');
+const [root,chrome,out]=process.argv.slice(2);fs.mkdirSync(out,{recursive:true});
+(async()=>{
+ const browser=await chromium.launch({executablePath:chrome,args:['--no-sandbox','--allow-file-access-from-files']}),reports=[];
+ try{for(const material of ['Crimson','Silver']){
+  const p=await browser.newPage({viewport:{width:1600,height:1050}}),errors=[];p.on('pageerror',e=>errors.push(e.message));
+  await p.goto('file://'+path.resolve(root,'PC-Preview',`Ouroboros_${material}_Fix62_PC_Preview.html`));await p.waitForFunction(()=>window.__previewDelivery?.ready);await p.evaluate(()=>document.fonts.ready);
+  const settle=async()=>{await p.evaluate(async()=>{for(let n=0;n<14&&OuroborosMorph62.state.active;n++){OuroborosMorph62.finishExit();OuroborosMorph62.finishEntry();await new Promise(requestAnimationFrame)}});assert.equal(await p.evaluate(()=>OuroborosMorph62.state.active),false);};
+  const mainStable=async()=>assert(await p.locator('.main-actions>button').evaluateAll(ns=>ns.every(n=>!n.closest('[data-morph-component]')&&getComputedStyle(n).visibility!=='hidden'&&getComputedStyle(n).opacity!=='0')));
+  await settle();await p.evaluate(()=>{showScene('main');OuroborosMain50.setTime(0)});await settle();
+  const startDispatch=await p.evaluate(()=>OuroborosMorph62.state.dispatches);
+  await p.locator('[data-main="load"]').click();await p.evaluate(()=>OuroborosMorph62.seek(.5));
+  assert(await p.locator('#mainLoad').isVisible());assert.equal(await p.locator('#mainLoad').getAttribute('data-morph-component'),'in');await mainStable();
+  assert.equal(await p.evaluate(()=>OuroborosMorph62.state.dispatches),startDispatch+1,'opening Load has no artificial whole-menu exit');
+  await p.evaluate(()=>document.querySelector('[data-main="load"]').click());assert(await p.locator('#mainLoad').isVisible());assert.equal(await p.evaluate(()=>OuroborosMorph62.state.dispatches),startDispatch+1);
+  await p.locator('#screen').screenshot({path:path.join(out,material+'-load-entry.png')});await settle();
+  await p.locator('#loadBack').click();await p.evaluate(()=>OuroborosMorph62.seek(.5));assert(await p.locator('#mainLoad').isVisible());assert.equal(await p.locator('#mainLoad').getAttribute('data-morph-component'),'out');await mainStable();await settle();assert(await p.locator('#mainLoad').isHidden());assert.equal(await p.evaluate(()=>document.activeElement.dataset.main),'load');
+  await p.locator('[data-main="new"]').click();await p.evaluate(()=>OuroborosMorph62.seek(.5));assert(await p.locator('#popup').isVisible());assert.equal(await p.locator('#popup').getAttribute('data-morph-component'),'in');assert.equal(await p.evaluate(()=>current),'main');await mainStable();await settle();
+  await p.keyboard.press('Escape');await p.evaluate(()=>OuroborosMorph62.seek(.5));await mainStable();assert.equal(await p.locator('#popup').getAttribute('data-morph-component'),'out');await settle();assert(await p.locator('#popup').isHidden());assert.equal(await p.evaluate(()=>document.activeElement.dataset.main),'new');
+  await p.locator('[data-main="new"]').click();await settle();await p.locator('#popupYes').click();await p.evaluate(()=>OuroborosMorph62.finishExit());
+  await p.waitForFunction(()=>OuroborosMorph62.state.scope==='all'&&OuroborosMorph62.state.phase==='exiting');assert.equal(await p.evaluate(()=>current),'main','New Game confirmation precedes the actual full scene exit');await settle();assert.equal(await p.evaluate(()=>current),'hud');
+  await p.evaluate(()=>showScene('inventory'));await settle();
+  await p.evaluate(()=>{window.stableTopTabs=[...document.querySelectorAll('#inventoryTabs>button')];window.stableTopWater=stableTopTabs.map(n=>n.querySelector('.tab-water62'));});
+  await p.locator('#inventoryTabs>button').nth(1).click();await p.evaluate(()=>OuroborosMorph62.seek(.5));assert.equal(await p.evaluate(()=>invTab),'INVENTORY');assert.equal(await p.evaluate(()=>OuroborosMorph62.state.scope),'inventory-content');
+  assert(await p.locator('#inventoryTabs>button').evaluateAll(ns=>ns.every(n=>!n.closest('[data-morph-component]'))));await settle();assert.equal(await p.evaluate(()=>invTab),'MAGIC');
+  assert(await p.evaluate(()=>stableTopTabs.every((n,i)=>n===document.querySelectorAll('#inventoryTabs>button')[i]&&stableTopWater[i]===n.querySelector('.tab-water62'))),'top tabs and mist retain their actual DOM identity');
+  await p.evaluate(()=>{window.stableCategories=[...document.querySelectorAll('.magic61-category')];window.stableCategoryWater=stableCategories.map(n=>n.querySelector('.tab-water62'));window.stableMagicArt=[...document.querySelectorAll('.magic42-surface,.magic42-frame,.magic42-live-preview')];});
+  await p.locator('.magic61-category').nth(1).click();await p.evaluate(()=>OuroborosMorph62.seek(.5));assert.equal(await p.evaluate(()=>OuroborosMorph62.state.scope),'magic-content');
+  assert(await p.locator('.magic61-category,.magic42-surface,.magic42-frame,.magic42-live-preview').evaluateAll(ns=>ns.every(n=>!n.closest('[data-morph-component]'))));
+  assert(await p.locator('.magic42-panel [data-morph-component="out"]').count()>0);await settle();
+  assert(await p.evaluate(()=>stableCategories.every((n,i)=>n===document.querySelectorAll('.magic61-category')[i]&&stableCategoryWater[i]===n.querySelector('.tab-water62'))),'category water must not restart through DOM replacement');
+  assert(await p.evaluate(()=>stableMagicArt.every(n=>n.isConnected)),'unchanged panel/preview-frame artwork is retained');
+  await p.evaluate(()=>showScene('pause'));await settle();await p.locator('#pauseTabs>button').nth(2).click();await p.evaluate(()=>OuroborosMorph62.seek(.5));
+  assert.equal(await p.locator('.pause-content').getAttribute('data-morph-component'),'out');assert.equal(await p.locator('.pause-shell').getAttribute('data-morph-component'),null);assert(await p.locator('#pauseTabs>button').evaluateAll(ns=>ns.every(n=>!n.closest('[data-morph-component]'))));await settle();
+  await p.locator('#pauseSide>button').filter({hasText:'Load'}).click();await p.evaluate(()=>OuroborosMorph62.seek(.5));assert.equal(await p.evaluate(()=>OuroborosMorph62.state.scope),'journal-detail');assert.equal(await p.locator('#pauseRight').getAttribute('data-morph-component'),'out');assert.equal(await p.locator('#pauseSide').getAttribute('data-morph-component'),null);await settle();
+  await p.evaluate(()=>showScene('inventory'));await settle();const beforeResize=await p.evaluate(()=>OuroborosMorph62.state.dispatches);
+  await p.locator('#inventoryTabs>button').first().click();await p.evaluate(()=>OuroborosMorph62.seek(.5));await p.setViewportSize({width:1500,height:1000});await p.waitForFunction(()=>!OuroborosMorph62.state.active);assert.equal(await p.evaluate(()=>invTab),'INVENTORY');assert.equal(await p.evaluate(()=>OuroborosMorph62.state.dispatches),beforeResize+1,'resize must retain the queued action exactly once');assert.equal(await p.locator('[data-morph-component]').count(),0);
+  await p.emulateMedia({reducedMotion:'reduce'});await p.evaluate(()=>showScene('main'));await settle();
+  await p.evaluate(()=>document.querySelector('[data-main="load"]').click());assert(await p.locator('#mainLoad').isVisible(),'programmatic/gamepad-style activation must not be lost to reentrant click suppression');
+  await p.keyboard.press('Escape');assert(await p.locator('#mainLoad').isHidden());
+  await p.evaluate(()=>document.querySelector('[data-main="new"]').click());assert(await p.locator('#popup').isVisible());
+  await p.evaluate(()=>document.getElementById('popupNo').click());assert(await p.locator('#popup').isHidden());assert.equal(await p.evaluate(()=>OuroborosMorph62.state.active),false);
+  assert.deepEqual(errors,[]);reports.push({material,loadPanelOnly:true,newGameConfirmationOnly:true,committedSceneExit:true,keyboardBackAndFocus:true,topTabMistIdentity:true,categoryMistAndArtworkIdentity:true,journalContentOnly:true,resizeDispatchOnce:true,reducedMotionProgrammaticInput:true,errors});await p.close();
+ }}finally{await browser.close();}
+ fs.writeFileSync(path.join(out,'scoped-mist-report.json'),JSON.stringify(reports,null,2));console.log('PASS: scoped Load/Back/New Game, persistent top/category mist, journal content, and once-only interrupted actions in both themes');
+})().catch(e=>{console.error(e);process.exitCode=1});

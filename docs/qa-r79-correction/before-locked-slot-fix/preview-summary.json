@@ -1,0 +1,250 @@
+{
+  "status": "passed",
+  "sourceFrozen": true,
+  "completedUtc": "2026-11-13T22:48:20.980963+00:00",
+  "reference": "authoring/reference-approved/6807.png",
+  "geometryContract": "authoring/approved-inventory-layout-r79.json",
+  "tests": {
+    "command": "node --test tests/tooltip-character-r79.test.cjs tests/tooltip-reference-r74.test.cjs",
+    "passed": 12,
+    "failed": 0,
+    "log": "docs/qa-r79-correction/preview-focused-tests.log",
+    "coverage": [
+      "Hover centers over approved character aperture at five viewport sizes for short and long cards",
+      "153 base and238 total cells independent of10 columns and16 visible rows",
+      "Padding238/239 cannot be focused; scripted recovery rows stay reachable",
+      "Conditional content/held-item scroll extent does not show unused future capacity",
+      "Quest/Keys popover returns saved main focus; player and holding guards retained",
+      "Short content reduces both dimensions; long content wraps and scrolls without type shrinking",
+      "Inventory-only hidden footer restores previous route styles",
+      "Source asset hashes, readiness/fallback and repeated layout lifecycle",
+      "All five proportional corner/crest crops stay inside card bounds; no divider pieces"
+    ]
+  },
+  "syntaxChecks": {
+    "passed": 8,
+    "modules": [
+      "concept-tooltip-r63.js",
+      "concept-inventory-r62.js",
+      "reference-layout-r34.js",
+      "fix43-party.js",
+      "preview-core-r45.js",
+      "nordic-frame-r71.js",
+      "inventory-inspect-r57.js",
+      "concept-art-r62.js"
+    ]
+  },
+  "builder": {
+    "script": "authoring/build_reference_tooltips_r63.py",
+    "revision": "R79",
+    "approvedSourcesVerified": 5,
+    "originalReferencesVerified": 5,
+    "shippingCopiesVerified": 10,
+    "activeNativeHeader": "native/GridInventory/src/ui/OuroborosSlimTooltipFrames79.h"
+  },
+  "htmlSync": {
+    "script": "authoring/sync_repair_r71.py",
+    "log": "docs/qa-r79/preview-sync.log",
+    "entries": [
+      {
+        "path": "PC-Preview/Ouroboros_Silver_Fix62_PC_Preview.html",
+        "sha256": "850d91722928afc2c38a53e905bafaa14626b1212b0245481424e7d9dafcb27b",
+        "embeddedModules": {
+          "preview-core-r45.js": "5cc1560fe5b6df7c0f93750285e6cae562b3bb58df1b2ad41467c6b494fe9a07",
+          "fix43-party.js": "72519cc9d315c71eb35d19b00dca914935ba6554ff4cf2d3e5dde0851dc35055",
+          "reference-layout-r34.js": "50ee5393b6c5adff7c40d71a4e628ebb0e83afeeb8a798f698d2e6b818189f89",
+          "concept-inventory-r62.js": "82bc579822b9814a467c28dc4f6b04ecdf397651b548ccb107c75952c29ac60c",
+          "concept-inventory-r62.css": "8c9e781f4c2069d82846a39e2619e3d91118664298e5894dfd63609fd9677611",
+          "nordic-frame-r71.js": "64d2914c4ad7b313743d5a4da15ad4e75546ad82090c38f6410a9fc1dc98a2c2",
+          "concept-art-r62.js": "f689083d2d76a2c8051b2b4499b94f65023d5d010d2788860ac7f52980b108b8",
+          "concept-tooltip-r63.js": "cf671e761bec9ba0cf5a2209b1ea4158870db5f1cd68765984cf00e4a1ea26ad",
+          "concept-tooltip-r63.css": "ceccae8664be109ef62952ade0e7d5d95d601a2b83abf5c689d3dc039cfe3bc1",
+          "inventory-inspect-r57.js": "601d4cc11e1a635b5bc2f88c19eac47b8430b69696ea9775ac1a201e49a6c6ee"
+        },
+        "moduleCount": 10,
+        "sourceAndBodyMatch": true
+      },
+      {
+        "path": "PC-Preview/Ouroboros_Crimson_Fix62_PC_Preview.html",
+        "sha256": "c2afdf444eea852b3066b73774cb83255694187a446c8fbbdab0acd75b594c42",
+        "embeddedModules": {
+          "preview-core-r45.js": "5cc1560fe5b6df7c0f93750285e6cae562b3bb58df1b2ad41467c6b494fe9a07",
+          "fix43-party.js": "72519cc9d315c71eb35d19b00dca914935ba6554ff4cf2d3e5dde0851dc35055",
+          "reference-layout-r34.js": "50ee5393b6c5adff7c40d71a4e628ebb0e83afeeb8a798f698d2e6b818189f89",
+          "concept-inventory-r62.js": "82bc579822b9814a467c28dc4f6b04ecdf397651b548ccb107c75952c29ac60c",
+          "concept-inventory-r62.css": "8c9e781f4c2069d82846a39e2619e3d91118664298e5894dfd63609fd9677611",
+          "nordic-frame-r71.js": "64d2914c4ad7b313743d5a4da15ad4e75546ad82090c38f6410a9fc1dc98a2c2",
+          "concept-art-r62.js": "f689083d2d76a2c8051b2b4499b94f65023d5d010d2788860ac7f52980b108b8",
+          "concept-tooltip-r63.js": "cf671e761bec9ba0cf5a2209b1ea4158870db5f1cd68765984cf00e4a1ea26ad",
+          "concept-tooltip-r63.css": "ceccae8664be109ef62952ade0e7d5d95d601a2b83abf5c689d3dc039cfe3bc1",
+          "inventory-inspect-r57.js": "601d4cc11e1a635b5bc2f88c19eac47b8430b69696ea9775ac1a201e49a6c6ee"
+        },
+        "moduleCount": 10,
+        "sourceAndBodyMatch": true
+      }
+    ]
+  },
+  "staticEvidence": {
+    "browserRendered": false,
+    "skyrimTested": false,
+    "method": "Production preview SVG painters plus native portable text flow and placement; Inkscape rasterization; labelled fixture portraits and item text",
+    "visualReview": "Root inspected all three final PNGs: coherent approved three-column geometry, separate lower rails, compact centered hover, all five divider-free frames, readable content and clear final scroll lines. No unwanted footer or RESISTANCES caption.",
+    "sourceHashParity": [
+      {
+        "report": "docs/qa-r79/static-inventory-layout.json",
+        "sourceCount": 22,
+        "currentSourceHashesMatch": true,
+        "changed": []
+      },
+      {
+        "report": "docs/qa-r79/static-tooltip-content.json",
+        "sourceCount": 11,
+        "currentSourceHashesMatch": true,
+        "changed": []
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "docs/qa-r79/static-inventory-layout.png",
+        "sha256": "afe3dd2aaf42cb9d22ee59d07d76aacf75908ad9eda272fcb516b7c9d28877ad",
+        "bytes": 2416397
+      },
+      {
+        "path": "docs/qa-r79/static-inventory-layout.svg",
+        "sha256": "c5d48d57c1c32cedb5be7eb145f1ea7960d31cfa880c21665e8c03237903228c",
+        "bytes": 28161083
+      },
+      {
+        "path": "docs/qa-r79/static-inventory-layout.json",
+        "sha256": "fe740713a09c54e788a7ffd87945bd3d22ac46a952f863177db16544042c9093",
+        "bytes": 7068
+      },
+      {
+        "path": "docs/qa-r79/static-tooltip-content.png",
+        "sha256": "edcc6bc849b9f99015cd6530a486eee11aaaf7b180b3ac76485d74e7f8a47123",
+        "bytes": 1141794
+      },
+      {
+        "path": "docs/qa-r79/static-tooltip-content.svg",
+        "sha256": "ad3677b9fb2e8a7d4ca70a7d787573a7e7fbd7409a954870d9c1bbedf6c88c7c",
+        "bytes": 7642066
+      },
+      {
+        "path": "docs/qa-r79/static-tooltip-content.json",
+        "sha256": "0494f8d92f00e184ba2bf08e48468088faa243edbd5f164210de26e84e5c1ea7",
+        "bytes": 8278
+      },
+      {
+        "path": "docs/qa-r79/static-tooltip-scroll-end.png",
+        "sha256": "3bc2dfad00e202e762f90d48428b4095c75bf237e8d03d61fa3792b80e4327d0",
+        "bytes": 1054202
+      },
+      {
+        "path": "docs/qa-r79/static-tooltip-scroll-end.svg",
+        "sha256": "629ade6b891f2de92b91bd80056df6f2b4e9c5aec048118cce085bb3e9e1847a",
+        "bytes": 7558275
+      }
+    ]
+  },
+  "finalTooltipTiers": [
+    {
+      "tier": "common",
+      "asset": "r79/tooltips-slim/common.png",
+      "sha256": "3cf3b38c8c71f6422b6bbf89a06965d0fd8008714751c26d77a9ed65f0f7ce4b",
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "logicalSize": [
+        1536,
+        1152
+      ],
+      "shippingCopies": 2,
+      "internalDividers": false
+    },
+    {
+      "tier": "uncommon",
+      "asset": "r79/tooltips-slim/uncommon.png",
+      "sha256": "6d06c37c82e6473bcfae8427ca8030e04883c3aac15b66922e1540a53ef39c80",
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "logicalSize": [
+        1536,
+        1152
+      ],
+      "shippingCopies": 2,
+      "internalDividers": false
+    },
+    {
+      "tier": "rare",
+      "asset": "r79/tooltips-slim/rare.png",
+      "sha256": "f031e2155db6f3b26efaf2845bccc7a2a1d9ec1263db5ba2fb5bfdf9f9a9c5e3",
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "logicalSize": [
+        1536,
+        1152
+      ],
+      "shippingCopies": 2,
+      "internalDividers": false
+    },
+    {
+      "tier": "exquisite",
+      "asset": "r79/tooltips-slim/exquisite.png",
+      "sha256": "bc6ce6914ccdb74e54c7fa426ec1b2783555508257f93ef0c4bd425b836287a9",
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "logicalSize": [
+        1536,
+        1152
+      ],
+      "shippingCopies": 2,
+      "internalDividers": false
+    },
+    {
+      "tier": "gold",
+      "asset": "r79/tooltips-slim/gold.png",
+      "sha256": "3bc0254b1f8ae880eac5d37db6497d4b466e277c823a53bf5261c519a947dffe",
+      "physicalSize": [
+        1448,
+        1086
+      ],
+      "logicalSize": [
+        1536,
+        1152
+      ],
+      "shippingCopies": 2,
+      "internalDividers": false
+    }
+  ],
+  "inventory": {
+    "columns": 10,
+    "visibleRows": 16,
+    "baseCells": 153,
+    "totalCells": 238,
+    "logicalRows": 24,
+    "invalidPaddingIndices": [
+      238,
+      239
+    ],
+    "outerPlainFrameCornerScene": 32,
+    "gridPlainFrameCornerScene": 19,
+    "permanentFooterVisible": false,
+    "storageDefaultClosed": true,
+    "sideAccessAsset": "r60/field-book.png",
+    "identitySeparatedAboveStats": true,
+    "selectedPartyTabRaised": true,
+    "hoverModelReserved": false,
+    "captionResistancesVisible": false
+  },
+  "limits": [
+    "This source/static verification does not exercise a browser session or the Skyrim renderer.",
+    "Native Windows compilation and in-game verification remain with the project build gate."
+  ]
+}

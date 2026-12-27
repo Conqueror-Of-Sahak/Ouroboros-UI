@@ -1,0 +1,54 @@
+{
+  "native_dll_built": false,
+  "in_game_tested": false,
+  "materials": {
+    "Silver": {
+      "sizes": {
+        "width": 0.8499678984805281,
+        "height": 0.8499344593886415
+      },
+      "layout": {
+        "names": {
+          "left": 208.46231079101562,
+          "right": 768.9627990722656
+        },
+        "preview": {
+          "left": 816.6052856445312,
+          "right": 1078.1719970703125
+        },
+        "info": {
+          "left": 1125.8145751953125,
+          "right": 1718.07666015625
+        }
+      },
+      "errors": [],
+      "overflow": [],
+      "gamepadTriggers": true,
+      "shouldersSkipEffects": true
+    },
+    "Crimson": {
+      "sizes": {
+        "width": 0.8499678984805281,
+        "height": 0.8499344593886415
+      },
+      "layout": {
+        "names": {
+          "left": 208.46231079101562,
+          "right": 768.9627990722656
+        },
+        "preview": {
+          "left": 816.6052856445312,
+          "right": 1078.1719970703125
+        },
+        "info": {
+          "left": 1125.8145751953125,
+          "right": 1718.07666015625
+        }
+      },
+      "errors": [],
+      "overflow": [],
+      "gamepadTriggers": true,
+      "shouldersSkipEffects": true
+    }
+  }
+}

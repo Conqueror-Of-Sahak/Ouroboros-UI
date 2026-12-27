@@ -1,0 +1,32 @@
+OUROBOROS UI - FIX 47 COMPILE REPAIR 1
+
+For the Stability Candidate 4 / Fix 47 full source kit.
+
+1. Extract this repair ZIP directly into F:\Ouroboros_UI_SC4_Full_Source,
+   the folder containing RUN-ME.bat and Build-AIO.ps1. Allow overwriting.
+   The repaired file must be at:
+   native\GridInventory\src\ui\OuroborosRaster.cpp
+2. Run RUN-ME.bat again. Keep the existing .build folder so the successful
+   dependency, HUD and dialogue builds can be reused.
+
+If your source folder is elsewhere, extract into that source root instead.
+This repair is already included in the refreshed full source downloads.
+
+CAUSE AND CHANGE
+The fallback frame renderer referenced an undeclared local scale variable,
+which caused C2065 and the following std::min/constant-initialization errors.
+This repair restores its original corner-relative calculation:
+    const float s=d/(main?130.0f:120.0f);
+That is the only runtime source change. Backgrounds, artwork, prompts,
+inventory grids, input handling and installer choices are unchanged.
+
+VALIDATION
+The reported error was reproduced by compiling the complete, unmodified
+OuroborosRaster.cpp against real ImGui 1.92.8 headers. The corrected complete
+file passes that compile check. A repeatable check is supplied in
+tests/compile_raster_smoke.py. Only Win32/opaque engine declarations are
+provided for this Linux check; this is not a full Windows DLL build.
+
+The submitted Windows log confirms OuroborosHUD.dll and OuroborosDialogue.dll
+built successfully, then GridInventory stopped on this missing variable.
+The full Windows build and in-game behavior still need validation in Skyrim.

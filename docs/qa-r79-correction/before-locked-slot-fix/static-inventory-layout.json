@@ -1,0 +1,106 @@
+{
+  "label": "Static source layout check",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "renderer": "Inkscape SVG rasterization",
+  "browserRendered": false,
+  "skyrimTested": false,
+  "interim": false,
+  "tooltipIncluded": true,
+  "productionFunctions": [
+    "OuroborosNordicFrame71.chrome/arch/inventoryPlain79",
+    "recoveredSilver79",
+    "inventoryTab79",
+    "OuroborosTooltipContent79::Fit",
+    "OuroborosTooltipLayout::PlaceOverCharacter",
+    "compactShell79"
+  ],
+  "fixtureContent": "Existing offline preview portraits and mannequin; neutral stat values and input labels.",
+  "tooltip": {
+    "tier": 2,
+    "mode": 2,
+    "outer": [
+      0,
+      0,
+      284.7550049,
+      203.40448
+    ],
+    "placed": [
+      832.0012207,
+      542.1439209,
+      284.7550049,
+      203.40448
+    ],
+    "body": [
+      22.48349953,
+      22.48349953,
+      232.9630127,
+      158.4374847
+    ],
+    "contentHeight": 158.4374847,
+    "maxScroll": 0,
+    "titleSize": 17.54999924,
+    "bodySize": 14.62499905,
+    "padding": 22.48349953,
+    "rules": 0
+  },
+  "geometryContract": "authoring/approved-inventory-layout-r79.json",
+  "geometry": {
+    "factor": 1.1477151965993624,
+    "offset": [
+      0.5100956429330381,
+      0.0
+    ]
+  },
+  "assetSha256": {
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/black-leather-r62.png": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png": "a907842b225c646be49618d9b9ac0c1c282adecf5562b0c9fdd9f7fdbb089ea1",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/equipment-arch.png": "b8aba9b4ea1b310feb56dd23675c4bee6c971b77369f2fb05a0fcd11da75872a",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/stats.png": "ddb6adfdc5808466b5574422bb6114831420ab7ee616be0920073b181f301880",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/tabs/inventory.png": "5053ef853bb1ac5b3d678fa6ccd3302966d16429b32c3168070518b36abd6283",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/tabs/magic.png": "4aa8d5570244124a82feeb18032636a5293d85d8de63824be40ce806cea20f61",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/tabs/perks.png": "1e3dd0ba481b103e432738270ea5198b6495c4d73d9f2e82e6f064925cb25f7a",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/tabs/map.png": "293d74c903b32fdeac05780cb3cb0876dc22331be692a392cc131e911b8594cc",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/tabs/journal.png": "46abb1344361d6d8005df1b190d26e7409743363adde7a93696393860a72f5ac",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/tabs/stats.png": "f6cb8212ca79a022a42ad336ccd617495bca4d2400f895b66b68e79190586548",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/tabs/system.png": "a5e15ce32eac115e8752cf51e6f7fede166eaa7aa2a106f876c7343cc274ac74",
+    "PC-Preview/preview-assets/reference-r41/portrait_player_r41.png": "a933d4f65627d3b950e3b8c00e6c3b05dbb9f0b53e5e2639bdd148347bc2478a",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/party.png": "45eb7cf866050a1778991fa82fce2fddb68dc8e5b22e0d6552de265157774532",
+    "PC-Preview/preview-assets/reference-r41/portrait_inigo_r41.png": "f1d4e86927bad5306840f8363ea881f730a0e26e1756cdca76bbd48db9f180ce",
+    "PC-Preview/preview-assets/reference-r41/portrait_lucien_r41.png": "e9e1e2d6899175f6721d9b0fd1d3a33e9a63456b8bdb45d860828fa253fdfd0e",
+    "PC-Preview/preview-assets/reference-r41/portrait_auri_r41.png": "082768d26e82a5e19e8552a2b4f363d83a6ee885cb67965160b41cb161fb14e4",
+    "PC-Preview/preview-assets/reference-r41/portrait_serana_r41.png": "313407a83859ee113a04304bdd558d0fee1eafbe5e60f55ef39917adf051d564",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/field-book.png": "e9c32604c6c575c81fbb083de3bb98eea03c9854cc9f247d36be5a4a6ba39e21",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/02_Inventory.png": "eee4a59e8831e22041953858fc603273ede3f011b4a9f33c4a9fbb14cd4fce8b",
+    "PC-Preview/preview-assets/r79/tooltips-slim/rare.png": "f031e2155db6f3b26efaf2845bccc7a2a1d9ec1263db5ba2fb5bfdf9f9a9c5e3"
+  },
+  "sourceSha256": {
+    "PC-Preview/concept-inventory-r62.css": "8c9e781f4c2069d82846a39e2619e3d91118664298e5894dfd63609fd9677611",
+    "PC-Preview/concept-inventory-r62.js": "82bc579822b9814a467c28dc4f6b04ecdf397651b548ccb107c75952c29ac60c",
+    "PC-Preview/concept-tooltip-r63.css": "ceccae8664be109ef62952ade0e7d5d95d601a2b83abf5c689d3dc039cfe3bc1",
+    "PC-Preview/concept-tooltip-r63.js": "cf671e761bec9ba0cf5a2209b1ea4158870db5f1cd68765984cf00e4a1ea26ad",
+    "PC-Preview/nordic-frame-r71.js": "64d2914c4ad7b313743d5a4da15ad4e75546ad82090c38f6410a9fc1dc98a2c2",
+    "PC-Preview/preview-core-r45.js": "5cc1560fe5b6df7c0f93750285e6cae562b3bb58df1b2ad41467c6b494fe9a07",
+    "PC-Preview/reference-layout-r34.js": "50ee5393b6c5adff7c40d71a4e628ebb0e83afeeb8a798f698d2e6b818189f89",
+    "authoring/approved-inventory-layout-r79.json": "b4f812bd4710e2de2bca3b7c1a264554fa0628a3b9fc1ddf83c342612fbbbd5e",
+    "authoring/concept-inventory-r62.json": "85784ca2a6725755a9954e5d027b89269ec3a4f78d4170bc9895435e1bd4c6f9",
+    "authoring/recovered-silver-r79.json": "e0d54d0988dbb3ea800e10e4c34cefc92d5b8c712f33ebf875c63c6835acd603",
+    "authoring/reference-tooltips-r63.json": "b83f4d6f0bfc4a4a1b110d65b24c075ea676aee59cd135f11b53f7d5e171f4b5",
+    "authoring/render_static_inventory_r79.py": "8c8a6ce628ff36bf1a0febc568e15bccfcbd1779083c3d06939e0cac234f7b2c",
+    "authoring/render_static_tooltips_r79.py": "0a33ca63645f089a64627084492a5c9bda7e1e0fd3623eaa972bce92687dec0a",
+    "authoring/slim-tooltip-frames-r79.json": "58338f9338ba348740e891c91934ca8dfae3ebc7d5baccf8773ed788a4742949",
+    "native/GridInventory/src/ui/OuroborosConceptInventory62.h": "93fbdc0e8d9bb9492c5caefcf3d265eb52d29f1808d4b85a5cd388b95134c25a",
+    "native/GridInventory/src/ui/OuroborosConceptNavigation62.h": "9f5f1d43bf61615f0b9cd46ba91269d418d0565c6da2f03013cc47ef3aea8ab4",
+    "native/GridInventory/src/ui/OuroborosInventoryLayout79.h": "1a76a3d71b190dfaceb1bcef82e1f481130d8f4c2906c2786f125a25f226a71b",
+    "native/GridInventory/src/ui/OuroborosItemTooltip.cpp": "988c1a081ed70302dcde90b3d37ba1c52c9daf3b1eb7ae1d9f287e16b7ac850c",
+    "native/GridInventory/src/ui/OuroborosLayout.h": "00262b64331c959e189018de5ac8dcf3933a16d660ae278a4fdb14eff82b8fdf",
+    "native/GridInventory/src/ui/OuroborosSlimTooltipFrames79.h": "6335c2f27532b6e661144b0e2e3d49fd7ae87f3282c1c11e155c380baecf9ed8",
+    "native/GridInventory/src/ui/OuroborosTooltipContent79.h": "db0281adde0fcbb82d9da2f85d65e2897ed8338b05464b27ca3c474e470e507a",
+    "native/GridInventory/src/ui/OuroborosTooltipLayout.h": "6c5f004df81ce2d54a50011fa2f9dd532181b769318d5ae16cb589b6b3e631f6"
+  },
+  "sourcesChangedDuringRender": [],
+  "svgSha256": "c5d48d57c1c32cedb5be7eb145f1ea7960d31cfa880c21665e8c03237903228c",
+  "pngSha256": "afe3dd2aaf42cb9d22ee59d07d76aacf75908ad9eda272fcb516b7c9d28877ad"
+}

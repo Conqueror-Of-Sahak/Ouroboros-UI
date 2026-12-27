@@ -1,0 +1,47 @@
+CRIMSON RELIC OUROBOROS - UI FIX 26
+
+CONNECTED JOURNAL CARVING
+The existing journal header's Ouroboros Crimson carved strip now frames the
+journal, General Stats, System and MCM content wells; main-menu and save/load
+panels; loading-screen panels; messages and confirmations; dialogue topic
+choices and the NPC portrait/speech panel; inventory, stat, magic, perk,
+quest, lore and level-up panels. The four sides meet beneath carved corner
+caps. Repeated source artwork keeps its authored proportions at authoring
+size; responsive native and HTML frames crop their final tile to fit.
+The pre-existing Scaleform panel transforms remain in place.
+
+BUILD REPAIRS
+TrueFlasksAPI.h now includes Windows.h before its inline Windows loader calls.
+This corrects the reported C3861 missing GetModuleHandleA/GetProcAddress
+errors in PotionModels.cpp. No API interface or potion behavior changed.
+BUILD-AIO.bat delegates all TEMP/TMP/TMPDIR setup to Build-Storage.ps1 instead
+of applying substring expansion to variables that may be undefined in CMD.
+RUN-ME.bat retains its persistent console. Startup logs, error handling, the
+fresh-success check and exact output archive check remain in place.
+
+PRESERVATION
+HUD presentation and all six Orb/Crystal Bars + Dragon/Paladin/Kawa choices
+retain their Fix 25 bytes. The Engraved font, controller colors, input and
+progression, XP fills/frames/numbers, equipment slots and background opacity
+are retained. Source bitmap artwork is reused; no blurry upscale is added.
+The existing menu controller and original SWF input/actions are preserved.
+
+APPLY AND BUILD
+Extract the Update_From_Fix_25 ZIP into the existing complete Fix 25 source
+kit on F: and replace matching files. Keep its existing folder name and .build
+folder; CMake's existing cache refers to that path. The kit's folder name can
+stay Fix_25 while it builds Fix 26. Do not delete downloaded tools or caches.
+Run RUN-ME.bat. Existing D: temporary paths, F: build/cache and --parallel 2
+are retained. Install the newly completed file with MO2:
+dist\Ouroboros_UI_AIO_v0.1_UI_Fix_26_FOMOD.zip
+The update ZIP and source kit are not installable FOMODs themselves.
+For an older/incomplete source kit, use the complete Fix 26 source kit.
+
+VALIDATION AND LIMITS
+FOMOD package version: 0.1.26. Native component version labels are retained.
+Source and artwork checks, existing menu/dialogue tests and the offline preview
+are checked in this environment. Windows/MSVC DLL compilation and Skyrim
+execution are not available here. The local header declaration test is not a
+Windows native build. The Windows builder must finish before an installable
+FOMOD exists. See UI-FIX-26-VALIDATION.json for exact verification scope.
+The preview uses sample data and is not an in-game screenshot.

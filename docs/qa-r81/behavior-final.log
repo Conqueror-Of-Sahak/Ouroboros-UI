@@ -1,0 +1,26 @@
+✔ duplicate packets do not restart reveal; late packets do not overwrite a new line (18.701055ms)
+✔ new sessions accept low line numbers and reject the previous session (0.269851ms)
+✔ instant mode, explicit reveal, close and unicode remain readable (0.305174ms)
+✔ subtitle markup remains literal text; arbitrary portrait URLs are not loaded (1.957981ms)
+✔ speaker changes clear the old portrait before a new one arrives (1.644966ms)
+✔ closing cancels animation; loss of native heartbeat hides the panel (1.484156ms)
+✔ text-only mode omits the frame and a heartbeat preserves the current line (1.528473ms)
+✔ a recovered heartbeat can resume a timeout, but cannot undo an explicit close (1.43218ms)
+✔ approved 9 by 17 grid uses separate recessed square cells without raster repetition (7.455585ms)
+✔ shipping grid exposes 76 true locks among 153 slots on one fixed grid without padding (7.247836ms)
+✔ lock painter samples the complete new padlock at a uniform scale (7.133977ms)
+✔ shipping D-pad focus reaches every locked cell without moving the page or scrolling (3.124375ms)
+✔ all routes raise the selected tab without stretching its dimensions (9.825208ms)
+✔ shared renderer restores visible clickable tabs, selected state and both prompt styles on every route (27.242445ms)
+✔ selected tabs move upward with identical artwork dimensions (12.29523ms)
+✔ reference navigation sends each route to the same renderer, including System and MCM (0.867159ms)
+✔ keyboard navigation focuses the visible destination icon, with all original handlers preserved (0.668724ms)
+✔ player portrait fallback is an actual face and capture never reinstates the old full panel (0.518951ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 187.264349

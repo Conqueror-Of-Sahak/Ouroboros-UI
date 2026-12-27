@@ -1,0 +1,15 @@
+R67 QA record, 2026-11-08
+
+Passed:
+* R67 portable source/HUD-protection assertions (see QA-Portability-and-Protection.json).
+* Engine-free C++ OuroborosTooltipLayoutTests.
+* Engine-free C++ OuroborosMagicRulesTests against supplied source SWF fixture.
+* Edited JavaScript modules pass Node syntax checks.
+* 29 of 29 selected FOMOD, tooltip-art and worn-equipment test cases.
+
+Known existing limitation:
+* A separate legacy menu-theme.test.cjs harness cannot evaluate its compiled ActionScript fixture (SyntaxError at a generated Ouroboros Reference expression). No menu-theme ActionScript or source was modified for R67. The full four-suite invocation therefore recorded 29 passes and one harness failure.
+* Local Chromium file and HTTP loading is blocked by environment policy (ERR_BLOCKED_BY_ADMINISTRATOR). Embedded Silver and Crimson preview modules were re-synchronized and syntax-checked, but current browser visuals were NOT verified.
+* No Windows SKSE/D3D DLL build or in-game Skyrim tests were performed.
+
+User installation: copy the cumulative R67 patch over fully extracted original R64 source root, then run RUN-ME.bat on Windows.

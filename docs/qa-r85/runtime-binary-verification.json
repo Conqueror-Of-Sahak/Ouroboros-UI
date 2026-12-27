@@ -1,0 +1,160 @@
+{
+  "revision": 85,
+  "passed": true,
+  "imageLibrariesVerified": 57,
+  "legacyMoviesVerified": 15,
+  "embeddedImageChecks": [
+    {
+      "key": "grid-cell",
+      "png": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r85/grid-cell.png",
+      "pngSha256": "f8391d97b54843ee0bbfa514089017d14bbbe22c2c05330a804f60bbdc12761c",
+      "swf": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r85/grid-cell.swf",
+      "swfSha256": "35c166dd5c85fdce12780409cb17ecc9c779292851a3227ba639a09374be5df5",
+      "swfBytes": 5505879,
+      "exports": [
+        "Original82"
+      ],
+      "bitmap": {
+        "size": [
+          2048,
+          2048
+        ],
+        "premultipliedArgbSha256": "8410b79d805afeac69f5491a5260a537a4130a650d90e7d6e7d191ef729c7bfc",
+        "bytes": 16777216
+      },
+      "embeddedPixelsMatchCurrentPng": true
+    },
+    {
+      "key": "equipment-slot",
+      "png": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r85/equipment-slot.png",
+      "pngSha256": "18fb75d6625c4af1b4d632a413f9aebfb9b9937242cf579e7b748110f2212258",
+      "swf": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r85/equipment-slot.swf",
+      "swfSha256": "28f2f0223a83bb3dd6f5fcc5a2246de5778fb7898f7e851baf12f696b214ff5d",
+      "swfBytes": 5215201,
+      "exports": [
+        "Original82"
+      ],
+      "bitmap": {
+        "size": [
+          1657,
+          2048
+        ],
+        "premultipliedArgbSha256": "901a7828b0ad7ed293c06d707e3940f831ef976b9e6198d19a60b65dc6f61816",
+        "bytes": 13574144
+      },
+      "embeddedPixelsMatchCurrentPng": true,
+      "differentFromR84Library": true
+    },
+    {
+      "key": "sculpted-divider",
+      "png": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r85/sculpted-divider.png",
+      "pngSha256": "13f0165488bff48f961e1d5539754956b33c3a44a500dfc415b9c3b522e26c91",
+      "swf": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r85/sculpted-divider.swf",
+      "swfSha256": "efbb5f3521b5ec5f738ffef9679f19d1bc5c52c32085abbec16892181fbd27ac",
+      "swfBytes": 162187,
+      "exports": [
+        "Original82"
+      ],
+      "bitmap": {
+        "size": [
+          2048,
+          683
+        ],
+        "premultipliedArgbSha256": "1c033f6e6827d89910037a2985e67ad61728668acbcc33e3df88b05722e02732",
+        "bytes": 5595136
+      },
+      "embeddedPixelsMatchCurrentPng": true
+    },
+    {
+      "key": "menu-frame",
+      "png": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-frame.png",
+      "pngSha256": "541562e02089bffd95a3d035991755489b4a0a125c0269733f4b3b3093f6d314",
+      "swf": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-frame.swf",
+      "swfSha256": "9dc3258a42473bd52244fac716dc8b6ef9c1e75fac874ceb512ce997bc20d637",
+      "swfBytes": 707758,
+      "exports": [
+        "Original82"
+      ],
+      "bitmap": {
+        "size": [
+          2048,
+          1152
+        ],
+        "premultipliedArgbSha256": "3ee2ed7f8931ab2ecf80185a68f613252000fcfa8cc31146ef933894b300da13",
+        "bytes": 9437184
+      },
+      "embeddedPixelsMatchCurrentPng": true
+    }
+  ],
+  "sharedFrameLibraryContainsApprovedPixels": true,
+  "frameCopies": [
+    {
+      "path": "authoring/frame-darkened-r84/frame-darkened-2k.png",
+      "sha256": "541562e02089bffd95a3d035991755489b4a0a125c0269733f4b3b3093f6d314"
+    },
+    {
+      "path": "authoring/original-assets-r82/menu-frame.png",
+      "sha256": "541562e02089bffd95a3d035991755489b4a0a125c0269733f4b3b3093f6d314"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-frame.png",
+      "sha256": "541562e02089bffd95a3d035991755489b4a0a125c0269733f4b3b3093f6d314"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r82/menu-frame.png",
+      "sha256": "541562e02089bffd95a3d035991755489b4a0a125c0269733f4b3b3093f6d314"
+    }
+  ],
+  "protectedBaselines": [
+    {
+      "revision": "R83",
+      "filesChecked": 59,
+      "changedFiles": [],
+      "unchanged": true
+    },
+    {
+      "revision": "R84",
+      "filesChecked": 60,
+      "changedFiles": [],
+      "unchanged": true
+    }
+  ],
+  "changedOrNewRuntimeBinaries": [
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf",
+      "beforeSha256": "b35de4a7afe317aba1cffd0cf58f35c47fc8c2d49ca39db8dce21e55af3f6c32",
+      "sha256": "6ecdb9f21cccc6c5cf694128d2863ae37194e2b40aeaeebbf87c1e2ae2221135"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/menu-assets.swf",
+      "beforeSha256": "d2b1059f04f5a5e3a24b5f56f2d1fc7b130f1ee4d0996c361b790360db563265",
+      "sha256": "c5e4ecc2f55c38e2847d7d5d63b872a6a15baca5613788adc4194d2c29d09879"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-frame.swf",
+      "beforeSha256": "b2c4b3351836b80ade81ab5f8e7dd7cf17e2f5c0c51830fe42f8fe7730b4dd8e",
+      "sha256": "9dc3258a42473bd52244fac716dc8b6ef9c1e75fac874ceb512ce997bc20d637"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r85/grid-cell.swf",
+      "beforeSha256": null,
+      "sha256": "35c166dd5c85fdce12780409cb17ecc9c779292851a3227ba639a09374be5df5"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r85/equipment-slot.swf",
+      "beforeSha256": null,
+      "sha256": "28f2f0223a83bb3dd6f5fcc5a2246de5778fb7898f7e851baf12f696b214ff5d"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r85/sculpted-divider.swf",
+      "beforeSha256": null,
+      "sha256": "efbb5f3521b5ec5f738ffef9679f19d1bc5c52c32085abbec16892181fbd27ac"
+    }
+  ],
+  "nativeDllCompiled": false,
+  "skyrimScaleformExecutionVerified": false,
+  "limits": [
+    "Embedded SWF bitmap bytes and dimensions verified against PNGs; no visual Scaleform runtime render was performed.",
+    "Windows native DLL and game font extraction remain separate platform requirements."
+  ]
+}

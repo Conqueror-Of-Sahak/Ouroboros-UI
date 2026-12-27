@@ -1,0 +1,13 @@
+test_external_payload_applies_to_exact_target_and_preserves_originals (__main__.DirectRepairTests.test_external_payload_applies_to_exact_target_and_preserves_originals) ... ok
+test_missing_download_file_rejects_before_source_changes (__main__.DirectRepairTests.test_missing_download_file_rejects_before_source_changes) ... ok
+test_modified_download_rejects_before_source_changes (__main__.DirectRepairTests.test_modified_download_rejects_before_source_changes) ... ok
+test_nested_extraction_still_updates_the_explicit_source_root (__main__.DirectRepairTests.test_nested_extraction_still_updates_the_explicit_source_root) ... ok
+test_payload_extracted_inside_source_works_with_default_payload_location (__main__.DirectRepairTests.test_payload_extracted_inside_source_works_with_default_payload_location) ... ok
+test_repeat_run_changes_no_files (__main__.DirectRepairTests.test_repeat_run_changes_no_files) ... ok
+test_unrecognized_payload_still_blocks_before_native_build (__main__.DirectRepairTests.test_unrecognized_payload_still_blocks_before_native_build) ... ok
+test_wrong_candidate_rejects_without_modifying_source (__main__.DirectRepairTests.test_wrong_candidate_rejects_without_modifying_source) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 10.568s
+
+OK

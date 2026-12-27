@@ -1,0 +1,20 @@
+✔ hover stays centered over the approved character area across aspect ratios and content lengths (11.519736ms)
+✔ ten-column ownership stays153/238 and the visible sixteen rows remain square (2.570311ms)
+✔ scroll extent follows real content, expands for moving into owned cells, and preserves recovery rows (0.944424ms)
+✔ Quest/Keys opens only for player browsing and closes to the saved main-grid focus (0.973227ms)
+✔ content-sized tooltip width and height shrink for simple items without scaling type or adding cavities (3.194819ms)
+✔ inventory-only footer suppression restores the previous menu style on route exit (2.176335ms)
+✔ live tier compositor resolves every image, including the consolidated backing plate (27.714362ms)
+✔ all five tier borders survive hover, comparison, compaction and repeat layout (5.1857ms)
+✔ the silhouette has opaque backing before textures decode, clipped below original relief (3.290702ms)
+✔ a failed material load reports failure but leaves card lifecycle and opaque fallback active (6.352113ms)
+✔ native tooltips also preserve their own borders and material fallback (1.717994ms)
+✔ content-sized slim shells preserve corner and crest proportions with no divider pieces (13.224911ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 127.339014

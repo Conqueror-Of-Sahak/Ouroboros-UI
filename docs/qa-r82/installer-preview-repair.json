@@ -1,0 +1,34 @@
+{
+  "revision": 82,
+  "files": [
+    {
+      "path": "installer/fomod/images/fix62/crimson/material-crimson.png",
+      "retiredSha256": "66aa847db3f296494af6a9dcadd4c5ec559defab559dc4550b393707b2bc3996",
+      "currentSha256": "449afd8078d42ca7b3bd330116e68ecea83f83fbf0c743dbe38962275d4b1c66",
+      "source": "authoring/original-assets-r82/menu-frame.png",
+      "copiedWithoutPixelEdits": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/material-ultra-silver.png",
+      "retiredSha256": "66aa847db3f296494af6a9dcadd4c5ec559defab559dc4550b393707b2bc3996",
+      "currentSha256": "449afd8078d42ca7b3bd330116e68ecea83f83fbf0c743dbe38962275d4b1c66",
+      "source": "authoring/original-assets-r82/menu-frame.png",
+      "copiedWithoutPixelEdits": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/time-live.png",
+      "retiredSha256": "66aa847db3f296494af6a9dcadd4c5ec559defab559dc4550b393707b2bc3996",
+      "currentSha256": "449afd8078d42ca7b3bd330116e68ecea83f83fbf0c743dbe38962275d4b1c66",
+      "source": "authoring/original-assets-r82/menu-frame.png",
+      "copiedWithoutPixelEdits": true
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/time-paused.png",
+      "retiredSha256": "66aa847db3f296494af6a9dcadd4c5ec559defab559dc4550b393707b2bc3996",
+      "currentSha256": "449afd8078d42ca7b3bd330116e68ecea83f83fbf0c743dbe38962275d4b1c66",
+      "source": "authoring/original-assets-r82/menu-frame.png",
+      "copiedWithoutPixelEdits": true
+    }
+  ],
+  "reason": "Four existing installer art previews contained the retired R81 frame; replaced with the complete approved R82 frame."
+}

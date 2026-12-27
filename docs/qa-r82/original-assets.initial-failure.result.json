@@ -1,0 +1,13 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "build-tools/validate_original_assets_r81.py",
+    "--report",
+    "docs/qa-r82/original-assets-validation.json"
+  ],
+  "exitCode": 1,
+  "durationSeconds": 1.705,
+  "stdoutLog": "docs/qa-r82/original-assets.stdout.log",
+  "stderrLog": "docs/qa-r82/original-assets.stderr.log"
+}

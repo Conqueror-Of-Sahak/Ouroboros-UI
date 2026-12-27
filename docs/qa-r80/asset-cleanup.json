@@ -1,0 +1,742 @@
+{
+  "scope": "PC-Preview, runtime and retired installer material variants",
+  "removed": [
+    {
+      "path": "PC-Preview/preview-assets/620b45a434da51ffa2ceb673.png",
+      "bytes": 1490311,
+      "sha256": "72c8131ca4138bf3f61768a2dd4dec70b28652984acfec8395ae40f6ffab68d4",
+      "authoringReferences": [
+        "authoring/ULTRA-SILVER-R12-MATERIALS.json",
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/503d764e525f9b5e94d00492.png",
+      "bytes": 1199762,
+      "sha256": "2388f6c58730f38d958605fbe341ca773e173e20be15d6afdb9b6bfd420fdae4",
+      "authoringReferences": [
+        "authoring/ULTRA-SILVER-R12-MATERIALS.json",
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/1d3e67651512593bf6e7531d.png",
+      "bytes": 1187877,
+      "sha256": "4807e148bb53bdd96b145411a1518d86902a0fbe197a440f0c04743661eea5d2",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/aac885b542a34b47d9fcb967.png",
+      "bytes": 1220898,
+      "sha256": "c529a8ed439451c93a27d988d8a0bc47cd623b885747e8351665f4b9b38af2b3",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/50b00d3e2ff2f75dff742151.png",
+      "bytes": 1215515,
+      "sha256": "ff6b9589562ae1a8451832385d4b01be1884209c2fafd96d728a05e0aeb20a34",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/c5c7d4d798a693bc6de3cc0c.png",
+      "bytes": 2664358,
+      "sha256": "3e6b2c637594256b09570dc133159d4dbccbe0c3e0582cd95b1b8ad735bc0c51",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/862f6a51b9e6e815a599d642.png",
+      "bytes": 1237320,
+      "sha256": "8fe8d2ebb02e7f96d0f15399766fc61c1d04eea04564dd74b61af659e9d63c82",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/babf8262f1d1d5941f02e565.png",
+      "bytes": 524866,
+      "sha256": "a64adc9bd7366911ea8e81726370a605c04869b1b8dc398e540f07899ec3ef64",
+      "authoringReferences": [
+        "authoring/ULTRA-SILVER-R12-MATERIALS.json",
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/2b62e5a32e8da426a0a52d5c.png",
+      "bytes": 45925,
+      "sha256": "2c4b246f46c270d337cc7780f4458156b2ea1489bd815cb3aeadf4081422bd53",
+      "authoringReferences": [
+        "authoring/ULTRA-SILVER-R12-MATERIALS.json",
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/85f25903086d8a88e632e3ad.png",
+      "bytes": 1430674,
+      "sha256": "4f603c957bd9e67b81adf6e18d5bad089d82e398167e69d68cb6271196f7a214",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/73708572e1736f0ae0b37acd.png",
+      "bytes": 1369168,
+      "sha256": "15f23081b1e7d95959477b2595d089e2a41cbbcb50da4a27fcd7cc2eb08f43f1",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/242f27994a614e57ad9099e6.png",
+      "bytes": 1235963,
+      "sha256": "c813650546b006f3cb3c28e53d372ce5158e3ae9e84aec8bbb156ce2c3ab9bff",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/478ba6cc5ee3e462a872d821.png",
+      "bytes": 765641,
+      "sha256": "2eab8bb2ba84367df5c0d2dcbdc187f1b66dff78fbd756fd7cda5fa036e327ca",
+      "authoringReferences": [
+        "authoring/ULTRA-SILVER-R12-MATERIALS.json",
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/54ed6f06d48c9ed4a985bd09.png",
+      "bytes": 1413373,
+      "sha256": "656666b1cb34ce191a66247ee11be9d7b6e96c7d56d5142dd7dee19fb3d60ad7",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/81dafe12900cc8c91faea725.png",
+      "bytes": 321334,
+      "sha256": "4abd5618067583dcbb9a535a199d6468bb35d24e272a41ba5fe02cd2e3128593",
+      "authoringReferences": [
+        "authoring/ULTRA-SILVER-R12-MATERIALS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/3e67bf583522ebf13a8f32c6.png",
+      "bytes": 1079717,
+      "sha256": "b65b6d41a30be6d02c0b5b8ec01e46cbfad7093216902b057e4e5e11d6368d2f",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/203fe92bd7922f1bdbc605d1.png",
+      "bytes": 1469108,
+      "sha256": "d4c8228781fdc4b62c93a583815720047e6d40bde369581439a95c776dbe2d27",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/8e00ca0d4756d66a1ad05797.png",
+      "bytes": 4744894,
+      "sha256": "93463159db37808f81b6208b6831617aa866b6a4d82a78d0efef840c58517cc2",
+      "authoringReferences": [
+        "authoring/ULTRA-SILVER-R12-MATERIALS.json",
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/360074bb280345e3f797f25a.png",
+      "bytes": 1454607,
+      "sha256": "c08b8fd049bd0b85bf517e7b243846375ce35d4592f527a5d66ef18d90dcab23",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/06d3b03e07041939234ae6ea.png",
+      "bytes": 1232526,
+      "sha256": "12d479eaa23892685b9ec2495aa136d1ccce63dbdfd4a59d685ce0baf04572e6",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/a21e8c5164bc4d3624942a68.png",
+      "bytes": 1375114,
+      "sha256": "df3905d3f46cf45ca93c951014debfb54dfb446d0b5a930dfe8a3f9e9dda24e1",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/c305a5bc81cd2384749de369.png",
+      "bytes": 1152635,
+      "sha256": "a79bf4ad70f17714baa55a035739eb54a3fd72e7bae806cdcb4d96c55152deb6",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/615ef4b1f84291b1a5b252a5.png",
+      "bytes": 1330581,
+      "sha256": "89676c589d86cd39edf92187293fcdd7349b923a8d07572a51444ecdecb32982",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/273a7c322de0f58d7f9cedc6.png",
+      "bytes": 1162540,
+      "sha256": "85b4b9a8eb88b5071b72f6e0d5836905fb7c120f3276e0dd379371484a18a0c6",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/933bbfb1d881a45fd8c95eff.png",
+      "bytes": 1216187,
+      "sha256": "77e523c5a54fa27763863ce5c35cfa54a82d5250b7d0766531f0b3e4fb7cd5b4",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/85cd7447f431cfb38d7b563e.png",
+      "bytes": 1231093,
+      "sha256": "8e914a704fcdf2391fe0a18cd3dfe8c6e5acf9f3420e61414c987e36f506e94a",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/7d61ad2d4670b43832109443.png",
+      "bytes": 1687153,
+      "sha256": "b45931613835d99862b08fb22d60c3c8bf97c9f8b4cdb3c5101c70a8565ff563",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/73bff7713594d299403d747f.png",
+      "bytes": 1322105,
+      "sha256": "4c5a363d66d5ed6948dd087d6db0a1a3b1ffff22da249c877183c66a3a11a032",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/d74e9007d0650a2a4495a7fb.png",
+      "bytes": 995851,
+      "sha256": "f770c0534295ef00556a0d78e53368c816ee557fae72871fdb93d28183eff7e6",
+      "authoringReferences": [
+        "authoring/ULTRA-SILVER-R12-MATERIALS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/9ae5ee7a59af524476d7be70.png",
+      "bytes": 1121564,
+      "sha256": "6757010be6752cc4d8040539006a6a3d0ae72a91f5bcf3529c0f1e9e7336f524",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/078176f952e8c1a9e093988b.png",
+      "bytes": 1196584,
+      "sha256": "2304dc645e20343ac397bbcfa1877a7e8edb9fdbcf56bf72b3b52e7b2ed62f74",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/122208e6753cc226c29a0fa3.png",
+      "bytes": 273316,
+      "sha256": "94aa1711c7542eaa20386541d282b9664b0181240d21472d3933fa7a052821da",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/54b90586a7429ef1d184f984.png",
+      "bytes": 1146235,
+      "sha256": "ade15ffd6b3186dcfb3a13c07630529f68d8b883bdac0db6b65b0e0333fe803e",
+      "authoringReferences": [
+        "authoring/ULTRA-SILVER-R12-MATERIALS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/a73a8ac2e7c889c5a7bb6d8f.png",
+      "bytes": 503883,
+      "sha256": "0b838391b9036d18d05786390e34bc1e7035d1de5b26216d15b09e4be28b1a83",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/2c691a9d7f67d065cb227a97.png",
+      "bytes": 1027727,
+      "sha256": "32a925ce6cba97317648322f9ad47eecb6660d3d58809880cb302dc3254c538c",
+      "authoringReferences": [
+        "authoring/ULTRA-SILVER-R12-MATERIALS.json",
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/baeff8bacdba23f084920748.png",
+      "bytes": 1693822,
+      "sha256": "28cdd7388e2142385ff78e29e11f3cb44ef945805bcd80d130ef813b34d1d2ed",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/5e78e280e631163528a2a265.png",
+      "bytes": 1110966,
+      "sha256": "53327494f86f06855c667e4ce5bf9d123297d778fe8660394005d8dc6dc46285",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/2638d970c08c1cf0bbc0c242.png",
+      "bytes": 1244014,
+      "sha256": "39dac25eefd27381849491931c7f3a0de61b591ded3e97072a3d97c044e90fcd",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/d60e126c07774b96af652b59.png",
+      "bytes": 1413746,
+      "sha256": "8d5e6db50f9ce0612ce2dc17b633ca80ccb9698b0a2b03c4ff64606f78937f11",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/a5007ec7050a84b8e967d466.png",
+      "bytes": 4707992,
+      "sha256": "5bdcc3c8102752843ad0a43bffa13c1f19384293b4493fa3817f0e7468a5bf43",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/d63ba71e519b0908901cd1fa.png",
+      "bytes": 1474962,
+      "sha256": "9b7cb33d65a186edfb41c77b5c329f8afb2a0cab0a7a45b85e74329e5de5278f",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/b413432ea74d0e00b4ffb784.png",
+      "bytes": 1712843,
+      "sha256": "70884d72cb452b92133f821a94706873da48f38622ec255dc0318c26d89b5461",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/7a500a8dd7a17a848ce8dcab.png",
+      "bytes": 45154,
+      "sha256": "9298df26b00be9437673c33c711ec2ec24bbd0e5effb0f94d14cd34709ca7c16",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/881dfd0bc4e7b92ea9015949.png",
+      "bytes": 278754,
+      "sha256": "c6fddbcac3706b7390e2117aa6ce8bba394e76f60110d37baa1604e4d9f7211b",
+      "authoringReferences": [
+        "authoring/ULTRA-SILVER-R12-MATERIALS.json",
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/fb1f2c2f82790f11d557d6bd.png",
+      "bytes": 906369,
+      "sha256": "191eed5c2d5e7b1607c1b12b1145afe078d1cef1934bb09d831a2cf46f5adca2",
+      "authoringReferences": [
+        "authoring/ULTRA-SILVER-R12-MATERIALS.json",
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/ef00ea64d0bebe041128857f.png",
+      "bytes": 952082,
+      "sha256": "ecaa63e963c2b2983dc1a5444401f36ccf2431779479c419a4391412c27524c4",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/ee20e2a9b27498651730b122.png",
+      "bytes": 1404944,
+      "sha256": "1056d47e11ba80adad1f8e0281334c9b8443f9f24f52435bde952179971d649f",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/513e16686661854ff8410355.png",
+      "bytes": 1471702,
+      "sha256": "55b3b4d9b9d604dce1dfa7b716854b2597c5fb165577a41e54b6499ae68a95c1",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/5f01ec18fd2e6c91a86d9ff0.png",
+      "bytes": 1397718,
+      "sha256": "86d6d6e5c6a75d88e65319c5a342f4f987a82fdebb1240540b51fefa5d72a984",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/b06ab8b4ae171629969253ad.png",
+      "bytes": 1202763,
+      "sha256": "0062189e53adea2abf4be46135df2fd004e72576ac787033daae1767467e1344",
+      "authoringReferences": [
+        "authoring/ULTRA-SILVER-R12-MATERIALS.json",
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/2d25ac26468717b196c284d0.png",
+      "bytes": 1417905,
+      "sha256": "fb843eb735471b1261240388bfec9b4fbed07aa3f307e5708c0e57586429ec90",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/12a5addc19f3fb2b100ec0da.png",
+      "bytes": 1188827,
+      "sha256": "ceac35a48fec22f9bfb0f8931717a90bc5de9710ada323bc845a00f3a9b429e9",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/1faddca686f922b1ccccb405.png",
+      "bytes": 1168886,
+      "sha256": "b002a575e106b08133090146bb3f9aa2f8ce254872b383037fc368cb749d043b",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "PC-Preview/preview-assets/fa123c8f1d3c3b2bef70cbb3.png",
+      "bytes": 1664474,
+      "sha256": "64aa75921089ee760cdd9d6eb1151c3af9709e28c38b141b5668763884131125",
+      "authoringReferences": [
+        "authoring/FIX-33-MATERIAL-ASSETS.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r77/character-arch.png",
+      "bytes": 1493800,
+      "sha256": "32a00f77c9eda6e811ea44119e04c67a2673d9fed6320248c48504179d7ec0ef",
+      "authoringReferences": [
+        "authoring/material-source/r45/regions.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r55/grid-silver.png",
+      "bytes": 767807,
+      "sha256": "3b8443b8651818d4584743dc36b05fa789145dd4c2a585dadbcdabde8f6ece21",
+      "authoringReferences": [],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r55/journal-cover.png",
+      "bytes": 2539896,
+      "sha256": "0e7c8bd027d315ceae1dcd2c8407ed04415e97db61983ace291dae476fd15fb1",
+      "authoringReferences": [],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/message-frame.png",
+      "bytes": 1051797,
+      "sha256": "d56abbe7f5ccfc62f02727ca83329af8587cd023efdc8c1ace239cdb982bad01",
+      "authoringReferences": [
+        "authoring/recovered-silver-r79.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/perk-vitals-frame.png",
+      "bytes": 603811,
+      "sha256": "3158b3e7fc8bf89e8b2a8c3c9e7c1553b6ff78f88aaf06d7cfd180ff8727bb13",
+      "authoringReferences": [
+        "authoring/recovered-silver-r79.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/tab-backdrop.png",
+      "bytes": 33837,
+      "sha256": "e9bf4886669023fbf6e18341e7c3477de40e6f93ec3afe92e18f9567c8ad1b72",
+      "authoringReferences": [],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r66/perks/perk-bg-thief-r66.png",
+      "bytes": 2361066,
+      "sha256": "89c0bb4c0f41d47609c103658045613c4be696f2954719de4462618f2fbcf332",
+      "authoringReferences": [],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r66/perks/perk-bg-mage-r66.png",
+      "bytes": 2354507,
+      "sha256": "d742a300ad7d1f718fec53bab9c46733dc5cd7001c00436df9163f9f1e40406a",
+      "authoringReferences": [],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r66/perks/perk-bg-warrior-r66.png",
+      "bytes": 2170495,
+      "sha256": "8c246b4b634c1725a5830cb4d5d997a4e6c81559f709fb8bcc4b579418846daa",
+      "authoringReferences": [],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/tabs/perks.png",
+      "bytes": 379408,
+      "sha256": "1e3dd0ba481b103e432738270ea5198b6495c4d73d9f2e82e6f064925cb25f7a",
+      "authoringReferences": [
+        "authoring/shared-menu-layout-r79.json",
+        "authoring/concept-inventory-r62.json",
+        "authoring/approved-inventory-layout-r79.json",
+        "authoring/rebuild-r66-rarity-preview.py",
+        "authoring/build-r66-preview.py",
+        "authoring/recovered-silver-r79.json",
+        "authoring/tab-icons-middle-earth/generation-prompts.json",
+        "authoring/material-source/r45/regions.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/character-arch.png",
+      "bytes": 1493800,
+      "sha256": "32a00f77c9eda6e811ea44119e04c67a2673d9fed6320248c48504179d7ec0ef",
+      "authoringReferences": [
+        "authoring/material-source/r45/regions.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/message-frame.png",
+      "bytes": 1051797,
+      "sha256": "d56abbe7f5ccfc62f02727ca83329af8587cd023efdc8c1ace239cdb982bad01",
+      "authoringReferences": [
+        "authoring/recovered-silver-r79.json"
+      ],
+      "reason": "No application loader, native/preview code, compiled SWF or DLL dependency; remaining mentions are historical material catalogues or size registries."
+    },
+    {
+      "path": "installer/options/material-crimson/SKSE/Plugins/GridInventory_ink/r60/tabs/perks.png",
+      "bytes": 362119,
+      "sha256": "37851e7ba10efe65624021eadb672104855d42d5dceb5d4cf742fcf17cc26b67",
+      "reason": "Retired material variant of an audited unused base image; no live consumer remains."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r73/weathered-silver-frame.png",
+      "sha256": "23677aaa35489a1b872db6da3629bf540ccd6b9391c3359c5d7458ef5a23b43a",
+      "bytes": 290185,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r73/weathered-silver-frame.png",
+      "sha256": "23677aaa35489a1b872db6da3629bf540ccd6b9391c3359c5d7458ef5a23b43a",
+      "bytes": 290185,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r73/weathered-silver-frame.png",
+      "sha256": "23677aaa35489a1b872db6da3629bf540ccd6b9391c3359c5d7458ef5a23b43a",
+      "bytes": 290185,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/fog-off.png",
+      "sha256": "d04ffc12fd1e81547db76317683f6a154777589c910491edbd844866899dedee",
+      "bytes": 1343865,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/fog-black.png",
+      "sha256": "0f2688ce714eb4a52750e29dc975f8622405a538e94150f1ce0d6e27000a1c94",
+      "bytes": 1359141,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/fog-off.png",
+      "sha256": "cb81846fbaf5c1f3696b8134d603a5298df9814ff7c1a72b13bfd0ed0fbb3081",
+      "bytes": 1451236,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/fog-black.png",
+      "sha256": "9701964ca4ac45638636bb6d556c4ffe4b87814973436f98c4e8a93da3b07fd2",
+      "bytes": 1478858,
+      "reason": "Existing R77 build retirement, verified byte-for-byte; applied to source before installer preflight."
+    }
+  ],
+  "retainedBuildInputs": [
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/caustics-r40/leather-response.png",
+      "bytes": 928877,
+      "sha256": "03a8a5de01cf5c9d67e9bd3017ff7a73e6051fa395e91f154a1c539f7f4a72fb",
+      "authoringReferences": [
+        "authoring/build_revision_r39.py",
+        "authoring/build_light_materials_r39.py"
+      ],
+      "reason": "Required by retained authoring build pipeline; preserve reproducibility."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/caustics-r39/leather-response.png",
+      "bytes": 861163,
+      "sha256": "8db22a8d0a729ef64e6b1f3a43edd1eea5644fcd04f93694b3b098fe63c382f8",
+      "authoringReferences": [
+        "authoring/build_revision_r39.py",
+        "authoring/build_light_materials_r39.py"
+      ],
+      "reason": "Required by retained authoring build pipeline; preserve reproducibility."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r51/intro-book.png",
+      "bytes": 5551495,
+      "sha256": "96cbd6bc3dc11ab841086081e469ac132824eb71a05cc5b63099b12d9cdd5d43",
+      "authoringReferences": [
+        "authoring/build_material_r51.py",
+        "authoring/build_portal_r51.py"
+      ],
+      "reason": "Required by retained authoring build pipeline; preserve reproducibility."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r51/upper-weight.png",
+      "bytes": 18855,
+      "sha256": "d29541e3cd8426db8b760413a72a2edff794b6bd248ac09e75dd532730fc8699",
+      "authoringReferences": [
+        "authoring/build_material_r51.py",
+        "authoring/build_portal_r51.py"
+      ],
+      "reason": "Required by retained authoring build pipeline; preserve reproducibility."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/window-inventory-2k.png",
+      "bytes": 196405,
+      "sha256": "21db0285b3f7b8397642aacbf0cdda87a70a7a4b211037691129d69c4343a803",
+      "authoringReferences": [
+        "authoring/fit_quest_journal_2k.py",
+        "authoring/build_forged_frame.py"
+      ],
+      "reason": "Required by retained authoring build pipeline; preserve reproducibility."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/paper.png",
+      "bytes": 2869,
+      "sha256": "8469e31b0784023ee0d87e07c6b7ff21d5df0e7c9f7e1e81ceaff45cf10c57ec",
+      "authoringReferences": [
+        "authoring/build_journal_handoff_r48.py",
+        "authoring/build_movies.py",
+        "authoring/build_portal_r51.py",
+        "authoring/MAIN-BUTTONS-R14-BUILD.json",
+        "authoring/dynamic_sunlight_r10.py",
+        "authoring/build_loading_backdrop_r7.py",
+        "authoring/backdrop_frame_r25.py",
+        "authoring/build_revision_r39.py",
+        "authoring/ultra_sunlight_animation_r9.py",
+        "authoring/fit_quest_journal_2k.py",
+        "authoring/mainmenu_art60.py",
+        "authoring/build_reference_r37.py",
+        "authoring/frame_light_animation_r9.json",
+        "authoring/loading_sunlight_r11.py",
+        "authoring/main_buttons_r14.py",
+        "authoring/approved-art-source/background-v055-provenance.json",
+        "authoring/approved-art-source/background-v060-provenance.json",
+        "authoring/approved-art-source/ultra-silver-sunlight-r9-provenance.json",
+        "authoring/theme/OuroborosThemeAssets.as",
+        "authoring/theme/OuroborosBookCoverJournal.as",
+        "authoring/theme/OuroborosBookCoverSurface.as",
+        "authoring/theme/OuroborosFogReveal.as",
+        "authoring/theme/OuroborosMenuLayout.as",
+        "authoring/theme/OuroborosConceptWorld62.as",
+        "authoring/theme/OuroborosSurfaceLightR28.as",
+        "authoring/material-source/r47/prompts.json"
+      ],
+      "reason": "Required by retained authoring build pipeline; preserve reproducibility."
+    }
+  ],
+  "count": 74,
+  "bytes": 93672123,
+  "newDuplicatePreviewCopiesRemoved": 2,
+  "notClaimed": "This is dependency-audited cleanup, not deletion by file age or extension. Active deferred HUD/loading/main-menu dependencies remain."
+}

@@ -1,0 +1,67 @@
+{
+  "revision": "R79",
+  "passed": true,
+  "librariesChecked": 3,
+  "themeSha256": "98243f8124ccd4918e7f78066bb81f94eb05cb959b80d424e0c48e5ce1be628b",
+  "records": [
+    {
+      "scene": "silver-main-plaque-r79",
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/silver-main-plaque-r79.swf",
+      "sha256": "34776867f0f33932227e39a151e1e598dcc73a4fbd1f4b6d20874332bf29eb68",
+      "source": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/main-plaque.png",
+      "sourceSha256": "7b7d943afc2360616547ff7c5442bdf5514d578ae9faa944680d1c13d420fc26",
+      "bitmapDimensions": [
+        933,
+        1686
+      ],
+      "shapeBoundsTwips": [
+        0,
+        10420,
+        0,
+        18820
+      ],
+      "compiledThemeReference": true,
+      "singleUntransformedConceptAtlas": true
+    },
+    {
+      "scene": "silver-main-underline-r79",
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/silver-main-underline-r79.swf",
+      "sha256": "4d8621b4ea70c3f5aa6fec14199f2aeeaf2da357331fd272b5e0366a0302f8c7",
+      "source": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/divider.png",
+      "sourceSha256": "fce172c8aad45913be9582b76ec24aeb1cea01ac4628d81f13bd0a1a6a338194",
+      "bitmapDimensions": [
+        2172,
+        724
+      ],
+      "shapeBoundsTwips": [
+        0,
+        43440,
+        0,
+        14480
+      ],
+      "compiledThemeReference": true,
+      "singleUntransformedConceptAtlas": true
+    },
+    {
+      "scene": "silver-main-load-r79",
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/silver-main-load-r79.swf",
+      "sha256": "cadaf97117ea0249430206bb1ba58ddaa7b043fd4be6c32f6192142182429b74",
+      "source": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/main-load-chrome.png",
+      "sourceSha256": "a63f3d40e955cfa39a0547d95085cee43ad5ff54e2de5dc5575a9f433bad69dc",
+      "bitmapDimensions": [
+        1586,
+        992
+      ],
+      "shapeBoundsTwips": [
+        10700,
+        29400,
+        3400,
+        15100
+      ],
+      "compiledThemeReference": true,
+      "singleUntransformedConceptAtlas": true
+    }
+  ],
+  "scaleformRuntimeRendered": false,
+  "skyrimTested": false
+}

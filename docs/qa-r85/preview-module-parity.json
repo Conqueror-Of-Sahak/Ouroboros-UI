@@ -1,0 +1,101 @@
+{
+  "checks": [
+    {
+      "edition": "Silver",
+      "source": "preview-core-r45.js",
+      "sha256": "c163404e610059e25e2f0945e40eeeb1cdf0b713c96d1f9574fd5529220b1c66",
+      "matched": true
+    },
+    {
+      "edition": "Silver",
+      "source": "loot-frames.js",
+      "sha256": "e9edb475828919b37a06bc4342ac34facbb4572ed4e72ef02142a2a7f608fa6c",
+      "matched": true
+    },
+    {
+      "edition": "Silver",
+      "source": "original-assets-r81.js",
+      "sha256": "821d5e74c3a14ae193e98f1e2f39e727c168646ac4e10392b7f6c2e8e2f8e45f",
+      "matched": true
+    },
+    {
+      "edition": "Silver",
+      "source": "concept-inventory-r62.js",
+      "sha256": "73eaede61816e4d84eef3d3db5efcc1c8be267c311c08f0a26cb247efa1aa0c4",
+      "matched": true
+    },
+    {
+      "edition": "Silver",
+      "source": "concept-world-r62.js",
+      "sha256": "dedea55b20cdc384d6b77c7997f7b87e3afa0cbd1ebdc27010a914540c4d1e93",
+      "matched": true
+    },
+    {
+      "edition": "Silver",
+      "source": "concept-world-r62.css",
+      "sha256": "487ba691523b1d6da0fd38fae2f4b6038f32d8d9e150cee5a08e391858178ac3",
+      "matched": true
+    },
+    {
+      "edition": "Silver",
+      "source": "concept-system-r62.js",
+      "sha256": "0e0398b1137b4b727b5165da1d6c5a8ed7e9b15450a90940e504e2eb892d6de9",
+      "matched": true
+    },
+    {
+      "edition": "Silver",
+      "source": "fix61-preview-launch.js",
+      "sha256": "79695ed0e4a357dce78c03a7f264bdcb4b0260a8f143d36abf4e581393432f09",
+      "matched": true
+    },
+    {
+      "edition": "Crimson",
+      "source": "preview-core-r45.js",
+      "sha256": "c163404e610059e25e2f0945e40eeeb1cdf0b713c96d1f9574fd5529220b1c66",
+      "matched": true
+    },
+    {
+      "edition": "Crimson",
+      "source": "loot-frames.js",
+      "sha256": "e9edb475828919b37a06bc4342ac34facbb4572ed4e72ef02142a2a7f608fa6c",
+      "matched": true
+    },
+    {
+      "edition": "Crimson",
+      "source": "original-assets-r81.js",
+      "sha256": "821d5e74c3a14ae193e98f1e2f39e727c168646ac4e10392b7f6c2e8e2f8e45f",
+      "matched": true
+    },
+    {
+      "edition": "Crimson",
+      "source": "concept-inventory-r62.js",
+      "sha256": "73eaede61816e4d84eef3d3db5efcc1c8be267c311c08f0a26cb247efa1aa0c4",
+      "matched": true
+    },
+    {
+      "edition": "Crimson",
+      "source": "concept-world-r62.js",
+      "sha256": "dedea55b20cdc384d6b77c7997f7b87e3afa0cbd1ebdc27010a914540c4d1e93",
+      "matched": true
+    },
+    {
+      "edition": "Crimson",
+      "source": "concept-world-r62.css",
+      "sha256": "487ba691523b1d6da0fd38fae2f4b6038f32d8d9e150cee5a08e391858178ac3",
+      "matched": true
+    },
+    {
+      "edition": "Crimson",
+      "source": "concept-system-r62.js",
+      "sha256": "0e0398b1137b4b727b5165da1d6c5a8ed7e9b15450a90940e504e2eb892d6de9",
+      "matched": true
+    },
+    {
+      "edition": "Crimson",
+      "source": "fix61-preview-launch.js",
+      "sha256": "79695ed0e4a357dce78c03a7f264bdcb4b0260a8f143d36abf4e581393432f09",
+      "matched": true
+    }
+  ],
+  "browserExecuted": false
+}

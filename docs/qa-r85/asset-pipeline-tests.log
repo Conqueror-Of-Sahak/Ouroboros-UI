@@ -1,0 +1,12 @@
+test_frame_is_copied_exactly_and_atomically_on_repeated_exports (__main__.PipelineTests.test_frame_is_copied_exactly_and_atomically_on_repeated_exports) ... ok
+test_missing_or_corrupt_approved_frame_cannot_select_older_candidate (__main__.PipelineTests.test_missing_or_corrupt_approved_frame_cannot_select_older_candidate) ... ok
+test_new_masters_win_without_reclassifying_exports_as_r82_masters (__main__.PipelineTests.test_new_masters_win_without_reclassifying_exports_as_r82_masters) ... ok
+test_png_library_and_as2_paths_agree_without_migrating_legacy_assets (__main__.PipelineTests.test_png_library_and_as2_paths_agree_without_migrating_legacy_assets) ... ok
+test_publisher_rejects_stale_or_reclassified_exports_before_writes (__main__.PipelineTests.test_publisher_rejects_stale_or_reclassified_exports_before_writes) ... ok
+test_resolution_export_records_native_dimensions_honestly (__main__.PipelineTests.test_resolution_export_records_native_dimensions_honestly) ... ok
+test_system_layout_generation_preserves_current_geometry_and_tracks_json_changes (__main__.PipelineTests.test_system_layout_generation_preserves_current_geometry_and_tracks_json_changes) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.474s
+
+OK

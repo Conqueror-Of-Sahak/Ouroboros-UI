@@ -1,0 +1,10 @@
+test_current_mixed_paths_are_all_verified (__main__.CurrentAssetGateTests.test_current_mixed_paths_are_all_verified) ... ok
+test_missing_new_library_cannot_fall_back_to_old_path (__main__.CurrentAssetGateTests.test_missing_new_library_cannot_fall_back_to_old_path) ... ok
+test_omitting_new_dependency_or_using_old_revision_is_rejected (__main__.CurrentAssetGateTests.test_omitting_new_dependency_or_using_old_revision_is_rejected) ... ok
+test_same_length_changes_to_new_library_are_rejected (__main__.CurrentAssetGateTests.test_same_length_changes_to_new_library_are_rejected) ... ok
+test_stale_movie_mapping_and_png_dependency_are_rejected (__main__.CurrentAssetGateTests.test_stale_movie_mapping_and_png_dependency_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.169s
+
+OK

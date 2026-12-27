@@ -1,0 +1,51 @@
+{
+  "route": "stats",
+  "label": "Static source layout; sample data; not browser or Skyrim",
+  "browserRendered": false,
+  "skyrimTested": false,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "nativeFit": {
+    "factor": 1.14735474655,
+    "offset": [
+      0.811447143555,
+      1.89062261581
+    ]
+  },
+  "limitations": "This image verifies the shared shell only. Route contents and CSS layout are not emulated.",
+  "productionPainters": [
+    "OuroborosOriginal81.svg",
+    "OuroborosOriginal81.fitted",
+    "OuroborosNordicFrame71.outer",
+    "OuroborosLayout::FitInventory",
+    "OuroborosNordicFrame71.ground",
+    "navigationLayout79"
+  ],
+  "sourceSha256": {
+    "authoring/record_source_layout_r81.cjs": "01551480011db65e56fd9c3307b8ae53e5045a8b17cea796151af075d8238eec",
+    "authoring/render_source_layout_r81.py": "dd82e4956a04274de5ca10227d1cec7a8a668eb66d56c2717e6c62ff55bbb6a3",
+    "PC-Preview/original-assets-r81.js": "e3c99db0d795e0ab37918ad7db948d2466671dabf88fc5df1382ce96f099c521",
+    "PC-Preview/nordic-frame-r71.js": "f406665d3b554e63b4678815fd0b4938c196a656de1c842eef0eda600a872114",
+    "PC-Preview/concept-inventory-r62.js": "ea63e73ae1ddfd096c05c83925d013f68290957f9c38fe11b9bbf3200e13af07",
+    "authoring/original-assets-r81.json": "8cca922e23b7a7d296de4890d035ab44325ba8350dd1ae7e5ffc06cbc0679266",
+    "authoring/approved-inventory-layout-r79.json": "f5d760a5da803d1c8be34ace516836aba33e002b7e54b48c4441904a577a851d",
+    "authoring/shared-menu-layout-r79.json": "ca2493dad8387cd819380ce0895a0d1b1a6854ab28e7dc8b0d78b2ade3779a15",
+    "native/GridInventory/src/ui/OuroborosLayout.h": "de4b22ff6876b3bbd473670485173d9a2dbc94e4b7d954d96b51f7c27f56ab1b",
+    "native/GridInventory/src/ui/OuroborosInventoryFit79.h": "414ee015beb3a5d77d767ff14e721bb0a78a1563be6b15c6a40bec21098acc43"
+  },
+  "assetSha256": {
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/menu-leather.png": "f665ed84eb1ea682e673799ffd0b3aadb9f205a9943a0cadf78bd24c602e04a0",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/menu-frame.png": "66aa847db3f296494af6a9dcadd4c5ec559defab559dc4550b393707b2bc3996",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-inventory.png": "54cd5176ab0eb009dc49b1f56f8fd0170a373aa8d0c62ebd8b887a0366ccbd42",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-magic.png": "265ca79d5f036eb811c17f6a82dafaf2f01fb7b7faee8a47f7c04723dcf1590f",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-perks.png": "ef46abfc8f7cf23db2b99cb13948c7b38e4c938c93c66ea61affcafb8e1ef8ee",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-map.png": "25d691aaf40b5a2c8efc2f3a9107797e13437b6e3d430fbc17d54499b3166ad8",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-journal.png": "bdd6753d33a4d56285b6fa3f83fcc47fafcf66ecc73cdf5407ec1156fc94c31d",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-system.png": "3527245e61ffe2a61ebd0c338d30aa6a31b6c7bfb06f26207b00894b63c49b22"
+  },
+  "sourcePixelsUnchanged": true,
+  "labelFit": [],
+  "pngSha256": "2c1149d1ee315fda7fb0f6d348179556076f38d311e5a549d832001622f2b896"
+}

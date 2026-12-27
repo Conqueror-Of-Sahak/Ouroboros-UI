@@ -1,0 +1,1 @@
+PASS: production loading hooks forward once, background precedes model, main-menu/closed guards, missing-asset fallback, four viewport sizes, static bitmap and unchanged model object

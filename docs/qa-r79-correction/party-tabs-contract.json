@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "scope": "Compiled production DrawTabs and DrawFramedActor with input/draw recorders",
+  "sources": {
+    "native/GridInventory/src/game/OuroborosParty.cpp": "75d18d0d5900f3651f70c8ca464ab58353a1d76570ce30a454c2db939cb6c326",
+    "native/GridInventory/src/game/OuroborosPortrait.cpp": "483885ff692238c676be3c45dc67539543371a9547f4dbcc11f8b0a12d17b7c5"
+  },
+  "output": "168 live party cases: raised selected tab, all live portraits, uniform crop, top-only rounding, opaque images, photo-before-chrome, hover names, preserved selection/trigger gates passed.",
+  "gameTested": false
+}

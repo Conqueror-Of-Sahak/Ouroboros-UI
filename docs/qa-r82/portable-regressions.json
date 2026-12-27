@@ -1,0 +1,270 @@
+{
+  "revision": 82,
+  "targets": 50,
+  "passed": 48,
+  "notRun": [
+    {
+      "name": "OuroborosBackdropTests",
+      "reason": "imgui.h dependency unavailable"
+    },
+    {
+      "name": "OuroborosJournalShaderTests",
+      "reason": "Windows d3dcompiler.h dependency unavailable"
+    }
+  ],
+  "failedPortableTargets": 0,
+  "results": [
+    {
+      "name": "OuroborosPortraitRulesTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosRarityRulesTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosTooltipLayoutTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosTooltipModelRulesTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosLootTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosCompanionNavigationTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosPartyRulesTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosCharacterRulesTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosSpellArchiveTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosBackdropTests",
+      "compile_exit": 1,
+      "run_exit": null
+    },
+    {
+      "name": "OuroborosAudioRulesTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosProgressionTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosProgressionFlowTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosPackingTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosPageModelTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosMenuSoundsTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosProfileTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosInventoryViewportTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosTooltipContentTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosCarrySlotsTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosSelectionTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosLockedCellTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosXPStateTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosPotionImageTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosTextureMetricsTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosNavigationTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosQuestNoticeTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosMagicRulesTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosLoadingScaleTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosArtFitTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosGridIconFitTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosFogMorphTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosActionGateTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosPerkPreviewTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosReferenceControlsTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosLayoutTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosModalOcclusionTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosBookCoverFitTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosJournalShaderTests",
+      "compile_exit": 1,
+      "run_exit": null
+    },
+    {
+      "name": "OuroborosCoinPouchTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosCarriedUnitsTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosStackBulkTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosTooltipHeader80Tests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosNordicFrameTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "DialoguePresentationTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosHUDRulesTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosHUDPotionTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosHUDPotionModelTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosHUDNativeCompassTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    },
+    {
+      "name": "OuroborosHUDLiquidMotionTests",
+      "compile_exit": 0,
+      "run_exit": 0
+    }
+  ],
+  "evidence": "native-portable/initial-suite-results.json with final targeted layout-recheck.json replacing the earlier obsolete geometry expectation result",
+  "windowsPluginsBuilt": false
+}

@@ -1,0 +1,312 @@
+{
+  "description": "Builder regression executables discovered from current CMake targets. Windows plugins are not compiled by this runner.",
+  "passed": 48,
+  "unavailable": 2,
+  "results": [
+    {
+      "name": "OuroborosPortraitRulesTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosRarityRulesTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosTooltipLayoutTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosTooltipModelRulesTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosLootTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosCompanionNavigationTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosPartyRulesTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosCharacterRulesTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosSpellArchiveTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosBackdropTests",
+      "compile_exit": 1,
+      "run_exit": null,
+      "status": "unavailable_dependency",
+      "reason": "Pinned full ImGui development dependency (imgui.h) unavailable",
+      "compile_log": "In file included from /tmp/ouroboros-r81-dd0598cc2770-work/Ouroboros_UI_R81/native/GridInventory/tests/OuroborosBackdropTests.cpp:2:\n/tmp/ouroboros-r81-dd0598cc2770-work/Ouroboros_UI_R81/native/GridInventory/src/ui/OuroborosBackdrop.h:2:10: fatal error: imgui.h: No such file or directory\n    2 | #include <imgui.h>\n      |          ^~~~~~~~~\ncompilation terminated.\n"
+    },
+    {
+      "name": "OuroborosAudioRulesTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosProgressionTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosProgressionFlowTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosPackingTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosPageModelTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosMenuSoundsTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosProfileTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosInventoryViewportTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosTooltipContentTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosCarrySlotsTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosSelectionTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosLockedCellTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosXPStateTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosPotionImageTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosTextureMetricsTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosNavigationTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosQuestNoticeTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosMagicRulesTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosLoadingScaleTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosArtFitTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosGridIconFitTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosFogMorphTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosActionGateTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosPerkPreviewTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosReferenceControlsTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosLayoutTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosModalOcclusionTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosBookCoverFitTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosJournalShaderTests",
+      "compile_exit": 1,
+      "run_exit": null,
+      "status": "unavailable_dependency",
+      "reason": "Windows SDK D3DCompiler development dependency unavailable",
+      "compile_log": "/tmp/ouroboros-r81-dd0598cc2770-work/Ouroboros_UI_R81/native/GridInventory/tests/OuroborosJournalShaderTests.cpp:2:10: fatal error: d3dcompiler.h: No such file or directory\n    2 | #include <d3dcompiler.h>\n      |          ^~~~~~~~~~~~~~~\ncompilation terminated.\n"
+    },
+    {
+      "name": "OuroborosCoinPouchTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosCarriedUnitsTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosStackBulkTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosTooltipHeader80Tests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosNordicFrameTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "DialoguePresentationTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosHUDRulesTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosHUDPotionTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosHUDPotionModelTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosHUDNativeCompassTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    },
+    {
+      "name": "OuroborosHUDLiquidMotionTests",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "status": "passed"
+    }
+  ],
+  "windows_plugins_built": false
+}

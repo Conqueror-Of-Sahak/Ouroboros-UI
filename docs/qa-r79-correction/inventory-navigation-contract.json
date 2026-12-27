@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "scope": "Compiled production geometry, icon drawing, hit detection and TabBar callbacks; compared action handler bodies with archived source",
+  "output": "42 inventory navigation cases:7 exact icon/hit targets, real aspect-correct assets, top-rounded material/rims, enabled selection, LB/RB hits and unchanged other-page header geometry passed.",
+  "preservedHandlers": {
+    "native/GridInventory/src/ui/OuroborosMenuTabs.cpp::void Select(": {
+      "unchanged": true,
+      "sha256": "626e9394661ba9984f995a37cc38757301711411c413265c1a64bbf185a5727c"
+    },
+    "native/GridInventory/src/ui/OuroborosMenuTabs.cpp::void Step(": {
+      "unchanged": true,
+      "sha256": "25e2f086fb1a2fd15fdfac329f074ea8e1a6454a88ba82e0f5628942ba6c8c7d"
+    },
+    "native/GridInventory/src/game/OuroborosParty.cpp::void Select(": {
+      "unchanged": true,
+      "sha256": "9161511a1f7f2f6b01a915c3dbda092aab626fd161c7771d82c262baea1ef693"
+    },
+    "native/GridInventory/src/game/OuroborosParty.cpp::void Step(": {
+      "unchanged": true,
+      "sha256": "5bea63bbbdbe9a4108d275a82811ec5cf0d5a52d20cd2c78a9525a36b8860188"
+    },
+    "native/GridInventory/src/game/OuroborosPlayerView.cpp::bool OnThumbstick(": {
+      "unchanged": true,
+      "sha256": "5216e65583f9adb119eb4a7ee4a6b7ae6e1519057c3c1dc9adf928f439c81f8c"
+    }
+  },
+  "sources": {
+    "native/GridInventory/src/ui/OuroborosConceptNavigation62.h": "9f5f1d43bf61615f0b9cd46ba91269d418d0565c6da2f03013cc47ef3aea8ab4",
+    "native/GridInventory/src/ui/OuroborosMenuTabs.cpp": "a02b92812a7645a0a6f66abf05482bcba3fa791c722e4227cf6e632dc6759df1"
+  },
+  "gameTested": false
+}

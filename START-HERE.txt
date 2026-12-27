@@ -1,0 +1,41 @@
+OUROBOROS UI R85 - COMPLETE COMBINED SOURCE
+
+Claude's R84 changes and the R85 changes are already merged. This is the complete
+project source. You do not need any earlier source folder or separate update ZIP.
+
+EXTRACT AND PREPARE
+1. Download all six files named
+   Ouroboros_UI_R85_Full_Source_Part_01_of_06.zip through
+   Ouroboros_UI_R85_Full_Source_Part_06_of_06.zip.
+2. Extract ALL SIX into the SAME fresh destination folder. They are ordinary ZIPs
+   with one shared Ouroboros_UI_R85 folder. Do not leave each part in a separate
+   numbered folder. Extracting all parts should combine their contents.
+3. Open the combined Ouroboros_UI_R85 folder and run PREPARE-SOURCE.bat once.
+   It uses built-in Windows PowerShell, checks the included files, recreates
+   byte-identical copies, and verifies the complete source. No Python, older
+   source archive or download is needed for this preparation step.
+4. After preparation succeeds, open PC-Preview/START.html for the sample preview.
+   Both Silver and Crimson preview editions contain the merged R85 modules.
+
+BUILD THE MOD ON WINDOWS
+5. Run RUN-ME.bat in the prepared source folder. It builds three native plugins
+   and extracts required game fonts, reporting missing build prerequisites.
+6. After the build succeeds, install
+   dist/Ouroboros_UI_R85_Recessed_Inventory_FOMOD.zip through your mod manager.
+   The six source ZIPs are not themselves mod-manager installation archives.
+
+WHY PREPARE-SOURCE IS INCLUDED
+All required source bytes are inside these six ZIPs. Identical files shared by
+multiple source locations are stored once to reduce download size. Preparation
+restores those locations as independent, byte-identical files; it does not change
+the UI, merge an older release or download missing source.
+
+BUILD STATUS
+Current textures, source, compiled image libraries and the compiled menu
+controller are included. Native Windows DLL compilation, game-font extraction
+and Skyrim testing remain pending. The proof PNGs are static source renders
+with offline sample data, not browser or Skyrim screenshots.
+
+Read README-R85-FULL-SOURCE.txt for package details and README-R85-UPDATE.txt for
+R85 changes and limits. START-HERE.txt and the full-source README govern this
+package; older numbered release instructions are historical.

@@ -1,0 +1,41 @@
+FIX62 FINAL EDIT — MATERIAL-MATCHED INSTALLER AND MAIN-MENU POP-OUT
+
+INSTALLER
+Choose Silver or Crimson first. The following seven pages show only the preview
+branch matching that choice. Going back and changing material changes the branch.
+HUD layout, character, camera, pause behaviour, pose button, transparency and
+main-menu text remain independent settings with the same defaults and priorities.
+
+The 46 new preview images are closeups from the current UI assets. Orb/Bars show
+the selected resource HUD, attached potion housing and quest list. Character
+choices show their carved figure; the pose choice shows its control area; the
+poetry choice shows the New Game button and its actual companion line.
+There are no explanatory banners, validation notes or captions baked over them.
+Images keep their proportions and are captured at twice the preview pixel size.
+Installer images stay in fomod/images and are not installed into Skyrim's Data.
+
+These are production-art browser captures with sample state, not Skyrim captures.
+The character display uses the existing layout mannequin; the option description
+identifies that. Actual Skyrim shows the equipped character. Pausing changes world
+simulation, so its two images correctly show the same menu layout.
+
+MAIN MENU
+Hover or keyboard/controller selection grows the engraved artwork and highlight
+by 8 percent over 220 ms. Both axes grow uniformly about the fixed centre. Native
+buttons, hit boxes, callbacks, neighbour positions and companion copy do not move.
+Changing selection eases the art back. Disabled entries and save/confirmation
+states do not pop out. The preview honours reduced-motion preferences.
+Both compiled theme SWFs contain the same presentation controller.
+
+INSTALL / PREVIEW
+Merge this cumulative update into the existing Fix61 source folder containing
+RUN-ME.bat; replace matching files. It also updates a source folder already patched
+to Fix62. Run RUN-ME.bat and install dist/Ouroboros_UI_PC_FOMOD.zip with MO2 after
+SUCCESS. Keep the existing artwork and build cache.
+Open PC-Preview/START.html for the full menu previews, or FOMOD-Previews.html in
+that folder for the focused material/feature gallery. The gallery uses the exact
+installer PNGs beside the source, so keep the merged folder structure intact.
+
+All previous rising-mist, stable-tab, menu-fog, vertical-Load and independent
+spell-manager changes are retained. No Windows DLL or Skyrim runtime test is
+claimed here. See docs/qa-fix62-final-installer/validation-summary.json.

@@ -1,0 +1,56 @@
+/* Exercise the actual HTML's pointer, keyboard and standard-pad action paths. */
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),path=require('node:path'),{pathToFileURL}=require('node:url');
+(async()=>{
+ const b=await chromium.launch({executablePath:path.resolve(process.argv[2]),args:['--no-sandbox','--disable-gpu']});
+ try{
+  const p=await b.newPage({viewport:{width:1440,height:900},reducedMotion:'reduce'}),errors=[];
+  p.on('pageerror',e=>errors.push(e.message));
+  await p.goto(pathToFileURL(path.resolve(__dirname,'../PC-Preview/Ouroboros_Ultra_Silver_Fix62_PC_Preview.html')).href+'?scene=inventory');
+  await p.waitForFunction(()=>document.querySelector('#inventory-fittings-r57')&&window.OuroborosReference34&&!OuroborosMorph62.state.active);
+  await p.evaluate(()=>{promptDevice='keyboard';updatePrompts();});
+  const item=i=>p.locator('#boardInner .bag-item[data-item-index="'+i+'"]'),slot=k=>p.locator('#equipment .slot42[data-kind="'+k+'"]');
+  const equipped=(k)=>p.evaluate(k=>OuroborosReference34.state.equipped.get('player')[k]??null,k);
+  const held=()=>p.evaluate(()=>OuroborosReference34.state.focus.holding);
+  const cell=async (x,y)=>{const r=await p.locator('#boardInner').boundingBox();await p.mouse.click(r.x+(x+.5)*r.width/12,r.y+(y+.5)*r.height/22);};
+  assert.equal(await p.locator('#equipment .slot42:visible').count(),10);
+  assert(await slot('head').locator('.equipment-symbol-r31 img').evaluate(im=>im.complete&&im.naturalWidth>0));
+  await slot('head').click();assert.equal(await equipped('head'),null);
+  await item(8).click({button:'right'});assert.equal(await equipped('head'),8);
+  assert.equal(await slot('head').locator('.equipment-symbol-r31 img').getAttribute('data-empty-slot'),'');
+  assert.match(await slot('head').getAttribute('aria-label'),/Iron Helmet/);
+  const oldX=await item(13).getAttribute('data-col'),oldY=await item(13).getAttribute('data-row');
+  await item(13).click();assert.equal(await held(),13);
+  await cell(1,1);assert.equal(await held(),13);assert.equal(await item(13).getAttribute('data-col'),oldX);
+  await cell(0,14);assert.equal(await held(),13);assert.equal(await item(13).getAttribute('data-row'),oldY);
+  await cell(8,10);assert.equal(await held(),null);
+  assert.equal(await item(13).getAttribute('data-col'),'8');assert.equal(await item(13).getAttribute('data-row'),'10');
+  await p.evaluate(()=>renderGrid());assert.equal(await item(13).getAttribute('data-col'),'8');
+  await item(13).focus();await p.keyboard.press('f');assert.match(await item(13).getAttribute('class'),/favourite34/);
+  await p.evaluate(()=>renderGrid());assert.match(await item(13).getAttribute('class'),/favourite34/);
+  await item(13).focus();await p.keyboard.press('Space');assert.equal(await held(),13);
+  await p.keyboard.press('ArrowRight');await p.keyboard.press('Space');assert.equal(await held(),null);
+  assert.equal(await item(13).getAttribute('data-col'),'9');assert.equal(await item(13).getAttribute('data-row'),'10');
+  await item(1).focus();await p.keyboard.press('e');assert.equal(await equipped('body'),1);
+  await slot('body').focus();await p.keyboard.press('Enter');assert.equal(await equipped('body'),null);
+  await item(1).click();assert.equal(await held(),1);await slot('body').click();assert.equal(await held(),null);assert.equal(await equipped('body'),1);
+  await p.evaluate(()=>{promptDevice='gamepad';updatePrompts();const ref=OuroborosReference34;const t=document.querySelector('.bag-item[data-item-index="4"]');
+   Object.assign(ref.state.focus,{column:+t.dataset.col,row:+t.dataset.row});const pad=buttons=>({axes:[0,0,0,0],buttons:Array.from({length:17},(_,i)=>({pressed:buttons.includes(i)}))});
+   ref.dispatchPad(pad([]),10);ref.dispatchPad(pad([0]),10.1);ref.dispatchPad(pad([]),10.2);});
+  assert.equal(await equipped('weapon'),null);
+  await p.evaluate(()=>{promptDevice='keyboard';updatePrompts();});
+  const openActions=async()=>{await p.keyboard.press('v');await p.waitForFunction(()=>!document.getElementById('popup').hidden&&!OuroborosMorph62.state.active);};
+  const choose=async label=>{await p.locator('#popup').getByRole('button',{name:label,exact:true}).click();await p.waitForFunction(()=>!OuroborosMorph62.state.active);};
+  await item(1).focus();await openActions();await choose('Drop selected item');
+  assert.equal(await item(1).count(),0);assert.equal(await equipped('body'),null);
+  await item(4).focus();await openActions();await choose('Recover Iron Cuirass');assert.equal(await item(1).count(),1);
+  await item(1).click({button:'right'});assert.equal(await equipped('body'),1);
+  await item(1).focus();await openActions();await choose('Equipment & loadouts');await choose('Save loadout 1');
+  await slot('body').click();assert.equal(await equipped('body'),null);
+  await item(4).focus();await openActions();await choose('Equipment & loadouts');await choose('Equip loadout 1');assert.equal(await equipped('body'),1);
+  await item(1).click();assert.equal(await held(),1);await p.keyboard.press('Escape');assert.equal(await held(),null);
+  assert.equal(await p.evaluate(()=>OuroborosUnified44.activeIndex()),0);
+  const before=await equipped('body');await p.evaluate(()=>{promptDevice='keyboard';updatePrompts();OuroborosParty43.select('inigo');});
+  await slot('body').click();assert.equal(await equipped('body'),before);assert.deepEqual(errors,[]);
+  console.log('Socket fit, art and actual clicks, right-click equip, mouse/keyboard pickup/place, collisions/locks, rerender persistence, keyboard/socket equip standard pad A, drop/recover, loadouts and cancel passed.');
+ }finally{await b.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});

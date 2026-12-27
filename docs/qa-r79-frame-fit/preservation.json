@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "baseline": "R79 version4 delivered five-part archives",
+  "protectedHudFiles": 175,
+  "changedHudFiles": 0,
+  "existingRasterFiles": 1955,
+  "changedExistingRasters": 0,
+  "suppliedFrameSha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+  "suppliedFrameSize": [
+    2048,
+    1152
+  ],
+  "exactFrameCopies": [
+    "PC-Preview/preview-assets/r79/approved-outer-frame.png",
+    "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/approved-outer-frame.png",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/approved-outer-frame.png",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/approved-outer-frame.png",
+    "authoring/approved-silver-r79/approved-outer-frame.png"
+  ],
+  "artworkRepainted": false
+}

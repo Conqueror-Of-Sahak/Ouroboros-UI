@@ -1,0 +1,38 @@
+FIX 49 MAIN MENU
+- Replaces the old curling frieze below SKYRIM with a generated band inspired
+  by the bottom pattern of your agreed book cover. The final material matches
+  the existing UI side frames: Silver by default; Crimson matches Crimson.
+- The full inscription uses original Dragon_script SHAPE records, including
+  combined AH and II glyphs. No AI-generated lettering or substitute font.
+- Frieze tiles are sampled uniformly at half-size and mirrored at a shared
+  edge; they fill the menu width without horizontal stretching. The inscription
+  remains left-to-right, uniformly scaled, and inside a 60px safe inset.
+- A subtle painted mist layer drifts behind the main menu on a seamless
+  24-second timeline. One texture, no new DLL, no per-frame script callback.
+- Both complete HTML previews include the exact compiled inscription geometry
+  and the same mist trajectory. Preview motion pauses outside the Main scene.
+- All Fix48 loading, selection, inventory, controls and prior build repairs remain.
+
+INSCRIPTION
+Requested: Rise, Dragonborn. Break free of your chains and set foot on the path
+           to glory.
+Translation: Alok, Dovahkiin. Kren hin sken ahrk bo nau fin miir wah moro.
+Literal: Rise, Dragonborn. Break your chains and go on the path to glory.
+This is an idiomatic translation, not a line quoted from Skyrim. Sken (chain)
+is fan-created vocabulary; Miir (path) comes from ESO's Wisdom of the Flying
+Gods. Bo nau translates the English idiom set foot on as go on. Spaces replace
+punctuation because the original game font has no comma/period glyphs.
+The exact original font records and sources are documented in
+  authoring/approved-art-source/ouroboros_main_inscription_v049.json
+Final artwork paths and built-in image-generation prompts:
+  docs/qa-fix49/artwork-prompts.json
+Rebuild these two main menus and previews: python authoring/build_fix49.py
+
+VALIDATION LIMITS
+Compiled movie and source checks passed; decorative SVG artwork was rendered
+and visually inspected. Interactive browser rendering could not run in this
+session because browser startup was blocked by this environment. The shipped
+HTML controls are covered by script tests; this is not an in-game performance
+measurement. Windows/MSVC build and Skyrim were not run here. Native 3D loading
+anti-aliasing remains unresolved as documented in Fix48; no speculative TAA or
+blur has been added.

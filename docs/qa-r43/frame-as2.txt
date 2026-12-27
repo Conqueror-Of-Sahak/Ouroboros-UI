@@ -1,0 +1,11 @@
+✔ actual R43 fitted frame method compensates unequal native parent transforms (85.34674ms)
+✔ shallow rectangular corner crops retain their source proportions and rails crop at the end (1.886506ms)
+✔ menu separator samples are uniform despite unequal width and height transforms (7.049801ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 100.889359

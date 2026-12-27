@@ -1,0 +1,75 @@
+OUROBOROS UI - FIX 59
+
+INSTALL
+For an existing complete Fix58 source folder, extract the Fix58-to-Fix59 update
+beside Ouroboros_UI_SC4_Full_Source, allow overwrites, and run RUN-ME.bat again.
+Install the rebuilt dist\Ouroboros_UI_PC_FOMOD.zip in MO2.
+Alternatively extract all three current full-source parts together into a fresh
+folder and run RUN-ME.bat. Do not mix parts from different revisions.
+The source archives include rebuilt menu SWFs, but do NOT contain SKSE DLLs.
+The HUD blocker and loading-model translation changes need the Windows rebuild.
+
+FIX 59 CURRENT CHANGES
+- The outlined Journal quest list is 25% wider; quest-name text is 15% smaller.
+  Rows, scrollbar controls and frame pieces keep their proportions.
+- Three additional painted ripple trails emerge from the loading water, travel
+  downward and fade into black; the hand/sword remain still and mist stays visible.
+- Message-box decoration is outside native measured containers. Real Yes/No
+  controls are clamped below the message inside the safe viewport after reflow.
+- Loading tips reserve a separate inner footer for the original input glyphs.
+  Main-menu save controls and Journal footers also clear their frames.
+- Main-menu buttons and native hit regions are 65% of their previous dimensions.
+- The save screenshot has only a perimeter; its translucent image fill is removed.
+- Pause book material uses proportional border pieces and dense original centre
+  texture instead of zooming/cropping the entire portrait cover into a wide panel.
+- Tab arrows are suppressed after the replacement loads. Objective-header rails
+  use the supplied ornament; Stats uses a stable native category viewport.
+- Discovery is spread across at most 12 clips per frame; fallback field/art checks
+  are bounded, and row selection no longer requests an entire menu rescan.
+- The passive Ouroboros level-up overlay no longer hides the gameplay HUD.
+- Loading model scale and its authored translation are reduced together.
+See FIX59-LIVE-MENUS-AND-WATER.txt and docs/qa-fix59/validation-summary.json.
+Rebuild with RUN-ME.bat: both native C++ corrections require new DLLs.
+Windows native compilation, live model placement and Skyrim FPS remain unverified.
+
+WHY THE MESSAGE BUTTONS MOVED
+The native MessageBox measures Buttons._width/_height in positionElements and
+measures the menu again in resetDimensions. Added sibling decoration inside
+those measured containers changes subsequent layout calculations. Fix59 places
+its passive panel and prompt art outside MessageMenu, observes native reflows,
+and uses only visible text/glyph bounds to position the original controls.
+The original callbacks, keyboard shortcuts and platform glyphs are retained.
+
+PAUSE MATERIAL
+The approved 1111 x 1416 PNG is unchanged. Its complete border is assembled from
+proportional corners and repeating/clipped edges. Centre texture uses a denser
+pixel scale. This corrects the portrait-cover zoom/crop and uneven framing;
+it does not invent higher-resolution detail or claim AI upscaling.
+
+LOADING
+All five animated ripple layers and both mist plumes use crops of the existing
+painted water PNG. Three foreground trails move down 42 authored units and fade
+before looping. The indicator moves up 18 logical pixels to leave room for the
+trail inside the original 16-pixel safe bottom inset. The sword never moves.
+The model transform correction halves the authored translation along with its
+scale, keeping a model pivot that was centred at the origin centred there.
+This is a source correction, not proof of all live loading-model placements.
+
+PERFORMANCE AND CRASH EVIDENCE
+The supplied HitchHunter report falls to about 10 FPS in its final interval,
+with large paused-menu CPU-side stalls; the GPU was generally lightly loaded.
+The source now bounds fallback skin discovery and refresh work. Native row
+callbacks still update selection and content immediately. FPS recovery must be
+measured in Skyrim; browser timing is not a game performance result.
+The HUD log shows OuroborosLevelUpHUD (0x8840) blocking its own gameplay HUD.
+Only this noninteractive overlay is exempted; interactive menu flags still block.
+The supplied crash faults inside DragonbornsBestiary.dll while handling a
+BestiaryMenu object. This patch does not modify or claim to fix that plugin.
+Faction Ranks was removed by the user. No destructive mod-list changes are made.
+
+VALIDATION
+See docs/qa-fix59/validation-summary.json for exact completed checks. Portable
+C++ rule tests and AS2-controller fixtures do not execute the Windows plugins.
+Browser fixtures are interactive previews with sample data, not Skyrim renders.
+Live Skyrim, the full Windows build, actual 3D capture, FPS, anti-aliasing and
+third-party menu interactions still require checking on the game installation.

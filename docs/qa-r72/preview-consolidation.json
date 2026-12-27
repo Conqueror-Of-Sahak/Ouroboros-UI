@@ -1,0 +1,1315 @@
+{
+  "removed": [
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/18_Active_Effects.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/18_Active_Effects.png",
+      "bytes": 2573198,
+      "sha256": "fe3b71928e9e7d5384506afd83a4370460243dfd59a7eb0f49a5bca078df0b85",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/ConceptRoman-Bold.ttf",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/ConceptRoman-Bold.ttf",
+      "bytes": 355692,
+      "sha256": "c3753f2ed6bc673f15846dc45addbeb3b9c872f32fb18fd53a21f1bef1ed7676",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/11_Loading.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/11_Loading.png",
+      "bytes": 2737567,
+      "sha256": "a335bc02f24891c46970aeda36bc41c5ba6ce0d16a15f149882733f2277a752c",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/main-plaque-clean-r62.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/main-plaque-clean-r62.png",
+      "bytes": 2410631,
+      "sha256": "0fecd0fa8d75fb50f505862c52324b0b47fbfed1e1d060e8ffc4c8f617fe9983",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/map-world-r62.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/map-world-r62.png",
+      "bytes": 3400188,
+      "sha256": "ee30e420990ed7bc6bc4007a1632f821e1cc0111bc602e051806c84d664cbf8d",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/main-world-r62.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/main-world-r62.png",
+      "bytes": 3183764,
+      "sha256": "bddd95de903d357aac9d85d6f217bd6bd5366e57935f7d097d55829e3425fc4e",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/ConceptSystemRoman-Font-License.txt",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/ConceptSystemRoman-Font-License.txt",
+      "bytes": 4385,
+      "sha256": "79ebacd9fa38907267dac6226397ee3ef248de43a598b76c8ffc8fb85b459d47",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/07_General_Stats.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/07_General_Stats.png",
+      "bytes": 2470210,
+      "sha256": "7fff449a4d797d3170f2d8d6374e2651b3011defe03b4efd33818f8598bd3a19",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/10_Dialogue.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/10_Dialogue.png",
+      "bytes": 2407291,
+      "sha256": "aaf9aaff06082392b866ae172fb19a8d98e8f2663d8d1ac1c4337c74c13e454d",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/black-leather-r62.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/black-leather-r62.png",
+      "bytes": 2668922,
+      "sha256": "6dce26eed9f6e1e5cf84ee4f2f548d22b77a806a72483cc73ceb39698994e37a",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/16_Item_Inspect.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/16_Item_Inspect.png",
+      "bytes": 2225815,
+      "sha256": "c21ec77007e1c2a4a95476e7e413dbcfff75f5dcf77f55a721514c8dc6da02fc",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/perk-world-r62.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/perk-world-r62.png",
+      "bytes": 2178008,
+      "sha256": "39e719fcfccf95c7735aa599f0f48ecef4af85c3d1ab3e469b2d3319ac06a37b",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/01_Main_Menu_Load.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/01_Main_Menu_Load.png",
+      "bytes": 2407657,
+      "sha256": "6b3c9564d4b71f5b7b250f37a7bca4560dd63533cd475c6910f9cbf4f8798230",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/02_Inventory.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/02_Inventory.png",
+      "bytes": 3135541,
+      "sha256": "eee4a59e8831e22041953858fc603273ede3f011b4a9f33c4a9fbb14cd4fce8b",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/05_World_Map.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/05_World_Map.png",
+      "bytes": 3065853,
+      "sha256": "6b5d6859c613799ee546665b82614fc15094acd20b03b4cfa9bbcd99a5a8218b",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/15_Item_Actions.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/15_Item_Actions.png",
+      "bytes": 2476058,
+      "sha256": "b513be565994294fc0ce196a0c995a98d55d90d189b8dd8799a177ffad22dd2a",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/ConceptRoman-Italic.ttf",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/ConceptRoman-Italic.ttf",
+      "bytes": 345612,
+      "sha256": "3e7994fbc54fa10ce3352a42d548fadd7d9cadb69cb1109bc9d960f6dac57f04",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/ConceptRoman-Regular.ttf",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/ConceptRoman-Regular.ttf",
+      "bytes": 379740,
+      "sha256": "107244956e9962b9e96faccdc551825e0ae0898ae13737133e1b921a2fd35ffa",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/03_Magic.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/03_Magic.png",
+      "bytes": 2564049,
+      "sha256": "3a719995fa81d8e274258a30e1a2e18752bcd7aaa9a0ebdc938a3f4d654b5d56",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/12_Confirmation.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/12_Confirmation.png",
+      "bytes": 3401425,
+      "sha256": "d09d7a52738860e29c19448c5095e442facfafa822a6359706ef17cbbe782529",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/09_Mod_Configuration.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/09_Mod_Configuration.png",
+      "bytes": 2793367,
+      "sha256": "1c358c5f501f5a8e6cf51a578035ddd99f96e297c6f405febd82f46c0f2413d9",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/04_Perk_Tree.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/04_Perk_Tree.png",
+      "bytes": 2233726,
+      "sha256": "8db3d327667263191983c57c6c5640556f02e8be0ef1bf2cd8165082e0a6776b",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/ConceptRoman-Font-License.txt",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/ConceptRoman-Font-License.txt",
+      "bytes": 4816,
+      "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/14_Quest_Notification.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/14_Quest_Notification.png",
+      "bytes": 3165498,
+      "sha256": "58ce569fdb87f0bc2a86e835ef91c917be23ae84b9038e8988737c82ffba77e4",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/08_System_Load.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/08_System_Load.png",
+      "bytes": 2603238,
+      "sha256": "4c000652f6fb93370328ca60815a642b65f002892a0bee2fd6a39329b109315e",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/06_Journal.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/06_Journal.png",
+      "bytes": 2708296,
+      "sha256": "7e799b49958619de3427925180938a88028ed70474ac01a7fb1765fd4830f5ea",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/confirmation-world-r62.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/confirmation-world-r62.png",
+      "bytes": 3544198,
+      "sha256": "84f1d19c2302443d11935b99c99a7120460122752dec74b68ad2a35ddad9804c",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/13_Container_Loot.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/13_Container_Loot.png",
+      "bytes": 2627722,
+      "sha256": "494586418992034bc7c8be3599c0413029ae4a6014aaf630925bc111366bec06",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/dialogue-world-r62.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/dialogue-world-r62.png",
+      "bytes": 2511330,
+      "sha256": "79277d6fb6646a17314d4fbe767e0a1070650194d1c2178c801dbd4ff878ca32",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/17_Forgotten_Spells.png",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/17_Forgotten_Spells.png",
+      "bytes": 2285736,
+      "sha256": "a2a6841770108cfdff4ae09a8c91fd9b324594d4f9734ec6c3a5f0463cfd2efa",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/ConceptSystemRoman-Italic.ttf",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/ConceptSystemRoman-Italic.ttf",
+      "bytes": 375632,
+      "sha256": "0e3dea9f8d613e006ccfa62201f33e265d19167bd0907725c3e145368b04fc2e",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/concepts-v2/ConceptSystemRoman-Regular.ttf",
+      "canonical": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/ConceptSystemRoman-Regular.ttf",
+      "bytes": 393576,
+      "sha256": "058ea80864aef09a23f45cbec2bb5400bc3dfbdea01c3f10538a21fcb497fb74",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/4662d5a18d18a4001f2576b5.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_raster_main_source.png",
+      "bytes": 659024,
+      "sha256": "4662d5a18d18a4001f2576b54fd1ba2e6ed2b63176f99865abfa4ab090cff816",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/9e01aa1ad5c9eab88e55a6c8.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_effects_glow_v035.png",
+      "bytes": 5519,
+      "sha256": "9e01aa1ad5c9eab88e55a6c8a97b919bf32ff8a75769d302bc376e0f222a0791",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/840189ead3c2c6c1711a1748.png",
+      "canonical": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/reference_modal_r37.png",
+      "bytes": 2542472,
+      "sha256": "840189ead3c2c6c1711a174856e200fec049bd76e02ca018b3198d781f1ae020",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/04cb0dbd5e52884c455c7ece.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_icon_health_v042.png",
+      "bytes": 16587,
+      "sha256": "04cb0dbd5e52884c455c7ece5d4200b05c375b3880febf608a1b992fd2d55424",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/3de710ff33e1d75a4a38e698.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-liquid-glow-stamina-v042.png",
+      "bytes": 106271,
+      "sha256": "3de710ff33e1d75a4a38e698ab02df8319001934b1670d203dad225146944ed5",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-3257d29e1cd05811b85a22f5.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_new_game_v035.png",
+      "bytes": 74629,
+      "sha256": "3257d29e1cd05811b85a22f504e3a9418565f78a3e9f10c093c70ad0d615bdf0",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/02f9e60e2cdc822101224726.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_skills_glow_v035.png",
+      "bytes": 5274,
+      "sha256": "02f9e60e2cdc822101224726b151f6723ba18173d84572f840ae34af66483244",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/43d03afaa8fbb95af525e394.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/fomod40-pose-off.png",
+      "bytes": 734426,
+      "sha256": "43d03afaa8fbb95af525e3940f43197bd364a8e66b49424e684dc34341c0f557",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/1041011c1630364f6dc8d292.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/fomod40-time-paused.png",
+      "bytes": 734020,
+      "sha256": "1041011c1630364f6dc8d2922d25fa3c3f10e29006c7eb4fd4b5fc172005741f",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/7c8b7c06bdad77acdd70ce3e.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_mist_v062.png",
+      "bytes": 1456955,
+      "sha256": "7c8b7c06bdad77acdd70ce3ed10430986a4a5dff9ad1a5644fd91aef2d82b193",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/8f2c103bfa3fd5de71f1b92b.ttf",
+      "canonical": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/OUROBOROS_REFERENCE_SERIF.ttf",
+      "bytes": 380660,
+      "sha256": "8f2c103bfa3fd5de71f1b92b18f21906b5a26871fb7e19a9a4c9af539c3cc7ab",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/6d35dd384264e93a3539dd43.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_system_glow_v035.png",
+      "bytes": 6528,
+      "sha256": "6d35dd384264e93a3539dd4311e4e077e05d0eb8d60e580a4bcaf6b6eab4b42a",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/2f113d6ec7593f622a2fe386.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_backpack_glow_v035.png",
+      "bytes": 6233,
+      "sha256": "2f113d6ec7593f622a2fe386f4d3eb67fb3e93e8594adc44b7c52ec79c564c5f",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/35769737de4871af83019324.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_journal_v035.png",
+      "bytes": 66698,
+      "sha256": "35769737de4871af83019324e6b9331f221391750cbe24a20aa0a7b50e7be962",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/17900b136d652b951b7f62cc.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_icon_fire_v042.png",
+      "bytes": 20018,
+      "sha256": "17900b136d652b951b7f62cc76239cb50a6b77f3c07f6bcf5639ca6f5cf6b2c8",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/shared_ouroboros_inventory_fog_v061.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_inventory_fog_v061.png",
+      "bytes": 1316443,
+      "sha256": "f9098f09927b8bc21ea7d55cf1d27c419ed57c340b7d0bf31d49d3483b62fb17",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-3ff395b0e134fe08b43e868c.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_new_game_v035.png",
+      "bytes": 70441,
+      "sha256": "3ff395b0e134fe08b43e868c8a89a94fb49bc49c6ff4eb102204f79a20d8f682",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/f45dcc6ce926275455afe4b9.png",
+      "canonical": "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_lock_x_v035.png",
+      "bytes": 80541,
+      "sha256": "f45dcc6ce926275455afe4b9f91a3d38322aa88f1a1ae97f2870f849d348fdde",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/b90ae221321fb952eb4dd336.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_quit_v035.png",
+      "bytes": 61761,
+      "sha256": "b90ae221321fb952eb4dd336d74eb569bfefce99a4e890dfc7a4a4fa73ed8833",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-92ef4bba7ee6e8ea0310fdf5.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_main_button_load_pc.png",
+      "bytes": 61390,
+      "sha256": "92ef4bba7ee6e8ea0310fdf59cc1c7c25d86b1e1c5a929e71d7e49e91b50c9a6",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/28324e1a4ced2b54fbb68ef4.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_icon_shock_v042.png",
+      "bytes": 13567,
+      "sha256": "28324e1a4ced2b54fbb68ef4a26375853e6d9052de158a15fdb6c67ca49a0b18",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/11b92b269b2e8a3b3a378cd8.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_icon_health_v042.png",
+      "bytes": 15695,
+      "sha256": "11b92b269b2e8a3b3a378cd8a5d90f846583b0809c14d97a71a0763a578bafce",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/shared_ouroboros_magic_shouts_v061.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_magic_shouts_v061.png",
+      "bytes": 2133504,
+      "sha256": "8c639e947f56e412069ca7ce4ae80ac97e6c5284f028f96f54da7f1f2bbbb0f9",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/perk-tree-r4-42624f16b198819abfc3.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_skill_tree_glow_v035.png",
+      "bytes": 6993,
+      "sha256": "42624f16b198819abfc3be54f16357f315e17a542b125d92592ec9831cb50e9c",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/383a3231d60d67cf6c718109.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_icon_armor_v042.png",
+      "bytes": 17029,
+      "sha256": "383a3231d60d67cf6c7181094e294dd02f1932fd6f5f89813ad0e10bc38878a8",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/dbc4764cf0d34127b32ba13a.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/fomod40-material-crimson.png",
+      "bytes": 742323,
+      "sha256": "dbc4764cf0d34127b32ba13a97b91e094746c9956b832e738f2c2ff93f31a48c",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/98cde1452eadb2ebbdffb7bc.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_powers_hover_v035.png",
+      "bytes": 71886,
+      "sha256": "98cde1452eadb2ebbdffb7bc57b5644545935acf161f261977177a7fcb4b0ab9",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/decbf0e215808812c8cfda4f.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_shouts_glow_v035.png",
+      "bytes": 5871,
+      "sha256": "decbf0e215808812c8cfda4fe2951c83abf23a8c73ebb866438c11c137f0559a",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/4d864384a84a3b1e5fc155c2.png",
+      "canonical": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/reference_loading_r37.png",
+      "bytes": 2785593,
+      "sha256": "4d864384a84a3b1e5fc155c28f6bf33b95170ebd0d35bc26eaa1ec8d0c8538f7",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-7bf0dc524c5e14afe16e8189.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_main_button_continue_pc.png",
+      "bytes": 73455,
+      "sha256": "7bf0dc524c5e14afe16e8189f69504fb3b493cd74db157da673761e4de8dd7bc",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/1aed513d44d192cb9a28bed9.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-liquid-ring-body-stamina-v044.png",
+      "bytes": 282567,
+      "sha256": "1aed513d44d192cb9a28bed97f776692c116e254068e49f6ef69c8fd68345794",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/7a29132932784d7620f1fb0d.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_icon_magic_v042.png",
+      "bytes": 18535,
+      "sha256": "7a29132932784d7620f1fb0ddb03c28533aa01585d31ccb37530b25e4911f068",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/f2fde870552269897bc4d85b.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/fomod40-time-live.png",
+      "bytes": 736750,
+      "sha256": "f2fde870552269897bc4d85bb0de9d2fac7d14cc140434b4b2968ca47a123308",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/7811f4b655f91b22108cec63.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/fomod40-character-kawa.png",
+      "bytes": 494454,
+      "sha256": "7811f4b655f91b22108cec631c51351b40079379f4c6651d63f062343c08ca4a",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/285d41ffaed6e5737569f643.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-liquid-ring-body-magicka-v044.png",
+      "bytes": 316607,
+      "sha256": "285d41ffaed6e5737569f6431d68fd4854e806b850a228a2c935fdd05448a2ca",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/b6af7c9fd54b84608c0776f7.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_spells_v035.png",
+      "bytes": 64091,
+      "sha256": "b6af7c9fd54b84608c0776f7d482096ede43855bdd977f65ec2f6df64b354506",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/07ee552f67e73ba5800d1bcb.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_journal_glow_v035.png",
+      "bytes": 5954,
+      "sha256": "07ee552f67e73ba5800d1bcb9e29785922cc5e348ffe28fa5c13f2bddb1feb65",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/fd567e98cb1ee0578e1b587a.png",
+      "canonical": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_reference_frame_detail_r41.png",
+      "bytes": 1412119,
+      "sha256": "fd567e98cb1ee0578e1b587a070189ea1f4f422fe9c79b073f46a8260b247a8c",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/439f8f6f62ff92cdecf5e7e3.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_backpack_glow_v035.png",
+      "bytes": 6263,
+      "sha256": "439f8f6f62ff92cdecf5e7e3e5ddfb2da463dbece9090e551a43142e67cfe6cf",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-8ae8366eef6ff43227b643f8.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_main_button_load_pc.png",
+      "bytes": 65968,
+      "sha256": "8ae8366eef6ff43227b643f8c3fee5dd7c1f8be3c570cd9c4a435edcc3ee984b",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/perk-tree-r4-df624327c4e6e7daa578.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_skill_tree_v035.png",
+      "bytes": 68156,
+      "sha256": "df624327c4e6e7daa578113c265d8ca8da7d0c3f1994820114317216ebc6e072",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/title-r17-Ultra_Silver.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_main_title_v050.png",
+      "bytes": 176078,
+      "sha256": "480c53f6f85fca1539502310cc3117e74ddf56a4e718e4910ffa7c83dbf58380",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/902a4c8ea1f4c9cd7c503f7b.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-liquid-body-magicka-v042.png",
+      "bytes": 99462,
+      "sha256": "902a4c8ea1f4c9cd7c503f7bbf73f6eebf34da65d4254acbd274c301859fab86",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/5b3931e3cd9d284ed3046302.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_continue_glow_v035.png",
+      "bytes": 6621,
+      "sha256": "5b3931e3cd9d284ed30463023fa9c555f01c86220d61886613e51cf76083abaa",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e33af4f1c1b8a754f9a0d2b9.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/fomod40-layout-bars.png",
+      "bytes": 506327,
+      "sha256": "e33af4f1c1b8a754f9a0d2b9fa8a73bf09a06660518a17cfdc783bbfaa5dc049",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/585463019bff14b492e8560d.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_system_v035.png",
+      "bytes": 68656,
+      "sha256": "585463019bff14b492e8560df0e03c764e098a2f5c81c96ebb3f33a0ff976325",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/1dcd82af2d009f0ab282e33f.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_backpack_v035.png",
+      "bytes": 66893,
+      "sha256": "1dcd82af2d009f0ab282e33f44ad4d616c51416634363f2e61adcd561522dc5f",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/1e2ca16a10977de205b0b1c1.png",
+      "canonical": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_raster_equipment_source.png",
+      "bytes": 345199,
+      "sha256": "1e2ca16a10977de205b0b1c19cd259dabfc1e5f6c2756c7ab371f3bd18688828",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/a205fced0007f7c92a4a6a00.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_backpack_hover_v035.png",
+      "bytes": 67460,
+      "sha256": "a205fced0007f7c92a4a6a004eebc6f909a4f076978b6d83eebbdd80360d08f0",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-98fb0cb075f975ea13b64888.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_quit_v035.png",
+      "bytes": 66323,
+      "sha256": "98fb0cb075f975ea13b64888970331267366e4b12c7f88be8c76c998c52ac37b",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e1423dea5f3a37232c3e103d.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_inventory_glow_v035.png",
+      "bytes": 7871,
+      "sha256": "e1423dea5f3a37232c3e103d7e8589be371985612761d49ad4ecaf3d999f141d",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/644a17cbb3122790350226aa.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-liquid-ring-glow-magicka-v044.png",
+      "bytes": 554412,
+      "sha256": "644a17cbb3122790350226aa099380199389b810c02a489e0ba8365a53a8f8e8",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/99b292b80c73955f3570684f.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_pearl_blue_fill.png",
+      "bytes": 91624,
+      "sha256": "99b292b80c73955f3570684f4a758b2e857256aeddb70610660d57c0f04759e2",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/perk-tree-r4-0b5099cb589a37d59e17.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_skill_tree_glow_v035.png",
+      "bytes": 7001,
+      "sha256": "0b5099cb589a37d59e173bea0bc07bccac22e207e043f53294196e9361c031e8",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/cebae148f7b72e07d315e7e2.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/fomod40-character-paladin.png",
+      "bytes": 500490,
+      "sha256": "cebae148f7b72e07d315e7e2820122d42c68b1dea48bdb06995ccbc59cd1f684",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/shared_ouroboros_magic_illusion_v061.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_magic_illusion_v061.png",
+      "bytes": 2035886,
+      "sha256": "6788968793e9756a1d21bb9bdd823523b355daa189d620e4f668288b8bf94a61",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/1311add57e7a9873eff29689.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_effects_glow_v035.png",
+      "bytes": 5445,
+      "sha256": "1311add57e7a9873eff29689111242d3bdd57e07ebc9e7d35230c5be189b419b",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/a842e00e29cd1e1ee1333985.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_inventory_glow_v035.png",
+      "bytes": 7874,
+      "sha256": "a842e00e29cd1e1ee13339853abcc6725d636de2f575278ed63093b1a64a6014",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/caeb6104a1b7d0734c27245e.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_load_glow_v035.png",
+      "bytes": 4050,
+      "sha256": "caeb6104a1b7d0734c27245ec4746d6bfd9e0e9a427c227952bb93fa6808e67f",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/3ff395b0e134fe08b43e868c.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_new_game_v035.png",
+      "bytes": 70441,
+      "sha256": "3ff395b0e134fe08b43e868c8a89a94fb49bc49c6ff4eb102204f79a20d8f682",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e9bc19f70e94d31b24ccd9e2.png",
+      "canonical": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_leather_detail_r41.png",
+      "bytes": 3111118,
+      "sha256": "e9bc19f70e94d31b24ccd9e2b3a4ee350065dab9ef3aa6890b032ad012c3e355",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e183e9776caaa8128cfdd2db.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_icon_armor_v042.png",
+      "bytes": 16883,
+      "sha256": "e183e9776caaa8128cfdd2db8c5e8845165ce02f98b69750f7f4c061ed8c5fe4",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/a05fba43804d6ec41faf0303.ttf",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/Ouroboros-Ironbound-Regular.ttf",
+      "bytes": 28672,
+      "sha256": "a05fba43804d6ec41faf0303da0f8898fcf5d5843e802e6211655a47eebad518",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/d50fa890a7c2d9de6be6ef18.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_icon_stamina_v042.png",
+      "bytes": 16543,
+      "sha256": "d50fa890a7c2d9de6be6ef1893d1be7d06874d946c5d04f8b947e50ea05aa02f",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/0649d69076721fcb92a7ab95.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_icon_frost_v042.png",
+      "bytes": 12189,
+      "sha256": "0649d69076721fcb92a7ab95d3126f6c686d741474717479e31a05045d5a3d2c",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/cc9ace0da8213ad3aa760d0d.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_continue_glow_v035.png",
+      "bytes": 6592,
+      "sha256": "cc9ace0da8213ad3aa760d0d05b5e3b19e41057f08dc3dbdb3e8e473a3311d55",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/c1f16b2b364b3e7517615ab2.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_skills_glow_v035.png",
+      "bytes": 5190,
+      "sha256": "c1f16b2b364b3e7517615ab27231750a7fa969ebe696e446fb5221b8c7c04037",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/4ad71c3ce8dafb4384f8c62a.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_icon_carry_v042.png",
+      "bytes": 12769,
+      "sha256": "4ad71c3ce8dafb4384f8c62acdf842e00ebf771577d33c41a7806596a53f9fd5",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/shared_ouroboros_magic_destruction_v061.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_magic_destruction_v061.png",
+      "bytes": 2044535,
+      "sha256": "facb1f022b0e80b60925c695150ebce396a5117cace035fdbf7fc3b90a2544d7",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e49f6938cd73529d18ba628f.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/fomod40-material-crimson-silver.png",
+      "bytes": 731563,
+      "sha256": "e49f6938cd73529d18ba628ffb900363ce818a6120c01994aae32c5fbdb55b19",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e20ce02aedc02bb1951081f1.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_skills_v035.png",
+      "bytes": 63602,
+      "sha256": "e20ce02aedc02bb1951081f1dbaff710512a4656578cb4a920c210797650e550",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/8a28e6dd20e87336fa726f71.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_general_stats_hover_v035.png",
+      "bytes": 73295,
+      "sha256": "8a28e6dd20e87336fa726f718afdced85229038da5bd130511c61fad837e87cd",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e98b08d49257cad13483fc2b.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_inventory_v035.png",
+      "bytes": 72602,
+      "sha256": "e98b08d49257cad13483fc2b31becd47449dc8e243a1d10e9b34789b51a3087e",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e98838ba6564eac12d0320bc.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_head.png",
+      "bytes": 1381491,
+      "sha256": "e98838ba6564eac12d0320bc6d938360c3cdbc1ad2323d50325c02b6bc4cf64e",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/865e5a54a1c9ebcacab4189b.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_system_hover_v035.png",
+      "bytes": 69281,
+      "sha256": "865e5a54a1c9ebcacab4189b23bcd61558017a43cb5cb441217fb5be676df740",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/perk-tree-r4-48f2826808865174f792.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_skill_tree_hover_v035.png",
+      "bytes": 68912,
+      "sha256": "48f2826808865174f792f05fccb152ef8c64c78a52f29db1104cdc451acc9560",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/46855457314955535057abc0.png",
+      "canonical": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_lock_x_v035.png",
+      "bytes": 38781,
+      "sha256": "46855457314955535057abc0ee697a210fdc12442f5c0fbad7943be8afe2f614",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/8154434cbedbbab36c878052.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/fomod40-character-dragon.png",
+      "bytes": 501847,
+      "sha256": "8154434cbedbbab36c87805232c0042e486f865af789a075738b3cd3ff4d78c6",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/44ec9fb00427350832ffc962.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_general_stats_glow_v035.png",
+      "bytes": 7807,
+      "sha256": "44ec9fb00427350832ffc9624ca4c9b1e047426ec1edf7930ac3285c52c3b7b8",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/629cdd94b85ba0c4e6ec3368.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_journal_hover_v035.png",
+      "bytes": 67335,
+      "sha256": "629cdd94b85ba0c4e6ec3368d82f973e46bf50e5ddda92f7324133ebe25147dc",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-b90ae221321fb952eb4dd336.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_quit_v035.png",
+      "bytes": 61761,
+      "sha256": "b90ae221321fb952eb4dd336d74eb569bfefce99a4e890dfc7a4a4fa73ed8833",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/ba5f94d207f8458d6af734f3.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_icon_stamina_v042.png",
+      "bytes": 17452,
+      "sha256": "ba5f94d207f8458d6af734f3636d4c56ebe4b63faa1575925ebe30245a6e45ac",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/shared_ouroboros_magic_alteration_v061.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_magic_alteration_v061.png",
+      "bytes": 1800763,
+      "sha256": "2e8165455ba2834f24f95ecc98e150abb2883b4117c5efe79d164d8f25d18711",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/69793de90d2dd48cc66d3071.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_magic_hover_v035.png",
+      "bytes": 65797,
+      "sha256": "69793de90d2dd48cc66d307189c7aa392ba356dbf9686d2640fd03c652f7bb09",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/5532dc0a098fa8fffbb8d016.png",
+      "canonical": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/reference_dialogue_r37.png",
+      "bytes": 2235194,
+      "sha256": "5532dc0a098fa8fffbb8d016af0c352eea8240ac7cc0d2867dd0a50b8d07e5dc",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/74379b6033672dc2bd4392ad.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_powers_glow_v035.png",
+      "bytes": 7406,
+      "sha256": "74379b6033672dc2bd4392ada3f68ffaf4893d452f3e0dcc63d2205206d39f55",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/4657397d4106cbe5c48f13c6.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_tab_face_v023.png",
+      "bytes": 1678732,
+      "sha256": "4657397d4106cbe5c48f13c6e03c8a30eda1044df2228881d87a4453c8d233aa",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/shared_ouroboros_tab_mist_v062.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_mist_v062.png",
+      "bytes": 1456955,
+      "sha256": "7c8b7c06bdad77acdd70ce3ed10430986a4a5dff9ad1a5644fd91aef2d82b193",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/7574330755cc79194e64b8ee.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_icon_shock_v042.png",
+      "bytes": 13947,
+      "sha256": "7574330755cc79194e64b8eeb285573440133d55338f88962c6c7da6dde56070",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/3c09bd29a6c0aa8fb2f68296.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_continue_hover_v035.png",
+      "bytes": 69900,
+      "sha256": "3c09bd29a6c0aa8fb2f682965850a3d3c52bfbd3c6ef6f21564507ba4c5b304d",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/b9b7c0b5b9b19d3aa8c92da7.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_spells_hover_v035.png",
+      "bytes": 64807,
+      "sha256": "b9b7c0b5b9b19d3aa8c92da7b7a13f96d636a35b4f3c38bdfdce8b91e72a74ed",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/50e5bd78e12f5f6a4514aa23.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-liquid-ring-glow-stamina-v044.png",
+      "bytes": 481318,
+      "sha256": "50e5bd78e12f5f6a4514aa232b3370328f9a4913469c2fdc89dee87b76bbb9dd",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/b9fb746467641908f3db9253.png",
+      "canonical": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/reference_journal_r37.png",
+      "bytes": 2808373,
+      "sha256": "b9fb746467641908f3db925324688231a4d8f76a7d0045841c9937b77b8483a4",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/f0b1187b8352d7de4de46a3d.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_spells_glow_v035.png",
+      "bytes": 5335,
+      "sha256": "f0b1187b8352d7de4de46a3d007a68956948f14a6c2fd2cd369086aebbb38d8c",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e7ed3eef27dd0390904609d7.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_shouts_v035.png",
+      "bytes": 65997,
+      "sha256": "e7ed3eef27dd0390904609d7af1f67e787fbbd3fd6b30b9b49a793409d50cdbc",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/ec84169f7b2e7f2a816d3960.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_general_stats_glow_v035.png",
+      "bytes": 7801,
+      "sha256": "ec84169f7b2e7f2a816d3960eae83c1affac93954ebd7873bc502424c3072bda",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/ad460bc26f8fd8f5fd4684a8.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_new_game_hover_v035.png",
+      "bytes": 71134,
+      "sha256": "ad460bc26f8fd8f5fd4684a86bbfcd02d0eac941cb3b127b7aefb1c129d785ad",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/c6e9679fcd5a569d2b65097f.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_skills_hover_v035.png",
+      "bytes": 64336,
+      "sha256": "c6e9679fcd5a569d2b65097fd6f5be09d93d7afa41594d4fcc412dfe5adc7b50",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/f9098f09927b8bc21ea7d55c.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_inventory_fog_v061.png",
+      "bytes": 1316443,
+      "sha256": "f9098f09927b8bc21ea7d55cf1d27c419ed57c340b7d0bf31d49d3483b62fb17",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/ad30c7ae5e1c7a47d4fce736.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_xp_frame_source.png",
+      "bytes": 73845,
+      "sha256": "ad30c7ae5e1c7a47d4fce736086aeef817a5236e29110d89eee7b0d2d84973f1",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/0bc2b7d39d5a409dd09b0b15.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/fomod40-camera-current.png",
+      "bytes": 732067,
+      "sha256": "0bc2b7d39d5a409dd09b0b155288b19210bc1f71a9d0e1c72f2c52a6cb2e295e",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/dffe87dac908b0796af15afd.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_quit_glow_v035.png",
+      "bytes": 4303,
+      "sha256": "dffe87dac908b0796af15afd499659232bef780b70b068f623e6276454bfaae3",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e52cc96f779bd3cb1620d354.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-liquid-orb-health-v042.png",
+      "bytes": 391898,
+      "sha256": "e52cc96f779bd3cb1620d3548dc25758fd2e1f20a97ed66bab0474ae2af87be5",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/shared_ouroboros_magic_powers_v061.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_magic_powers_v061.png",
+      "bytes": 2177327,
+      "sha256": "d8b794fc6d536ea2f6ee69a086ac7df45338299e0d0a43f8bb86719750809214",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/15bb4a49224e6d278f4e40fe.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_map_glow_v035.png",
+      "bytes": 3854,
+      "sha256": "15bb4a49224e6d278f4e40fe7f88eecd88e79e1c45b7ff1aed5de6d7623fb908",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/dee55d887fc2f6328bf036f2.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_magic_glow_v035.png",
+      "bytes": 5263,
+      "sha256": "dee55d887fc2f6328bf036f2f8039bbc9a6d7a6d7c3f07595dfbf8118e315f32",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e1379a593adc13e03c28d9bb.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_icon_damage_v042.png",
+      "bytes": 26022,
+      "sha256": "e1379a593adc13e03c28d9bb9b274c8c8691c2621d0d7f1d30a030e09f9607d2",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/cb638e2181d9cadff1835460.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_shouts_hover_v035.png",
+      "bytes": 66655,
+      "sha256": "cb638e2181d9cadff18354605bb16e7fcfade4f15d3d6aebe3fc41805cba962b",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/0ea1457354df265e35801a28.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_plate_v024.png",
+      "bytes": 53040,
+      "sha256": "0ea1457354df265e35801a28a0e8d50f1af0929aaf19f2a1c2e402fde43829d0",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/51bd29ce572fafc47fbcc975.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_load_hover_v035.png",
+      "bytes": 61821,
+      "sha256": "51bd29ce572fafc47fbcc975612300c6108b68fea98a0d7dd6032c71aea513ae",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/dc3a88970f1304c686dad4ed.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_spells_glow_v035.png",
+      "bytes": 5315,
+      "sha256": "dc3a88970f1304c686dad4edf8d433f7e027cdcf489dfb5b323c0ac815563b2f",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/bce2e094ab20d8fe763c8720.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_load_glow_v035.png",
+      "bytes": 4033,
+      "sha256": "bce2e094ab20d8fe763c872047cec0fd2b3493f43485fccc6fd9b5287c128a24",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/2cf4c934d0f86de7bf2decc5.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_main_button_continue_pc.png",
+      "bytes": 69269,
+      "sha256": "2cf4c934d0f86de7bf2decc53598a8a0455a1de1af131e0246deec1f85f61807",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/d614f90de3769c9e9da3c0b7.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/fomod40-camera-player.png",
+      "bytes": 745584,
+      "sha256": "d614f90de3769c9e9da3c0b77a5c0bf41851aef16d73fe5d48b2cf9c56f23c20",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e0698d664b7cbd6b3925c23d.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_magic_v035.png",
+      "bytes": 65145,
+      "sha256": "e0698d664b7cbd6b3925c23d7f62568ea7f49e7cd5697b58e4b133625438b040",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/6781186091f06e8b67abaacd.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_powers_v035.png",
+      "bytes": 70883,
+      "sha256": "6781186091f06e8b67abaacd8febe3335c4750568805fabdf582f1f7418cd2c5",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/6e801cb0a169be866de1a3f8.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-liquid-body-stamina-v042.png",
+      "bytes": 99522,
+      "sha256": "6e801cb0a169be866de1a3f8c350651c9f21ebe11f2fa93c4fc5559bbcf1cef6",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/0d3d3fa712b8c5e3a5f5e857.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_effects_v035.png",
+      "bytes": 65155,
+      "sha256": "0d3d3fa712b8c5e3a5f5e85793f0ec74130f6a6ed2e8d7325c745debd1f9e57a",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/title-r17-Crimson.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_main_title_v050.png",
+      "bytes": 171039,
+      "sha256": "920388b549b55f0a84fb93bc8f2c9123ee0ce28168d82c83a1b296deb11e6f9a",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/62f4c5c82ba7af0ded6172b4.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_inventory_hover_v035.png",
+      "bytes": 73595,
+      "sha256": "62f4c5c82ba7af0ded6172b4fad6113f50bf3fafa56293c1db941917f97d6424",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/ec2d1c597b7a9f0626454f86.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_icon_magicka_v042.png",
+      "bytes": 21893,
+      "sha256": "ec2d1c597b7a9f0626454f86abd108e4bbbdff49b75ebcfbe3970970c4839c1b",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/shared_ouroboros_magic_effects_v061.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_magic_effects_v061.png",
+      "bytes": 2430252,
+      "sha256": "d6cd228a2214ff43960850cae79b28b71aa05640d3e3eb2d779300f8539c11fa",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/c3e3a3961f9096846f860f9b.png",
+      "canonical": "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_raster_equipment_source.png",
+      "bytes": 375669,
+      "sha256": "c3e3a3961f9096846f860f9bf8e033b06035c7c1238ffbb154de6c9afd798a48",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/1cc8d28c04ddb39b919428a1.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_effects_hover_v035.png",
+      "bytes": 65787,
+      "sha256": "1cc8d28c04ddb39b919428a11a5afec95de445906e62501074404408d9fd44f2",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/3c9b1e1e5d39071d4f6a018c.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_quit_glow_v035.png",
+      "bytes": 4309,
+      "sha256": "3c9b1e1e5d39071d4f6a018c9312c8f1dbbad3fcb5de997577615aa3e301c006",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/300716f40e0e41fc8a685341.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_icon_carry_v042.png",
+      "bytes": 11654,
+      "sha256": "300716f40e0e41fc8a685341277f1d75c662f8e04a812a89bf3354d95bf19476",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/e4aa9e30a2d19319aad2285c.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_icon_damage_v042.png",
+      "bytes": 25497,
+      "sha256": "e4aa9e30a2d19319aad2285c1604b1948ac9b0d2c932deb410849f0f71937fb0",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/4f874ab456c2a0cea7b8482d.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_new_game_glow_v035.png",
+      "bytes": 7125,
+      "sha256": "4f874ab456c2a0cea7b8482da1c099204e9d7019fa35f7d67c5b9edf0c08f182",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/ad35b146ca5621ddcf11318a.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_quit_hover_v035.png",
+      "bytes": 62220,
+      "sha256": "ad35b146ca5621ddcf11318a8c1beb624203495653160a78046bc32a90b7b67b",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/shared_ouroboros_magic_restoration_v061.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_magic_restoration_v061.png",
+      "bytes": 2203839,
+      "sha256": "fd1f74ab2c02c547e919be22d4ec674a633d552b8e49d319c46eec0ce7bc2a44",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/7d9928b13eb300aa3edf17f9.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_map_glow_v035.png",
+      "bytes": 3837,
+      "sha256": "7d9928b13eb300aa3edf17f9162e6b7cb14e03141bff7ee374ea5a1d67ab462e",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/92ef4bba7ee6e8ea0310fdf5.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_main_button_load_pc.png",
+      "bytes": 61390,
+      "sha256": "92ef4bba7ee6e8ea0310fdf59cc1c7c25d86b1e1c5a929e71d7e49e91b50c9a6",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/button-r15-2cf4c934d0f86de7bf2decc5.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_main_button_continue_pc.png",
+      "bytes": 69269,
+      "sha256": "2cf4c934d0f86de7bf2decc53598a8a0455a1de1af131e0246deec1f85f61807",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/c92a2ad42a0968611b5c79dd.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_icon_magicka_v042.png",
+      "bytes": 21471,
+      "sha256": "c92a2ad42a0968611b5c79dd6c834dba57fdf4240e5ac03d1532a9e5b13ccc83",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/5cbcee1ab7d31f2565f8b444.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-liquid-glow-magicka-v042.png",
+      "bytes": 108148,
+      "sha256": "5cbcee1ab7d31f2565f8b44447566446466173a890908f4e53d0b07609afbe49",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/d323fcfaa0fc0ed0b99735c0.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_map_hover_v035.png",
+      "bytes": 61089,
+      "sha256": "d323fcfaa0fc0ed0b99735c07c0fc6b54899f6ed078df1dd6a10be2150864323",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/b2f56608321c442e947cad58.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/fomod40-layout-orb.png",
+      "bytes": 511317,
+      "sha256": "b2f56608321c442e947cad58e2ab8e62c15bc074fbcaa1f6dd9bbd7b9de0373c",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/54f6b98eecb59bf26f7de676.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_powers_glow_v035.png",
+      "bytes": 7419,
+      "sha256": "54f6b98eecb59bf26f7de676f677a997996b6f19393ed85d44c67d6adab31501",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/854d31c2bc1385b9d9515474.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_general_stats_v035.png",
+      "bytes": 72366,
+      "sha256": "854d31c2bc1385b9d9515474d6ffaf4c2a0eeaae2c4e0ed4cdb5d13660d3a81d",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/f77de191bcaadb5b97e8ad46.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_system_glow_v035.png",
+      "bytes": 6506,
+      "sha256": "f77de191bcaadb5b97e8ad469f7c08c6d94b12632fb13808a10a29bd9cc834fa",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/9165033f5bc4e043b37cc48c.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_icon_magic_v042.png",
+      "bytes": 18872,
+      "sha256": "9165033f5bc4e043b37cc48c546fa7b22f0eda10d3059fe4a5119f8f9f17e6cc",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/0ba2ba2e58124d2ca06c2534.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_map_v035.png",
+      "bytes": 60664,
+      "sha256": "0ba2ba2e58124d2ca06c2534bfebdba0a73368975d23c17f98ae0d5f28a5e1c2",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/663b0c50b8116fd865a73f7b.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_journal_glow_v035.png",
+      "bytes": 5968,
+      "sha256": "663b0c50b8116fd865a73f7b6815d4104f3314c05d55170309f2738e4b71350c",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/915dfa5b81c79dc6595f5b87.png",
+      "canonical": "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_magic_glow_v035.png",
+      "bytes": 5197,
+      "sha256": "915dfa5b81c79dc6595f5b87c6169f3df19d1530d3731a9e76f609958631480f",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/b0b77828f19947e12d268bef.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-liquid-body-health-v042.png",
+      "bytes": 103743,
+      "sha256": "b0b77828f19947e12d268bef957a9b718a544ff6ed61349d213b11b170d0b8a4",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/82495a6312ab90eb24636d5c.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_shouts_glow_v035.png",
+      "bytes": 5814,
+      "sha256": "82495a6312ab90eb24636d5c4b235bcf82ad477385ce6849d54bf28f86d458e4",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/6bc534b8dc03c8bb32658a1a.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_label_new_game_glow_v035.png",
+      "bytes": 7169,
+      "sha256": "6bc534b8dc03c8bb32658a1af90b7afbbd8f86cd9411311bad5e7ecdd27d888e",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/a4b8a6954351ab0d1133f961.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_pose_star_v038.png",
+      "bytes": 17957,
+      "sha256": "a4b8a6954351ab0d1133f961b503e17792c0ad7271f4604a7a9058b78caba600",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/c996d302f1000ce9afb08b31.png",
+      "canonical": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/fomod40-pose-star.png",
+      "bytes": 747500,
+      "sha256": "c996d302f1000ce9afb08b31e151ac440356c4e2c504faf0a5ea7a2b7895ebfa",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/a996b48e26ebe10f0f63e492.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_icon_fire_v042.png",
+      "bytes": 20847,
+      "sha256": "a996b48e26ebe10f0f63e492b2edac0bb7c0904093e79e9d7f2c11d2f548652d",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/0fd86fe4620232bcb09cf78a.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_gauge_fill.png",
+      "bytes": 343158,
+      "sha256": "0fd86fe4620232bcb09cf78a44f2bd219b0cdcd50ece5ab931ea7f4cd968aefc",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/5e5aa46fcc7f7a451d892f78.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_face_v023.png",
+      "bytes": 1569868,
+      "sha256": "5e5aa46fcc7f7a451d892f780d0144b31ee7125bf3346b0a20b0856617ebed1a",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/shared_ouroboros_magic_conjuration_v061.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_magic_conjuration_v061.png",
+      "bytes": 1617666,
+      "sha256": "e68e3c7c1dfc75b96cd3ae15a472518958e1b06514b6a74a34d84ae439c4ba6f",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    },
+    {
+      "path": "PC-Preview/preview-assets/006a9ead8556e3adb1c88dbc.png",
+      "canonical": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_icon_frost_v042.png",
+      "bytes": 12234,
+      "sha256": "006a9ead8556e3adb1c88dbce05681c057fa377a938243539c969019f6f6e883",
+      "reason": "Preview now reads the identical canonical runtime/material asset"
+    }
+  ],
+  "replacements": [
+    {
+      "old": "preview-assets/concepts-v2/",
+      "new": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/"
+    }
+  ],
+  "changed": [],
+  "base64CharactersExternalized": 35266332,
+  "artworkBytesUnchanged": true
+}

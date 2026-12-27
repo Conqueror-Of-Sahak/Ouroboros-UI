@@ -1,0 +1,96 @@
+{
+  "revision": "R79",
+  "version": "R79 Weathered Silver \u2014 all-2K follow-up",
+  "passed": true,
+  "utc": "2026-11-14T00:38:58.355725+00:00",
+  "scope": "Fresh focused checks of the physical 2K limit and shared frame mapping; previous layout/tooltip/locked-slot evidence is retained separately. No Windows, browser, GPU or Skyrim acceptance is claimed.",
+  "gates": {
+    "textureAssets": {
+      "passed": true,
+      "rasters": 1952,
+      "compiledMenus": 280,
+      "maximumExtent": 2560,
+      "frame": [
+        2560,
+        1440
+      ],
+      "report": "docs/qa-r79-2k/texture-audit.json"
+    },
+    "nativeTextureAndFrameFixtures": {
+      "passed": true,
+      "targets": 2,
+      "drawCommands": 20664,
+      "report": "docs/qa-r79-2k/native-summary.json"
+    },
+    "compiledFrameContract": {
+      "passed": true,
+      "exports": 24,
+      "normalizedUVToleranceTexels": 0.125,
+      "report": "docs/qa-r79/scaleform-frame-contract.json"
+    },
+    "previewFixtures": {
+      "passed": true,
+      "tests": 15,
+      "report": "docs/qa-r79-2k/preview-summary.json",
+      "browserRendered": false
+    },
+    "preservation": {
+      "passed": true,
+      "report": "docs/qa-r79-2k/preservation.json"
+    }
+  },
+  "layoutAuthority": {
+    "reference": "authoring/reference-approved/6807.png",
+    "sha256": "f35ff5f6be98d28b92b93fb5e7c045f4b8a016825fb09723220971e9798b073b",
+    "contract": "authoring/approved-inventory-layout-r79.json",
+    "columns": [
+      "inventory",
+      "character/equipment",
+      "statistics"
+    ]
+  },
+  "behavior": {
+    "visibleGrid": [
+      10,
+      16
+    ],
+    "logicalRows": 24,
+    "baseCapacity": 153,
+    "maximumCapacity": 238,
+    "invalidPaddingCells": 2,
+    "conditionalRowScrolling": true,
+    "statsOnRight": true,
+    "identityAboveStats": true,
+    "tooltipContentSized": true,
+    "internalTooltipDividers": false,
+    "hoverReservesModelSpace": false,
+    "fullDetailsKeepsLiveModel": true,
+    "textShrinksForLongContent": false,
+    "initialVisibleLocks": 7,
+    "totalInitialLocks": 85,
+    "bottomVisibleLocks": 85,
+    "lockedCapacityKeeps24RowsReachable": true,
+    "lockedCellsInspectableButNotPlaceable": true,
+    "fullyUnlockedExtent": "max(viewport, actual items/recovery); held item exposes owned capacity",
+    "followerExtentUnchanged": true,
+    "nativeLockArtworkUnchanged": true
+  },
+  "behaviorQualification": "Inherited from the corrected R79 source. Layout and preview files are hash-identical; the explicitly listed focused fixtures were rerun.",
+  "historicalEvidence": {
+    "report": "docs/qa-r79-2k/before-2k/verification.json",
+    "qualification": "Earlier counts and visual proofs are prior evidence. Static pictures predate this downsample and are not new renderings."
+  },
+  "windowsNativeBuilt": false,
+  "browserRendered": false,
+  "gpuRendered": false,
+  "skyrimTested": false,
+  "remainingGates": [
+    "Windows native DLL build and game-font extraction through RUN-ME.bat",
+    "Rendered browser review of both preview materials",
+    "Skyrim rendering, controller input, live data and performance"
+  ],
+  "externalArchiveValidation": {
+    "report": "Ouroboros_UI_R79_Package_Checks.json",
+    "scope": "The packager writes CRC and per-entry SHA256 evidence after building the final archives. Archive results are kept outside the source tree to avoid self-referential hashes."
+  }
+}

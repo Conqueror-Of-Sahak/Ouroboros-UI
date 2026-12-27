@@ -1,0 +1,8 @@
+Fix38: vanilla-skills-map-stars-1
+
+Five tabs. SKILLS -> StatsMenu; MAP -> MapMenu. No custom Skills renderer.
+Star pose icon only. No hero/character illustration in current previews.
+Native input/geometry/attribute-flow tests and 96 installer combinations checked.
+Actual native DLL compilation and game execution are NOT performed here.
+See FIX38-BROWSER-QA.json and FIX38-PACKAGE-VALIDATION.json for current checks.
+All FIX37 and older reports are historical; they do not test Fix38.

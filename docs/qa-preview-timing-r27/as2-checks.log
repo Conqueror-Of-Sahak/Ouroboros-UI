@@ -1,0 +1,30 @@
+PASS: scoped AS2 action gates, sequential 8% faster entry and 24 white/black mask/alpha/motion parity cases
+✔ tests/action-gate62.test.cjs (133.595912ms)
+✔ R22 canopy buttons retain their lit art and use one owned frame (false) (14.987437ms)
+✔ R22 canopy buttons retain their lit art and use one owned frame (true) (7.053818ms)
+PASS: shipped AS2 collector excludes structural ancestors, animates independent/mixed text and restores native fields in four menu types
+✔ tests/fill-fog-r26.as2.cjs (95.782213ms)
+✔ audio waits for lettering; a stalled or jumping playback clock cannot drift (168.725491ms)
+✔ skipping seeks sound and picture together and retries pending audio startup (7.768712ms)
+✔ missing music falls back, completed soundtrack does not freeze the prompt (196.031087ms)
+✔ game and browser evaluate the identical cue envelopes across the whole recording (23.269524ms)
+✔ R20 keeps the main-menu dragon/wordmark visible after the centre title dissolves (230.951648ms)
+✔ all three frame materials have both the intro lettering and persistent menu logo (0.547486ms)
+✔ R20 has no impact effects or scaling as the new soundtrack plays (12.186087ms)
+✔ actual AS2 title hides native controls before its first paint, preserves the menu fog owner (13.881357ms)
+✔ title stays centred and fixed while fog forms it over four seconds; prompt appears at six (55.351509ms)
+✔ held start key, repeats and release are consumed; native controls appear through their own entry morph (263.842892ms)
+✔ early press skips animation only; controller button starts after release, analog motion does not (11.852162ms)
+✔ failed title artwork keeps a readable fallback and mouse can still open the menu; unload cleans listeners (172.916639ms)
+✔ releasing a second key cannot unlock while the start key is held (196.776258ms)
+✔ the title adopts first-paint visibility and remembers controls made ready later by the native timeline (10.940864ms)
+✔ real fog and navigation input decorators remain one stable chain through hundreds of title/menu frames (8.111662ms)
+✔ a rendering hitch cannot lengthen the six-second intro (6.562149ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2015.152041

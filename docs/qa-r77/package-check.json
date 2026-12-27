@@ -1,0 +1,99 @@
+{
+  "version": "R77 2K Unified Metal",
+  "archive": "Ouroboros_UI_R77_2K_FOMOD.zip",
+  "package_type": "fomod",
+  "fixed_components": [
+    "00-Documentation",
+    "10-Ouroboros-Inventory",
+    "11-Crimson-Inventory",
+    "15-Ouroboros-Menu-Theme",
+    "20-Main-Menu",
+    "30-Loading-Menu",
+    "41-Ouroboros-HUD",
+    "45-Dialogue"
+  ],
+  "packaged_base_files": 1370,
+  "staged_installer": false,
+  "true_flasks_files_overwritten": false,
+  "pending_windows_build_or_game_font_extraction": [
+    "skse/plugins/gridinventory_fonts/skyrim_ui.ttf",
+    "skse/plugins/gridinventory_fonts/skyrim_ui_bold.ttf",
+    "skse/plugins/gridinventory.dll",
+    "interface/ouroboros/dragon_script.swf",
+    "skse/plugins/ouroboroshud.dll",
+    "prismaui/views/ouroboroshud/assets/skyrim_ui.ttf",
+    "prismaui/views/ouroboroshud/assets/skyrim_ui_bold.ttf",
+    "skse/plugins/ouroborosdialogue.dll"
+  ],
+  "installer": {
+    "choices": {
+      "layout": [
+        "bars",
+        "orb"
+      ],
+      "character": [
+        "dragon",
+        "paladin",
+        "kawa"
+      ],
+      "material": [
+        "ultra-silver",
+        "crimson"
+      ],
+      "camera": [
+        "player",
+        "current"
+      ],
+      "time": [
+        "live",
+        "paused"
+      ],
+      "pose": [
+        "star",
+        "off"
+      ],
+      "background": [
+        "10",
+        "15",
+        "20",
+        "25",
+        "30"
+      ],
+      "maintext": [
+        "journey",
+        "road",
+        "veil",
+        "embers",
+        "poe",
+        "off"
+      ],
+      "bookcover": [
+        "ash-silver",
+        "broken-umber",
+        "carved-walnut",
+        "moss-emerald",
+        "storm-slate",
+        "ember-codex",
+        "dusk-parchment"
+      ]
+    },
+    "defaults": {
+      "layout": "bars",
+      "character": "dragon",
+      "material": "ultra-silver",
+      "camera": "player",
+      "time": "live",
+      "pose": "star",
+      "background": "10",
+      "maintext": "journey",
+      "bookcover": "ash-silver"
+    },
+    "combination_count": 20160,
+    "all_installations_valid": true,
+    "installer_previews": 60,
+    "visible_pages_per_material": 9,
+    "material_first": true,
+    "qa_screenshots_in_installer": true,
+    "book_preview_source": "Retained material previews from the earlier release; not verified R77 runtime captures."
+  }
+}

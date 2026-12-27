@@ -1,0 +1,56 @@
+OUROBOROS FIX62 — INDEPENDENT SPELL MANAGER
+
+INSTALLING THIS SOURCE UPDATE
+1. Use your existing complete Fix62 source folder, Ouroboros_UI_SC4_Full_Source.
+2. Extract this update into its parent folder and merge/replace matching files.
+3. Run RUN-ME.bat from the source folder on Windows to rebuild and package the mod.
+4. Install the resulting package using the same process as your existing Fix62.
+This ZIP is a source update, not a precompiled DLL or a standalone mod-manager install.
+It targets Fix62, not Fix63. Do not merge it over Fix63.
+
+USING IT
+Magic has a small X in the lower-right of the selected spell's details, above
+Favourite. It opens KEEP / FORGET, with KEEP selected initially. FORGOTTEN next
+to the Favourites filter opens six recovery entries per page. RESTORE relearns
+the spell and restores its prior favourite status. It does not auto-equip it.
+Controller users retain left-stick pointer/A click and B to dismiss the popup.
+Keyboard: Escape cancels; confirmation arrows/Tab choose, Enter activates.
+
+SUPPORTED RECORDS AND SAVE BEHAVIOUR
+Learned regular spells, greater powers and lesser powers with a stable source
+plugin can be forgotten. Shouts, shout-internal spells, passive abilities,
+diseases, status effects and dynamically created forms are excluded.
+The manager stores source plugin + local form ID, display name and favourite
+status in a versioned OSAR SKSE co-save record. This supports plugin load-order
+changes and ESL forms. Keep the .skse co-save with its matching .ess save.
+If a source plugin is missing, its recovery entry stays listed and unavailable.
+If it becomes available later, restoration can resolve the original record.
+Recovery is per save; it is cleared on a new game or SKSE revert. Older saves
+without a recovery record start empty. Existing learned-spell state is never
+forcefully removed again on loading. Relearning a spell independently is fine;
+KNOWN AGAIN restores its old favourite setting and clears the recovery entry.
+Queued operations are invalidated on menu close, load or new game. Failed
+removal rolls back the new recovery entry; failed restoration keeps its entry.
+The recovery list is bounded at 4096 records. There are no new per-frame scans,
+background timers or additional visual effects. Opening the archive resolves
+its entries once, then refreshes after a successful restoration.
+
+INDEPENDENCE
+Uses Ouroboros's existing GridInventory SKSE plugin and menu skin. It adds no
+ESP, MCM or Papyrus dependency. Spell Organizer is not required or included;
+none of the uploaded Spell Organizer scripts were read or copied into this work.
+
+VALIDATION AND LIMITS
+28 engine-independent native regression executables passed.
+Production archive-adapter tests with typed RE/SKSE test doubles passed for
+cancel, failures, favourite recovery, save switching, missing plugins and ESL
+load-order changes. The popup passed syntax checking against real ImGui headers.
+Browser tests cover both skins, cancel defaults, background input blocking,
+restoration, pagination, four resolutions and original popup compatibility.
+The existing Fix62 fog/layout browser regression and 243 JavaScript tests passed.
+A broad legacy Python discovery also encountered 5 obsolete assertions and
+3 missing-fixture imports. The exact same failures were reproduced on the
+untouched Fix62 baseline; they are not introduced by this update.
+These checks do not prove engine integration. The Windows DLL has not been
+compiled here, and Skyrim has not been run in this environment.
+See docs/qa-fix62-spell-manager/validation-summary.json for recorded checks.

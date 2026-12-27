@@ -1,0 +1,1463 @@
+{
+  "label": "Static source layout check",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "renderer": "Inkscape SVG rasterization",
+  "browserRendered": false,
+  "skyrimTested": false,
+  "interim": false,
+  "tooltipIncluded": true,
+  "productionFunctions": [
+    "surface",
+    "outerFrame79",
+    "OuroborosNordicFrame71::outer",
+    "OuroborosLayout::FitInventory",
+    "approvedGeometry79",
+    "approvedChrome79",
+    "inventoryTab79",
+    "OuroborosTooltipContent79::Fit",
+    "OuroborosTooltipLayout::PlaceOverCharacter",
+    "compactShell79",
+    "lockedCell79",
+    "updateRange",
+    "navigationLayout79",
+    "footerSync",
+    "footer",
+    "samplePortrait79",
+    "identityPortraitGeometry79",
+    "partyPortrait79",
+    "gridLines75",
+    "packPreviewSurface79",
+    "pageGridGeometry79",
+    "OuroborosCrystalBar::Draw"
+  ],
+  "fixtureContent": "Existing offline preview portraits, live actor placeholder and subdued inventory-world-r75 background; representative explicit fixture stats and input labels.",
+  "tooltip": {
+    "tier": 0,
+    "mode": 0,
+    "outer": [
+      0,
+      0,
+      207.4753571,
+      159.5947266
+    ],
+    "placed": [
+      936.5159912,
+      546.1555176,
+      207.4753571,
+      159.5947266
+    ],
+    "body": [
+      20.55970764,
+      20.55970764,
+      159.1600494,
+      118.4753113
+    ],
+    "contentHeight": 118.4753113,
+    "maxScroll": 0,
+    "titleSize": 26.72761917,
+    "bodySize": 27.75560379,
+    "padding": 20.55970764,
+    "rules": [
+      33.92351532
+    ],
+    "dividerDraw": [
+      {
+        "asset": "r79/tooltips-gem/common.png",
+        "tint": 4294967295,
+        "points": [
+          [
+            20.55970764,
+            54.48322296
+          ],
+          [
+            30.83956146,
+            54.48322296
+          ],
+          [
+            30.83956146,
+            64.76307678
+          ],
+          [
+            20.55970764,
+            64.76307678
+          ]
+        ],
+        "uv": [
+          [
+            0.0918508321,
+            0.4116021991
+          ],
+          [
+            0.1360497177,
+            0.4116021991
+          ],
+          [
+            0.1360497177,
+            0.4705340564
+          ],
+          [
+            0.0918508321,
+            0.4705340564
+          ]
+        ]
+      },
+      {
+        "asset": "r79/tooltips-gem/common.png",
+        "tint": 4294967295,
+        "points": [
+          [
+            30.83956146,
+            54.48322296
+          ],
+          [
+            89.85987854,
+            54.48322296
+          ],
+          [
+            89.85987854,
+            64.76307678
+          ],
+          [
+            30.83956146,
+            64.76307678
+          ]
+        ],
+        "uv": [
+          [
+            0.1360497177,
+            0.4116021991
+          ],
+          [
+            0.4551104903,
+            0.4116021991
+          ],
+          [
+            0.4551104903,
+            0.4705340564
+          ],
+          [
+            0.1360497177,
+            0.4705340564
+          ]
+        ]
+      },
+      {
+        "asset": "r79/tooltips-gem/common.png",
+        "tint": 4294967295,
+        "points": [
+          [
+            89.85987854,
+            54.48322296
+          ],
+          [
+            110.4195862,
+            54.48322296
+          ],
+          [
+            110.4195862,
+            64.76307678
+          ],
+          [
+            89.85987854,
+            64.76307678
+          ]
+        ],
+        "uv": [
+          [
+            0.4551104903,
+            0.4116021991
+          ],
+          [
+            0.5435082912,
+            0.4116021991
+          ],
+          [
+            0.5435082912,
+            0.4705340564
+          ],
+          [
+            0.4551104903,
+            0.4705340564
+          ]
+        ]
+      },
+      {
+        "asset": "r79/tooltips-gem/common.png",
+        "tint": 4294967295,
+        "points": [
+          [
+            110.4195862,
+            54.48322296
+          ],
+          [
+            169.4399109,
+            54.48322296
+          ],
+          [
+            169.4399109,
+            64.76307678
+          ],
+          [
+            110.4195862,
+            64.76307678
+          ]
+        ],
+        "uv": [
+          [
+            0.5435082912,
+            0.4116021991
+          ],
+          [
+            0.8625690341,
+            0.4116021991
+          ],
+          [
+            0.8625690341,
+            0.4705340564
+          ],
+          [
+            0.5435082912,
+            0.4705340564
+          ]
+        ]
+      },
+      {
+        "asset": "r79/tooltips-gem/common.png",
+        "tint": 4294967295,
+        "points": [
+          [
+            169.4399109,
+            54.48322296
+          ],
+          [
+            179.7197571,
+            54.48322296
+          ],
+          [
+            179.7197571,
+            64.76307678
+          ],
+          [
+            169.4399109,
+            64.76307678
+          ]
+        ],
+        "uv": [
+          [
+            0.8625690341,
+            0.4116021991
+          ],
+          [
+            0.9067679644,
+            0.4116021991
+          ],
+          [
+            0.9067679644,
+            0.4705340564
+          ],
+          [
+            0.8625690341,
+            0.4705340564
+          ]
+        ]
+      }
+    ]
+  },
+  "geometryContract": "authoring/approved-inventory-layout-r79.json",
+  "geometry": {
+    "factor": 1.21072993666,
+    "offset": [
+      -48.5380477905,
+      -53.2433319092
+    ]
+  },
+  "assetSha256": {
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/inventory-world-r75.png": "ab0f36ce1a3cf140caa9927850fc9dbdf33822f1189003859dcc4c0a2ff85972",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/approved-outer-frame.png": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/approved-inventory-reference.png": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/02_Inventory.png": "eee4a59e8831e22041953858fc603273ede3f011b4a9f33c4a9fbb14cd4fce8b",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_player_ouroboros_r47.png": "ed467280924a468f6b172d81fe2b739a6ac10da46f8a366dd1aabc86aa9f5527",
+    "PC-Preview/preview-assets/reference-r41/portrait_inigo_r41.png": "f1d4e86927bad5306840f8363ea881f730a0e26e1756cdca76bbd48db9f180ce",
+    "PC-Preview/preview-assets/reference-r41/portrait_lucien_r41.png": "e9e1e2d6899175f6721d9b0fd1d3a33e9a63456b8bdb45d860828fa253fdfd0e",
+    "PC-Preview/preview-assets/reference-r41/portrait_auri_r41.png": "082768d26e82a5e19e8552a2b4f363d83a6ee885cb67965160b41cb161fb14e4",
+    "PC-Preview/preview-assets/reference-r41/portrait_serana_r41.png": "313407a83859ee113a04304bdd558d0fee1eafbe5e60f55ef39917adf051d564",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/field-book.png": "e9c32604c6c575c81fbb083de3bb98eea03c9854cc9f247d36be5a4a6ba39e21",
+    "PC-Preview/preview-assets/reference-r41/portrait_player_r41.png": "a933d4f65627d3b950e3b8c00e6c3b05dbb9f0b53e5e2639bdd148347bc2478a",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/hud-energy-liquid-v20.png": "5505575780be3b7f1ea67f8e0b8ae6c4e69a1cf5bf0bba3e8537ec0519b55b01",
+    "PC-Preview/preview-assets/r79/tooltips-gem/common.png": "8a8179b5691ee15439d7642266748c48ac7807abf1c98d03f10d6adf10dfa09c",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/tooltips-gem/common.png": "8a8179b5691ee15439d7642266748c48ac7807abf1c98d03f10d6adf10dfa09c",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/black-leather-r62.png": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png": "64be7d8e3a1f49c6d5e15caa7b684e7ae767e86ade390900ae58ff8c3fdf64f4",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/key.png": "e47b2a990404a2a8e92c3e34c258eca6dd2f5e9412fbab5dc19b81ac86a30312"
+  },
+  "sourceSha256": {
+    "PC-Preview/concept-inventory-r62.css": "9bd326596d04c314a7021c672dc7e2a9f7c1305b8ccbd6b1b3c6f44702327d14",
+    "PC-Preview/concept-inventory-r62.js": "9b698e693b51d81105ab5b0a2e29258a86bd435b99489513beb2b3aee325737c",
+    "PC-Preview/concept-tooltip-r63.css": "768f523b49148a961961d358388bb3203771d420fd252c0c6d397d0ecff73166",
+    "PC-Preview/concept-tooltip-r63.js": "9ded7c5f6583977b64ad7959d450008e6094c64887abd9786d85f1b34fe849e9",
+    "PC-Preview/fix43-party.js": "0aef64d20b2a5d80e0d396a04c18e20f573755833a30a330548d2bed08b4d498",
+    "PC-Preview/nordic-frame-r71.js": "c714fb36e2145aef39dbb702e9f98f4627a44469fe41190341e7aab22539312a",
+    "PC-Preview/preview-core-r45.js": "a71bfc9af89d1b58d0cbdf24fe106fee873ec7026f22235dafb448a209e34a93",
+    "PC-Preview/reference-layout-r34.js": "6986a702582c86464966e7df4aaec4f0695d829bd6a1ac7d15ac53db8eb4b5a9",
+    "authoring/approved-inventory-layout-r79.json": "def36e676217a8d7160bc322d501763feb0d7fc4c246172350dcff66861451c2",
+    "authoring/approved-reference-chrome-r79.json": "bf9474672e9942653cbe26b58358dedaad84aa8ad6a4bc5fb5a64ee0a790c132",
+    "authoring/approved-reference-chrome-r79/GlyphArmor.json": "ffb77ed61463952578ede944c551692eaea5400f28f4a245feb28ee20bdb85bd",
+    "authoring/approved-reference-chrome-r79/GlyphCarry.json": "22007d72691c2a75622fd171841c17cc2c57fb90fecab581b488fc0ce169ead3",
+    "authoring/approved-reference-chrome-r79/GlyphDamage.json": "6cbb690f66b1eb21674701f64d06b8dd8d87fd32b5fb7968bf542eaf36055eca",
+    "authoring/approved-reference-chrome-r79/GlyphFire.json": "bb28711e1c85a5d2b3116cd4dc4bf9cd7a495657ad12af28019e98ecbc1006d9",
+    "authoring/approved-reference-chrome-r79/GlyphFrost.json": "6b22b4b6e63438d212784ed869f407419073dda2a1500e5e4d42c7eacfcc7699",
+    "authoring/approved-reference-chrome-r79/GlyphHealth.json": "59e6477d4c064188788fd8a889d6663c75296954080046058dba93b231eee8bf",
+    "authoring/approved-reference-chrome-r79/GlyphMagicka.json": "5b9c7178a6cdeeab9c0f671382a7bdf95fdcf840e8138f651505795b08316350",
+    "authoring/approved-reference-chrome-r79/GlyphPoison.json": "3c55d9acbfd8e9a6ccc8efa0b43e2af46be73ef1b37ce8713217f96c5e57a9ff",
+    "authoring/approved-reference-chrome-r79/GlyphShock.json": "b3e65593a02fae821c600faaeaedc1c26bd5efeba0e69324d2f4748ee816511d",
+    "authoring/approved-reference-chrome-r79/GlyphStamina.json": "fa1dc7aa4fbbfdba7b89bd0809cc733378ca0f0d11e1a296410843ae8ae9db79",
+    "authoring/approved-reference-chrome-r79/IdentityPortrait.json": "ca65046b741acba6aea6feef74ae6cc4ef99f5324dd6ca36f677430194e5f5d1",
+    "authoring/approved-reference-chrome-r79/IdentityXP.json": "d9ef180dc896ce5f149fbf9476a000d87011ca2ce858ae4407d7372ce393e460",
+    "authoring/approved-reference-chrome-r79/Stats.json": "dfe4a97022787d89af9a947abf20eb64fa1091dd23c7582d3cc35089442e9054",
+    "authoring/approved-reference-chrome-r79/equipmentArch.json": "84ded7ec1b9eafde8e980a537a644fb883657bc156fa3b6f5efff6d58121c8e0",
+    "authoring/approved-reference-chrome-r79/equipmentBase.json": "9903ad75f02186c4df8b0680c77a117b708c530f67edda41e6b0ffbccd522dc8",
+    "authoring/approved-reference-chrome-r79/grid.json": "974578663f9e7869d9da5dec2ace226a22d265ae0b3fa04de5a376fb992fce59",
+    "authoring/approved-reference-chrome-r79/outer.json": "54d620c2d7af0f64538db0adeb385ffe2b0d8cb6939a8a75fcb4b5b24b188c3c",
+    "authoring/approved-reference-chrome-r79/party0.json": "66d84e19257c2ad395ab61e5059cffd2c78fcc7c3b58276cee4717626124064c",
+    "authoring/approved-reference-chrome-r79/party1.json": "0b0b8459727401bf6444a15d021d9db6b7090a9b2876faf9fa7748195ea424f5",
+    "authoring/approved-reference-chrome-r79/party2.json": "0214e4af259357855c15340a4b316071a775af9c8a165826e25ccef4e5754146",
+    "authoring/approved-reference-chrome-r79/party3.json": "4dff5f843d406112df89a42617e50350543c353c1c35f15c50a52729868991a1",
+    "authoring/approved-reference-chrome-r79/party4.json": "b1ffdb6bbbfc507c1bcdfb270bb67f24149c1ef2b997c894b6506fb15eba0b6d",
+    "authoring/approved-reference-chrome-r79/tab0.json": "1b967b0cd3d2b3b9a8551bf60b1e9e8a1800541b95fbbc750ee564fbab2e1b99",
+    "authoring/approved-reference-chrome-r79/tab1.json": "0d49235ac5221d4f1b839fba30ee83eb61445984f453f45afddeceeaf17c1b8c",
+    "authoring/approved-reference-chrome-r79/tab2.json": "7290034c403c44dfed719d3cf15ae5727c451cc5227fa8de25665e04956265dd",
+    "authoring/approved-reference-chrome-r79/tab3.json": "bb9bb36e7671635d2a788c409e76fb07a1e208873f018b30a5704ed51d570dda",
+    "authoring/approved-reference-chrome-r79/tab4.json": "f238929bf40fba0d519c9451920536ad0797fe8b65930f183467f1d775ebc692",
+    "authoring/approved-reference-chrome-r79/tab5.json": "b6ac658459110c5ab236b4a86433bb15182ba2c782978b33cfd8e75258b72600",
+    "authoring/approved-reference-chrome-r79/tab6.json": "fa1b148c2f71b22cb34b9036ec243117b278573ac277f2b366de4eb420173ce6",
+    "authoring/approved-reference-chrome-r79/tooltip.json": "a9d6d4973873c265ff200f8ece1558c5fa2eda9bb80c00993c598a75074d213f",
+    "authoring/approved-reference-chrome-r79/underlay.json": "da4b0d076c800aabf1982f827d6664984e426ce9a67385deaace7baa7e31fdac",
+    "authoring/build_outer_frame_r79.py": "3d536d43fb4bc00fd37a188b71f6bad656299dcc662e6fa84d99c1a8c18b9dfe",
+    "authoring/concept-inventory-r62.json": "1b6494f49a3771465c2464f3a95ab6b33fdad79b35e67d82ea3c335a56bd5214",
+    "authoring/gem-tooltip-frames-r79.json": "fcc499b9a1005ee61850827003b59cf8e7f43ea7fe54234f900f4632956c4c0c",
+    "authoring/inventory-fit-r79.json": "8fa151503c15bd484097c251e4a6aca83592ba46b09f0eb3453e87686e23fec7",
+    "authoring/outer-frame-r79.json": "26db8531de272b7936930d4b04326011da53e216b1a9fa40e99f7fc35a25f25b",
+    "authoring/recovered-silver-r79.json": "7359172f7fcb836d6715a84f3da9151031ec085bdb14eb016085572835d9575a",
+    "authoring/render_static_inventory_r79.py": "86498d6c701150f9a8aa859fc53ec7355c1a63df4d8b73d53d771a14f27455a9",
+    "authoring/render_static_tooltips_r79.py": "10758f51389c06604713146be2e67175472fe1000d576b659564364f953777f6",
+    "native/GridInventory/src/game/OuroborosPortrait.cpp": "1a3a66602a37ec70accddafd172520ef6c205273c6fa844bfa39efb4d86e0137",
+    "native/GridInventory/src/game/OuroborosPortrait.h": "551aea9f0b4560cdb876cddd6ec0a17b8173c205b0cba0dfa3c35a18eee5cb38",
+    "native/GridInventory/src/game/OuroborosPortraitGeometry79.h": "eabe2c45b19fb7c2f1a622397797234ff973951868dcc2a5ad408d0d4074be05",
+    "native/GridInventory/src/ui/Grid.cpp": "9ce6ba8fe402d158dba1fd3ef55f7505866f87ee1defca71dea258f498ecbe53",
+    "native/GridInventory/src/ui/OuroborosApprovedReference79.h": "bb0e3b42d1be3a54c711a96c4e335651bd302ba518546821a5385610610363ce",
+    "native/GridInventory/src/ui/OuroborosApprovedReferenceRenderer79.h": "c9fe80544219e1b796525c32859def980b683d762922bb20c43c0fefc8ce593c",
+    "native/GridInventory/src/ui/OuroborosConceptInventory62.h": "c4974edecfb9c912baed0b0813bbec1e6431de750828a596335790bf46ce12b7",
+    "native/GridInventory/src/ui/OuroborosConceptNavigation62.h": "91d57dcad90d3bfb1c359a36fa65b41cc692265fa7a98c9d3a579636714ef077",
+    "native/GridInventory/src/ui/OuroborosCrystalBar.h": "0ee4c8aea64e794590f637e2f226823a9c2d2f85d1843cc3a27075547fb78c17",
+    "native/GridInventory/src/ui/OuroborosGemTooltipFrames79.h": "a994f6bbf89d03000e406732133486948c35891a911c41ecaf3770edab730822",
+    "native/GridInventory/src/ui/OuroborosInventoryFit79.h": "34ae7f66b0a519b6d07ff3adce247542a1b735411280196336664849a5c14f2c",
+    "native/GridInventory/src/ui/OuroborosInventoryLayout79.h": "0f9c48f0b62832926b221ce5f229de337e61aa6d4429c4980b56023b880cefb6",
+    "native/GridInventory/src/ui/OuroborosInventoryViewport.h": "503ee65cfb28635db513be08f97b2311176ef1ec7db8a9a7c889465d715b3b7d",
+    "native/GridInventory/src/ui/OuroborosItemTooltip.cpp": "2bc3fac9ac0ac3ad6ab6b31727794e61869bf5ce511ae9b64f8b6c7de6a62152",
+    "native/GridInventory/src/ui/OuroborosLayout.h": "668f6207b7fa04a6602fb549f14bc2cdded6bdafd6dd39442031b9e647726ec2",
+    "native/GridInventory/src/ui/OuroborosOuterFrame79.h": "ff7ac5d4a01253d06daff6132996ae26b4dfb7639c11d94648f4ee98e35185ec",
+    "native/GridInventory/src/ui/OuroborosStatsPanel.cpp": "193a3f5f79b80dbae7d325f036a119f54f44d1e2d05c7aa058ddae3946768b7f",
+    "native/GridInventory/src/ui/OuroborosTooltipContent79.h": "fccc6635129e1c3364653a109a2d7a7537aa929f1df1be823d9c10715d200646",
+    "native/GridInventory/src/ui/OuroborosTooltipLayout.h": "6c5f004df81ce2d54a50011fa2f9dd532181b769318d5ae16cb589b6b3e631f6",
+    "native/GridInventory/src/ui/OuroborosTooltipStyle79.h": "e2f78a6222bed813c89e99ad0d04d8afbc8537173366318ada5d96f43ee31f8f",
+    "tests/tooltip-native-r79.py": "1c8c6239a4210f9d95d0aa467840b2bcee32cbb41ad3e9a3d58ac3060323968c"
+  },
+  "sourcesChangedDuringRender": [],
+  "svgSha256": "8ed1075d09ce4075d9a3a3dc272af16b8ddd92b306c00e3b2655938b13422c83",
+  "pngSha256": "77b15e0c6200e3875a0f61e376387217450050a7bcb0bbdbe1330b76ebdaca3d",
+  "experience": {
+    "progress": 0.7,
+    "productionFunction": "OuroborosCrystalBar::Draw",
+    "commands": [
+      {
+        "kind": "rect",
+        "rect": [
+          1301.33,
+          265.874,
+          236.642,
+          12.5281
+        ],
+        "colour": 4279372549,
+        "radius": 3.13203
+      },
+      {
+        "kind": "clip",
+        "rect": [
+          1301.33,
+          265.874,
+          165.649,
+          12.5281
+        ]
+      },
+      {
+        "kind": "rect",
+        "rect": [
+          1301.33,
+          265.874,
+          236.642,
+          12.5281
+        ],
+        "colour": 4291805618,
+        "radius": 0
+      },
+      {
+        "kind": "image",
+        "rect": [
+          1301.33,
+          265.874,
+          236.642,
+          12.5281
+        ],
+        "uv": [
+          0,
+          0.473529,
+          1,
+          0.526471
+        ],
+        "colour": 4293579953
+      },
+      {
+        "kind": "gradient",
+        "rect": [
+          1301.33,
+          265.874,
+          236.642,
+          1.50339
+        ],
+        "colours": [
+          3189247236,
+          3189247236,
+          1862268129,
+          1862268129
+        ]
+      },
+      {
+        "kind": "gradient",
+        "rect": [
+          1301.33,
+          267.378,
+          236.642,
+          1.25281
+        ],
+        "colours": [
+          1862268129,
+          1862268129,
+          2449472501,
+          2449472501
+        ]
+      },
+      {
+        "kind": "gradient",
+        "rect": [
+          1301.33,
+          268.63,
+          236.642,
+          1.62863
+        ],
+        "colours": [
+          2449472501,
+          2449472501,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "gradient",
+        "rect": [
+          1301.33,
+          270.259,
+          236.642,
+          4.63541
+        ],
+        "colours": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "gradient",
+        "rect": [
+          1301.33,
+          274.895,
+          236.642,
+          3.50787
+        ],
+        "colours": [
+          0,
+          0,
+          2853177090,
+          2853177090
+        ]
+      },
+      {
+        "kind": "pop"
+      }
+    ],
+    "clip": "IdentityXP original pointed interior"
+  },
+  "footer": {
+    "hidden": true,
+    "rect": null,
+    "actions": []
+  },
+  "navigation": {
+    "rect": [
+      106.448225,
+      52.89645,
+      570.724852,
+      77.952663
+    ],
+    "tabs": [
+      {
+        "id": "inventory",
+        "rect": [
+          149.600591,
+          52.89645,
+          70.992604,
+          77.952663
+        ],
+        "iconRect": [
+          160.736686,
+          65.424556,
+          48.720414,
+          55.680473
+        ]
+      },
+      {
+        "id": "magic",
+        "rect": [
+          224.76923,
+          72.384615,
+          61.248521,
+          58.464497
+        ],
+        "iconRect": [
+          235.905325,
+          84.912722,
+          38.976331,
+          36.192308
+        ]
+      },
+      {
+        "id": "perks",
+        "rect": [
+          290.193787,
+          73.776627,
+          61.248521,
+          57.072485
+        ],
+        "iconRect": [
+          301.329881,
+          86.304734,
+          38.976331,
+          34.800296
+        ]
+      },
+      {
+        "id": "map",
+        "rect": [
+          354.226331,
+          73.776627,
+          64.032544,
+          57.072485
+        ],
+        "iconRect": [
+          365.362426,
+          86.304734,
+          41.760355,
+          34.800296
+        ]
+      },
+      {
+        "id": "journal",
+        "rect": [
+          421.042899,
+          73.776627,
+          62.640533,
+          57.072485
+        ],
+        "iconRect": [
+          432.178994,
+          86.304734,
+          40.368343,
+          34.800296
+        ]
+      },
+      {
+        "id": "stats",
+        "rect": [
+          487.859467,
+          73.776627,
+          66.816568,
+          57.072485
+        ],
+        "iconRect": [
+          498.995562,
+          86.304734,
+          44.544379,
+          34.800296
+        ]
+      },
+      {
+        "id": "system",
+        "rect": [
+          560.244083,
+          72.384615,
+          68.20858,
+          58.464497
+        ],
+        "iconRect": [
+          571.380177,
+          84.912722,
+          45.936391,
+          36.192308
+        ]
+      }
+    ],
+    "previous": [
+      106.448225,
+      87.696746,
+      37.58432,
+      27.840237
+    ],
+    "next": [
+      638.196745,
+      87.696746,
+      38.976331,
+      27.840237
+    ]
+  },
+  "portraits": [
+    "../runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_player_ouroboros_r47.png",
+    "preview-assets/reference-r41/portrait_inigo_r41.png",
+    "preview-assets/reference-r41/portrait_lucien_r41.png",
+    "preview-assets/reference-r41/portrait_auri_r41.png",
+    "preview-assets/reference-r41/portrait_serana_r41.png"
+  ],
+  "focusFixture": {
+    "rect": [
+      156.70906394117648,
+      302.4759829411765,
+      36.60172294117647,
+      36.60172294117647
+    ],
+    "source": "PC-Preview/concept-inventory-r62.css #padFocus34",
+    "emptyCell": true,
+    "visible": false
+  },
+  "scrollbar": null,
+  "lockedSlots": {
+    "ownedCells": 77,
+    "totalCells": 153,
+    "lockedCells": 76,
+    "visibleRows": 11,
+    "scrollExtentRows": 11,
+    "firstVisibleRow": 0,
+    "columns": 14,
+    "scrolling": false,
+    "ordinaryPager": false,
+    "visibleLockedCount": 76,
+    "visibleLockedIndices": [
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152
+    ],
+    "visibleInvalidPadding": [],
+    "glyphSource": [
+      87,
+      757,
+      23,
+      29
+    ],
+    "proportionalFit": [
+      0.42424242424242425,
+      0.6363636363636364
+    ],
+    "samePainterAsLivePreview": true,
+    "staticBitmapOptimization": "Lossless exact23x29 source-pixel crop, with recorded production viewport and fit unchanged"
+  },
+  "fixedGridContract": {
+    "normalVisibleCells": 153,
+    "paging": false,
+    "normalPager": false,
+    "normalScroll": false,
+    "viewportChecks": [
+      {
+        "viewport": [
+          1280,
+          720
+        ],
+        "grid": [
+          64.58635647190175,
+          179.10571562033294,
+          413.6048063560214,
+          324.975205105933
+        ],
+        "visibleCells": 153,
+        "squareCells": true,
+        "scrolling": false
+      },
+      {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "grid": [
+          96.87950557083101,
+          268.65859406012436,
+          620.4072235613862,
+          487.462818680392
+        ],
+        "visibleCells": 153,
+        "squareCells": true,
+        "scrolling": false
+      },
+      {
+        "viewport": [
+          2560,
+          1440
+        ],
+        "grid": [
+          129.17271294332306,
+          358.21143123960246,
+          827.2096127099932,
+          649.9504102102555
+        ],
+        "visibleCells": 153,
+        "squareCells": true,
+        "scrolling": false
+      },
+      {
+        "viewport": [
+          3440,
+          1440
+        ],
+        "grid": [
+          569.1727205731231,
+          358.21143123960246,
+          827.2096127099932,
+          649.9504102102555
+        ],
+        "visibleCells": 153,
+        "squareCells": true,
+        "scrolling": false
+      }
+    ],
+    "storage": {
+      "visible": {
+        "columns": 6,
+        "rows": 3,
+        "capacity": 18,
+        "items": [
+          {
+            "i": 0,
+            "w": 1,
+            "h": 1,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "i": 1,
+            "w": 1,
+            "h": 1,
+            "x": 1,
+            "y": 0
+          },
+          {
+            "i": 2,
+            "w": 1,
+            "h": 1,
+            "x": 2,
+            "y": 0
+          },
+          {
+            "i": 3,
+            "w": 1,
+            "h": 1,
+            "x": 3,
+            "y": 0
+          },
+          {
+            "i": 4,
+            "w": 1,
+            "h": 1,
+            "x": 4,
+            "y": 0
+          },
+          {
+            "i": 5,
+            "w": 1,
+            "h": 1,
+            "x": 5,
+            "y": 0
+          },
+          {
+            "i": 6,
+            "w": 1,
+            "h": 1,
+            "x": 0,
+            "y": 1
+          },
+          {
+            "i": 7,
+            "w": 1,
+            "h": 1,
+            "x": 1,
+            "y": 1
+          },
+          {
+            "i": 8,
+            "w": 1,
+            "h": 1,
+            "x": 2,
+            "y": 1
+          },
+          {
+            "i": 9,
+            "w": 1,
+            "h": 1,
+            "x": 3,
+            "y": 1
+          },
+          {
+            "i": 10,
+            "w": 1,
+            "h": 1,
+            "x": 4,
+            "y": 1
+          },
+          {
+            "i": 11,
+            "w": 1,
+            "h": 1,
+            "x": 5,
+            "y": 1
+          },
+          {
+            "i": 12,
+            "w": 1,
+            "h": 1,
+            "x": 0,
+            "y": 2
+          },
+          {
+            "i": 13,
+            "w": 1,
+            "h": 1,
+            "x": 1,
+            "y": 2
+          },
+          {
+            "i": 14,
+            "w": 1,
+            "h": 1,
+            "x": 2,
+            "y": 2
+          },
+          {
+            "i": 15,
+            "w": 1,
+            "h": 1,
+            "x": 3,
+            "y": 2
+          },
+          {
+            "i": 16,
+            "w": 1,
+            "h": 1,
+            "x": 4,
+            "y": 2
+          },
+          {
+            "i": 17,
+            "w": 1,
+            "h": 1,
+            "x": 5,
+            "y": 2
+          }
+        ],
+        "unplaced": [
+          {
+            "i": 18,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 19,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 20,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 21,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 22,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 23,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 24,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 25,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 26,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 27,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 28,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 29,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 30,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 31,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 32,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 33,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 34,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 35,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 36,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 37,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 38,
+            "w": 1,
+            "h": 1
+          },
+          {
+            "i": 39,
+            "w": 1,
+            "h": 1
+          }
+        ]
+      },
+      "fit": {
+        "zoom": 1.5500436247643903,
+        "width": 198,
+        "height": 99,
+        "left": 0,
+        "top": 0
+      },
+      "frame": {
+        "tag": "g",
+        "attrs": {},
+        "children": [
+          {
+            "tag": "svg",
+            "attrs": {
+              "x": "134.64472333333333",
+              "y": "295.106509",
+              "width": "359.8185403333333",
+              "height": "8.708333333333334",
+              "viewBox": "360 154 3120 300",
+              "preserveAspectRatio": "none",
+              "overflow": "hidden"
+            },
+            "children": [
+              {
+                "tag": "image",
+                "attrs": {
+                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png",
+                  "x": "0",
+                  "y": "0",
+                  "width": "3840",
+                  "height": "2160",
+                  "preserveAspectRatio": "none"
+                },
+                "children": [],
+                "dataset": {},
+                "style": {}
+              }
+            ],
+            "dataset": {
+              "silver77Tile": "T"
+            },
+            "style": {}
+          },
+          {
+            "tag": "svg",
+            "attrs": {
+              "x": "134.64472333333333",
+              "y": "551.7443296666667",
+              "width": "359.8185403333333",
+              "height": "8.708333333333334",
+              "viewBox": "360 1699 3120 300",
+              "preserveAspectRatio": "none",
+              "overflow": "hidden"
+            },
+            "children": [
+              {
+                "tag": "image",
+                "attrs": {
+                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png",
+                  "x": "0",
+                  "y": "0",
+                  "width": "3840",
+                  "height": "2160",
+                  "preserveAspectRatio": "none"
+                },
+                "children": [],
+                "dataset": {},
+                "style": {}
+              }
+            ],
+            "dataset": {
+              "silver77Tile": "B"
+            },
+            "style": {}
+          },
+          {
+            "tag": "svg",
+            "attrs": {
+              "x": "125.93639",
+              "y": "303.81484233333333",
+              "width": "8.708333333333334",
+              "height": "247.92948733333336",
+              "viewBox": "60 454 300 1245",
+              "preserveAspectRatio": "none",
+              "overflow": "hidden"
+            },
+            "children": [
+              {
+                "tag": "image",
+                "attrs": {
+                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png",
+                  "x": "0",
+                  "y": "0",
+                  "width": "3840",
+                  "height": "2160",
+                  "preserveAspectRatio": "none"
+                },
+                "children": [],
+                "dataset": {},
+                "style": {}
+              }
+            ],
+            "dataset": {
+              "silver77Tile": "L"
+            },
+            "style": {}
+          },
+          {
+            "tag": "svg",
+            "attrs": {
+              "x": "494.4632636666667",
+              "y": "303.81484233333333",
+              "width": "8.708333333333334",
+              "height": "247.92948733333336",
+              "viewBox": "3480 454 300 1245",
+              "preserveAspectRatio": "none",
+              "overflow": "hidden"
+            },
+            "children": [
+              {
+                "tag": "image",
+                "attrs": {
+                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png",
+                  "x": "0",
+                  "y": "0",
+                  "width": "3840",
+                  "height": "2160",
+                  "preserveAspectRatio": "none"
+                },
+                "children": [],
+                "dataset": {},
+                "style": {}
+              }
+            ],
+            "dataset": {
+              "silver77Tile": "R"
+            },
+            "style": {}
+          },
+          {
+            "tag": "svg",
+            "attrs": {
+              "x": "125.93639",
+              "y": "295.106509",
+              "width": "8.708333333333334",
+              "height": "8.708333333333334",
+              "viewBox": "60 154 300 300",
+              "preserveAspectRatio": "none",
+              "overflow": "hidden"
+            },
+            "children": [
+              {
+                "tag": "image",
+                "attrs": {
+                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png",
+                  "x": "0",
+                  "y": "0",
+                  "width": "3840",
+                  "height": "2160",
+                  "preserveAspectRatio": "none"
+                },
+                "children": [],
+                "dataset": {},
+                "style": {}
+              }
+            ],
+            "dataset": {
+              "silver77Tile": "TL"
+            },
+            "style": {}
+          },
+          {
+            "tag": "svg",
+            "attrs": {
+              "x": "494.4632636666667",
+              "y": "295.106509",
+              "width": "8.708333333333334",
+              "height": "8.708333333333334",
+              "viewBox": "3480 154 300 300",
+              "preserveAspectRatio": "none",
+              "overflow": "hidden"
+            },
+            "children": [
+              {
+                "tag": "image",
+                "attrs": {
+                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png",
+                  "x": "0",
+                  "y": "0",
+                  "width": "3840",
+                  "height": "2160",
+                  "preserveAspectRatio": "none"
+                },
+                "children": [],
+                "dataset": {},
+                "style": {}
+              }
+            ],
+            "dataset": {
+              "silver77Tile": "TR"
+            },
+            "style": {}
+          },
+          {
+            "tag": "svg",
+            "attrs": {
+              "x": "125.93639",
+              "y": "551.7443296666667",
+              "width": "8.708333333333334",
+              "height": "8.708333333333334",
+              "viewBox": "60 1699 300 300",
+              "preserveAspectRatio": "none",
+              "overflow": "hidden"
+            },
+            "children": [
+              {
+                "tag": "image",
+                "attrs": {
+                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png",
+                  "x": "0",
+                  "y": "0",
+                  "width": "3840",
+                  "height": "2160",
+                  "preserveAspectRatio": "none"
+                },
+                "children": [],
+                "dataset": {},
+                "style": {}
+              }
+            ],
+            "dataset": {
+              "silver77Tile": "BL"
+            },
+            "style": {}
+          },
+          {
+            "tag": "svg",
+            "attrs": {
+              "x": "494.4632636666667",
+              "y": "551.7443296666667",
+              "width": "8.708333333333334",
+              "height": "8.708333333333334",
+              "viewBox": "3480 1699 300 300",
+              "preserveAspectRatio": "none",
+              "overflow": "hidden"
+            },
+            "children": [
+              {
+                "tag": "image",
+                "attrs": {
+                  "href": "../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r77/frame-inner.png",
+                  "x": "0",
+                  "y": "0",
+                  "width": "3840",
+                  "height": "2160",
+                  "preserveAspectRatio": "none"
+                },
+                "children": [],
+                "dataset": {},
+                "style": {}
+              }
+            ],
+            "dataset": {
+              "silver77Tile": "BR"
+            },
+            "style": {}
+          }
+        ],
+        "dataset": {},
+        "style": {}
+      },
+      "lines": {
+        "tag": "g",
+        "attrs": {},
+        "children": [
+          {
+            "tag": "svg",
+            "attrs": {
+              "class": "concept-grid75",
+              "aria-hidden": "true",
+              "preserveAspectRatio": "xMinYMin meet",
+              "viewBox": "0 0 198 99"
+            },
+            "children": [
+              {
+                "tag": "path",
+                "attrs": {
+                  "d": "M 0 0 V 99 M 33 0 V 99 M 66 0 V 99 M 99 0 V 99 M 132 0 V 99 M 165 0 V 99 M 198 0 V 99 M 0 0 H 198 M 0 33 H 198 M 0 66 H 198 M 0 99 H 198 ",
+                  "fill": "none",
+                  "stroke": "#000b",
+                  "stroke-width": "1.7"
+                },
+                "children": [],
+                "dataset": {},
+                "style": {}
+              },
+              {
+                "tag": "path",
+                "attrs": {
+                  "d": "M 0 0 V 99 M 33 0 V 99 M 66 0 V 99 M 99 0 V 99 M 132 0 V 99 M 165 0 V 99 M 198 0 V 99 M 0 0 H 198 M 0 33 H 198 M 0 66 H 198 M 0 99 H 198 ",
+                  "fill": "none",
+                  "stroke": "#b9b9ac80",
+                  "stroke-width": "0.7"
+                },
+                "children": [],
+                "dataset": {},
+                "style": {}
+              }
+            ],
+            "dataset": {
+              "geometry": "198:99:33:0"
+            },
+            "style": {
+              "position": "absolute",
+              "left": "0",
+              "top": "0",
+              "width": "198px",
+              "height": "99px",
+              "pointerEvents": "none",
+              "zIndex": "0"
+            }
+          }
+        ],
+        "dataset": {},
+        "style": {
+          "background-image": "none"
+        }
+      }
+    },
+    "pagers": {}
+  },
+  "identityPortrait": {
+    "frame": [
+      1169.084319,
+      169.825444,
+      116.928994,
+      119.713018
+    ],
+    "rect": [
+      1180.959919953125,
+      186.14994645454544,
+      93.17779209374999,
+      94.31934751515155
+    ],
+    "polygon": [
+      [
+        0.4803921568627436,
+        0
+      ],
+      [
+        0.6568627450980379,
+        0.01923076923076944
+      ],
+      [
+        0.7843137254901954,
+        0.06730769230769258
+      ],
+      [
+        0.9019607843137241,
+        0.16346153846153857
+      ],
+      [
+        0.9607843137254897,
+        0.2884615384615386
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0.029411764705881565,
+        0.3076923076923077
+      ],
+      [
+        0.06862745098039194,
+        0.1923076923076926
+      ],
+      [
+        0.15686274509803907,
+        0.08653846153846173
+      ],
+      [
+        0.30392156862744935,
+        0.028846153846154007
+      ]
+    ]
+  },
+  "svgIntermediateOnly": true,
+  "svgDelivery": "Reproducible temporary SVG omitted from source archives; PNG and recorded production geometry are included."
+}

@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "scope": "Shared menu frame material, System scrollbar and sidebar correction",
+  "previewTestsPassed": 10,
+  "nativeFrameFixture": true,
+  "nativeFrameFixtureCompiler": "g++ -std=c++23 -O2 -UNDEBUG -Itests/fixtures/sculpted-imgui -Inative/GridInventory/src tests/shared-menu-frame-r79.cpp",
+  "frameExportsChecked": 24,
+  "menuBitmap": "r77/frame-inner.png",
+  "messageBitmap": "r77/frame-message.png",
+  "maximumScrollbarThumbWidth": 18,
+  "scrollbarSizing": "visible extent / total extent with minimum24; clamped travel; hidden when all content fits",
+  "artworkRepainted": false,
+  "browserRendered": false,
+  "skyrimTested": false,
+  "nativeWindowsBuilt": false,
+  "sourceFiles": {
+    "PC-Preview/nordic-frame-r71.js": "12091c0704ded042bea8379f6509e482f522dc46ddc4bb40c1f300d15b74790a",
+    "PC-Preview/concept-system-r62.js": "e85ffb28a7ee782307f20f04bb5e6b4dabeb9827c6815d25e2ce67f40c96ecb4",
+    "PC-Preview/concept-system-r62.css": "b42d7d302b22ee0c7bb5b8df080e7c083559bff287c0383fd48d17d9e5572b11",
+    "native/GridInventory/src/ui/OuroborosNordicFrame71.h": "308e2005b84303a5fa163dbbf307fb968071ebe206ac90a71c85b8c9c25822df",
+    "authoring/theme/OuroborosNordicFrame71.as": "c470d8846e3cb4f1097594cbaf377264f39009ffe6515e24034a483dad8ac671",
+    "authoring/theme/OuroborosConceptSystem62.as": "829a9284fea68974a0503e3ba879d71523d2623e9774295f491a054f0fb94d0c",
+    "tests/nordic-frame-r71.test.cjs": "a6c51671014f6675955ffac463a06324826d88c582a5f3fd8657322783ac4a7f",
+    "tests/scaleform-frame-contract-r79.py": "8ba571b91089677d28210f5e1308d9285da56eccb3b4e45efae5b946d9740b55",
+    "tests/system-scrollbar-r79.test.cjs": "89a29822e62ef8693896082743d09961aad04f384db932150fcdd8b5783c3be9",
+    "tests/shared-menu-frame-r79.cpp": "7b4e0fb79bcaf40bb0ed7552a843492138aac95cf39d2f077aaa90065552a77b"
+  },
+  "legacyNavigationGroundRemoved": true,
+  "sharedFrameArtworkSupersededBy": "docs/qa-r79-ui-fixes/exact-outer-frame-r79.json",
+  "note": "System scrollbar/sidebar fixes remain current. Outer-frame artwork and background geometry were subsequently replaced with the exact supplied RGBA frame."
+}

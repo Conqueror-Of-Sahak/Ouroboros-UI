@@ -1,0 +1,18 @@
+FIX41 TITLE AUTHORING
+The shipped menu SWFs and title PNGs are already generated. RUN-ME.bat builds
+only the native DLLs and the FOMOD. No artwork tooling is needed to install.
+
+For contributors regenerating the artwork (Python NumPy/Pillow and Node
+Playwright/Chromium required):
+  python authoring/build_fix41_title.py
+  node authoring/render_fix41_title.cjs
+  python authoring/build_fix34_mainmenu_variants.py
+  python authoring/update_preview41.py
+  python authoring/validate_fix41_title.py
+  node authoring/qa_fix41_title.cjs
+
+OUROBOROS_CHROME can name a Chromium executable. The historical asset filename
+ouroboros_main_title_v040.png remains for compatibility; its contents are Fix41.
+The title-vector-source folder contains the current SVGs and provenance.
+The original frieze masters are embedded byte-for-byte as SVG material fills.
+This adds no runtime lighting, shader, animation or native task.

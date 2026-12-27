@@ -1,0 +1,1 @@
+PASS: actual native renderer uses carved artwork; all crops proportional; empty icons use valid UVs despite design-space texture metrics; transient controls join fog while permanent panels remain protected at six sizes
