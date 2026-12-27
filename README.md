@@ -1,4 +1,17 @@
-# Ouroboros UI R85 — complete combined source
+# Ouroboros UI (R85 / R86 WIP)
+
+> **License, Credit & Permissions (All Rights Reserved / Source-Available)**
+>
+> Ouroboros UI is created by **Amanj Yadgar (`Conqueror-Of-Sahak` / GuerrillaZ)**. This repository is shared publicly so the community can inspect the source, test it locally, and help finish development, under the following terms (see [LICENSE.txt](LICENSE.txt)):
+>
+> - **Credit required:** Full credit must always be given to Amanj Yadgar (`Conqueror-Of-Sahak`) as the creator of Ouroboros UI.
+> - **Contributions welcome (with full credit):** Everyone is welcome to inspect, clone, test locally, and submit Pull Requests to help finish or improve the mod. Anyone who contributes will receive full credit!
+> - **Exclusive Nexus / main mod release & Donation Points:** Only Amanj Yadgar (`Conqueror-Of-Sahak`) has permission to upload and publish the finished working **Ouroboros UI** mod (or re-uploads/mirrors of the core mod) to Nexus Mods or other mod hosting sites and receive Donation Points / monetization for it. Please do not re-upload or redistribute the core mod or its packaged assets without explicit permission.
+> - **Community reskins allowed (Donation Points OK):** Mod authors are welcome to create and publish **reskins / retextures** for Ouroboros UI (including with **Donation Points enabled** on Nexus Mods), provided proper credit is given to Amanj Yadgar (`Conqueror-Of-Sahak`) and the base mod itself is not re-uploaded wholesale.
+
+---
+
+## R85 Combined Source Notes
 
 This is the complete project source with Claude's R84 changes and the R85 changes already merged. Extract all six full-source ZIPs into one fresh folder, then run `PREPARE-SOURCE.bat` inside the shared `Ouroboros_UI_R85` folder. No earlier source or update archive is required.
 

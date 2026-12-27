@@ -1,0 +1,44 @@
+Ouroboros UI - Source-Available License & Mod Permissions
+Copyright (c) 2026 Amanj Yadgar (Conqueror-Of-Sahak / GuerrillaZ)
+All Rights Reserved.
+
+This repository is made publicly viewable so members of the Skyrim modding
+community can inspect the code and assets, test locally, and contribute
+improvements via Pull Requests. By accessing, cloning, or contributing to this
+repository, you agree to the following terms:
+
+1. Attribution & Credit
+   - Ouroboros UI and its custom UI art, layouts, and source code are created
+     by Amanj Yadgar (Conqueror-Of-Sahak / GuerrillaZ).
+   - Full credit must always be given to the creator whenever referencing,
+     contributing to, or building reskins for this project.
+   - Any contributor whose work is merged or used in Ouroboros UI will receive
+     full credit in the repository and official mod release.
+
+2. Permitted Uses
+   - Viewing, cloning, building, and testing Ouroboros UI locally for personal
+     gameplay or development.
+   - Forking this repository on GitHub to develop bug fixes, features, or
+     compatibility improvements and submitting Pull Requests back to
+     Conqueror-Of-Sahak/Ouroboros-UI.
+   - Creating and publishing community reskins or retexture packs for
+     Ouroboros UI (including on Nexus Mods with Donation Points enabled),
+     provided that:
+       (a) clear credit is given to Amanj Yadgar (Conqueror-Of-Sahak) as the
+           original creator of Ouroboros UI; and
+       (b) the reskin distributes only the reskin/retexture assets and does not
+           re-upload the core Ouroboros UI mod or plugins wholesale.
+
+3. Restricted Uses (Exclusive Official Release & Donation Points)
+   - You may NOT upload, publish, mirror, or redistribute the core Ouroboros UI
+     mod, compiled builds, FOMOD installers, or standalone artwork to Nexus
+     Mods or any other public mod-hosting platform without explicit written
+     permission from Amanj Yadgar (Conqueror-Of-Sahak).
+   - Amanj Yadgar (Conqueror-Of-Sahak) retains the exclusive right to upload
+     the finished working version of Ouroboros UI to Nexus Mods (and other
+     platforms) and receive Donation Points or other monetization from the
+     official release.
+
+4. Third-Party Components
+   - Any third-party libraries or open-source dependencies inside `native/licenses/`
+     remain subject to their own respective licenses.
