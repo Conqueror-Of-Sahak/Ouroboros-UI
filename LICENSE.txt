@@ -25,9 +25,12 @@ repository, you agree to the following terms:
      Ouroboros UI (including on Nexus Mods with Donation Points enabled),
      provided that:
        (a) clear credit is given to Amanj Yadgar (Conqueror-Of-Sahak) as the
-           original creator of Ouroboros UI; and
+           original creator of Ouroboros UI;
        (b) the reskin distributes only the reskin/retexture assets and does not
-           re-upload the core Ouroboros UI mod or plugins wholesale.
+           re-upload the core Ouroboros UI mod or plugins wholesale; and
+       (c) once the official Ouroboros UI mod is uploaded to Nexus Mods, any
+           published reskin must list the official Ouroboros UI mod as a
+           required dependency.
 
 3. Restricted Uses (Exclusive Official Release & Donation Points)
    - You may NOT upload, publish, mirror, or redistribute the core Ouroboros UI
