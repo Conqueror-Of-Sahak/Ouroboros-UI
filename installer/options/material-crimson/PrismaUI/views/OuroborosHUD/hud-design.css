@@ -1,0 +1,156 @@
+/* R86: Unified Celtic Bar Chassis + Dragon Orb HUD matched cleanly to new artwork. */
+#corner{width:520px;height:158px;transform:scale(1);overflow:visible;z-index:7}
+#hud[data-layout="orb"] #corner{width:574px;height:316px}
+#journal-materials,#character-art,.bars-frame{display:none!important}
+#hud[data-layout="orb"] #bars-display,#hud[data-layout="orb"] #resources,#hud[data-layout="orb"] #orb-end-fittings{display:none!important}
+
+/* Unified Bar Chassis: 1300x310 dynamic 3-slice canvas scaled cleanly at 0.51 (25% smaller than 0.68) */
+#bars-display{position:absolute;left:0;top:0;width:1300px;height:310px;display:none;z-index:2;overflow:visible;transform:scale(.51);transform-origin:0 0}
+#hud[data-layout="bars"] #bars-display{display:block}
+#bars-fluid-canvas{position:absolute;left:0;top:0;width:1300px;height:310px;z-index:2;pointer-events:none}
+#bars-chassis-art{position:absolute;left:0;top:0;width:998px;height:289px;z-index:4;pointer-events:none;filter:drop-shadow(0 4px 10px rgba(0,0,0,.82))}
+.physical-liquid #bars-chassis-art{opacity:0}
+
+/* Bar Resource Channels aligned inside 0.51-scaled chassis cavities (widths updated dynamically per attribute) */
+#corner .resource{z-index:3;left:33.2px;width:442.2px;height:16.8px;background:transparent;clip-path:none;border-radius:999px;overflow:visible;box-shadow:none}
+#corner .resource::before,#corner .resource::after{content:none!important;display:none!important}
+#corner .resource::marker{display:none}
+#corner .resource.health{top:11.2px;--bar:#87141b;--light:#d84b44;--deep:#2d0409}
+#corner .resource.magicka{top:36.2px;height:17.9px;--bar:#1066cc;--light:#56a8ff;--deep:#051a3b}
+#corner .resource.stamina{top:63.2px;height:19.4px;--bar:#13961a;--light:#63d45f;--deep:#052809}
+#corner .resource .fill,#corner .resource .phantom,#corner .resource .penalty,#corner .resource .flash{left:0;top:0;width:100%;height:100%;border-radius:999px}
+#corner .resource .penalty{left:auto;right:0}
+
+/* Health, Magicka & Stamina numeric readouts centered cleanly inside each bar (bars) or Main Orb (health only) */
+#health-readout,#magicka-readout,#stamina-readout{position:absolute;z-index:8;left:33.2px;width:442.2px;display:flex;align-items:center;justify-content:center;white-space:nowrap;pointer-events:none}
+#health-readout[hidden],#magicka-readout[hidden],#stamina-readout[hidden]{display:none!important}
+#health-readout{top:11.2px;height:16.8px}
+#magicka-readout{top:36.2px;height:17.9px}
+#stamina-readout{top:63.2px;height:19.4px}
+#health-value,#magicka-value,#stamina-value{display:inline-block;flex:0 0 auto;font-family:OuroborosHUD,Georgia,serif;font-weight:700;font-size:15px;line-height:1;letter-spacing:.03em;color:#f7f4ee!important;text-shadow:-1px 0 #090607,1px 0 #090607,0 -1px #090607,0 1px #090607,0 1px 3px #000}
+#hud[data-layout="orb"] #magicka-readout,#hud[data-layout="orb"] #stamina-readout{display:none!important}
+
+/* Bars Shout Circle (left red gem) & Enchantment Circle (right blue gem) aligned to 0.51-scaled 1.10x cradle */
+#corner #shout-orb{position:absolute;left:35.6px;top:94.3px;width:46px;height:44px;border:0;box-shadow:none;z-index:3;background:#080a0d;overflow:visible;border-radius:50%;filter:none!important}
+#corner #shout-orb svg{border-radius:50%;overflow:hidden;position:relative;z-index:2}
+#shout-orb circle[clip-path]{fill:url(#shout-blood-depth)}
+.physical-liquid[data-layout="bars"] #corner #shout-orb{background:transparent}
+.physical-liquid[data-layout="bars"] #corner #shout-orb svg{opacity:0}
+.physical-liquid[data-layout="bars"] #corner #shout-orb.ready-flash{box-shadow:0 0 18px 4px rgba(255,95,88,.85)}
+
+#corner #charges{position:absolute;left:326px;top:94.3px;width:46px;height:44px;display:flex;gap:0;border:0;background:transparent;box-shadow:none;z-index:3;overflow:hidden;border-radius:50%}
+.physical-liquid[data-layout="bars"] #corner #charges{opacity:0;pointer-events:none}
+#corner #charges[hidden]{display:none!important}
+#corner #charges .charge{position:relative;top:auto;left:auto;width:auto;height:100%;min-width:0;flex:1 1 0;display:block;gap:0;font-size:13px;line-height:1;z-index:2}
+#corner #charges .charge[hidden],#corner #charges .charge>span{display:none}
+#corner #charges .charge-track{position:absolute;top:0;bottom:0;left:0;right:0;width:auto;height:auto;border:0;background:#070506;border-radius:999px;overflow:hidden}
+#corner #charges[data-hands="both"] #charge-left .charge-track{left:0;right:1px;border-radius:999px 0 0 999px}
+#corner #charges[data-hands="both"] #charge-right .charge-track{left:1px;right:0;border-radius:0 999px 999px 0}
+#corner #charges .charge-track i{background:url('assets/hud-vein-red-r86.png') center/100% 100% no-repeat,linear-gradient(180deg,#e02834 0%,#8c0b14 55%,#350307 100%);box-shadow:inset 0 1px rgba(255,215,215,.4)}
+#corner #charges .charge.low .charge-track i{filter:brightness(.72) saturate(.85)}
+#corner #charges[data-hands="both"] .charge{flex:0 0 50%}
+#corner #charges .charge b{position:absolute;right:8px;bottom:100%;margin-bottom:2px;font-size:13px;line-height:1.1}
+
+/* Orb layout: 725x559 stage scaled cleanly at 0.56 + enlarged docked triple-arch potion housing */
+#orb-display{position:absolute;left:0;top:0;width:725px;height:559px;display:none;z-index:2;overflow:visible;transform:scale(.56);transform-origin:0 0}
+#vitals-orb{position:relative;display:block;width:725px;height:559px;overflow:visible;z-index:1}
+#orb-fluid-canvas{position:absolute;left:0;top:0;width:725px;height:559px;z-index:2;pointer-events:none}
+#orb-chassis-art{position:absolute;left:0;top:0;width:725px;height:559px;z-index:4;pointer-events:none;filter:drop-shadow(0 4px 10px rgba(0,0,0,.78))}
+#hud[data-layout="orb"] #orb-display{display:block}
+#hud[data-layout="orb"] #health-readout{left:112px;top:133px;width:140px;height:40px;z-index:8}
+#hud[data-layout="orb"] #health-value{font-size:24px;color:#f6f3ec!important;text-shadow:0 2px 5px #000,0 0 10px rgba(0,0,0,.95),-1px 0 #0a0507,1px 0 #0a0507,0 -1px #0a0507,0 1px #0a0507}
+
+/* Orb lower Shout gem + integrated horizontal ruby enchantment tube sit behind chassis bezel */
+#hud[data-layout="orb"] #corner #shout-orb{left:147.3px;top:260.7px;width:24px;height:24px;z-index:3;background:#0a0b0e}
+#hud[data-layout="orb"] #corner #charges{left:180.3px;top:279.4px;width:202.7px;height:9px;z-index:3;background:#090608;border-radius:999px;opacity:1;overflow:visible}
+
+/* Animation helpers & liquid freeze when SVG fallback */
+.liquid-wave{animation:blood-wave 6s ease-in-out infinite;transform-origin:325.6px 0}
+.liquid-wave.secondary{animation-duration:8s;animation-direction:reverse}
+.liquid-depth,.arc-flow,.orb-crystal,.arc-crystal{animation:none!important}
+@keyframes blood-wave{0%,100%{transform:translateX(-12px)}50%{transform:translateX(12px)}}
+#hud:not(.live) .hud-motion,#hud[data-paused="true"] .hud-motion,#corner[hidden] .hud-motion,#hud[data-layout="bars"] #orb-display .hud-motion,#hud[data-layout="orb"] #resources .hud-motion{animation-play-state:paused!important}
+
+/* Clock readout */
+#compass-cluster{width:190px;height:42px;transform:scale(1);z-index:3}
+#clock-face{inset:0;width:190px;height:42px;border-radius:0;overflow:visible;background:none}
+#clock-readout{inset:0;display:flex;align-items:baseline;gap:10px;text-align:left;white-space:nowrap;text-shadow:0 1px 2px #080309,0 0 3px #080309}
+#clock-readout:after{content:'';position:absolute;left:0;top:30px;width:165px;height:1px;background:linear-gradient(90deg,#84394a,#40202c 76%,transparent)}
+#clock-time{display:block;font-size:23px;line-height:1.1;letter-spacing:.015em;order:0}
+#clock-period{display:block;font-size:17px;line-height:1.1;letter-spacing:.07em;margin:0;color:#c799a0;order:1}
+
+/* Potion Housing Shared Rules + Enlarged Orb Layout (466x302 local) + Bars Integrated Arches (1300x310 local) */
+#flasks{inset:auto;width:466px;height:302px;transform:scale(.75);transform-origin:0 0;z-index:8;overflow:visible}
+#potion-housing-img{position:absolute;left:0;top:0;width:466px;height:302px;z-index:1;pointer-events:none;filter:drop-shadow(0 4px 8px rgba(0,0,0,.82))}
+#flasks .potion-socket{visibility:hidden}
+#flasks .flask{position:absolute;top:0;width:118px;height:280px;transform:none;z-index:3}
+#flasks .flask-content,#flasks .potion-socket{transform:none!important;transition:none!important}
+#flasks .flask[data-type="0"]{left:53px}
+#flasks .flask[data-type="2"]{left:175px}
+#flasks .flask[data-type="1"]{left:297px}
+#flasks .slot-name,#flasks .slot-key,#flasks .selection-rim,#flasks .empty-slot{display:none!important}
+#flasks .bottle{left:11px;top:38px;width:96px;height:148px;filter:drop-shadow(3px 5px 4px rgba(0,0,0,.92))}
+#flasks .bottle img,#flasks .potion-fill,#flasks .potion-neck{width:96px}
+#flasks .bottle img{height:148px;object-fit:contain}
+#flasks .model-image-mode .potion-empty{filter:none;clip-path:none;opacity:1}
+#flasks .model-image-mode .potion-fill,#flasks .model-image-mode .potion-neck{display:none}
+#flasks .charge-count{position:absolute;left:16px;top:196px;width:86px;height:40px;display:flex;align-items:center;justify-content:center;padding-bottom:2px;font-size:32px;line-height:1;font-weight:700;text-align:center;border:2px solid #757c82;border-radius:3px;background:linear-gradient(180deg,#25282c 0%,#121417 55%,#090a0c 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),inset 0 -1px 0 rgba(0,0,0,.9),0 2px 4px rgba(0,0,0,.92);color:#f3eee6;text-shadow:0 1px 2px #000}
+#flasks .selected .charge-count{border-color:#d2dce5;color:#fff;box-shadow:0 0 8px rgba(215,230,245,.45),inset 0 1px 0 rgba(255,255,255,.32)}
+#flasks .model-charge-track{position:absolute;left:15px;top:189px;width:88px;height:5px;overflow:hidden;border:1px solid #596066;background:#080a0c}
+#flasks .model-charge-fill{display:block;width:0;height:100%;background:linear-gradient(to bottom,rgba(var(--colour),1),rgba(var(--colour),.65))}
+#flasks .model-status{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:20px;color:#8a939a;text-shadow:0 1px 2px #000}
+#flasks .glow{inset:auto;left:4px;top:40px;width:110px;height:192px;border:0;box-shadow:none;background:radial-gradient(ellipse at 50% 60%,rgba(var(--colour),.34),transparent 68%)}
+#flask-selector{position:absolute;left:58px;top:36px;width:108px;height:208px;color:rgb(var(--selector));border:0;border-radius:0;box-shadow:none;z-index:5;pointer-events:none;--selector:218,74,84}
+#flask-selector svg{display:block;width:108px;height:208px;overflow:visible}
+#flask-selector[data-type="2"]{--selector:78,175,245}
+#flask-selector[data-type="1"]{--selector:82,216,108}
+
+/* Bars Integrated Triple Arches inside 1300x310 0.51-scaled chassis (1.10x cradle centers x=295.95, 399.35, 502.75) */
+#hud[data-layout="bars"] #flasks{width:1300px;height:310px;transform:scale(.51);transform-origin:0 0}
+#hud[data-layout="bars"] #potion-housing-img{display:none!important}
+#hud[data-layout="bars"] #flasks .flask{top:174.5px;width:98px;height:92px}
+#hud[data-layout="bars"] #flasks .flask[data-type="0"]{left:247px}
+#hud[data-layout="bars"] #flasks .flask[data-type="2"]{left:350.4px}
+#hud[data-layout="bars"] #flasks .flask[data-type="1"]{left:453.8px}
+#hud[data-layout="bars"] #flasks .bottle{left:6px;top:0;width:86px;height:64px}
+#hud[data-layout="bars"] #flasks .bottle img,#hud[data-layout="bars"] #flasks .potion-fill,#hud[data-layout="bars"] #flasks .potion-neck{width:86px}
+#hud[data-layout="bars"] #flasks .bottle img{height:64px;object-fit:contain}
+#hud[data-layout="bars"] #flasks .model-charge-track{left:14px;top:64px;width:70px;height:4px}
+#hud[data-layout="bars"] #flasks .charge-count{left:18px;top:69px;width:62px;height:30px;font-size:26px;line-height:1;padding-bottom:1px;border-width:2px}
+#hud[data-layout="bars"] #flasks .glow{left:4px;top:2px;width:90px;height:86px}
+#hud[data-layout="bars"] #flask-selector{left:247px;top:173.5px;width:98px;height:94px}
+#hud[data-layout="bars"] #flask-selector svg{width:98px;height:94px}
+
+#flasks .flask[data-display-source="fallback"].no-charges .potion-empty,
+#flasks .flask[data-display-source="fallback"].unavailable .potion-empty{filter:grayscale(1) brightness(.4)!important;opacity:.45}
+
+/* Larger legible prompts & ammo neatly placed directly underneath potions without overlap */
+#wheel-label{display:none!important}
+#wheel-caption{max-width:420px;left:8px;top:160px;bottom:auto}
+#wheel-hint{display:inline-flex;align-items:center;gap:7px;font-size:21px;line-height:1.25;white-space:nowrap}
+#wheel-hint-use{display:inline-flex;align-items:center;gap:6px;margin-left:10px}
+#ammo{left:324px;top:160px;bottom:auto;height:26px;gap:6px}
+#ammo svg{width:22px;height:22px}
+#ammo-count{font-size:21px}
+#ammo-kind{font-size:15px}
+#hud .ouroboros-controller-key{border-color:#7c858e;background:linear-gradient(155deg,rgba(215,228,240,.14),transparent 42%),#161b20;box-shadow:inset 0 1px rgba(235,245,255,.3),inset 0 -1px #000b}
+@media(prefers-reduced-motion:reduce){.hud-motion{animation:none!important}#flask-selector,.model-charge-fill{transition:none!important}}
+
+/* Physical Canvas owns fluid fills and hides legacy SVG liquid layers */
+#orb-fluid-canvas,#bars-fluid-canvas{position:absolute;left:0;top:0;pointer-events:none}
+.physical-liquid #health-orb-rim{fill:none;stroke:none}
+.physical-liquid #health-empty,.physical-liquid #health-liquid,.physical-liquid #health-phantom,.physical-liquid #health-penalty,.physical-liquid #health-flash,.physical-liquid .orb-arc{display:none}
+.physical-liquid .resource .fill,.physical-liquid .resource .phantom{background:none!important;box-shadow:none!important;display:none!important}
+.physical-liquid .resource .bar-liquid,.physical-liquid .resource .bar-crystal{display:none!important}
+.physical-liquid .resource .penalty,.physical-liquid .resource .flash{z-index:3}
+.physical-liquid[data-layout="bars"] .resource .penalty,.physical-liquid[data-layout="bars"] .resource .flash{display:none!important}
+#stamina-halo{display:none}
+#clock-readout:after{background:linear-gradient(90deg,#b9c1c7,#53595f 76%,transparent)}
+
+
+/* R86 Crimson forged steel HUD chrome accents (deep blood-crimson, never pink). */
+#flasks .charge-count{border-color:#76202a;background:linear-gradient(180deg,#241115 0%,#12080a 55%,#080304 100%);color:#f7f2ee}
+#flasks .selected .charge-count{border-color:#c83242;color:#fff;box-shadow:0 0 8px rgba(190,34,52,.55)}
+#clock-readout:after{background:linear-gradient(90deg,#b02838,#4d111a 76%,transparent)}
+#clock-period{color:#d09aa2}
+#hud .ouroboros-controller-key{border-color:#78222d;background:linear-gradient(155deg,rgba(156,36,48,.22),transparent 42%),#18090c}

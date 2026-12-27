@@ -1,0 +1,468 @@
+<?xml version='1.0' encoding='utf-8'?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+  <moduleName>Ouroboros UI - R85 Recessed Inventory and Menu Parity</moduleName>
+  <moduleDependencies operator="Or">
+    <fileDependency file="SKSE\Plugins\GridInventory.dll" state="Active" />
+    <fileDependency file="SKSE\Plugins\GridInventory.dll" state="Inactive" />
+  </moduleDependencies>
+  <requiredInstallFiles>
+    <folder source="00-Base" destination="" priority="10" />
+  </requiredInstallFiles>
+  <installSteps order="Explicit">
+    <installStep name="0 - Requirements and detected integrations">
+      <optionalFileGroups order="Explicit">
+        <group name="Detected mods — integrations activate automatically in game" type="SelectAny">
+          <plugins order="Explicit">
+            <plugin name="Grid Inventory — required">
+              <description>Install Grid Inventory first. Ouroboros replaces its DLL with the matching Ouroboros build. Do not overwrite it with Grid Inventory D2. Detection checks the installed DLL, not an ESP.</description>
+              <typeDescriptor>
+                <dependencyType>
+                  <defaultType name="NotUsable" />
+                  <patterns>
+                    <pattern>
+                      <dependencies operator="Or">
+                        <fileDependency file="SKSE\Plugins\GridInventory.dll" state="Active" />
+                        <fileDependency file="SKSE\Plugins\GridInventory.dll" state="Inactive" />
+                      </dependencies>
+                      <type name="Required" />
+                    </pattern>
+                  </patterns>
+                </dependencyType>
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Description Framework — optional">
+              <description>Detected when its DLL is present. Version 3.0+ supplies live item and spell descriptions, including Papyrus changes. Older versions use static *_DESC.ini text only. HTML styling and embedded SWF images are not reproduced by the native grid.</description>
+              <typeDescriptor>
+                <dependencyType>
+                  <defaultType name="NotUsable" />
+                  <patterns>
+                    <pattern>
+                      <dependencies operator="Or">
+                        <fileDependency file="SKSE\Plugins\DescriptionFramework.dll" state="Active" />
+                        <fileDependency file="SKSE\Plugins\DescriptionFramework.dll" state="Inactive" />
+                      </dependencies>
+                      <type name="Required" />
+                    </pattern>
+                  </patterns>
+                </dependencyType>
+              </typeDescriptor>
+            </plugin>
+            <plugin name="LoreBox — optional">
+              <description>Detected when its DLL is present. LoreBox keyword translations appear in item and magic descriptions. Spell effect keywords are included. Rich text is flattened; embedded images and LoreBox window positioning/delay settings do not apply to the native inspector.</description>
+              <typeDescriptor>
+                <dependencyType>
+                  <defaultType name="NotUsable" />
+                  <patterns>
+                    <pattern>
+                      <dependencies operator="Or">
+                        <fileDependency file="SKSE\Plugins\LoreBox.dll" state="Active" />
+                        <fileDependency file="SKSE\Plugins\LoreBox.dll" state="Inactive" />
+                      </dependencies>
+                      <type name="Required" />
+                    </pattern>
+                  </patterns>
+                </dependencyType>
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Inventory Interface Information Injector — optional">
+              <description>Detected when its DLL is present. I4 keeps working in Scaleform menus. Ouroboros retains its native 3D model tiles and does not import I4 SWF icon replacements. This is coexistence, not native-grid icon integration.</description>
+              <typeDescriptor>
+                <dependencyType>
+                  <defaultType name="NotUsable" />
+                  <patterns>
+                    <pattern>
+                      <dependencies operator="Or">
+                        <fileDependency file="SKSE\Plugins\InventoryInjector.dll" state="Active" />
+                        <fileDependency file="SKSE\Plugins\InventoryInjector.dll" state="Inactive" />
+                      </dependencies>
+                      <type name="Required" />
+                    </pattern>
+                  </patterns>
+                </dependencyType>
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Character Select — automatic support">
+              <description>Automatically selected when Character Select is installed. Ouroboros hides its HUD and releases inventory, navigation, dialogue and character-preview input while the character lobby is open. Your lobby location, layout, hotkey and main-menu mode stay under Character Select’s control. Install Character Select and its requirements separately; its files and saves are never overwritten.</description>
+              <typeDescriptor>
+                <dependencyType>
+                  <defaultType name="NotUsable" />
+                  <patterns>
+                    <pattern>
+                      <dependencies operator="Or">
+                        <fileDependency file="SKSE\Plugins\CharSelect.dll" state="Active" />
+                        <fileDependency file="SKSE\Plugins\CharSelect.dll" state="Inactive" />
+                      </dependencies>
+                      <type name="Required" />
+                    </pattern>
+                  </patterns>
+                </dependencyType>
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+        <group name="Optional existing DiabloRim installation" type="SelectAny">
+          <plugins order="Explicit">
+            <plugin name="Restrained loot profile — only if you keep DiabloRim">
+              <description>DiabloRim is NOT required. Ouroboros classifies actual enchantments on its own. This optional profile is recommended only when DiabloInSkyrim.dll is detected: it restricts future rolls and removes generated name prefixes/suffixes. Existing saved enchantments are not rerolled; disable additional affix packs. Leave this unchecked for a standalone installation.</description>
+              <files>
+                <folder source="options\compat-diablorim" destination="" priority="160" />
+              </files>
+              <typeDescriptor>
+                <dependencyType>
+                  <defaultType name="Optional" />
+                  <patterns>
+                    <pattern>
+                      <dependencies operator="Or">
+                        <fileDependency file="SKSE\Plugins\DiabloInSkyrim.dll" state="Active" />
+                        <fileDependency file="SKSE\Plugins\DiabloInSkyrim.dll" state="Inactive" />
+                      </dependencies>
+                      <type name="Recommended" />
+                    </pattern>
+                  </patterns>
+                </dependencyType>
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+    <installStep name="1 - UI material">
+      <optionalFileGroups order="Explicit">
+        <group name="UI material" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="Ouroboros Silver (Recommended)">
+              <description>Weathered silver plate and dark gunmetal with black-and-white pause illustrations and polished silver highlights.</description>
+              <image path="fomod\images\fix62\ultra-silver\material-ultra-silver.png" />
+              <files>
+                <folder source="options\material-ultra-silver" destination="" priority="50" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosCrimsonMaterial">ultra-silver</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Required" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+    <installStep name="2 - HUD layout - Silver">
+      <visible>
+        <flagDependency flag="OuroborosCrimsonMaterial" value="ultra-silver" />
+      </visible>
+      <optionalFileGroups order="Explicit">
+        <group name="HUD layout" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="Crystal Bars">
+              <description>Crystal resource bars with animated liquid. Includes the quest list beneath the HUD; uses the selected material and character. Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\layout-bars.png" />
+              <files>
+                <folder source="options\layout-bars" destination="" priority="30" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosHUDLayout">bars</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Recommended" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Orb">
+              <description>Crystal health orb with blue Magicka and green Stamina arcs. Includes the quest list beneath the HUD; uses the selected material and character. Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\layout-orb.png" />
+              <files>
+                <folder source="options\layout-orb" destination="" priority="30" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosHUDLayout">orb</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+    <installStep name="3 - Character artwork - Silver">
+      <visible>
+        <flagDependency flag="OuroborosCrimsonMaterial" value="ultra-silver" />
+      </visible>
+      <optionalFileGroups order="Explicit">
+        <group name="Character artwork" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="Marble Dragon">
+              <description>Carved Dragon artwork. Uses the selected UI material and works with either HUD layout. Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\character-dragon.png" />
+              <files>
+                <folder source="options\character-dragon" destination="" priority="40" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosHUDCharacter">dragon</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Recommended" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Marble Paladin">
+              <description>Carved Paladin artwork. Uses the selected UI material and works with either HUD layout. Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\character-paladin.png" />
+              <files>
+                <folder source="options\character-paladin" destination="" priority="40" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosHUDCharacter">paladin</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Marble Kawa">
+              <description>Kawa, with a sun behind him. Uses the selected UI material and works with either HUD layout. Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\character-kawa.png" />
+              <files>
+                <folder source="options\character-kawa" destination="" priority="40" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosHUDCharacter">kawa</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+    <installStep name="4 - Inventory character display - Silver">
+      <visible>
+        <flagDependency flag="OuroborosCrimsonMaterial" value="ultra-silver" />
+      </visible>
+      <optionalFileGroups order="Explicit">
+        <group name="Inventory character display" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="Character in the menu centre">
+              <description>Show the equipped character in the centre of Inventory. The gameplay camera stays in place. The preview uses a layout mannequin; Skyrim shows the actual equipped character. Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\camera-player.png" />
+              <files>
+                <folder source="options\camera-player" destination="" priority="90" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosCamera">player</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Recommended" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="No menu character">
+              <description>Hide the character in Inventory. The gameplay camera stays in place; saved portraits remain visible. Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\camera-current.png" />
+              <files>
+                <folder source="options\camera-current" destination="" priority="90" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosCamera">current</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+    <installStep name="5 - Inventory game time - Silver">
+      <visible>
+        <flagDependency flag="OuroborosCrimsonMaterial" value="ultra-silver" />
+      </visible>
+      <optionalFileGroups order="Explicit">
+        <group name="Inventory game time" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="Unpaused inventory">
+              <description>The world continues while the inventory is open. Opening other menus still follows their own pause rules. Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\time-live.png" />
+              <files>
+                <folder source="options\time-live" destination="" priority="100" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosTime">live</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Recommended" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Paused inventory">
+              <description>Pause the world while this inventory is open. Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\time-paused.png" />
+              <files>
+                <folder source="options\time-paused" destination="" priority="100" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosTime">paused</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+    <installStep name="6 - Random idle pose button - Silver">
+      <visible>
+        <flagDependency flag="OuroborosCrimsonMaterial" value="ultra-silver" />
+      </visible>
+      <optionalFileGroups order="Explicit">
+        <group name="Random idle pose button" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="Small star pose button">
+              <description>A small crimson or silver star matching the selected material. Click to play a random eligible character idle. No warrior icon. Requires unpaused inventory. Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\pose-star.png" />
+              <files>
+                <folder source="options\pose-star" destination="" priority="110" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosPose">star</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Recommended" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="No pose button">
+              <description>Hide the star pose button. Camera and inventory time choices remain independent. Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\pose-off.png" />
+              <files>
+                <folder source="options\pose-off" destination="" priority="110" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosPose">off</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+    <installStep name="8 - Main-menu companion text - Silver">
+      <visible>
+        <flagDependency flag="OuroborosCrimsonMaterial" value="ultra-silver" />
+      </visible>
+      <optionalFileGroups order="Explicit">
+        <group name="Words beside the focused button" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="Your journey (default)">
+              <description>Your requested wording, with a matching farewell.
+
+Continue: Continue your journey
+New Game: The road ahead calls to you
+Load: Remember your path
+Quit: Rest until the road calls again Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\maintext-journey.png" />
+              <files>
+                <folder source="options\maintext-journey" destination="" priority="120" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosMainText">journey</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Recommended" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="The Long Road">
+              <description>Original journey and homecoming lines inspired by the atmosphere of The Lord of the Rings; not Tolkien quotations.
+
+Continue: The road remembers your footsteps
+New Game: Beyond the hearth, the world awaits
+Load: Return to a tale unfinished
+Quit: Rest awhile; the road will wait Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\maintext-road.png" />
+              <files>
+                <folder source="options\maintext-road" destination="" priority="120" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosMainText">road</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Beyond the Veil">
+              <description>Original gothic lines about darkness, memory and the unknown; not attributed quotations.
+
+Continue: The dark has kept your place
+New Game: Step softly beyond the veil
+Load: Wake the echoes of another life
+Quit: Let the night keep its secrets Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\maintext-veil.png" />
+              <files>
+                <folder source="options\maintext-veil" destination="" priority="120" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosMainText">veil</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Embers in the Dark">
+              <description>Original adventurous lines about carrying light into darkness.
+
+Continue: Carry your fire a little farther
+New Game: Where the light ends, your story begins
+Load: Gather the embers of a former hour
+Quit: Leave one ember for your return Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\maintext-embers.png" />
+              <files>
+                <folder source="options\maintext-embers" destination="" priority="120" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosMainText">embers</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Edgar Allan Poe">
+              <description>Short excerpts from Eldorado and Dream-Land. Attribution and source links are included in Docs/OuroborosUI/MAIN-MENU-TEXT.txt.
+
+Continue: Ride, boldly ride
+New Game: I have reached these lands but newly
+Load: Sheeted memories of the past
+Quit: Out of space — out of time Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\maintext-poe.png" />
+              <files>
+                <folder source="options\maintext-poe" destination="" priority="120" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosMainText">poe</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="No companion text">
+              <description>Keep the vertical menu and artwork, with only the engraved button labels.
+
+Continue: (hidden)
+New Game: (hidden)
+Load: (hidden)
+Quit: (hidden) Uses the complete Silver finish across the UI. Layout, character artwork and resource colours remain independent.</description>
+              <image path="fomod\images\fix62\ultra-silver\maintext-off.png" />
+              <files>
+                <folder source="options\maintext-off" destination="" priority="120" />
+              </files>
+              <conditionFlags>
+                <flag name="OuroborosMainText">off</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+  </installSteps>
+</config>

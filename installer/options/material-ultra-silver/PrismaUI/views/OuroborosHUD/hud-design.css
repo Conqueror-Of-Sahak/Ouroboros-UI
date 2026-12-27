@@ -1,0 +1,100 @@
+/* R92: Modern ARPG Weathered Ancient Metallic Silver Bottom-Left Resource HUD (4K Orbs + 3 TrueHUD Status Bars + Triple-Arch Potions + Enchantment Orb) + Gothic Ornate 12-Hour Clock. */
+@font-face{font-family:OuroborosClockGothic;src:url('assets/Ouroboros-Ironbound-Regular.ttf') format('truetype');font-weight:400;font-style:normal}
+*{font-family:Cambria,'Times New Roman',Georgia,serif!important;font-variant-numeric:lining-nums tabular-nums}
+
+#corner{width:1160px;height:248px;transform:scale(1);transform-origin:0 0;overflow:visible;z-index:7}
+#journal-materials,#character-art,.bars-frame{display:none!important}
+
+/* Unified Mipmapped 2K Canvas HUD Stage (wide enough for TrueHUD investment bar scaling up to 1000+) */
+#bars-display{position:absolute;left:0;top:0;width:1160px;height:248px;display:block;z-index:4;overflow:visible;pointer-events:none}
+#bars-fluid-canvas{position:absolute;left:0;top:0;width:1160px;height:248px;z-index:4;pointer-events:none;filter:drop-shadow(0 5px 14px rgba(0,0,0,.80))}
+
+/* Resource Channels (accessibility/state backing; Canvas owns rendered fills) */
+#corner .resource{z-index:3;left:234px;width:400px;height:19px;background:transparent;clip-path:none;border-radius:0;overflow:visible;box-shadow:none}
+#corner .resource::before,#corner .resource::after{content:none!important;display:none!important}
+#corner .resource::marker{display:none}
+#corner .resource.health{top:27px}
+#corner .resource.magicka{top:63px}
+#corner .resource.stamina{top:99px}
+
+/* Crisp, effortlessly readable Health, Magicka & Stamina lining-numeral readouts centered over slim torc-framed bars */
+#health-readout,#magicka-readout,#stamina-readout{position:absolute;z-index:8;left:254px;width:320px;height:20px;display:flex;align-items:center;justify-content:center;white-space:nowrap;pointer-events:none}
+#health-readout[hidden],#magicka-readout[hidden],#stamina-readout[hidden]{display:none!important}
+#health-readout{top:27px}
+#magicka-readout{top:63px}
+#stamina-readout{top:99px}
+#health-value,#magicka-value,#stamina-value{display:inline-block;flex:0 0 auto;font-weight:700;font-size:17.5px;line-height:1;letter-spacing:.04em;color:#f5f7fa!important;text-shadow:0 1px 2px #000,0 0 5px rgba(0,0,0,.96),0 0 2px #000}
+
+/* Shout Left Orb & Enchantment Right Orb ARIA backing (Canvas owns visual rendering) */
+#corner #shout-orb{position:absolute;left:36.6px;top:37.4px;width:179.4px;height:175.2px;border:0;box-shadow:none;z-index:3;background:transparent;overflow:visible;border-radius:50%;filter:none!important}
+#corner #shout-orb svg{opacity:0;pointer-events:none}
+#corner #shout-orb.ready-flash{box-shadow:0 0 22px 5px rgba(102,196,255,.78)}
+
+#corner #charges{position:absolute;left:468.3px;top:153.1px;width:66.4px;height:66.4px;display:flex;border:0;background:transparent;box-shadow:none;z-index:5;overflow:visible;border-radius:50%;opacity:0;pointer-events:none}
+#corner #charges[hidden]{display:none!important}
+#corner #charges .charge{position:relative;flex:1 1 0;height:100%}
+#corner #charges .charge[hidden],#corner #charges .charge>span{display:none}
+#corner #charges .charge-track{display:none}
+#corner #charges .charge b{display:none}
+
+/* Top-Right Symmetrical 4K Viking-Torc Gothic 12-Hour Sky Clock anchored at the very top edge (no left medallion, no NIGHT label) */
+#compass-cluster{width:286px;height:64px;transform:scale(1);transform-origin:100% 0;z-index:6;pointer-events:none}
+#clock-face{position:relative!important;left:auto!important;top:auto!important;inset:auto!important;width:286px!important;height:64px!important;border-radius:0!important;overflow:visible!important;background:none!important;box-shadow:none!important}
+#clock-sky{position:absolute;left:37px;top:19.5px;width:212px;height:25px;overflow:hidden;z-index:1;border-radius:1px;background:#070c14}
+#clock-sky #clock-sky-night,#clock-sky #clock-sky-day{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;display:block}
+#clock-sky #clock-sky-day{opacity:0;transition:opacity .35s linear}
+#clock-sky #clock-sky-twilight{position:absolute;inset:0;background:linear-gradient(90deg,rgba(142,70,56,.36),rgba(170,88,60,.26) 50%,rgba(116,58,70,.36));opacity:0;transition:opacity .35s linear;pointer-events:none}
+#clock-face #clock-frame-art{position:absolute;left:0;top:0;width:286px;height:64px;object-fit:fill;z-index:2;filter:drop-shadow(0 3px 8px rgba(0,0,0,.86))}
+#clock-readout{position:absolute!important;inset:auto!important;left:0!important;top:19.5px!important;width:286px!important;height:25px!important;right:auto!important;bottom:auto!important;z-index:3;display:flex!important;align-items:center;justify-content:center;text-align:center;white-space:nowrap;color:#f2f6fb;text-shadow:0 1px 3px rgba(0,0,0,.92)}
+#clock-readout:after{display:none!important;content:none!important}
+#clock-time{display:block;font-family:OuroborosClockGothic,SkyrimUI,Georgia,serif!important;font-weight:400;font-size:20px;line-height:1;letter-spacing:.07em;color:#f2f5f8;font-variant-numeric:normal}
+#clock-period{display:none!important}
+
+/* Triple-Arch Gothic-Nordic Metallic Silver Potion Rack Interactive Overlay inside #flasks (aligned at potX=274, potY=126) */
+#flasks{inset:auto;width:311px;height:122px;transform:scale(1);transform-origin:0 0;z-index:8;overflow:visible}
+#flasks .potion-socket,#flasks .slot-name,#flasks .slot-key,#flasks .selection-rim,#flasks .empty-slot{display:none!important}
+#flasks .flask{position:absolute;top:0;width:62px;height:122px;transform:none;z-index:3}
+#flasks .flask-content{transform:none!important;transition:none!important}
+#flasks .flask[data-type="0"]{left:15px}
+#flasks .flask[data-type="2"]{left:77px}
+#flasks .flask[data-type="1"]{left:139px}
+
+/* Baked corked glass vials shine through when fallback; arch dim overlay marks depleted/unavailable slots */
+#flasks .bottle{left:7px;top:14px;width:48px;height:78px;border-radius:24px 24px 5px 5px;overflow:hidden;background:transparent;filter:none;transition:background .18s ease}
+#flasks .flask.no-charges .bottle,#flasks .flask.unavailable .bottle{background:radial-gradient(ellipse at 50% 58%,rgba(8,10,14,.62) 15%,rgba(5,7,10,.82) 100%)}
+#flasks .bottle img{position:absolute;left:3px;top:6px;width:42px;height:66px;object-fit:contain;filter:drop-shadow(0 3px 4px rgba(0,0,0,.92))}
+#flasks .flask[data-display-source="fallback"] .bottle img{display:none!important}
+#flasks .flask[data-model-status="ready"] .bottle{background:#090c10}
+#flasks .model-image-mode .potion-fill,#flasks .model-image-mode .potion-neck{display:none!important}
+#flasks .model-status{display:none!important}
+
+/* Clean metallic silver charge badge tucked neatly along the lower bottle rim */
+#flasks .model-charge-track{position:absolute;left:15px;top:88px;width:32px;height:3px;overflow:hidden;border:1px solid rgba(132,144,156,.78);border-radius:2px;background:#080a0d}
+#flasks .model-charge-fill{display:block;width:0;height:100%;background:linear-gradient(to right,rgba(var(--colour),.78),rgba(var(--colour),1))}
+#flasks .charge-count{position:absolute;left:16px;top:96px;width:30px;height:21px;display:flex;align-items:center;justify-content:center;padding-bottom:1px;font-size:15.5px;line-height:1;font-weight:700;text-align:center;border:1px solid rgba(164,176,188,.78);border-radius:10px;background:rgba(10,12,16,.90);box-shadow:0 1px 4px rgba(0,0,0,.95);color:#f2f5f8;text-shadow:0 1px 2px #000}
+#flasks .selected .charge-count{border-color:#e2ecf6;color:#ffffff;box-shadow:0 0 7px rgba(196,222,248,.58),0 1px 3px #000}
+#flasks .flask.no-charges .charge-count,#flasks .flask.unavailable .charge-count{color:#7f8a94;border-color:rgba(83,91,100,.6)}
+
+#flasks .glow{inset:auto;left:6px;top:14px;width:50px;height:78px;border:0;border-radius:26px 26px 5px 5px;box-shadow:none;background:radial-gradient(ellipse at 50% 60%,rgba(var(--colour),.20),transparent 70%)}
+#flask-selector{position:absolute;left:15px;top:8px;width:64px;height:88px;color:rgb(var(--selector));border:0;border-radius:0;box-shadow:none;z-index:5;pointer-events:none;--selector:188,68,74}
+#flask-selector svg{display:block;width:64px;height:88px;overflow:visible}
+#flask-selector[data-type="2"]{--selector:86,148,192}
+#flask-selector[data-type="1"]{--selector:102,162,102}
+
+/* Crisp, wide, super-legible Prompts & Ammo directly beneath the Modern ARPG HUD */
+#wheel-label{display:none!important}
+#wheel-caption{max-width:380px;left:240px;top:1052px;bottom:auto}
+#wheel-hint{display:inline-flex;align-items:center;gap:6px;font-size:16px;font-weight:600;letter-spacing:.02em;line-height:1.2;color:#e2e8ef;white-space:nowrap;text-shadow:0 1px 3px #000,0 0 8px rgba(0,0,0,.95)}
+#wheel-hint-use{display:inline-flex;align-items:center;gap:6px;margin-left:14px}
+#ammo{left:526px;top:1051px;bottom:auto;height:24px;gap:6px;color:#e2e8ef}
+#ammo svg{width:19px;height:19px;color:#c4cfd9;filter:drop-shadow(0 1px 2px #000)}
+#ammo-count{font-size:17px;font-weight:700;color:#f5f7fa;letter-spacing:.02em;text-shadow:0 1px 3px #000,0 0 6px rgba(0,0,0,.95)}
+#ammo-kind{font-size:13px;font-weight:600;letter-spacing:.09em;color:#cad4de;text-shadow:0 1px 3px #000,0 0 6px rgba(0,0,0,.95)}
+#hud .ouroboros-controller-key{display:inline-flex;align-items:center;justify-content:center;padding:1px 6px;border-radius:4px;font-size:14px;font-weight:700;letter-spacing:.02em;border:1px solid #a8b4c0;background:linear-gradient(155deg,rgba(232,240,250,.22),transparent 48%),#14191f;box-shadow:inset 0 1px rgba(246,250,255,.38),inset 0 -1px #000c,0 1px 3px rgba(0,0,0,.9)}
+
+/* Physical Canvas owns fluid fills and hides legacy SVG liquid layers */
+.physical-liquid .resource .fill,.physical-liquid .resource .phantom{background:none!important;box-shadow:none!important;display:none!important}
+.physical-liquid .resource .bar-liquid,.physical-liquid .resource .bar-crystal{display:none!important}
+.physical-liquid .resource .penalty,.physical-liquid .resource .flash{display:none!important}
+.hud-motion{animation:none!important}
+@media(prefers-reduced-motion:reduce){#flask-selector,.model-charge-fill{transition:none!important}}

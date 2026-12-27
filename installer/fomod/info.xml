@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<fomod>
+  <Name>Ouroboros UI - R85 Recessed Inventory and Menu Parity</Name>
+  <Author>Amanj / original authors credited in Docs/CREDITS.txt</Author>
+  <Version>R85</Version>
+  <Description>Ouroboros UI, with seven independent choice groups and automatic mod detection: Crystal Bars or Orb; Dragon, Paladin or Kawa HUD artwork; Silver or Crimson presentation; player camera; live or paused inventory; a small material-matched star pose button or no pose button; and six main-menu companion text choices. Inventory, Magic, Journal, System and General Stats share the approved weathered silver frame, blackened recesses, dark ragged bottom and fixed dark leather. The active menu artwork exports use a 2K longest edge with proportional placement. Item rarity tooltips retain their live native model viewport, and dialogue retains its NPC portrait. Silver is the recommended presentation. All inventory, menu, dialogue and compatibility components are required.</Description>
+</fomod>
