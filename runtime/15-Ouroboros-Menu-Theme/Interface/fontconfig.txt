@@ -1,0 +1,21 @@
+fontlib "Interface\Ouroboros\fonts_reference_r37.swf"
+fontlib "Interface\fonts_console.swf"
+fontlib "Interface\fonts_en.swf"
+fontlib "Interface\Ouroboros\fonts_ouroboros.swf"
+
+map "$ConsoleFont" = "Ouroboros Ironbound" Normal
+map "$StartMenuFont" = "Ouroboros Ironbound" Normal
+map "$DialogueFont" = "Ouroboros Ironbound" Normal
+map "$EverywhereFont" = "Ouroboros Ironbound" Normal
+map "$EverywhereBoldFont" = "Ouroboros Ironbound" Normal
+map "$EverywhereMediumFont" = "Ouroboros Ironbound" Normal
+map "$DragonFont" = "Dragon_script" Normal
+map "$SkyrimBooks" = "Ouroboros Ironbound" Normal
+map "$HandwrittenFont" = "Ouroboros Ironbound" Normal
+map "$HandwrittenBold" = "Ouroboros Ironbound" Normal
+map "$FalmerFont" = "Falmer" Normal
+map "$DwemerFont" = "Dwemer" Normal
+map "$DaedricFont" = "Daedric" Normal
+map "$MageScriptFont" = "Mage Script" Normal
+map "$SkyrimSymbolsFont" = "SkyrimSymbols" Normal
+map "$SkyrimBooks_UnreadableFont" = "SkyrimBooks_Unreadable" Normal

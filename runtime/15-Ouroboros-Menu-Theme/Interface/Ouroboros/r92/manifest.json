@@ -1,0 +1,1856 @@
+{
+  "version": "R92-2K-Silver",
+  "menus": {
+    "main": [
+      {
+        "file": "main_menu_scene_archway_2k.png",
+        "path": "Ouroboros_Silver_UI_Assets/01_Main_Menu/main_menu_scene_archway_2k.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/main_menu_scene_archway_2k.png",
+        "component": "background_scene",
+        "state": "default",
+        "width": 2048,
+        "height": 1152,
+        "nine_slice": null
+      },
+      {
+        "file": "main_menu_arc_frame_2k.png",
+        "path": "Ouroboros_Silver_UI_Assets/01_Main_Menu/main_menu_arc_frame_2k.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/main_menu_arc_frame_2k.png",
+        "component": "arc_frame",
+        "state": "default",
+        "width": 3840,
+        "height": 2160,
+        "nine_slice": null
+      },
+      {
+        "file": "main_menu_arc_flare_2k.png",
+        "path": "Ouroboros_Silver_UI_Assets/01_Main_Menu/main_menu_arc_flare_2k.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/main_menu_arc_flare_2k.png",
+        "component": "arc_flare",
+        "state": "default",
+        "width": 3840,
+        "height": 2160,
+        "nine_slice": null
+      },
+      {
+        "file": "main_menu_panel_backing_2k.png",
+        "path": "Ouroboros_Silver_UI_Assets/01_Main_Menu/main_menu_panel_backing_2k.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/main_menu_panel_backing_2k.png",
+        "component": "panel_backing",
+        "state": "default",
+        "width": 3840,
+        "height": 2160,
+        "nine_slice": null
+      },
+      {
+        "file": "main_menu_title_lockup_2k.png",
+        "path": "Ouroboros_Silver_UI_Assets/01_Main_Menu/main_menu_title_lockup_2k.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/main_menu_title_lockup_2k.png",
+        "component": "title_lockup",
+        "state": "default",
+        "width": 850,
+        "height": 404,
+        "nine_slice": null
+      },
+      {
+        "file": "main_menu_title_divider_ouroboros.png",
+        "path": "Ouroboros_Silver_UI_Assets/01_Main_Menu/main_menu_title_divider_ouroboros.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/main_menu_title_divider_ouroboros.png",
+        "component": "separator",
+        "state": "default",
+        "width": 800,
+        "height": 76,
+        "nine_slice": null
+      },
+      {
+        "file": "main_menu_tagline_remember_path.png",
+        "path": "Ouroboros_Silver_UI_Assets/01_Main_Menu/main_menu_tagline_remember_path.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/main_menu_tagline_remember_path.png",
+        "component": "tagline",
+        "state": "default",
+        "width": 640,
+        "height": 80,
+        "nine_slice": null
+      },
+      {
+        "file": "main_menu_entry_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/01_Main_Menu/main_menu_entry_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/main_menu_entry_selected.png",
+        "component": "menu_entry",
+        "state": "selected",
+        "width": 760,
+        "height": 116,
+        "nine_slice": [
+          24,
+          16,
+          120,
+          16
+        ]
+      },
+      {
+        "file": "main_menu_entry_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/01_Main_Menu/main_menu_entry_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/main_menu_entry_hovered.png",
+        "component": "menu_entry",
+        "state": "hovered",
+        "width": 760,
+        "height": 116,
+        "nine_slice": [
+          24,
+          16,
+          120,
+          16
+        ]
+      },
+      {
+        "file": "main_menu_entry_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/01_Main_Menu/main_menu_entry_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/main_menu_entry_unselected.png",
+        "component": "menu_entry",
+        "state": "unselected",
+        "width": 760,
+        "height": 116,
+        "nine_slice": [
+          24,
+          16,
+          120,
+          16
+        ]
+      },
+      {
+        "file": "main_menu_entry_separator.png",
+        "path": "Ouroboros_Silver_UI_Assets/01_Main_Menu/main_menu_entry_separator.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/main_menu_entry_separator.png",
+        "component": "separator",
+        "state": "default",
+        "width": 640,
+        "height": 16,
+        "nine_slice": null
+      }
+    ],
+    "inventory": [
+      {
+        "file": "navbar_central_crest_ornament.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/navbar_central_crest_ornament.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/navbar_central_crest_ornament.png",
+        "component": "ornament",
+        "state": "default",
+        "width": 1120,
+        "height": 190,
+        "nine_slice": null
+      },
+      {
+        "file": "navbar_divider_central_crest_2k.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/navbar_divider_central_crest_2k.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/navbar_divider_central_crest_2k.png",
+        "component": "separator",
+        "state": "default",
+        "width": 2048,
+        "height": 120,
+        "nine_slice": null
+      },
+      {
+        "file": "ornament_faceted_diamond.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/ornament_faceted_diamond.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/ornament_faceted_diamond.png",
+        "component": "ornament",
+        "state": "default",
+        "width": 112,
+        "height": 112,
+        "nine_slice": null
+      },
+      {
+        "file": "section_divider_triple_diamond.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/section_divider_triple_diamond.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/section_divider_triple_diamond.png",
+        "component": "separator",
+        "state": "default",
+        "width": 960,
+        "height": 96,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_navbar_tab_plate_selected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_navbar_tab_plate_selected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_navbar_tab_plate_selected_9slice.png",
+        "component": "tab_plate",
+        "state": "selected",
+        "width": 440,
+        "height": 180,
+        "nine_slice": [
+          32,
+          28,
+          32,
+          28
+        ]
+      },
+      {
+        "file": "inventory_navbar_tab_plate_hovered_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_navbar_tab_plate_hovered_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_navbar_tab_plate_hovered_9slice.png",
+        "component": "tab_plate",
+        "state": "hovered",
+        "width": 440,
+        "height": 180,
+        "nine_slice": [
+          32,
+          28,
+          32,
+          28
+        ]
+      },
+      {
+        "file": "inventory_navbar_tab_plate_unselected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_navbar_tab_plate_unselected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_navbar_tab_plate_unselected_9slice.png",
+        "component": "tab_plate",
+        "state": "unselected",
+        "width": 440,
+        "height": 180,
+        "nine_slice": [
+          32,
+          28,
+          32,
+          28
+        ]
+      },
+      {
+        "file": "inventory_tab_inventory_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_inventory_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_inventory_unselected.png",
+        "component": "tab_inventory",
+        "state": "unselected",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_inventory_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_inventory_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_inventory_selected.png",
+        "component": "tab_inventory",
+        "state": "selected",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_inventory_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_inventory_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_inventory_hovered.png",
+        "component": "tab_inventory",
+        "state": "hovered",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_inventory_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_inventory_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_inventory_unselected.png",
+        "component": "tab_icon_inventory",
+        "state": "unselected",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_inventory_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_inventory_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_inventory_hovered.png",
+        "component": "tab_icon_inventory",
+        "state": "hovered",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_inventory_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_inventory_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_inventory_selected.png",
+        "component": "tab_icon_inventory",
+        "state": "selected",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_magic_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_magic_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_magic_unselected.png",
+        "component": "tab_magic",
+        "state": "unselected",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_magic_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_magic_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_magic_selected.png",
+        "component": "tab_magic",
+        "state": "selected",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_magic_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_magic_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_magic_hovered.png",
+        "component": "tab_magic",
+        "state": "hovered",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_magic_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_magic_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_magic_unselected.png",
+        "component": "tab_icon_magic",
+        "state": "unselected",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_magic_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_magic_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_magic_hovered.png",
+        "component": "tab_icon_magic",
+        "state": "hovered",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_magic_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_magic_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_magic_selected.png",
+        "component": "tab_icon_magic",
+        "state": "selected",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_perks_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_perks_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_perks_unselected.png",
+        "component": "tab_perks",
+        "state": "unselected",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_perks_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_perks_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_perks_selected.png",
+        "component": "tab_perks",
+        "state": "selected",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_perks_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_perks_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_perks_hovered.png",
+        "component": "tab_perks",
+        "state": "hovered",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_perks_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_perks_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_perks_unselected.png",
+        "component": "tab_icon_perks",
+        "state": "unselected",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_perks_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_perks_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_perks_hovered.png",
+        "component": "tab_icon_perks",
+        "state": "hovered",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_perks_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_perks_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_perks_selected.png",
+        "component": "tab_icon_perks",
+        "state": "selected",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_map_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_map_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_map_unselected.png",
+        "component": "tab_map",
+        "state": "unselected",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_map_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_map_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_map_selected.png",
+        "component": "tab_map",
+        "state": "selected",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_map_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_map_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_map_hovered.png",
+        "component": "tab_map",
+        "state": "hovered",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_map_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_map_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_map_unselected.png",
+        "component": "tab_icon_map",
+        "state": "unselected",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_map_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_map_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_map_hovered.png",
+        "component": "tab_icon_map",
+        "state": "hovered",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_map_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_map_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_map_selected.png",
+        "component": "tab_icon_map",
+        "state": "selected",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_journal_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_journal_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_journal_unselected.png",
+        "component": "tab_journal",
+        "state": "unselected",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_journal_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_journal_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_journal_selected.png",
+        "component": "tab_journal",
+        "state": "selected",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_journal_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_journal_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_journal_hovered.png",
+        "component": "tab_journal",
+        "state": "hovered",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_journal_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_journal_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_journal_unselected.png",
+        "component": "tab_icon_journal",
+        "state": "unselected",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_journal_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_journal_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_journal_hovered.png",
+        "component": "tab_icon_journal",
+        "state": "hovered",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_journal_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_journal_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_journal_selected.png",
+        "component": "tab_icon_journal",
+        "state": "selected",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_system_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_system_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_system_unselected.png",
+        "component": "tab_system",
+        "state": "unselected",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_system_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_system_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_system_selected.png",
+        "component": "tab_system",
+        "state": "selected",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_system_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_system_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_system_hovered.png",
+        "component": "tab_system",
+        "state": "hovered",
+        "width": 440,
+        "height": 180,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_system_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_system_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_system_unselected.png",
+        "component": "tab_icon_system",
+        "state": "unselected",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_system_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_system_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_system_hovered.png",
+        "component": "tab_icon_system",
+        "state": "hovered",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_tab_icon_system_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_tab_icon_system_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_tab_icon_system_selected.png",
+        "component": "tab_icon_system",
+        "state": "selected",
+        "width": 160,
+        "height": 160,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_keycap_lb_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_keycap_lb_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_keycap_lb_unselected.png",
+        "component": "keycap_lb",
+        "state": "unselected",
+        "width": 128,
+        "height": 76,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_keycap_lb_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_keycap_lb_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_keycap_lb_hovered.png",
+        "component": "keycap_lb",
+        "state": "hovered",
+        "width": 128,
+        "height": 76,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_keycap_lb_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_keycap_lb_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_keycap_lb_selected.png",
+        "component": "keycap_lb",
+        "state": "selected",
+        "width": 128,
+        "height": 76,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_keycap_rb_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_keycap_rb_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_keycap_rb_unselected.png",
+        "component": "keycap_rb",
+        "state": "unselected",
+        "width": 128,
+        "height": 76,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_keycap_rb_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_keycap_rb_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_keycap_rb_hovered.png",
+        "component": "keycap_rb",
+        "state": "hovered",
+        "width": 128,
+        "height": 76,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_keycap_rb_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_keycap_rb_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_keycap_rb_selected.png",
+        "component": "keycap_rb",
+        "state": "selected",
+        "width": 128,
+        "height": 76,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_keycap_ls_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_keycap_ls_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_keycap_ls_unselected.png",
+        "component": "keycap_ls",
+        "state": "unselected",
+        "width": 128,
+        "height": 76,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_keycap_ls_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_keycap_ls_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_keycap_ls_hovered.png",
+        "component": "keycap_ls",
+        "state": "hovered",
+        "width": 128,
+        "height": 76,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_keycap_ls_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_keycap_ls_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_keycap_ls_selected.png",
+        "component": "keycap_ls",
+        "state": "selected",
+        "width": 128,
+        "height": 76,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_footer_finial_left.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_footer_finial_left.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_footer_finial_left.png",
+        "component": "footer_ornament",
+        "state": "default",
+        "width": 691,
+        "height": 78,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_footer_finial_right.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_footer_finial_right.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_footer_finial_right.png",
+        "component": "footer_ornament",
+        "state": "default",
+        "width": 672,
+        "height": 78,
+        "nine_slice": null
+      },
+      {
+        "file": "inventory_grid_slot_selected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_grid_slot_selected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_grid_slot_selected_9slice.png",
+        "component": "grid_slot",
+        "state": "selected",
+        "width": 192,
+        "height": 192,
+        "nine_slice": [
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      {
+        "file": "inventory_grid_slot_hovered_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_grid_slot_hovered_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_grid_slot_hovered_9slice.png",
+        "component": "grid_slot",
+        "state": "hovered",
+        "width": 192,
+        "height": 192,
+        "nine_slice": [
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      {
+        "file": "inventory_grid_slot_unselected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_grid_slot_unselected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_grid_slot_unselected_9slice.png",
+        "component": "grid_slot",
+        "state": "unselected",
+        "width": 192,
+        "height": 192,
+        "nine_slice": [
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      {
+        "file": "inventory_equip_slot_selected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_equip_slot_selected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_equip_slot_selected_9slice.png",
+        "component": "equip_slot",
+        "state": "selected",
+        "width": 224,
+        "height": 224,
+        "nine_slice": [
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      {
+        "file": "inventory_equip_slot_hovered_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_equip_slot_hovered_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_equip_slot_hovered_9slice.png",
+        "component": "equip_slot",
+        "state": "hovered",
+        "width": 224,
+        "height": 224,
+        "nine_slice": [
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      {
+        "file": "inventory_equip_slot_unselected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_equip_slot_unselected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_equip_slot_unselected_9slice.png",
+        "component": "equip_slot",
+        "state": "unselected",
+        "width": 224,
+        "height": 224,
+        "nine_slice": [
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      {
+        "file": "inventory_xp_bar_frame.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_xp_bar_frame.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_xp_bar_frame.png",
+        "component": "progress_bar_frame",
+        "state": "default",
+        "width": 560,
+        "height": 44,
+        "nine_slice": [
+          36,
+          12,
+          36,
+          12
+        ]
+      },
+      {
+        "file": "inventory_xp_bar_fill.png",
+        "path": "Ouroboros_Silver_UI_Assets/02_Inventory/inventory_xp_bar_fill.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/inventory_xp_bar_fill.png",
+        "component": "progress_bar_fill",
+        "state": "default",
+        "width": 512,
+        "height": 20,
+        "nine_slice": null
+      }
+    ],
+    "magic": [
+      {
+        "file": "magic_navbar_divider_central_crest_2k.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_navbar_divider_central_crest_2k.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_navbar_divider_central_crest_2k.png",
+        "component": "separator",
+        "state": "default",
+        "width": 2048,
+        "height": 120,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_entry_selected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_entry_selected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_entry_selected_9slice.png",
+        "component": "school_entry",
+        "state": "selected",
+        "width": 540,
+        "height": 112,
+        "nine_slice": [
+          24,
+          16,
+          48,
+          16
+        ]
+      },
+      {
+        "file": "magic_spell_entry_selected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_spell_entry_selected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_spell_entry_selected_9slice.png",
+        "component": "spell_entry",
+        "state": "selected",
+        "width": 760,
+        "height": 96,
+        "nine_slice": [
+          24,
+          14,
+          48,
+          14
+        ]
+      },
+      {
+        "file": "magic_checkbox_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_checkbox_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_checkbox_selected.png",
+        "component": "checkbox",
+        "state": "selected",
+        "width": 56,
+        "height": 56,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_entry_hovered_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_entry_hovered_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_entry_hovered_9slice.png",
+        "component": "school_entry",
+        "state": "hovered",
+        "width": 540,
+        "height": 112,
+        "nine_slice": [
+          24,
+          16,
+          48,
+          16
+        ]
+      },
+      {
+        "file": "magic_spell_entry_hovered_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_spell_entry_hovered_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_spell_entry_hovered_9slice.png",
+        "component": "spell_entry",
+        "state": "hovered",
+        "width": 760,
+        "height": 96,
+        "nine_slice": [
+          24,
+          14,
+          48,
+          14
+        ]
+      },
+      {
+        "file": "magic_checkbox_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_checkbox_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_checkbox_hovered.png",
+        "component": "checkbox",
+        "state": "hovered",
+        "width": 56,
+        "height": 56,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_entry_unselected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_entry_unselected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_entry_unselected_9slice.png",
+        "component": "school_entry",
+        "state": "unselected",
+        "width": 540,
+        "height": 112,
+        "nine_slice": [
+          24,
+          16,
+          48,
+          16
+        ]
+      },
+      {
+        "file": "magic_spell_entry_unselected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_spell_entry_unselected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_spell_entry_unselected_9slice.png",
+        "component": "spell_entry",
+        "state": "unselected",
+        "width": 760,
+        "height": 96,
+        "nine_slice": [
+          24,
+          14,
+          48,
+          14
+        ]
+      },
+      {
+        "file": "magic_checkbox_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_checkbox_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_checkbox_unselected.png",
+        "component": "checkbox",
+        "state": "unselected",
+        "width": 56,
+        "height": 56,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_destruction_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_destruction_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_destruction_unselected.png",
+        "component": "school_icon_destruction",
+        "state": "unselected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_destruction_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_destruction_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_destruction_hovered.png",
+        "component": "school_icon_destruction",
+        "state": "hovered",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_destruction_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_destruction_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_destruction_selected.png",
+        "component": "school_icon_destruction",
+        "state": "selected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_alteration_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_alteration_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_alteration_unselected.png",
+        "component": "school_icon_alteration",
+        "state": "unselected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_alteration_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_alteration_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_alteration_hovered.png",
+        "component": "school_icon_alteration",
+        "state": "hovered",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_alteration_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_alteration_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_alteration_selected.png",
+        "component": "school_icon_alteration",
+        "state": "selected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_conjuration_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_conjuration_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_conjuration_unselected.png",
+        "component": "school_icon_conjuration",
+        "state": "unselected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_conjuration_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_conjuration_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_conjuration_hovered.png",
+        "component": "school_icon_conjuration",
+        "state": "hovered",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_conjuration_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_conjuration_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_conjuration_selected.png",
+        "component": "school_icon_conjuration",
+        "state": "selected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_illusion_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_illusion_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_illusion_unselected.png",
+        "component": "school_icon_illusion",
+        "state": "unselected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_illusion_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_illusion_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_illusion_hovered.png",
+        "component": "school_icon_illusion",
+        "state": "hovered",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_illusion_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_illusion_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_illusion_selected.png",
+        "component": "school_icon_illusion",
+        "state": "selected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_restoration_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_restoration_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_restoration_unselected.png",
+        "component": "school_icon_restoration",
+        "state": "unselected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_restoration_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_restoration_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_restoration_hovered.png",
+        "component": "school_icon_restoration",
+        "state": "hovered",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_restoration_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_restoration_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_restoration_selected.png",
+        "component": "school_icon_restoration",
+        "state": "selected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_shouts_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_shouts_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_shouts_unselected.png",
+        "component": "school_icon_shouts",
+        "state": "unselected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_shouts_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_shouts_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_shouts_hovered.png",
+        "component": "school_icon_shouts",
+        "state": "hovered",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_shouts_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_shouts_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_shouts_selected.png",
+        "component": "school_icon_shouts",
+        "state": "selected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_powers_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_powers_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_powers_unselected.png",
+        "component": "school_icon_powers",
+        "state": "unselected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_powers_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_powers_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_powers_hovered.png",
+        "component": "school_icon_powers",
+        "state": "hovered",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_powers_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_powers_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_powers_selected.png",
+        "component": "school_icon_powers",
+        "state": "selected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_active_effects_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_active_effects_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_active_effects_unselected.png",
+        "component": "school_icon_active_effects",
+        "state": "unselected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_active_effects_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_active_effects_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_active_effects_hovered.png",
+        "component": "school_icon_active_effects",
+        "state": "hovered",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_active_effects_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_active_effects_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_active_effects_selected.png",
+        "component": "school_icon_active_effects",
+        "state": "selected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_all_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_all_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_all_unselected.png",
+        "component": "school_icon_all",
+        "state": "unselected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_all_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_all_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_all_hovered.png",
+        "component": "school_icon_all",
+        "state": "hovered",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_school_icon_all_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_school_icon_all_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_icon_all_selected.png",
+        "component": "school_icon_all",
+        "state": "selected",
+        "width": 144,
+        "height": 144,
+        "nine_slice": null
+      },
+      {
+        "file": "magic_header_diamond_divider.png",
+        "path": "Ouroboros_Silver_UI_Assets/03_Magic/magic_header_diamond_divider.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_header_diamond_divider.png",
+        "component": "separator",
+        "state": "default",
+        "width": 680,
+        "height": 44,
+        "nine_slice": null
+      }
+    ],
+    "perks": [
+      {
+        "file": "perks_node_socket_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/04_Perks/perks_node_socket_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/perks_node_socket_selected.png",
+        "component": "perk_node",
+        "state": "selected",
+        "width": 128,
+        "height": 128,
+        "nine_slice": null
+      },
+      {
+        "file": "perks_action_button_selected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/04_Perks/perks_action_button_selected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/perks_action_button_selected_9slice.png",
+        "component": "button",
+        "state": "selected",
+        "width": 480,
+        "height": 88,
+        "nine_slice": [
+          24,
+          14,
+          24,
+          14
+        ]
+      },
+      {
+        "file": "perks_node_socket_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/04_Perks/perks_node_socket_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/perks_node_socket_hovered.png",
+        "component": "perk_node",
+        "state": "hovered",
+        "width": 128,
+        "height": 128,
+        "nine_slice": null
+      },
+      {
+        "file": "perks_action_button_hovered_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/04_Perks/perks_action_button_hovered_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/perks_action_button_hovered_9slice.png",
+        "component": "button",
+        "state": "hovered",
+        "width": 480,
+        "height": 88,
+        "nine_slice": [
+          24,
+          14,
+          24,
+          14
+        ]
+      },
+      {
+        "file": "perks_node_socket_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/04_Perks/perks_node_socket_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/perks_node_socket_unselected.png",
+        "component": "perk_node",
+        "state": "unselected",
+        "width": 128,
+        "height": 128,
+        "nine_slice": null
+      },
+      {
+        "file": "perks_action_button_unselected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/04_Perks/perks_action_button_unselected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/perks_action_button_unselected_9slice.png",
+        "component": "button",
+        "state": "unselected",
+        "width": 480,
+        "height": 88,
+        "nine_slice": [
+          24,
+          14,
+          24,
+          14
+        ]
+      },
+      {
+        "file": "perks_info_panel_frame_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/04_Perks/perks_info_panel_frame_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/perks_info_panel_frame_9slice.png",
+        "component": "panel_frame",
+        "state": "default",
+        "width": 640,
+        "height": 380,
+        "nine_slice": [
+          44,
+          44,
+          44,
+          44
+        ]
+      }
+    ],
+    "map": [
+      {
+        "file": "map_filter_button_selected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/05_Map/map_filter_button_selected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/map_filter_button_selected_9slice.png",
+        "component": "button",
+        "state": "selected",
+        "width": 480,
+        "height": 84,
+        "nine_slice": [
+          24,
+          14,
+          24,
+          14
+        ]
+      },
+      {
+        "file": "map_marker_ring_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/05_Map/map_marker_ring_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/map_marker_ring_selected.png",
+        "component": "marker_ring",
+        "state": "selected",
+        "width": 112,
+        "height": 112,
+        "nine_slice": null
+      },
+      {
+        "file": "map_filter_button_hovered_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/05_Map/map_filter_button_hovered_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/map_filter_button_hovered_9slice.png",
+        "component": "button",
+        "state": "hovered",
+        "width": 480,
+        "height": 84,
+        "nine_slice": [
+          24,
+          14,
+          24,
+          14
+        ]
+      },
+      {
+        "file": "map_marker_ring_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/05_Map/map_marker_ring_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/map_marker_ring_hovered.png",
+        "component": "marker_ring",
+        "state": "hovered",
+        "width": 112,
+        "height": 112,
+        "nine_slice": null
+      },
+      {
+        "file": "map_filter_button_unselected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/05_Map/map_filter_button_unselected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/map_filter_button_unselected_9slice.png",
+        "component": "button",
+        "state": "unselected",
+        "width": 480,
+        "height": 84,
+        "nine_slice": [
+          24,
+          14,
+          24,
+          14
+        ]
+      },
+      {
+        "file": "map_marker_ring_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/05_Map/map_marker_ring_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/map_marker_ring_unselected.png",
+        "component": "marker_ring",
+        "state": "unselected",
+        "width": 112,
+        "height": 112,
+        "nine_slice": null
+      },
+      {
+        "file": "map_location_card_frame_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/05_Map/map_location_card_frame_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/map_location_card_frame_9slice.png",
+        "component": "panel_frame",
+        "state": "default",
+        "width": 640,
+        "height": 260,
+        "nine_slice": [
+          44,
+          44,
+          44,
+          44
+        ]
+      }
+    ],
+    "journal": [
+      {
+        "file": "journal_quest_entry_selected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/06_Journal/journal_quest_entry_selected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_quest_entry_selected_9slice.png",
+        "component": "quest_entry_red",
+        "state": "selected",
+        "width": 800,
+        "height": 96,
+        "nine_slice": [
+          32,
+          14,
+          64,
+          14
+        ]
+      },
+      {
+        "file": "journal_category_header_selected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/06_Journal/journal_category_header_selected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_category_header_selected_9slice.png",
+        "component": "category_header",
+        "state": "selected",
+        "width": 800,
+        "height": 84,
+        "nine_slice": [
+          32,
+          14,
+          64,
+          14
+        ]
+      },
+      {
+        "file": "journal_objective_bullet_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/06_Journal/journal_objective_bullet_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_objective_bullet_selected.png",
+        "component": "objective_bullet",
+        "state": "selected",
+        "width": 48,
+        "height": 48,
+        "nine_slice": null
+      },
+      {
+        "file": "journal_quest_entry_hovered_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/06_Journal/journal_quest_entry_hovered_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_quest_entry_hovered_9slice.png",
+        "component": "quest_entry_red",
+        "state": "hovered",
+        "width": 800,
+        "height": 96,
+        "nine_slice": [
+          32,
+          14,
+          64,
+          14
+        ]
+      },
+      {
+        "file": "journal_category_header_hovered_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/06_Journal/journal_category_header_hovered_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_category_header_hovered_9slice.png",
+        "component": "category_header",
+        "state": "hovered",
+        "width": 800,
+        "height": 84,
+        "nine_slice": [
+          32,
+          14,
+          64,
+          14
+        ]
+      },
+      {
+        "file": "journal_objective_bullet_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/06_Journal/journal_objective_bullet_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_objective_bullet_hovered.png",
+        "component": "objective_bullet",
+        "state": "hovered",
+        "width": 48,
+        "height": 48,
+        "nine_slice": null
+      },
+      {
+        "file": "journal_quest_entry_unselected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/06_Journal/journal_quest_entry_unselected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_quest_entry_unselected_9slice.png",
+        "component": "quest_entry_red",
+        "state": "unselected",
+        "width": 800,
+        "height": 96,
+        "nine_slice": [
+          32,
+          14,
+          64,
+          14
+        ]
+      },
+      {
+        "file": "journal_category_header_unselected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/06_Journal/journal_category_header_unselected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_category_header_unselected_9slice.png",
+        "component": "category_header",
+        "state": "unselected",
+        "width": 800,
+        "height": 84,
+        "nine_slice": [
+          32,
+          14,
+          64,
+          14
+        ]
+      },
+      {
+        "file": "journal_objective_bullet_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/06_Journal/journal_objective_bullet_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_objective_bullet_unselected.png",
+        "component": "objective_bullet",
+        "state": "unselected",
+        "width": 48,
+        "height": 48,
+        "nine_slice": null
+      },
+      {
+        "file": "journal_category_celtic_knot.png",
+        "path": "Ouroboros_Silver_UI_Assets/06_Journal/journal_category_celtic_knot.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_category_celtic_knot.png",
+        "component": "category_ornament",
+        "state": "default",
+        "width": 180,
+        "height": 56,
+        "nine_slice": null
+      },
+      {
+        "file": "journal_header_flourish_left.png",
+        "path": "Ouroboros_Silver_UI_Assets/06_Journal/journal_header_flourish_left.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_header_flourish_left.png",
+        "component": "header_ornament",
+        "state": "default",
+        "width": 236,
+        "height": 56,
+        "nine_slice": null
+      },
+      {
+        "file": "journal_header_flourish_right.png",
+        "path": "Ouroboros_Silver_UI_Assets/06_Journal/journal_header_flourish_right.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_header_flourish_right.png",
+        "component": "header_ornament",
+        "state": "default",
+        "width": 236,
+        "height": 56,
+        "nine_slice": null
+      },
+      {
+        "file": "journal_objectives_celtic_divider.png",
+        "path": "Ouroboros_Silver_UI_Assets/06_Journal/journal_objectives_celtic_divider.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_objectives_celtic_divider.png",
+        "component": "separator",
+        "state": "default",
+        "width": 880,
+        "height": 64,
+        "nine_slice": null
+      },
+      {
+        "file": "journal_vertical_spindle_divider.png",
+        "path": "Ouroboros_Silver_UI_Assets/06_Journal/journal_vertical_spindle_divider.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_vertical_spindle_divider.png",
+        "component": "vertical_separator",
+        "state": "default",
+        "width": 48,
+        "height": 920,
+        "nine_slice": null
+      }
+    ],
+    "system": [
+      {
+        "file": "system_header_triple_diamond_divider.png",
+        "path": "Ouroboros_Silver_UI_Assets/07_System/system_header_triple_diamond_divider.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/system_header_triple_diamond_divider.png",
+        "component": "separator",
+        "state": "default",
+        "width": 960,
+        "height": 96,
+        "nine_slice": null
+      },
+      {
+        "file": "system_subheader_diamond_divider.png",
+        "path": "Ouroboros_Silver_UI_Assets/07_System/system_subheader_diamond_divider.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/system_subheader_diamond_divider.png",
+        "component": "separator",
+        "state": "default",
+        "width": 680,
+        "height": 44,
+        "nine_slice": null
+      },
+      {
+        "file": "system_sidebar_entry_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/07_System/system_sidebar_entry_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/system_sidebar_entry_selected.png",
+        "component": "sidebar_entry",
+        "state": "selected",
+        "width": 480,
+        "height": 92,
+        "nine_slice": null
+      },
+      {
+        "file": "system_save_card_selected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/07_System/system_save_card_selected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/system_save_card_selected_9slice.png",
+        "component": "save_card",
+        "state": "selected",
+        "width": 760,
+        "height": 168,
+        "nine_slice": [
+          36,
+          36,
+          36,
+          36
+        ]
+      },
+      {
+        "file": "system_setting_row_selected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/07_System/system_setting_row_selected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/system_setting_row_selected_9slice.png",
+        "component": "setting_row",
+        "state": "selected",
+        "width": 680,
+        "height": 80,
+        "nine_slice": [
+          24,
+          14,
+          24,
+          14
+        ]
+      },
+      {
+        "file": "system_sidebar_entry_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/07_System/system_sidebar_entry_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/system_sidebar_entry_hovered.png",
+        "component": "sidebar_entry",
+        "state": "hovered",
+        "width": 480,
+        "height": 92,
+        "nine_slice": null
+      },
+      {
+        "file": "system_save_card_hovered_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/07_System/system_save_card_hovered_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/system_save_card_hovered_9slice.png",
+        "component": "save_card",
+        "state": "hovered",
+        "width": 760,
+        "height": 168,
+        "nine_slice": [
+          36,
+          36,
+          36,
+          36
+        ]
+      },
+      {
+        "file": "system_setting_row_hovered_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/07_System/system_setting_row_hovered_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/system_setting_row_hovered_9slice.png",
+        "component": "setting_row",
+        "state": "hovered",
+        "width": 680,
+        "height": 80,
+        "nine_slice": [
+          24,
+          14,
+          24,
+          14
+        ]
+      },
+      {
+        "file": "system_sidebar_entry_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/07_System/system_sidebar_entry_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/system_sidebar_entry_unselected.png",
+        "component": "sidebar_entry",
+        "state": "unselected",
+        "width": 480,
+        "height": 92,
+        "nine_slice": null
+      },
+      {
+        "file": "system_save_card_unselected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/07_System/system_save_card_unselected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/system_save_card_unselected_9slice.png",
+        "component": "save_card",
+        "state": "unselected",
+        "width": 760,
+        "height": 168,
+        "nine_slice": [
+          36,
+          36,
+          36,
+          36
+        ]
+      },
+      {
+        "file": "system_setting_row_unselected_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/07_System/system_setting_row_unselected_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/system_setting_row_unselected_9slice.png",
+        "component": "setting_row",
+        "state": "unselected",
+        "width": 680,
+        "height": 80,
+        "nine_slice": [
+          24,
+          14,
+          24,
+          14
+        ]
+      },
+      {
+        "file": "system_outer_screen_frame_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/07_System/system_outer_screen_frame_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/system_outer_screen_frame_9slice.png",
+        "component": "outer_frame",
+        "state": "default",
+        "width": 3840,
+        "height": 2160,
+        "nine_slice": [
+          140,
+          80,
+          140,
+          80
+        ]
+      },
+      {
+        "file": "system_row_separator.png",
+        "path": "Ouroboros_Silver_UI_Assets/07_System/system_row_separator.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/system_row_separator.png",
+        "component": "separator",
+        "state": "default",
+        "width": 680,
+        "height": 12,
+        "nine_slice": null
+      }
+    ],
+    "dialogue": [
+      {
+        "file": "dialogue_speaker_triple_diamond_divider.png",
+        "path": "Ouroboros_Silver_UI_Assets/08_Dialogue/dialogue_speaker_triple_diamond_divider.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/dialogue_speaker_triple_diamond_divider.png",
+        "component": "separator",
+        "state": "default",
+        "width": 960,
+        "height": 96,
+        "nine_slice": null
+      },
+      {
+        "file": "dialogue_choice_entry_selected.png",
+        "path": "Ouroboros_Silver_UI_Assets/08_Dialogue/dialogue_choice_entry_selected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/dialogue_choice_entry_selected.png",
+        "component": "dialogue_choice",
+        "state": "selected",
+        "width": 720,
+        "height": 76,
+        "nine_slice": [
+          80,
+          12,
+          80,
+          12
+        ]
+      },
+      {
+        "file": "dialogue_choice_entry_hovered.png",
+        "path": "Ouroboros_Silver_UI_Assets/08_Dialogue/dialogue_choice_entry_hovered.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/dialogue_choice_entry_hovered.png",
+        "component": "dialogue_choice",
+        "state": "hovered",
+        "width": 720,
+        "height": 76,
+        "nine_slice": [
+          80,
+          12,
+          80,
+          12
+        ]
+      },
+      {
+        "file": "dialogue_choice_entry_unselected.png",
+        "path": "Ouroboros_Silver_UI_Assets/08_Dialogue/dialogue_choice_entry_unselected.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/dialogue_choice_entry_unselected.png",
+        "component": "dialogue_choice",
+        "state": "unselected",
+        "width": 720,
+        "height": 76,
+        "nine_slice": [
+          80,
+          12,
+          80,
+          12
+        ]
+      },
+      {
+        "file": "dialogue_portrait_frame_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/08_Dialogue/dialogue_portrait_frame_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/dialogue_portrait_frame_9slice.png",
+        "component": "portrait_frame",
+        "state": "default",
+        "width": 240,
+        "height": 256,
+        "nine_slice": [
+          48,
+          48,
+          48,
+          48
+        ]
+      },
+      {
+        "file": "dialogue_subtitle_frame_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/08_Dialogue/dialogue_subtitle_frame_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/dialogue_subtitle_frame_9slice.png",
+        "component": "subtitle_frame",
+        "state": "default",
+        "width": 960,
+        "height": 210,
+        "nine_slice": [
+          48,
+          48,
+          48,
+          48
+        ]
+      },
+      {
+        "file": "dialogue_choices_frame_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/08_Dialogue/dialogue_choices_frame_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/dialogue_choices_frame_9slice.png",
+        "component": "choices_frame",
+        "state": "default",
+        "width": 780,
+        "height": 360,
+        "nine_slice": [
+          48,
+          48,
+          48,
+          48
+        ]
+      },
+      {
+        "file": "dialogue_prompt_pill_9slice.png",
+        "path": "Ouroboros_Silver_UI_Assets/08_Dialogue/dialogue_prompt_pill_9slice.png",
+        "runtime_path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/dialogue_prompt_pill_9slice.png",
+        "component": "prompt_pill",
+        "state": "default",
+        "width": 320,
+        "height": 56,
+        "nine_slice": [
+          28,
+          14,
+          28,
+          14
+        ]
+      }
+    ]
+  }
+}
