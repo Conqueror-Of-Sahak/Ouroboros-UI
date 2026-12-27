@@ -1,0 +1,6 @@
+Compass Navigation Overhaul by alexsylex.
+https://github.com/alexsylex/CompassNavigationOverhaul
+https://www.nexusmods.com/skyrimspecialedition/mods/74484
+QuestItemList.swf from the user-supplied CNO 2.2.0 archive.
+Ouroboros modifies visual fills only; native quest logic, scripts and timelines are retained.
+CNO and Infinity UI are separately installed dependencies. Their DLLs are not bundled.

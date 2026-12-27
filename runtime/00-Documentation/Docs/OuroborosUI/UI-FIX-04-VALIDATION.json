@@ -1,0 +1,33 @@
+{
+  "update": "UI Fix 04",
+  "runtime": "1.6.1170",
+  "windows_native_build_performed_here": false,
+  "in_game_tested": false,
+  "checks": {
+    "mixed_item_packing": "passed",
+    "grid_22x8_geometry": "passed",
+    "bag_and_custom_shape_data_preserved": "passed",
+    "dialogue_logic_tests": 8,
+    "menu_skin_logic_tests": 5,
+    "AS2_controller_compilation": "passed (MTASC 1.14, SWF8)",
+    "loading_actions_exports_and_progress_labels": "unchanged",
+    "start_menu_layout_matrix_checks": 184,
+    "fomod_full_configurations": 1344,
+    "fomod_core_configurations": 64,
+    "SWF_symbol_references": "passed",
+    "compiled_artwork_render": "visually inspected",
+    "powershell_syntax": "parsed; Windows execution pending"
+  },
+  "changes": [
+    "22-column Ouroboros grid, small potions/jewellery and multi-cell armour",
+    "Ouroboros font library and smaller menu/dialogue text",
+    "Journal/System/MCM frame skins retaining existing controls",
+    "Live level-progress meter skins retaining game values",
+    "Loading location plaque and engraved muted crimson meter",
+    "Dialogue-menu subtitle suppression with original alpha restoration"
+  ],
+  "limits": [
+    "Runtime menu injection and game-specific mod interactions require Skyrim testing.",
+    "No Windows DLLs were compiled in this environment. The repair script builds them locally using the existing F: cache."
+  ]
+}

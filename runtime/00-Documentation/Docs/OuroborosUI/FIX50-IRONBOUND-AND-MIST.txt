@@ -1,0 +1,60 @@
+OUROBOROS UI - FIX 50 - IRONBOUND, BOOK QUEST FRAMES AND MOVING MIST
+
+WHAT CHANGED
+Ouroboros Ironbound is a custom condensed blackletter alternate developed from
+Amanj's supplied Iron Gothic reference. It has a peaked A, sword-tail Q,
+slashed zero, diamond dots, new z, custom spacing, punctuation and accents.
+The supplied specimen's k/l order is corrected. The TTF contains 245 encoded
+characters, including complete printable ASCII and common Latin accents.
+
+The same font is routed through ordinary Skyrim UI and books, MCM, inventory,
+HUD, dialogue, console, native menu aliases, web views, and baked menu/tab
+lettering. Dragon/Daedric/Dwemer/Falmer writing and controller/icon glyphs stay
+as symbols; unsupported language glyphs retain the existing fallback.
+Titles, buttons and tabs receive a 1.4 display-size multiplier. Engraved bitmap
+labels are rebuilt at 1.4 times the old visible ink height, with rounding to
+whole source pixels. Text fields grow vertically; extremely long dynamic
+labels still fit their available field rather than run outside the frame.
+
+HUD quest headings use the supplied book-cover corner and rail pieces, fitted
+with uniform scales and cropped repeats. The stock bracket is hidden only
+when its replacement loads. Category emblems, active quest state, fades and
+native callbacks remain. Enlarged headings clear their objectives; CNO uses
+its own Update function to restack affected entries.
+
+Both material variants have a darker frieze with subdued highlights. Its
+geometry and Dragon Script inscription remain intact. Main-menu mist now has
+two independent, passive 30-fps timelines: 22 and 31 seconds, with opposite
+horizontal drift, vertical billow and subtle alpha variation. One texture is
+shared; there are no new per-frame script callbacks or particle effects.
+
+The broad water/mist strip marked REMOVE in the loading screenshot is gone.
+The small hand-and-sword lake indicator retains its 10-second animation.
+
+BUILD AND OPEN
+Extract the three current complete source ZIPs into the same fresh folder,
+then run RUN-ME.bat. Install dist/Ouroboros_UI_PC_FOMOD.zip after SUCCESS.
+The optional Fix49-to-Fix50 source update can instead be extracted into the
+parent of an existing Ouroboros_UI_SC4_Full_Source folder; allow replacement.
+It requires a complete Fix49 source kit and is not an MO2 mod.
+Rebuild with RUN-ME.bat; native title/button sizing changed C++ source.
+Open PC-Preview/START.html for the complete Silver and Crimson previews.
+Font file: authoring/fonts/Ouroboros-Ironbound-Regular.ttf.
+
+VERIFICATION
+112 AS2 controller checks; 25 engine-free native checks; both complete browser
+previews across eight scenes; compiled mist keyframe/alpha verification;
+original main/loading action preservation; loading strip absence; font-copy
+hash checks; and installer/dialogue checks. See docs/qa-fix50.
+Windows SKSE DLL compilation and an in-game Skyrim session were not available.
+Do not treat the browser preview as an in-game performance or layout guarantee.
+
+REPRODUCE ART ASSETS
+Python requires Pillow, numpy, scipy, matplotlib and fontTools. Supply MTASC
+1.14 with std/std8 paths, Node with Playwright, and a Chromium executable:
+ python authoring/build_typography50.py --mtasc PATH --std PATH --chrome PATH
+ python authoring/build_fix48.py --skip-base --mtasc PATH --std PATH
+ python authoring/build_fix50.py
+ python authoring/validate_mainmenu50.py
+The compiled font and movies are included; RUN-ME.bat does not need this art
+pipeline to compile the native DLLs and package the mod.

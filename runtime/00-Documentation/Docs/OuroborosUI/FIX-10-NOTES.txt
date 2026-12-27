@@ -1,0 +1,10 @@
+UI FIX 10 - includes Fixes 06-09
+
+Leaf clasps sit inside the rounded Ouroboros control plates.
+Subtitle carving joins the upper frame beneath its corner caps.
+The floating subtitle diamond is removed.
+Preview controls reserve space for text, ornaments and scrollbars.
+
+Inventory progression and True Flasks NG are unchanged.
+Desktop/mobile preview, compiled artwork bounds and 34 controller/dialogue checks passed.
+Windows build and Skyrim runtime still require an in-game check.

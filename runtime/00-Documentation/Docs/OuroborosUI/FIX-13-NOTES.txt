@@ -1,0 +1,14 @@
+UI FIX 13 - includes all earlier fixes
+
+Message boxes, confirmation boxes, dialogue choices and the NPC
+speech panel now use the same engraved Ouroboros background as the journal.
+The supplied artwork, existing crimson frames and white text are retained.
+Portraits, typewriter reveal, selection movement and controls are unchanged.
+
+Build/cache: F:. Temporary files: D:. No FOMOD choices.
+True Flasks NG, the fixed inventory and stamina progression are retained.
+
+Desktop/phone preview checked. In-game verification remains.
+
+Build repair: the grid pager reads the atomic tab value before std::clamp.
+The failing expression was reproduced; the corrected expression compiles.

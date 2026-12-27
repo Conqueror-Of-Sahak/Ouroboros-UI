@@ -1,0 +1,2117 @@
+{
+  "version": "UI Fix 19",
+  "includes_previous_fix": "UI Fix 18",
+  "complete_source_and_native_build_kit": true,
+  "changes": [
+    "Independent Crystal Bars/Orb and Marble Dragon/Paladin/Kawa FOMOD choices",
+    "High-resolution transparent carved marble figures left of the resources, overlapping the orb rim",
+    "Animated dark blood health with blue crystalline magicka and outer green stamina arcs",
+    "Ouroboros current/max health inside the orb; no magicka or stamina numbers",
+    "Three fixed health/magicka/stamina potions in a joined crimson metal rack",
+    "Glowing last-used selector driven by existing actual flask-use detection"
+  ],
+  "native_health_display": {
+    "source": "native/OuroborosHUD/src/main.cpp",
+    "baseline": "UI Fix18",
+    "baseline_sha256": "42c2351b31b9f92964c5aa06d3f4dbacbf522a60c3ce4b9014200c160908d7c2",
+    "source_sha256": "3cf4435008ca31e83cb2261adfe77c55b093a93c830c017e22fed9c42d61dcfd",
+    "reverse_only_three_display_additions_byte_identical": true,
+    "new_actor_reads": false,
+    "fields": [
+      "resources[i].current",
+      "resources[i].max"
+    ],
+    "original_progression_inputs_and_normalized_formulas_unchanged": true,
+    "native_windows_compile_here": false
+  },
+  "hud_frontend": {
+    "baseline": "output/Ouroboros_UI_Native_Build_Kit_UI_Fix_18.zip",
+    "preserved_modules": {
+      "hud-core.js": {
+        "sha256": "62eef01e326e43207bcd28705c6d225e43d8501fb855f2d27a229b526cea581c",
+        "identical_to_fix18": true
+      },
+      "flasks-core.js": {
+        "sha256": "bf35af86ccbe7bd01097a9a0ad6949aaa338edae0b5dc3b73af3dc9068f30738",
+        "identical_to_fix18": true
+      },
+      "navigation-core.js": {
+        "sha256": "7d97bcac33372e93b280a8f3c5f8e266c82509b601deaf2fe719f3bcc083c154",
+        "identical_to_fix18": true
+      },
+      "navigation.js": {
+        "sha256": "88807fa31bc0d48944289dee3b848bc445b2d83cad6536b2188b29b49ff9529c",
+        "identical_to_fix18": true
+      },
+      "extra-potions-core.js": {
+        "sha256": "0667ecc3cd77f184b995d63b0e33088a021158c5e6d109df904bb605f7205826",
+        "identical_to_fix18": true
+      },
+      "input-prompts.js": {
+        "sha256": "bfd5021e746bf0f4072f0cefb3a9d15883ac074c9548cab8093581cee4d7443e",
+        "identical_to_fix18": true
+      },
+      "dom-cache.js": {
+        "sha256": "8f37aded5b30d5b93b996d05e688a51b4b046b74b4dd54b536e25a0c48ccae4b",
+        "identical_to_fix18": true
+      },
+      "pickups.js": {
+        "sha256": "87eb98576519321b632d6a9e636bd81a402db30158b3670a0949ff2d4ca39801",
+        "identical_to_fix18": true
+      },
+      "hud.css": {
+        "sha256": "e2c01cdfd0e3aaccca9d9e575990e0e459cf0f090158703a7f2b08c2fb1dc6e6",
+        "identical_to_fix18": true
+      },
+      "ouroboros-crimson.css": {
+        "sha256": "e92ed16db162463759faffdcb566e93fe5fc048007d10a75cee52812f5109927",
+        "identical_to_fix18": true
+      }
+    },
+    "preserved_functions": {
+      "scheduleFallback": true,
+      "updateShout": true,
+      "updateExtras": true,
+      "promptKey": true,
+      "updateInputPrompts": true,
+      "heartbeat": true,
+      "checkHeartbeat": true
+    },
+    "frontend_mirrors": {
+      "work/kit/runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD": {
+        "index.html": true,
+        "hud.js": true,
+        "art-cache.js": true,
+        "hud-options.js": true,
+        "hud-layout-option.js": true,
+        "hud-artwork-option.js": true,
+        "hud-design.js": true,
+        "hud-design.css": true
+      },
+      "work/stage/PrismaUI/views/OuroborosHUD": {
+        "index.html": true,
+        "hud.js": true,
+        "art-cache.js": true,
+        "hud-options.js": true,
+        "hud-layout-option.js": true,
+        "hud-artwork-option.js": true,
+        "hud-design.js": true,
+        "hud-design.css": true
+      }
+    },
+    "hud_test_files_passed": 8,
+    "hud_test_files_failed": 0,
+    "frontend_sha256": {
+      "index.html": "5e78fe22fb5ca4e487e0d7b36759ee24cafdd8d02bd34b3b856c8f78a59468ff",
+      "hud.js": "98ce4dcd22f464c6da122d68033f1f4de3e076f4bdcf6b71e411797f918578f7",
+      "art-cache.js": "7ba8fe98fe983aa89cf02665e7de0ac0d5cce709182cfc535c488a11c2149acc",
+      "hud-options.js": "5ae00e2b9e5d6d12c1e67e3757ccf4d56cce77e7f70ab70c5ff328386dcb52d9",
+      "hud-layout-option.js": "ade5af5fe265e44070bb32eb58c2aa0d70939790c229bdd48ff9d392b881f22d",
+      "hud-artwork-option.js": "cce6edd879f94be8516b2b2e0c6b6ea55979ee5f0d941a36cf68c1ae0751548a",
+      "hud-design.js": "d15be2605690d2eaadb6dcecaf06ecdedde859a6627f759aef2bfcb11e9ee647",
+      "hud-design.css": "74c58d718c2b5a57f03e69f0b39fb3e7bb12694e4e479b9712a9a1470644f2a7"
+    },
+    "final_rack_change": {
+      "files": [
+        "index.html",
+        "hud-design.css"
+      ],
+      "logic_changed": false,
+      "source_bounds": {
+        "left": -32,
+        "right": 844,
+        "top": -24,
+        "bottom": 318
+      },
+      "orb_join": {
+        "left": -54,
+        "right": -26,
+        "top": 122,
+        "bottom": 167
+      },
+      "potions_counts_labels_selector_coordinates_changed": false,
+      "socket_DOM_and_cache_retained": true,
+      "join_hidden_without_resource_surface": true,
+      "verification": "Nine of nine focused browser checks passed; no script or asset changes after the preceding 22-check browser pass and eight-file HUD test pass."
+    },
+    "base_css_variants": {
+      "hud.css": {
+        "native_source": {
+          "sha256": "e2c01cdfd0e3aaccca9d9e575990e0e459cf0f090158703a7f2b08c2fb1dc6e6",
+          "bytes": 9042,
+          "identical_to_fix18_variant": true
+        },
+        "packaged_runtime": {
+          "sha256": "b180c2d42a54b8ca8afa7f173fd24ff0efbd3c4c5e7cdaf22f19b5c2421c98d5",
+          "bytes": 9251,
+          "identical_to_fix18_variant": true
+        }
+      },
+      "explanation": "Native source retains its existing Georgia fallback. Packaged runtime and preview retain their existing SkyrimUI font-face declarations and family substitutions. Both variants are identical to their respective Fix18 entries. The shared ouroboros-crimson.css overrides visible HUD text with OuroborosHUD in both."
+    },
+    "packaged_frontend_sha256": {
+      "index.html": "5e78fe22fb5ca4e487e0d7b36759ee24cafdd8d02bd34b3b856c8f78a59468ff",
+      "hud.css": "b180c2d42a54b8ca8afa7f173fd24ff0efbd3c4c5e7cdaf22f19b5c2421c98d5",
+      "ouroboros-crimson.css": "e92ed16db162463759faffdcb566e93fe5fc048007d10a75cee52812f5109927",
+      "hud-design.css": "74c58d718c2b5a57f03e69f0b39fb3e7bb12694e4e479b9712a9a1470644f2a7",
+      "hud-options.js": "5ae00e2b9e5d6d12c1e67e3757ccf4d56cce77e7f70ab70c5ff328386dcb52d9",
+      "hud-layout-option.js": "ade5af5fe265e44070bb32eb58c2aa0d70939790c229bdd48ff9d392b881f22d",
+      "hud-artwork-option.js": "cce6edd879f94be8516b2b2e0c6b6ea55979ee5f0d941a36cf68c1ae0751548a",
+      "dom-cache.js": "8f37aded5b30d5b93b996d05e688a51b4b046b74b4dd54b536e25a0c48ccae4b",
+      "art-cache.js": "7ba8fe98fe983aa89cf02665e7de0ac0d5cce709182cfc535c488a11c2149acc",
+      "flasks-core.js": "bf35af86ccbe7bd01097a9a0ad6949aaa338edae0b5dc3b73af3dc9068f30738",
+      "hud-core.js": "62eef01e326e43207bcd28705c6d225e43d8501fb855f2d27a229b526cea581c",
+      "navigation-core.js": "7d97bcac33372e93b280a8f3c5f8e266c82509b601deaf2fe719f3bcc083c154",
+      "extra-potions-core.js": "0667ecc3cd77f184b995d63b0e33088a021158c5e6d109df904bb605f7205826",
+      "input-prompts.js": "bfd5021e746bf0f4072f0cefb3a9d15883ac074c9548cab8093581cee4d7443e",
+      "navigation.js": "88807fa31bc0d48944289dee3b848bc445b2d83cad6536b2188b29b49ff9529c",
+      "pickups.js": "87eb98576519321b632d6a9e636bd81a402db30158b3670a0949ff2d4ca39801",
+      "hud-design.js": "d15be2605690d2eaadb6dcecaf06ecdedde859a6627f759aef2bfcb11e9ee647",
+      "hud.js": "98ce4dcd22f464c6da122d68033f1f4de3e076f4bdcf6b71e411797f918578f7"
+    },
+    "rack_validation": {
+      "report": "work/preview/qa19/rack_qa.json",
+      "report_sha256": "de8a9a520d4456022589deaf57e8c50ff3ce77253d5bcf0fa6cd36e868f35947",
+      "scope": "Focused decorative rack containment, visibility and selector pass only.",
+      "checks_passed": 9,
+      "checks_failed": 0,
+      "errors": [],
+      "failed_requests": [],
+      "exact_changed_frontend_hashes_match": true,
+      "all_18_packaged_runtime_hashes_match": true,
+      "visual_review": {
+        "status": "pass",
+        "reviewed": [
+          "HUD_rack_bars.png",
+          "HUD_rack_orb.png",
+          "HUD_rack_selected.png"
+        ],
+        "observations": [
+          "The three compartment rack is fully inside the preview in both layouts; bottles, numeric counts and name plaques remain contained.",
+          "The short orb join meets the outer dark stamina rim and stays behind its sharp outline.",
+          "The selected Stamina compartment has a visible green glow; the three bottle positions do not move.",
+          "The original round socket paintings are hidden, leaving one joined rack."
+        ],
+        "remaining_issues": []
+      },
+      "preceding_full_browser_checks": 22,
+      "preceding_full_browser_checks_all_passed": true,
+      "report_provenance_note": "Digest refreshed after the final inherited font-variant annotation; tested preview and source hashes are unchanged."
+    }
+  },
+  "artwork": {
+    "dragon": {
+      "asset": "hud-character-dragon.png",
+      "material": "carved unpainted ivory-grey marble",
+      "bytes": 2656541,
+      "sha256": "0883019ab65c63f293b2a620edb1ba96c838c1c75fd395b326f5f0a20243f8be",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alpha_preserved": true,
+      "transparent_fraction": 0.4509
+    },
+    "paladin": {
+      "asset": "hud-character-paladin.png",
+      "material": "carved unpainted ivory-grey marble",
+      "bytes": 2555841,
+      "sha256": "9eedfd41d4ed381a7e76865e1021e9f6670aa27e706ea5b760539a972c022ee5",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alpha_preserved": true,
+      "transparent_fraction": 0.4561
+    },
+    "kawa": {
+      "asset": "hud-character-kawa.png",
+      "material": "carved unpainted ivory-grey marble",
+      "bytes": 2992110,
+      "sha256": "6acabb3989f144467aeeb7b0f527932294c78ad4d6723c5be31e87205d3cc4c6",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alpha_preserved": true,
+      "transparent_fraction": 0.3475
+    }
+  },
+  "fomod": {
+    "validation_commands": [
+      {
+        "command": "python work/kit/build-tools/make_fomod.py",
+        "result": "Generated 2 XML files and 5 independent one-field option scripts."
+      },
+      {
+        "command": "python -m py_compile work/kit/build-tools/make_fomod.py work/kit/build-tools/validate_package.py",
+        "passed": true
+      },
+      {
+        "command": "python work/kit/tests/fomod.test.py",
+        "passed": true,
+        "tests": 9
+      },
+      {
+        "command": "node work/kit/tests/fomod.test.cjs",
+        "passed": true,
+        "tests": 9
+      },
+      {
+        "command": "python work/kit/build-tools/validate_package.py",
+        "passed": true,
+        "installation_combinations": 6
+      },
+      {
+        "command": "Inline Python comparison against the saved Fix18 ZIP",
+        "passed": true,
+        "checks": {
+          "build-tools/Build-Storage.ps1": true,
+          "build-tools/Prepare-VanillaFonts.ps1": true,
+          "native_tools_caches_pins_builds_exports_and_regression_gates": true,
+          "archive_creation_and_atomic_publication": true,
+          "error_cleanup_and_environment_restoration": true,
+          "native_export_parser_and_run_exit_checks": true,
+          "BUILD-AIO.bat_flow_and_CRLF": true,
+          "RUN-ME.bat_flow_and_CRLF": true,
+          "all_fix18_components_required_in_same_order": true,
+          "all_fix18_required_files_retained": true
+        }
+      }
+    ],
+    "validated_source_sha256": {
+      "Build-AIO.ps1": "6e22b0713e84ec0730a2731eff1e232cb372a9b802f6d2b8026fa98b6c89c3a7",
+      "BUILD-AIO.bat": "b161640609302be1b8027d6b46beb2faf10e5155c9defd7cd9df75fa9799e0ae",
+      "RUN-ME.bat": "11b148c366ef5e9110fe40255838bf477588862642dc1950d937305b0b41f13c",
+      "START-HERE.txt": "39c13aaee3afe28fe2bf20ea2a6a0b18d15a870ea6016db8697177c5bc59aea0",
+      "build-tools/FixedPackage.json": "d0d584febdec4841038691f0913204ed9edd2044b3f1d6f51857585b9f679905",
+      "build-tools/Stage-FixedPackage.ps1": "00f1c676bcbef0e148b017765cff7b15ea13d109330bf5343527ec9d05d56408",
+      "build-tools/make_fomod.py": "e9847a13312467b688eb33224c795c5f31188626598baa9a44cf50f9b22503c5",
+      "build-tools/validate_package.py": "581606fc5414b4dad4b0a4c7148b524405626c510bb1105b72e2b4a26c39be01",
+      "tests/fomod.test.py": "32c55a866083691589a5a3791a680310180e399bd960f85cb2d7f12ff4f6be3b",
+      "tests/fomod.test.cjs": "08c209662ed6b0fbb5d5590a69cf3e73572a470d73b9955153b0b5997e74a304",
+      "installer/fomod/ModuleConfig.xml": "430eb63efc1b7b9692219de56a8a237a4c6f9a0e839b2fe5b82bc4b32a43ca2e",
+      "installer/fomod/info.xml": "172ae1ddabd1a182d51358185ed9b3947fa2651544230a37831ff082dc90aa40",
+      "installer/options/character-dragon/PrismaUI/views/OuroborosHUD/hud-artwork-option.js": "cce6edd879f94be8516b2b2e0c6b6ea55979ee5f0d941a36cf68c1ae0751548a",
+      "installer/options/character-kawa/PrismaUI/views/OuroborosHUD/hud-artwork-option.js": "4eadb858aa8a57e9f127ebb0da5d47fd672c07ad82f6cf3aa19ed018aebe2771",
+      "installer/options/character-paladin/PrismaUI/views/OuroborosHUD/hud-artwork-option.js": "41bf349f75f89201ba598881c3a5d426be2835ad79cd7754bf7fcae3e34bf9ee",
+      "installer/options/layout-bars/PrismaUI/views/OuroborosHUD/hud-layout-option.js": "ade5af5fe265e44070bb32eb58c2aa0d70939790c229bdd48ff9d392b881f22d",
+      "installer/options/layout-orb/PrismaUI/views/OuroborosHUD/hud-layout-option.js": "ffe30cbb5e27a188860ed098306d11fb8e4bb02e5312b7073d97e4b445eb497d",
+      "docs/TEST-IN-GAME.txt": "7d76305022dc73fe37178c9d2c9e06fb58cace61a0aab0089ccb457f06b2b735",
+      "runtime/00-Documentation/Docs/OuroborosUI/START-HERE.txt": "39c13aaee3afe28fe2bf20ea2a6a0b18d15a870ea6016db8697177c5bc59aea0",
+      "runtime/00-Documentation/Docs/OuroborosUI/TEST-IN-GAME.txt": "7d76305022dc73fe37178c9d2c9e06fb58cace61a0aab0089ccb457f06b2b735"
+    },
+    "two_independent_select_exactly_one_pages": true,
+    "default": {
+      "layout": "bars",
+      "character": "dragon"
+    },
+    "all_prior_components_mandatory": true,
+    "compiled_DLL_provenance_guard_retained": true,
+    "no_Python_prerequisite_for_Windows_build": true
+  },
+  "preservation": {
+    "baseline": "Ouroboros_UI_Native_Build_Kit_UI_Fix_18.zip",
+    "baseline_sha256": "6cafc771fb27a8ca15a39135f2a1b7e1ddb753efd05d0b718f42deebd828ed63",
+    "all_prior_kit_files_retained": true,
+    "retained_file_count": 525,
+    "retained_files_changed": [
+      "BUILD-AIO.bat",
+      "Build-AIO.ps1",
+      "RUN-ME.bat",
+      "START-HERE.txt",
+      "build-tools/FixedPackage.json",
+      "build-tools/Stage-FixedPackage.ps1",
+      "build-tools/make_fomod.py",
+      "build-tools/validate_package.py",
+      "docs/CHANGELOG.txt",
+      "docs/FIXED-PACKAGE-VALIDATION.json",
+      "docs/TEST-IN-GAME.txt",
+      "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/art-cache.js",
+      "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/hud.js",
+      "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/index.html",
+      "native/OuroborosHUD/src/main.cpp",
+      "native/OuroborosHUD/tests/hud-integration.test.cjs",
+      "native/OuroborosHUD/tests/input-prompts.test.cjs",
+      "native/OuroborosHUD/tests/wheel-visibility.test.cjs",
+      "runtime/00-Documentation/Docs/OuroborosUI/CHANGELOG.txt",
+      "runtime/00-Documentation/Docs/OuroborosUI/START-HERE.txt",
+      "runtime/00-Documentation/Docs/OuroborosUI/TEST-IN-GAME.txt",
+      "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/art-cache.js",
+      "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/hud.js",
+      "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/index.html"
+    ],
+    "native_inventory_and_dialogue_files_byte_identical": 109,
+    "runtime_SWFs_byte_identical": 23,
+    "runtime_changes_limited_to_HUD_and_documentation": true,
+    "menu_theme_AS2_byte_identical": true,
+    "build_storage_and_game_font_extraction_helpers_byte_identical": true,
+    "Fix18_XP_grid_and_inventory_behavior_retained": true,
+    "independent_peer_report": {
+      "version": "UI Fix 19",
+      "captured_utc": "2026-10-19T10:26:18.930645+00:00",
+      "scope": "Read-only preservation audit. HUD frontend/art and documentation may receive authorized final presentation edits; protected groups below are compared against the immutable Fix18 ZIP.",
+      "baseline_archive": "output/Ouroboros_UI_Native_Build_Kit_UI_Fix_18.zip",
+      "baseline_archive_sha256": "6cafc771fb27a8ca15a39135f2a1b7e1ddb753efd05d0b718f42deebd828ed63",
+      "entry_retention": {
+        "baseline_files": 525,
+        "retained": 525,
+        "byte_identical": 501,
+        "authorized_changed": 24,
+        "missing": [],
+        "persistent_added_files": 28
+      },
+      "protected_groups": {
+        "native_GridInventory": {
+          "baseline_files": 103,
+          "current_files": 103,
+          "byte_identical_files": 103,
+          "missing": [],
+          "changed": [],
+          "added": [],
+          "baseline_manifest_sha256": "7e59029fc8fae3b8b83f7ac3a314037e5454a3507873e9e3a932ce42729cb0cc",
+          "current_manifest_sha256": "7e59029fc8fae3b8b83f7ac3a314037e5454a3507873e9e3a932ce42729cb0cc"
+        },
+        "native_OuroborosDialogue": {
+          "baseline_files": 6,
+          "current_files": 6,
+          "byte_identical_files": 6,
+          "missing": [],
+          "changed": [],
+          "added": [],
+          "baseline_manifest_sha256": "b26e5c7a540d24bd9c26211d36c7552d2502def3da4d1cb818fc9751fd5a8bf9",
+          "current_manifest_sha256": "b26e5c7a540d24bd9c26211d36c7552d2502def3da4d1cb818fc9751fd5a8bf9"
+        },
+        "runtime_SWFs": {
+          "baseline_files": 23,
+          "current_files": 23,
+          "byte_identical_files": 23,
+          "missing": [],
+          "changed": [],
+          "added": [],
+          "baseline_manifest_sha256": "7923b6febeab3ec8a0e81191ba0fe85bbad0d1b0fee1f9a488b68a69c863fe8b",
+          "current_manifest_sha256": "7923b6febeab3ec8a0e81191ba0fe85bbad0d1b0fee1f9a488b68a69c863fe8b"
+        },
+        "runtime_outside_HUD_frontend_and_documentation": {
+          "baseline_files": 143,
+          "current_files": 143,
+          "byte_identical_files": 143,
+          "missing": [],
+          "changed": [],
+          "added": [],
+          "baseline_manifest_sha256": "6ab25d623701bfcf5b438c24e62e7c7f7e62735b5442081931c70d88f692b4fd",
+          "current_manifest_sha256": "6ab25d623701bfcf5b438c24e62e7c7f7e62735b5442081931c70d88f692b4fd"
+        },
+        "native_HUD_other_production_files": {
+          "baseline_files": 22,
+          "current_files": 22,
+          "byte_identical_files": 22,
+          "missing": [],
+          "changed": [],
+          "added": [],
+          "baseline_manifest_sha256": "12fd06ecd89b75b8510bc653724d38d68d8983f2d22459b54ea5d2a81c1124f4",
+          "current_manifest_sha256": "12fd06ecd89b75b8510bc653724d38d68d8983f2d22459b54ea5d2a81c1124f4"
+        }
+      },
+      "storage_and_font_helpers": {
+        "build-tools/Build-Storage.ps1": {
+          "byte_identical": true,
+          "baseline_sha256": "b034421dda6e1aa1ed7fe9fa1bb2cdd0fc49912cec95a07642aa77832d204c2d",
+          "current_sha256": "b034421dda6e1aa1ed7fe9fa1bb2cdd0fc49912cec95a07642aa77832d204c2d"
+        },
+        "build-tools/Prepare-VanillaFonts.ps1": {
+          "byte_identical": true,
+          "baseline_sha256": "4e4c92ae5261c20c3ab7aceaede21f9bfe437ac03444da371e6ff1e8d92b1bb8",
+          "current_sha256": "4e4c92ae5261c20c3ab7aceaede21f9bfe437ac03444da371e6ff1e8d92b1bb8"
+        }
+      },
+      "native_HUD_health_bridge": {
+        "baseline_sha256": "42c2351b31b9f92964c5aa06d3f4dbacbf522a60c3ce4b9014200c160908d7c2",
+        "current_sha256": "3cf4435008ca31e83cb2261adfe77c55b093a93c830c017e22fed9c42d61dcfd",
+        "exactly_three_reviewed_additions": true,
+        "reverse_only_additions_byte_identical": true,
+        "new_actor_reads": false
+      },
+      "authorized_differences": [
+        {
+          "kind": "changed",
+          "path": "BUILD-AIO.bat",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": "07bc96d4b39093bec48a580c5a61302ba1c5ef49ad468be0e9f11ffbf030fa35",
+          "current_sha256": "b161640609302be1b8027d6b46beb2faf10e5155c9defd7cd9df75fa9799e0ae"
+        },
+        {
+          "kind": "changed",
+          "path": "Build-AIO.ps1",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": "7104ba450f03685e76841d96b0ce4fdc767ccc25dd1d4ad364f64102d9d1a5cd",
+          "current_sha256": "6e22b0713e84ec0730a2731eff1e232cb372a9b802f6d2b8026fa98b6c89c3a7"
+        },
+        {
+          "kind": "changed",
+          "path": "RUN-ME.bat",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": "84f71364e34a0fd7873fa14b992ec801c64c1459823259aea160539b386fdf01",
+          "current_sha256": "11b148c366ef5e9110fe40255838bf477588862642dc1950d937305b0b41f13c"
+        },
+        {
+          "kind": "changed",
+          "path": "START-HERE.txt",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": "d981ea8e502f311c439fba30b441f32f10def57d7358eae214a059cb3b720674",
+          "current_sha256": "39c13aaee3afe28fe2bf20ea2a6a0b18d15a870ea6016db8697177c5bc59aea0"
+        },
+        {
+          "kind": "changed",
+          "path": "build-tools/FixedPackage.json",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": "886c2886606078f4e587f532910f916c568c54ddc91e62dc24bd268f13b21b0e",
+          "current_sha256": "d0d584febdec4841038691f0913204ed9edd2044b3f1d6f51857585b9f679905"
+        },
+        {
+          "kind": "changed",
+          "path": "build-tools/Stage-FixedPackage.ps1",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": "ef44a3d5be9921376c7c01e733b621c5c234ebe7542c2dd95304950f1310be30",
+          "current_sha256": "00f1c676bcbef0e148b017765cff7b15ea13d109330bf5343527ec9d05d56408"
+        },
+        {
+          "kind": "changed",
+          "path": "build-tools/make_fomod.py",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": "700cb8acf92af5500b8a3bd45cf872d5d1d6da185c3f2c83d500a9b128ef025d",
+          "current_sha256": "e9847a13312467b688eb33224c795c5f31188626598baa9a44cf50f9b22503c5"
+        },
+        {
+          "kind": "changed",
+          "path": "build-tools/validate_package.py",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": "a28af97b2021abe10c1671c26aa8c03f078650583715539f5dfb5f093eaf4b5d",
+          "current_sha256": "581606fc5414b4dad4b0a4c7148b524405626c510bb1105b72e2b4a26c39be01"
+        },
+        {
+          "kind": "changed",
+          "path": "docs/CHANGELOG.txt",
+          "category": "documentation",
+          "baseline_sha256": "d6d901323a2bbd6b2fda9bcb55bff29bd1162210ffe5db72be9ba538cce9af6a",
+          "current_sha256": "b4a4b393eb7e1f48553cb477b0857db78fea5bc7e1e1bdc1220c792439aca6ce"
+        },
+        {
+          "kind": "changed",
+          "path": "docs/FIXED-PACKAGE-VALIDATION.json",
+          "category": "documentation",
+          "baseline_sha256": "0ef7f16a5af583b21f94d402e821e4a3f3a088b463036df6889603326d907724",
+          "current_sha256": "99048bf09cab2c4ce6ae94aa9b3cd0b99acd15d1a3a7def17dd2a82ed867ff0b"
+        },
+        {
+          "kind": "changed",
+          "path": "docs/TEST-IN-GAME.txt",
+          "category": "documentation",
+          "baseline_sha256": "8f0bd0b5747f113a40a4f12bc702bfff8529cf48aa520c4036abee477e5b7e65",
+          "current_sha256": "7d76305022dc73fe37178c9d2c9e06fb58cace61a0aab0089ccb457f06b2b735"
+        },
+        {
+          "kind": "changed",
+          "path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/art-cache.js",
+          "category": "HUD frontend/art",
+          "baseline_sha256": "e5425b4063546760b410e287639b1c3ff0c8d8d56f293fc58611a9bf9d476e8e",
+          "current_sha256": "7ba8fe98fe983aa89cf02665e7de0ac0d5cce709182cfc535c488a11c2149acc"
+        },
+        {
+          "kind": "changed",
+          "path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/hud.js",
+          "category": "HUD frontend/art",
+          "baseline_sha256": "b4bd47727552f10e3e566f8956d41ec8e61ef2dc23311ad849536b26e8740f33",
+          "current_sha256": "98ce4dcd22f464c6da122d68033f1f4de3e076f4bdcf6b71e411797f918578f7"
+        },
+        {
+          "kind": "changed",
+          "path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/index.html",
+          "category": "HUD frontend/art",
+          "baseline_sha256": "4774ffaccd64f05f9837da000326c203584cf88f2175f542d85e80907816f9c3",
+          "current_sha256": "5e78fe22fb5ca4e487e0d7b36759ee24cafdd8d02bd34b3b856c8f78a59468ff"
+        },
+        {
+          "kind": "changed",
+          "path": "native/OuroborosHUD/src/main.cpp",
+          "category": "three reviewed native display additions",
+          "baseline_sha256": "42c2351b31b9f92964c5aa06d3f4dbacbf522a60c3ce4b9014200c160908d7c2",
+          "current_sha256": "3cf4435008ca31e83cb2261adfe77c55b093a93c830c017e22fed9c42d61dcfd"
+        },
+        {
+          "kind": "changed",
+          "path": "native/OuroborosHUD/tests/hud-integration.test.cjs",
+          "category": "HUD presentation tests",
+          "baseline_sha256": "0fe9a1027220744921ef3c6c51a20c8559ad5ef7270b282ac0530d0f67da259e",
+          "current_sha256": "687254b25f04e31890b94a323f1f2d77b9eaf202058ba4caabfe5f1880daa243"
+        },
+        {
+          "kind": "changed",
+          "path": "native/OuroborosHUD/tests/input-prompts.test.cjs",
+          "category": "HUD presentation tests",
+          "baseline_sha256": "c8e31d7ad22a4d43f577338583782afec8ce662c4fe51f621b621efa74150340",
+          "current_sha256": "50009158dde8e72d1170e78b96ad25f28af4ea9bbf06cc090cbfc41a9aaa3073"
+        },
+        {
+          "kind": "changed",
+          "path": "native/OuroborosHUD/tests/wheel-visibility.test.cjs",
+          "category": "HUD presentation tests",
+          "baseline_sha256": "7019f49c720cb1b62a74fc5cdfbedb462eaeab6eaace1793a38a279f954afefc",
+          "current_sha256": "cbd92bc4c42f9eb158e14842c4bfef32a798d3988d48a86df4f37ec69425dff6"
+        },
+        {
+          "kind": "changed",
+          "path": "runtime/00-Documentation/Docs/OuroborosUI/CHANGELOG.txt",
+          "category": "documentation",
+          "baseline_sha256": "4c0c7ed1d3edbd2506690adff55a8593304efa71dfa72b1b5d7750ec3a11ec3b",
+          "current_sha256": "d344ecf4ba43e1469374af9ca5c32db04af8502ad6d83428b991983e0918d6ac"
+        },
+        {
+          "kind": "changed",
+          "path": "runtime/00-Documentation/Docs/OuroborosUI/START-HERE.txt",
+          "category": "documentation",
+          "baseline_sha256": "d981ea8e502f311c439fba30b441f32f10def57d7358eae214a059cb3b720674",
+          "current_sha256": "39c13aaee3afe28fe2bf20ea2a6a0b18d15a870ea6016db8697177c5bc59aea0"
+        },
+        {
+          "kind": "changed",
+          "path": "runtime/00-Documentation/Docs/OuroborosUI/TEST-IN-GAME.txt",
+          "category": "documentation",
+          "baseline_sha256": "8f0bd0b5747f113a40a4f12bc702bfff8529cf48aa520c4036abee477e5b7e65",
+          "current_sha256": "7d76305022dc73fe37178c9d2c9e06fb58cace61a0aab0089ccb457f06b2b735"
+        },
+        {
+          "kind": "changed",
+          "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/art-cache.js",
+          "category": "HUD frontend/art",
+          "baseline_sha256": "e5425b4063546760b410e287639b1c3ff0c8d8d56f293fc58611a9bf9d476e8e",
+          "current_sha256": "7ba8fe98fe983aa89cf02665e7de0ac0d5cce709182cfc535c488a11c2149acc"
+        },
+        {
+          "kind": "changed",
+          "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/hud.js",
+          "category": "HUD frontend/art",
+          "baseline_sha256": "b4bd47727552f10e3e566f8956d41ec8e61ef2dc23311ad849536b26e8740f33",
+          "current_sha256": "98ce4dcd22f464c6da122d68033f1f4de3e076f4bdcf6b71e411797f918578f7"
+        },
+        {
+          "kind": "changed",
+          "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/index.html",
+          "category": "HUD frontend/art",
+          "baseline_sha256": "4774ffaccd64f05f9837da000326c203584cf88f2175f542d85e80907816f9c3",
+          "current_sha256": "5e78fe22fb5ca4e487e0d7b36759ee24cafdd8d02bd34b3b856c8f78a59468ff"
+        },
+        {
+          "kind": "added",
+          "path": "authoring/HUD-FIX-19-ART-PROMPTS.json",
+          "category": "HUD artwork authoring record",
+          "baseline_sha256": null,
+          "current_sha256": "20bf2f77883793d1b4df53f396fc4dbd19307292d744f223c440e7e86b08faed"
+        },
+        {
+          "kind": "added",
+          "path": "docs/FIX-19-NOTES.txt",
+          "category": "documentation",
+          "baseline_sha256": null,
+          "current_sha256": "5b9feaf8942005bf61c5f08a7d3b77b2aff87c21867b082d1fb9c9c4918ecb7a"
+        },
+        {
+          "kind": "added",
+          "path": "installer/fomod/ModuleConfig.xml",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": null,
+          "current_sha256": "430eb63efc1b7b9692219de56a8a237a4c6f9a0e839b2fe5b82bc4b32a43ca2e"
+        },
+        {
+          "kind": "added",
+          "path": "installer/fomod/info.xml",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": null,
+          "current_sha256": "172ae1ddabd1a182d51358185ed9b3947fa2651544230a37831ff082dc90aa40"
+        },
+        {
+          "kind": "added",
+          "path": "installer/options/character-dragon/PrismaUI/views/OuroborosHUD/hud-artwork-option.js",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": null,
+          "current_sha256": "cce6edd879f94be8516b2b2e0c6b6ea55979ee5f0d941a36cf68c1ae0751548a"
+        },
+        {
+          "kind": "added",
+          "path": "installer/options/character-kawa/PrismaUI/views/OuroborosHUD/hud-artwork-option.js",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": null,
+          "current_sha256": "4eadb858aa8a57e9f127ebb0da5d47fd672c07ad82f6cf3aa19ed018aebe2771"
+        },
+        {
+          "kind": "added",
+          "path": "installer/options/character-paladin/PrismaUI/views/OuroborosHUD/hud-artwork-option.js",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": null,
+          "current_sha256": "41bf349f75f89201ba598881c3a5d426be2835ad79cd7754bf7fcae3e34bf9ee"
+        },
+        {
+          "kind": "added",
+          "path": "installer/options/layout-bars/PrismaUI/views/OuroborosHUD/hud-layout-option.js",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": null,
+          "current_sha256": "ade5af5fe265e44070bb32eb58c2aa0d70939790c229bdd48ff9d392b881f22d"
+        },
+        {
+          "kind": "added",
+          "path": "installer/options/layout-orb/PrismaUI/views/OuroborosHUD/hud-layout-option.js",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": null,
+          "current_sha256": "ffe30cbb5e27a188860ed098306d11fb8e4bb02e5312b7073d97e4b445eb497d"
+        },
+        {
+          "kind": "added",
+          "path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-character-dragon.png",
+          "category": "HUD frontend/art",
+          "baseline_sha256": null,
+          "current_sha256": "0883019ab65c63f293b2a620edb1ba96c838c1c75fd395b326f5f0a20243f8be"
+        },
+        {
+          "kind": "added",
+          "path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-character-kawa.png",
+          "category": "HUD frontend/art",
+          "baseline_sha256": null,
+          "current_sha256": "6acabb3989f144467aeeb7b0f527932294c78ad4d6723c5be31e87205d3cc4c6"
+        },
+        {
+          "kind": "added",
+          "path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-character-paladin.png",
+          "category": "HUD frontend/art",
+          "baseline_sha256": null,
+          "current_sha256": "9eedfd41d4ed381a7e76865e1021e9f6670aa27e706ea5b760539a972c022ee5"
+        },
+        {
+          "kind": "added",
+          "path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/hud-artwork-option.js",
+          "category": "HUD frontend/art",
+          "baseline_sha256": null,
+          "current_sha256": "cce6edd879f94be8516b2b2e0c6b6ea55979ee5f0d941a36cf68c1ae0751548a"
+        },
+        {
+          "kind": "added",
+          "path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/hud-design.css",
+          "category": "HUD frontend/art",
+          "baseline_sha256": null,
+          "current_sha256": "74c58d718c2b5a57f03e69f0b39fb3e7bb12694e4e479b9712a9a1470644f2a7"
+        },
+        {
+          "kind": "added",
+          "path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/hud-design.js",
+          "category": "HUD frontend/art",
+          "baseline_sha256": null,
+          "current_sha256": "d15be2605690d2eaadb6dcecaf06ecdedde859a6627f759aef2bfcb11e9ee647"
+        },
+        {
+          "kind": "added",
+          "path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/hud-layout-option.js",
+          "category": "HUD frontend/art",
+          "baseline_sha256": null,
+          "current_sha256": "ade5af5fe265e44070bb32eb58c2aa0d70939790c229bdd48ff9d392b881f22d"
+        },
+        {
+          "kind": "added",
+          "path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/hud-options.js",
+          "category": "HUD frontend/art",
+          "baseline_sha256": null,
+          "current_sha256": "5ae00e2b9e5d6d12c1e67e3757ccf4d56cce77e7f70ab70c5ff328386dcb52d9"
+        },
+        {
+          "kind": "added",
+          "path": "runtime/00-Documentation/Docs/OuroborosUI/FIX-19-NOTES.txt",
+          "category": "documentation",
+          "baseline_sha256": null,
+          "current_sha256": "5b9feaf8942005bf61c5f08a7d3b77b2aff87c21867b082d1fb9c9c4918ecb7a"
+        },
+        {
+          "kind": "added",
+          "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-character-dragon.png",
+          "category": "HUD frontend/art",
+          "baseline_sha256": null,
+          "current_sha256": "0883019ab65c63f293b2a620edb1ba96c838c1c75fd395b326f5f0a20243f8be"
+        },
+        {
+          "kind": "added",
+          "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-character-kawa.png",
+          "category": "HUD frontend/art",
+          "baseline_sha256": null,
+          "current_sha256": "6acabb3989f144467aeeb7b0f527932294c78ad4d6723c5be31e87205d3cc4c6"
+        },
+        {
+          "kind": "added",
+          "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-character-paladin.png",
+          "category": "HUD frontend/art",
+          "baseline_sha256": null,
+          "current_sha256": "9eedfd41d4ed381a7e76865e1021e9f6670aa27e706ea5b760539a972c022ee5"
+        },
+        {
+          "kind": "added",
+          "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/hud-artwork-option.js",
+          "category": "HUD frontend/art",
+          "baseline_sha256": null,
+          "current_sha256": "cce6edd879f94be8516b2b2e0c6b6ea55979ee5f0d941a36cf68c1ae0751548a"
+        },
+        {
+          "kind": "added",
+          "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/hud-design.css",
+          "category": "HUD frontend/art",
+          "baseline_sha256": null,
+          "current_sha256": "74c58d718c2b5a57f03e69f0b39fb3e7bb12694e4e479b9712a9a1470644f2a7"
+        },
+        {
+          "kind": "added",
+          "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/hud-design.js",
+          "category": "HUD frontend/art",
+          "baseline_sha256": null,
+          "current_sha256": "d15be2605690d2eaadb6dcecaf06ecdedde859a6627f759aef2bfcb11e9ee647"
+        },
+        {
+          "kind": "added",
+          "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/hud-layout-option.js",
+          "category": "HUD frontend/art",
+          "baseline_sha256": null,
+          "current_sha256": "ade5af5fe265e44070bb32eb58c2aa0d70939790c229bdd48ff9d392b881f22d"
+        },
+        {
+          "kind": "added",
+          "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/hud-options.js",
+          "category": "HUD frontend/art",
+          "baseline_sha256": null,
+          "current_sha256": "5ae00e2b9e5d6d12c1e67e3757ccf4d56cce77e7f70ab70c5ff328386dcb52d9"
+        },
+        {
+          "kind": "added",
+          "path": "tests/fomod.test.cjs",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": null,
+          "current_sha256": "08c209662ed6b0fbb5d5590a69cf3e73572a470d73b9955153b0b5997e74a304"
+        },
+        {
+          "kind": "added",
+          "path": "tests/fomod.test.py",
+          "category": "FOMOD/build packaging",
+          "baseline_sha256": null,
+          "current_sha256": "32c55a866083691589a5a3791a680310180e399bd960f85cb2d7f12ff4f6be3b"
+        }
+      ],
+      "runtime_change_scope_valid": true,
+      "excluded_transient_file_count": 10,
+      "unexpected_differences": [],
+      "passed": true,
+      "execution_limits": {
+        "windows_native_build": false,
+        "in_game_test": false,
+        "broad_regression_suite_rerun": false
+      },
+      "manifest_hash_format": "SHA-256 of sorted UTF-8 records: relative-path, NUL, file SHA-256 hex, newline."
+    }
+  },
+  "preview": {
+    "file": "Ouroboros_Fix_19_Preview.html",
+    "bytes": 85158847,
+    "sha256": "6dd15904fde07e6dc119830f7735429c1478655f2f0cd519e7440c99722a68b4",
+    "full_behavior_validation": {
+      "tested_preview_sha256": "670e8fc3a71dbfcf57d0c408a5727b68f991ae1d7fd9a1324cf0e943a79924fa",
+      "checks_passed": 22,
+      "checks": [
+        "fix18_outer_scenes_and_styles_unchanged",
+        "fix18_inventory_equipment_journal_xp_logic_unchanged",
+        "retained_art_dialogue_and_final_marble_sources",
+        "fix18_initial_inventory_and_xp_retained",
+        "fix18_sort_and_stamina_controls_retained",
+        "six_choices_and_explicit_sample_potion_controls",
+        "all_six_layouts_render_without_state_reset",
+        "marble_figure_left_overlaps_orb_rim",
+        "clock_geometry_unchanged_across_options",
+        "orb_live_fill_current_max_and_numeric_free_arcs",
+        "localized_glow_tracks_live_fill_and_hides_when_empty",
+        "decorative_liquid_and_arc_flows_follow_live_masks",
+        "used_glow_moves_across_three_fixed_potions",
+        "option_switch_retains_live_use_state",
+        "controller_prompts_and_ouroboros_font_retained",
+        "decorative_motion_pauses_with_game",
+        "decorative_motion_resumes_when_live",
+        "hidden_decorative_motion_stops",
+        "reduced_motion_preserves_static_live_readout",
+        "fixed_potions_keep_independent_gameplay_visibility",
+        "fix18_loading_xp_slider_still_updates_totals",
+        "browser_errors"
+      ],
+      "javascript_errors": [],
+      "failed_requests": [],
+      "visual_review": {
+        "status": "pass",
+        "reviewed": [
+          "HUD_preview_controls.png",
+          "HUD_bars_dragon.png",
+          "HUD_bars_paladin.png",
+          "HUD_bars_kawa.png",
+          "HUD_orb_dragon.png",
+          "HUD_orb_paladin.png",
+          "HUD_orb_kawa.png",
+          "HUD_orb_selected_controller.png"
+        ],
+        "observations": [
+          "All six choices render their original high-resolution marble art without filters.",
+          "Marble figures sit left and overlap the orb rim; bars and orb HP numbers are legible in Ouroboros.",
+          "Three fixed potions stay below bars or to the right of the orb; the last-used potion glow is visible.",
+          "Final localized arc glow preserves sharp frame edges and blue/green arcs carry no numbers.",
+          "New toolbar choices and sample drink controls wrap cleanly without clipping.",
+          "Compass and clock retain their independent lower-left geometry."
+        ]
+      },
+      "timing": "Before the final decorative rack-only change; behavior scripts are unchanged by that change."
+    },
+    "final_rack_validation": {
+      "source": "/workspace/scratch/210c95828d82/work/preview/Ouroboros_Fix_19_Preview.html",
+      "source_bytes": 85158847,
+      "source_sha256": "6dd15904fde07e6dc119830f7735429c1478655f2f0cd519e7440c99722a68b4",
+      "scope": "Focused decorative rack containment, visibility and selector pass only.",
+      "previous_full_qa": {
+        "path": "/workspace/scratch/210c95828d82/work/preview/qa19/pre_rack_preview_qa.json",
+        "source_sha256": "670e8fc3a71dbfcf57d0c408a5727b68f991ae1d7fd9a1324cf0e943a79924fa",
+        "checks": 22,
+        "all_passed": true
+      },
+      "frontend_sha256": {
+        "index.html": "5e78fe22fb5ca4e487e0d7b36759ee24cafdd8d02bd34b3b856c8f78a59468ff",
+        "hud.css": "b180c2d42a54b8ca8afa7f173fd24ff0efbd3c4c5e7cdaf22f19b5c2421c98d5",
+        "ouroboros-crimson.css": "e92ed16db162463759faffdcb566e93fe5fc048007d10a75cee52812f5109927",
+        "hud-design.css": "74c58d718c2b5a57f03e69f0b39fb3e7bb12694e4e479b9712a9a1470644f2a7",
+        "hud-options.js": "5ae00e2b9e5d6d12c1e67e3757ccf4d56cce77e7f70ab70c5ff328386dcb52d9",
+        "hud-layout-option.js": "ade5af5fe265e44070bb32eb58c2aa0d70939790c229bdd48ff9d392b881f22d",
+        "hud-artwork-option.js": "cce6edd879f94be8516b2b2e0c6b6ea55979ee5f0d941a36cf68c1ae0751548a",
+        "dom-cache.js": "8f37aded5b30d5b93b996d05e688a51b4b046b74b4dd54b536e25a0c48ccae4b",
+        "art-cache.js": "7ba8fe98fe983aa89cf02665e7de0ac0d5cce709182cfc535c488a11c2149acc",
+        "flasks-core.js": "bf35af86ccbe7bd01097a9a0ad6949aaa338edae0b5dc3b73af3dc9068f30738",
+        "hud-core.js": "62eef01e326e43207bcd28705c6d225e43d8501fb855f2d27a229b526cea581c",
+        "navigation-core.js": "7d97bcac33372e93b280a8f3c5f8e266c82509b601deaf2fe719f3bcc083c154",
+        "extra-potions-core.js": "0667ecc3cd77f184b995d63b0e33088a021158c5e6d109df904bb605f7205826",
+        "input-prompts.js": "bfd5021e746bf0f4072f0cefb3a9d15883ac074c9548cab8093581cee4d7443e",
+        "navigation.js": "88807fa31bc0d48944289dee3b848bc445b2d83cad6536b2188b29b49ff9529c",
+        "pickups.js": "87eb98576519321b632d6a9e636bd81a402db30158b3670a0949ff2d4ca39801",
+        "hud-design.js": "d15be2605690d2eaadb6dcecaf06ecdedde859a6627f759aef2bfcb11e9ee647",
+        "hud.js": "98ce4dcd22f464c6da122d68033f1f4de3e076f4bdcf6b71e411797f918578f7"
+      },
+      "checks": {
+        "only_final_hud_rack_markup_and_styles_changed": {
+          "pass": true,
+          "details": {
+            "previous_source_sha256": "670e8fc3a71dbfcf57d0c408a5727b68f991ae1d7fd9a1324cf0e943a79924fa",
+            "assetChanges": [],
+            "changed_css": [
+              "hud-design.css"
+            ],
+            "scripts_changed": []
+          }
+        },
+        "final_embedded_frontend_matches_staged_sources": {
+          "pass": true,
+          "details": {
+            "mismatches": [],
+            "files": 18,
+            "source_variant": "packaged runtime/41-Ouroboros-HUD; see hud_css_provenance for the inherited native/mod CSS difference"
+          }
+        },
+        "three_compartments_contain_bottles_counts_and_labels": {
+          "pass": true,
+          "details": [
+            {
+              "layout": "bars",
+              "selected": -1,
+              "viewport": {
+                "w": 1280,
+                "h": 720
+              },
+              "rack": {
+                "rect": {
+                  "x": 114.73333740234375,
+                  "y": 182.85333251953125,
+                  "w": 168.48001098632812,
+                  "h": 65.16001892089844,
+                  "right": 283.2133483886719,
+                  "bottom": 248.0133514404297
+                },
+                "body": {
+                  "x": 121.57333374023438,
+                  "y": 185.01333618164062,
+                  "w": 157.68002319335938,
+                  "h": 61.55999755859375,
+                  "right": 279.25335693359375,
+                  "bottom": 246.57333374023438
+                },
+                "compartments": 3,
+                "parent": "stage",
+                "hidden": false,
+                "z": "0"
+              },
+              "corner": {
+                "hidden": false,
+                "z": "7"
+              },
+              "flasksZ": "6",
+              "joins": [
+                {
+                  "display": "none",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 0,
+                    "h": 0,
+                    "right": 0,
+                    "bottom": 0
+                  }
+                },
+                {
+                  "display": "none",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 0,
+                    "h": 0,
+                    "right": 0,
+                    "bottom": 0
+                  }
+                }
+              ],
+              "selector": {
+                "hidden": true,
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0,
+                  "right": 0,
+                  "bottom": 0
+                },
+                "transform": "none",
+                "z": "8",
+                "shadow": "rgba(198, 100, 107, 0.45) 0px 0px 18px 4px, rgba(198, 100, 107, 0.25) 0px 0px 13px 2px inset"
+              },
+              "flasks": [
+                {
+                  "type": 0,
+                  "rect": {
+                    "x": 127.33333587646484,
+                    "y": 189.33334350585938,
+                    "w": 38.160011291503906,
+                    "h": 38.15998840332031,
+                    "right": 165.49334716796875,
+                    "bottom": 227.4933319091797
+                  },
+                  "left": "",
+                  "top": "",
+                  "transform": "none",
+                  "socket": "hidden",
+                  "bottle": {
+                    "x": 135.2533416748047,
+                    "y": 191.1333465576172,
+                    "w": 22.319992065429688,
+                    "h": 33.47999572753906,
+                    "right": 157.57333374023438,
+                    "bottom": 224.61334228515625
+                  },
+                  "count": {
+                    "text": "3",
+                    "rect": {
+                      "x": 136.33334350585938,
+                      "y": 221.19334411621094,
+                      "w": 20.160003662109375,
+                      "h": 11.699996948242188,
+                      "right": 156.49334716796875,
+                      "bottom": 232.89334106445312
+                    }
+                  },
+                  "label": {
+                    "text": "Health",
+                    "rect": {
+                      "x": 124.81333923339844,
+                      "y": 235.77334594726562,
+                      "w": 43.19999694824219,
+                      "h": 7.658416748046875,
+                      "right": 168.01333618164062,
+                      "bottom": 243.4317626953125
+                    }
+                  },
+                  "images": true
+                },
+                {
+                  "type": 2,
+                  "rect": {
+                    "x": 181.33334350585938,
+                    "y": 189.33334350585938,
+                    "w": 38.15998840332031,
+                    "h": 38.15998840332031,
+                    "right": 219.4933319091797,
+                    "bottom": 227.4933319091797
+                  },
+                  "left": "",
+                  "top": "",
+                  "transform": "none",
+                  "socket": "hidden",
+                  "bottle": {
+                    "x": 189.2533416748047,
+                    "y": 191.1333465576172,
+                    "w": 22.32000732421875,
+                    "h": 33.47999572753906,
+                    "right": 211.57334899902344,
+                    "bottom": 224.61334228515625
+                  },
+                  "count": {
+                    "text": "3",
+                    "rect": {
+                      "x": 190.33334350585938,
+                      "y": 221.19334411621094,
+                      "w": 20.159988403320312,
+                      "h": 11.699996948242188,
+                      "right": 210.4933319091797,
+                      "bottom": 232.89334106445312
+                    }
+                  },
+                  "label": {
+                    "text": "Magicka",
+                    "rect": {
+                      "x": 178.81333923339844,
+                      "y": 235.77334594726562,
+                      "w": 43.20001220703125,
+                      "h": 7.658416748046875,
+                      "right": 222.0133514404297,
+                      "bottom": 243.4317626953125
+                    }
+                  },
+                  "images": true
+                },
+                {
+                  "type": 1,
+                  "rect": {
+                    "x": 235.33334350585938,
+                    "y": 189.33334350585938,
+                    "w": 38.160003662109375,
+                    "h": 38.15998840332031,
+                    "right": 273.49334716796875,
+                    "bottom": 227.4933319091797
+                  },
+                  "left": "",
+                  "top": "",
+                  "transform": "none",
+                  "socket": "hidden",
+                  "bottle": {
+                    "x": 243.2533416748047,
+                    "y": 191.1333465576172,
+                    "w": 22.320022583007812,
+                    "h": 33.47999572753906,
+                    "right": 265.5733642578125,
+                    "bottom": 224.61334228515625
+                  },
+                  "count": {
+                    "text": "3",
+                    "rect": {
+                      "x": 244.33334350585938,
+                      "y": 221.19334411621094,
+                      "w": 20.160003662109375,
+                      "h": 11.699996948242188,
+                      "right": 264.49334716796875,
+                      "bottom": 232.89334106445312
+                    }
+                  },
+                  "label": {
+                    "text": "Stamina",
+                    "rect": {
+                      "x": 232.81333923339844,
+                      "y": 235.77334594726562,
+                      "w": 43.20002746582031,
+                      "h": 7.658416748046875,
+                      "right": 276.01336669921875,
+                      "bottom": 243.4317626953125
+                    }
+                  },
+                  "images": true
+                }
+              ],
+              "health": "172/200"
+            },
+            {
+              "layout": "orb",
+              "selected": -1,
+              "viewport": {
+                "w": 1280,
+                "h": 720
+              },
+              "rack": {
+                "rect": {
+                  "x": 214.2166748046875,
+                  "y": 68.79000091552734,
+                  "w": 141.96002197265625,
+                  "h": 54.903343200683594,
+                  "right": 356.17669677734375,
+                  "bottom": 123.69334411621094
+                },
+                "body": {
+                  "x": 219.98001098632812,
+                  "y": 70.61000061035156,
+                  "w": 132.86001586914062,
+                  "h": 51.87000274658203,
+                  "right": 352.84002685546875,
+                  "bottom": 122.4800033569336
+                },
+                "compartments": 3,
+                "parent": "stage",
+                "hidden": false,
+                "z": "0"
+              },
+              "corner": {
+                "hidden": false,
+                "z": "7"
+              },
+              "flasksZ": "6",
+              "joins": [
+                {
+                  "display": "block",
+                  "rect": {
+                    "x": 216.64334106445312,
+                    "y": 92.75334167480469,
+                    "w": 4.2466583251953125,
+                    "h": 6.824989318847656,
+                    "right": 220.88999938964844,
+                    "bottom": 99.57833099365234
+                  }
+                },
+                {
+                  "display": "block",
+                  "rect": {
+                    "x": 217.09832763671875,
+                    "y": 93.663330078125,
+                    "w": 2.730010986328125,
+                    "h": 4.85333251953125,
+                    "right": 219.82833862304688,
+                    "bottom": 98.51666259765625
+                  }
+                }
+              ],
+              "selector": {
+                "hidden": true,
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0,
+                  "right": 0,
+                  "bottom": 0
+                },
+                "transform": "none",
+                "z": "8",
+                "shadow": "rgba(198, 100, 107, 0.45) 0px 0px 18px 4px, rgba(198, 100, 107, 0.25) 0px 0px 13px 2px inset"
+              },
+              "flasks": [
+                {
+                  "type": 0,
+                  "rect": {
+                    "x": 224.83334350585938,
+                    "y": 74.25,
+                    "w": 32.153350830078125,
+                    "h": 32.15333557128906,
+                    "right": 256.9866943359375,
+                    "bottom": 106.40333557128906
+                  },
+                  "left": "",
+                  "top": "",
+                  "transform": "none",
+                  "socket": "hidden",
+                  "bottle": {
+                    "x": 231.50668334960938,
+                    "y": 75.76667022705078,
+                    "w": 18.806655883789062,
+                    "h": 28.209999084472656,
+                    "right": 250.31333923339844,
+                    "bottom": 103.97666931152344
+                  },
+                  "count": {
+                    "text": "3",
+                    "rect": {
+                      "x": 232.4166717529297,
+                      "y": 101.09500122070312,
+                      "w": 16.986679077148438,
+                      "h": 9.858329772949219,
+                      "right": 249.40335083007812,
+                      "bottom": 110.95333099365234
+                    }
+                  },
+                  "label": {
+                    "text": "Health",
+                    "rect": {
+                      "x": 222.7100067138672,
+                      "y": 113.3800048828125,
+                      "w": 36.40000915527344,
+                      "h": 6.45294189453125,
+                      "right": 259.1100158691406,
+                      "bottom": 119.83294677734375
+                    }
+                  },
+                  "images": true
+                },
+                {
+                  "type": 2,
+                  "rect": {
+                    "x": 270.3333435058594,
+                    "y": 74.25,
+                    "w": 32.153350830078125,
+                    "h": 32.15333557128906,
+                    "right": 302.4866943359375,
+                    "bottom": 106.40333557128906
+                  },
+                  "left": "",
+                  "top": "",
+                  "transform": "none",
+                  "socket": "hidden",
+                  "bottle": {
+                    "x": 277.0066833496094,
+                    "y": 75.76667022705078,
+                    "w": 18.806671142578125,
+                    "h": 28.209999084472656,
+                    "right": 295.8133544921875,
+                    "bottom": 103.97666931152344
+                  },
+                  "count": {
+                    "text": "3",
+                    "rect": {
+                      "x": 277.91668701171875,
+                      "y": 101.09500122070312,
+                      "w": 16.986663818359375,
+                      "h": 9.858329772949219,
+                      "right": 294.9033508300781,
+                      "bottom": 110.95333099365234
+                    }
+                  },
+                  "label": {
+                    "text": "Magicka",
+                    "rect": {
+                      "x": 268.21002197265625,
+                      "y": 113.3800048828125,
+                      "w": 36.399993896484375,
+                      "h": 6.45294189453125,
+                      "right": 304.6100158691406,
+                      "bottom": 119.83294677734375
+                    }
+                  },
+                  "images": true
+                },
+                {
+                  "type": 1,
+                  "rect": {
+                    "x": 315.8333435058594,
+                    "y": 74.25,
+                    "w": 32.1533203125,
+                    "h": 32.15333557128906,
+                    "right": 347.9866638183594,
+                    "bottom": 106.40333557128906
+                  },
+                  "left": "",
+                  "top": "",
+                  "transform": "none",
+                  "socket": "hidden",
+                  "bottle": {
+                    "x": 322.5066833496094,
+                    "y": 75.76667022705078,
+                    "w": 18.806671142578125,
+                    "h": 28.209999084472656,
+                    "right": 341.3133544921875,
+                    "bottom": 103.97666931152344
+                  },
+                  "count": {
+                    "text": "3",
+                    "rect": {
+                      "x": 323.41668701171875,
+                      "y": 101.09500122070312,
+                      "w": 16.986663818359375,
+                      "h": 9.858329772949219,
+                      "right": 340.4033508300781,
+                      "bottom": 110.95333099365234
+                    }
+                  },
+                  "label": {
+                    "text": "Stamina",
+                    "rect": {
+                      "x": 313.71002197265625,
+                      "y": 113.3800048828125,
+                      "w": 36.4000244140625,
+                      "h": 6.45294189453125,
+                      "right": 350.11004638671875,
+                      "bottom": 119.83294677734375
+                    }
+                  },
+                  "images": true
+                }
+              ],
+              "health": "172/200"
+            }
+          ]
+        },
+        "rack_preserves_existing_potion_coordinates": {
+          "pass": true,
+          "details": [
+            {
+              "layout": "bars",
+              "flasks": [
+                {
+                  "type": 0,
+                  "rect": {
+                    "x": 127.33333587646484,
+                    "y": 189.33334350585938,
+                    "w": 38.160011291503906,
+                    "h": 38.15998840332031,
+                    "right": 165.49334716796875,
+                    "bottom": 227.4933319091797
+                  }
+                },
+                {
+                  "type": 2,
+                  "rect": {
+                    "x": 181.33334350585938,
+                    "y": 189.33334350585938,
+                    "w": 38.15998840332031,
+                    "h": 38.15998840332031,
+                    "right": 219.4933319091797,
+                    "bottom": 227.4933319091797
+                  }
+                },
+                {
+                  "type": 1,
+                  "rect": {
+                    "x": 235.33334350585938,
+                    "y": 189.33334350585938,
+                    "w": 38.160003662109375,
+                    "h": 38.15998840332031,
+                    "right": 273.49334716796875,
+                    "bottom": 227.4933319091797
+                  }
+                }
+              ]
+            },
+            {
+              "layout": "orb",
+              "flasks": [
+                {
+                  "type": 0,
+                  "rect": {
+                    "x": 224.83334350585938,
+                    "y": 74.25,
+                    "w": 32.153350830078125,
+                    "h": 32.15333557128906,
+                    "right": 256.9866943359375,
+                    "bottom": 106.40333557128906
+                  }
+                },
+                {
+                  "type": 2,
+                  "rect": {
+                    "x": 270.3333435058594,
+                    "y": 74.25,
+                    "w": 32.153350830078125,
+                    "h": 32.15333557128906,
+                    "right": 302.4866943359375,
+                    "bottom": 106.40333557128906
+                  }
+                },
+                {
+                  "type": 1,
+                  "rect": {
+                    "x": 315.8333435058594,
+                    "y": 74.25,
+                    "w": 32.1533203125,
+                    "h": 32.15333557128906,
+                    "right": 347.9866638183594,
+                    "bottom": 106.40333557128906
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "orb_join_visibility_and_sharp_rim_stacking": {
+          "pass": true,
+          "details": [
+            {
+              "layout": "bars",
+              "joins": [
+                {
+                  "display": "none",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 0,
+                    "h": 0,
+                    "right": 0,
+                    "bottom": 0
+                  }
+                },
+                {
+                  "display": "none",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 0,
+                    "h": 0,
+                    "right": 0,
+                    "bottom": 0
+                  }
+                }
+              ],
+              "corner": {
+                "hidden": false,
+                "z": "7"
+              },
+              "flasksZ": "6",
+              "selected": -1,
+              "selector": {
+                "hidden": true,
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0,
+                  "right": 0,
+                  "bottom": 0
+                },
+                "transform": "none",
+                "z": "8",
+                "shadow": "rgba(198, 100, 107, 0.45) 0px 0px 18px 4px, rgba(198, 100, 107, 0.25) 0px 0px 13px 2px inset"
+              }
+            },
+            {
+              "layout": "orb",
+              "joins": [
+                {
+                  "display": "block",
+                  "rect": {
+                    "x": 216.64334106445312,
+                    "y": 92.75334167480469,
+                    "w": 4.2466583251953125,
+                    "h": 6.824989318847656,
+                    "right": 220.88999938964844,
+                    "bottom": 99.57833099365234
+                  }
+                },
+                {
+                  "display": "block",
+                  "rect": {
+                    "x": 217.09832763671875,
+                    "y": 93.663330078125,
+                    "w": 2.730010986328125,
+                    "h": 4.85333251953125,
+                    "right": 219.82833862304688,
+                    "bottom": 98.51666259765625
+                  }
+                }
+              ],
+              "corner": {
+                "hidden": false,
+                "z": "7"
+              },
+              "flasksZ": "6",
+              "selected": -1,
+              "selector": {
+                "hidden": true,
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0,
+                  "right": 0,
+                  "bottom": 0
+                },
+                "transform": "none",
+                "z": "8",
+                "shadow": "rgba(198, 100, 107, 0.45) 0px 0px 18px 4px, rgba(198, 100, 107, 0.25) 0px 0px 13px 2px inset"
+              }
+            }
+          ]
+        },
+        "selector_moves_above_rack_without_moving_potions": {
+          "pass": true,
+          "details": [
+            {
+              "selected": 0,
+              "selector": {
+                "hidden": false,
+                "rect": {
+                  "x": 221.80001831054688,
+                  "y": 71.06500244140625,
+                  "w": 38.220001220703125,
+                  "h": 42.163330078125,
+                  "right": 260.02001953125,
+                  "bottom": 113.22833251953125
+                },
+                "transform": "matrix(1, 0, 0, 1, 0, 0)",
+                "z": "8",
+                "shadow": "rgba(198, 100, 107, 0.45) 0px 0px 18px 4px, rgba(198, 100, 107, 0.25) 0px 0px 13px 2px inset"
+              },
+              "flasks": [
+                {
+                  "type": 0,
+                  "rect": {
+                    "x": 224.83334350585938,
+                    "y": 74.25,
+                    "w": 32.153350830078125,
+                    "h": 32.15333557128906,
+                    "right": 256.9866943359375,
+                    "bottom": 106.40333557128906
+                  },
+                  "count": "2"
+                },
+                {
+                  "type": 2,
+                  "rect": {
+                    "x": 270.3333435058594,
+                    "y": 74.25,
+                    "w": 32.153350830078125,
+                    "h": 32.15333557128906,
+                    "right": 302.4866943359375,
+                    "bottom": 106.40333557128906
+                  },
+                  "count": "3"
+                },
+                {
+                  "type": 1,
+                  "rect": {
+                    "x": 315.8333435058594,
+                    "y": 74.25,
+                    "w": 32.1533203125,
+                    "h": 32.15333557128906,
+                    "right": 347.9866638183594,
+                    "bottom": 106.40333557128906
+                  },
+                  "count": "3"
+                }
+              ]
+            },
+            {
+              "selected": 2,
+              "selector": {
+                "hidden": false,
+                "rect": {
+                  "x": 221.80001831054688,
+                  "y": 71.06500244140625,
+                  "w": 38.220001220703125,
+                  "h": 42.163330078125,
+                  "right": 260.02001953125,
+                  "bottom": 113.22833251953125
+                },
+                "transform": "matrix(1, 0, 0, 1, 0, 0)",
+                "z": "8",
+                "shadow": "rgba(103, 185, 229, 0.45) 0px 0px 18px 4px, rgba(103, 185, 229, 0.25) 0px 0px 13px 2px inset"
+              },
+              "flasks": [
+                {
+                  "type": 0,
+                  "rect": {
+                    "x": 224.83334350585938,
+                    "y": 74.25,
+                    "w": 32.153350830078125,
+                    "h": 32.15333557128906,
+                    "right": 256.9866943359375,
+                    "bottom": 106.40333557128906
+                  },
+                  "count": "2"
+                },
+                {
+                  "type": 2,
+                  "rect": {
+                    "x": 270.3333435058594,
+                    "y": 74.25,
+                    "w": 32.153350830078125,
+                    "h": 32.15333557128906,
+                    "right": 302.4866943359375,
+                    "bottom": 106.40333557128906
+                  },
+                  "count": "2"
+                },
+                {
+                  "type": 1,
+                  "rect": {
+                    "x": 315.8333435058594,
+                    "y": 74.25,
+                    "w": 32.1533203125,
+                    "h": 32.15333557128906,
+                    "right": 347.9866638183594,
+                    "bottom": 106.40333557128906
+                  },
+                  "count": "3"
+                }
+              ]
+            },
+            {
+              "selected": 1,
+              "selector": {
+                "hidden": false,
+                "rect": {
+                  "x": 233.66795349121094,
+                  "y": 71.06500244140625,
+                  "w": 38.21998596191406,
+                  "h": 42.163330078125,
+                  "right": 271.887939453125,
+                  "bottom": 113.22833251953125
+                },
+                "transform": "matrix(1, 0, 0, 1, 78.2502, 0)",
+                "z": "8",
+                "shadow": "rgba(133, 202, 139, 0.45) 0px 0px 18px 4px, rgba(133, 202, 139, 0.25) 0px 0px 13px 2px inset"
+              },
+              "flasks": [
+                {
+                  "type": 0,
+                  "rect": {
+                    "x": 224.83334350585938,
+                    "y": 74.25,
+                    "w": 32.153350830078125,
+                    "h": 32.15333557128906,
+                    "right": 256.9866943359375,
+                    "bottom": 106.40333557128906
+                  },
+                  "count": "2"
+                },
+                {
+                  "type": 2,
+                  "rect": {
+                    "x": 270.3333435058594,
+                    "y": 74.25,
+                    "w": 32.153350830078125,
+                    "h": 32.15333557128906,
+                    "right": 302.4866943359375,
+                    "bottom": 106.40333557128906
+                  },
+                  "count": "2"
+                },
+                {
+                  "type": 1,
+                  "rect": {
+                    "x": 315.8333435058594,
+                    "y": 74.25,
+                    "w": 32.1533203125,
+                    "h": 32.15333557128906,
+                    "right": 347.9866638183594,
+                    "bottom": 106.40333557128906
+                  },
+                  "count": "2"
+                }
+              ]
+            }
+          ]
+        },
+        "standalone_rack_hides_join_when_resources_hidden": {
+          "pass": true,
+          "details": {
+            "layout": "orb",
+            "selected": 1,
+            "viewport": {
+              "w": 1280,
+              "h": 720
+            },
+            "rack": {
+              "rect": {
+                "x": 214.2166748046875,
+                "y": 68.79000091552734,
+                "w": 141.96002197265625,
+                "h": 54.903343200683594,
+                "right": 356.17669677734375,
+                "bottom": 123.69334411621094
+              },
+              "body": {
+                "x": 219.98001098632812,
+                "y": 70.61000061035156,
+                "w": 132.86001586914062,
+                "h": 51.87000274658203,
+                "right": 352.84002685546875,
+                "bottom": 122.4800033569336
+              },
+              "compartments": 3,
+              "parent": "stage",
+              "hidden": false,
+              "z": "0"
+            },
+            "corner": {
+              "hidden": true,
+              "z": "7"
+            },
+            "flasksZ": "6",
+            "joins": [
+              {
+                "display": "none",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0,
+                  "right": 0,
+                  "bottom": 0
+                }
+              },
+              {
+                "display": "none",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0,
+                  "right": 0,
+                  "bottom": 0
+                }
+              }
+            ],
+            "selector": {
+              "hidden": false,
+              "rect": {
+                "x": 312.8000183105469,
+                "y": 71.06500244140625,
+                "w": 38.220001220703125,
+                "h": 42.163330078125,
+                "right": 351.02001953125,
+                "bottom": 113.22833251953125
+              },
+              "transform": "matrix(1, 0, 0, 1, 600, 0)",
+              "z": "8",
+              "shadow": "rgba(133, 202, 139, 0.45) 0px 0px 18px 4px, rgba(133, 202, 139, 0.25) 0px 0px 13px 2px inset"
+            },
+            "flasks": [
+              {
+                "type": 0,
+                "rect": {
+                  "x": 224.83334350585938,
+                  "y": 74.25,
+                  "w": 32.153350830078125,
+                  "h": 32.15333557128906,
+                  "right": 256.9866943359375,
+                  "bottom": 106.40333557128906
+                },
+                "left": "",
+                "top": "",
+                "transform": "none",
+                "socket": "hidden",
+                "bottle": {
+                  "x": 231.50668334960938,
+                  "y": 75.76667022705078,
+                  "w": 18.806655883789062,
+                  "h": 28.209999084472656,
+                  "right": 250.31333923339844,
+                  "bottom": 103.97666931152344
+                },
+                "count": {
+                  "text": "2",
+                  "rect": {
+                    "x": 232.4166717529297,
+                    "y": 101.09500122070312,
+                    "w": 16.986679077148438,
+                    "h": 9.858329772949219,
+                    "right": 249.40335083007812,
+                    "bottom": 110.95333099365234
+                  }
+                },
+                "label": {
+                  "text": "Health",
+                  "rect": {
+                    "x": 222.7100067138672,
+                    "y": 113.3800048828125,
+                    "w": 36.40000915527344,
+                    "h": 6.45294189453125,
+                    "right": 259.1100158691406,
+                    "bottom": 119.83294677734375
+                  }
+                },
+                "images": true
+              },
+              {
+                "type": 2,
+                "rect": {
+                  "x": 270.3333435058594,
+                  "y": 74.25,
+                  "w": 32.153350830078125,
+                  "h": 32.15333557128906,
+                  "right": 302.4866943359375,
+                  "bottom": 106.40333557128906
+                },
+                "left": "",
+                "top": "",
+                "transform": "none",
+                "socket": "hidden",
+                "bottle": {
+                  "x": 277.0066833496094,
+                  "y": 75.76667022705078,
+                  "w": 18.806671142578125,
+                  "h": 28.209999084472656,
+                  "right": 295.8133544921875,
+                  "bottom": 103.97666931152344
+                },
+                "count": {
+                  "text": "2",
+                  "rect": {
+                    "x": 277.91668701171875,
+                    "y": 101.09500122070312,
+                    "w": 16.986663818359375,
+                    "h": 9.858329772949219,
+                    "right": 294.9033508300781,
+                    "bottom": 110.95333099365234
+                  }
+                },
+                "label": {
+                  "text": "Magicka",
+                  "rect": {
+                    "x": 268.21002197265625,
+                    "y": 113.3800048828125,
+                    "w": 36.399993896484375,
+                    "h": 6.45294189453125,
+                    "right": 304.6100158691406,
+                    "bottom": 119.83294677734375
+                  }
+                },
+                "images": true
+              },
+              {
+                "type": 1,
+                "rect": {
+                  "x": 315.8333435058594,
+                  "y": 74.25,
+                  "w": 32.1533203125,
+                  "h": 32.15333557128906,
+                  "right": 347.9866638183594,
+                  "bottom": 106.40333557128906
+                },
+                "left": "",
+                "top": "",
+                "transform": "none",
+                "socket": "hidden",
+                "bottle": {
+                  "x": 322.5066833496094,
+                  "y": 75.76667022705078,
+                  "w": 18.806671142578125,
+                  "h": 28.209999084472656,
+                  "right": 341.3133544921875,
+                  "bottom": 103.97666931152344
+                },
+                "count": {
+                  "text": "2",
+                  "rect": {
+                    "x": 323.41668701171875,
+                    "y": 101.09500122070312,
+                    "w": 16.986663818359375,
+                    "h": 9.858329772949219,
+                    "right": 340.4033508300781,
+                    "bottom": 110.95333099365234
+                  }
+                },
+                "label": {
+                  "text": "Stamina",
+                  "rect": {
+                    "x": 313.71002197265625,
+                    "y": 113.3800048828125,
+                    "w": 36.4000244140625,
+                    "h": 6.45294189453125,
+                    "right": 350.11004638671875,
+                    "bottom": 119.83294677734375
+                  }
+                },
+                "images": true
+              }
+            ],
+            "health": "200/200"
+          }
+        },
+        "restored_orb_reconnects_existing_rack": {
+          "pass": true,
+          "details": {
+            "corner": {
+              "hidden": false,
+              "z": "7"
+            },
+            "rack": {
+              "rect": {
+                "x": 214.2166748046875,
+                "y": 68.79000091552734,
+                "w": 141.96002197265625,
+                "h": 54.903343200683594,
+                "right": 356.17669677734375,
+                "bottom": 123.69334411621094
+              },
+              "body": {
+                "x": 219.98001098632812,
+                "y": 70.61000061035156,
+                "w": 132.86001586914062,
+                "h": 51.87000274658203,
+                "right": 352.84002685546875,
+                "bottom": 122.4800033569336
+              },
+              "compartments": 3,
+              "parent": "stage",
+              "hidden": false,
+              "z": "0"
+            },
+            "joins": [
+              {
+                "display": "block",
+                "rect": {
+                  "x": 216.64334106445312,
+                  "y": 92.75334167480469,
+                  "w": 4.2466583251953125,
+                  "h": 6.824989318847656,
+                  "right": 220.88999938964844,
+                  "bottom": 99.57833099365234
+                }
+              },
+              {
+                "display": "block",
+                "rect": {
+                  "x": 217.09832763671875,
+                  "y": 93.663330078125,
+                  "w": 2.730010986328125,
+                  "h": 4.85333251953125,
+                  "right": 219.82833862304688,
+                  "bottom": 98.51666259765625
+                }
+              }
+            ],
+            "selected": 1
+          }
+        },
+        "browser_errors": {
+          "pass": true,
+          "details": {
+            "errors": [],
+            "failedRequests": []
+          }
+        }
+      },
+      "errors": [],
+      "failedRequests": [],
+      "visual_review": {
+        "status": "pass",
+        "reviewed": [
+          "HUD_rack_bars.png",
+          "HUD_rack_orb.png",
+          "HUD_rack_selected.png"
+        ],
+        "observations": [
+          "The three compartment rack is fully inside the preview in both layouts; bottles, numeric counts and name plaques remain contained.",
+          "The short orb join meets the outer dark stamina rim and stays behind its sharp outline.",
+          "The selected Stamina compartment has a visible green glow; the three bottle positions do not move.",
+          "The original round socket paintings are hidden, leaving one joined rack."
+        ],
+        "remaining_issues": []
+      },
+      "frontend_hash_scope": "SHA256 of the embedded DATA.hud source text before the inherited offline iframe asset-URL adapter. These match the packaged runtime/41-Ouroboros-HUD variant and the staging directory exactly. They do not assert that native/OuroborosHUD/mod/hud.css is identical to the runtime variant.",
+      "hud_css_provenance": {
+        "classification": "Inherited Fix18 runtime CSS variant; unchanged in Fix19 and unchanged by the rack.",
+        "immutable_fix18_kit": "output/Ouroboros_UI_Native_Build_Kit_UI_Fix_18.zip",
+        "runtime_member": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/hud.css",
+        "runtime_bytes": 9251,
+        "runtime_sha256": "b180c2d42a54b8ca8afa7f173fd24ff0efbd3c4c5e7cdaf22f19b5c2421c98d5",
+        "native_member": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/hud.css",
+        "native_bytes": 9042,
+        "native_sha256": "e2c01cdfd0e3aaccca9d9e575990e0e459cf0f090158703a7f2b08c2fb1dc6e6",
+        "exact_native_to_runtime_transformation": [
+          "Prepend two @font-face declarations for SkyrimUI weights 700 and 400, referencing assets/SKYRIM_UI_BOLD.TTF and assets/SKYRIM_UI.TTF.",
+          "Replace the body font-family Georgia,'Times New Roman',serif with SkyrimUI,sans-serif (one occurrence).",
+          "Replace Georgia,serif with SkyrimUI,sans-serif in nine font shorthand declarations."
+        ],
+        "transformation_reconstructs_runtime_exactly": true,
+        "fix18_and_fix19_embedded_hud_css_identical": true,
+        "inherited_offline_adapter": "inlineRuntime sets both SKYRIM_UI.TTF and SKYRIM_UI_BOLD.TTF URL mappings to empty, so those two @font-face source URLs become local(\"Arial\"). Other assets become embedded data/object URLs. This adapter already exists in the immutable Fix18 preview.",
+        "active_ouroboros_font": "The later ouroboros-crimson.css overrides visible HUD text with OuroborosHUD from the bundled CAROLING.TTF; hud-design.css also explicitly uses OuroborosHUD for the HP readout. This inherited fallback plumbing does not change the approved Ouroboros appearance."
+      }
+    },
+    "sample_values_are_not_written_to_game": true,
+    "contains_QA_screenshots": false
+  },
+  "platform_limits": {
+    "windows_native_DLLs_compiled_here": false,
+    "windows_PowerShell_executed_here": false,
+    "MO2_installed_here": false,
+    "in_game_tested": false,
+    "compiled_installable_FOMOD_produced_here": false,
+    "remaining_platform_step": "RUN-ME.bat rebuilds and validates all native Windows DLLs before creating dist/Ouroboros_UI_AIO_v0.1_UI_Fix_19_FOMOD.zip."
+  },
+  "fixed_package_validation": {
+    "version": "UI Fix 19",
+    "archive": "Ouroboros_UI_AIO_v0.1_UI_Fix_19_FOMOD.zip",
+    "package_type": "fomod",
+    "fixed_components": [
+      "00-Documentation",
+      "10-Ouroboros-Inventory",
+      "11-Crimson-Inventory",
+      "15-Ouroboros-Menu-Theme",
+      "20-Main-Menu",
+      "30-Loading-Menu",
+      "41-Ouroboros-HUD",
+      "45-Dialogue"
+    ],
+    "packaged_base_files": 255,
+    "staged_installer": false,
+    "true_flasks_files_overwritten": false,
+    "pending_windows_build_or_game_font_extraction": [
+      "skse/plugins/gridinventory_fonts/skyrim_ui.ttf",
+      "skse/plugins/gridinventory_fonts/skyrim_ui_bold.ttf",
+      "skse/plugins/gridinventory.dll",
+      "skse/plugins/ouroboroshud.dll",
+      "prismaui/views/ouroboroshud/assets/skyrim_ui.ttf",
+      "prismaui/views/ouroboroshud/assets/skyrim_ui_bold.ttf",
+      "skse/plugins/ouroborosdialogue.dll"
+    ],
+    "installer": {
+      "choices": {
+        "layout": [
+          "bars",
+          "orb"
+        ],
+        "character": [
+          "dragon",
+          "paladin",
+          "kawa"
+        ]
+      },
+      "defaults": {
+        "layout": "bars",
+        "character": "dragon"
+      },
+      "combinations": [
+        {
+          "layout": "bars",
+          "character": "dragon",
+          "setting_overrides": 2,
+          "required_base_preserved": true
+        },
+        {
+          "layout": "bars",
+          "character": "paladin",
+          "setting_overrides": 2,
+          "required_base_preserved": true
+        },
+        {
+          "layout": "bars",
+          "character": "kawa",
+          "setting_overrides": 2,
+          "required_base_preserved": true
+        },
+        {
+          "layout": "orb",
+          "character": "dragon",
+          "setting_overrides": 2,
+          "required_base_preserved": true
+        },
+        {
+          "layout": "orb",
+          "character": "paladin",
+          "setting_overrides": 2,
+          "required_base_preserved": true
+        },
+        {
+          "layout": "orb",
+          "character": "kawa",
+          "setting_overrides": 2,
+          "required_base_preserved": true
+        }
+      ],
+      "all_six_installations_valid": true,
+      "qa_screenshots_in_installer": false
+    }
+  }
+}

@@ -1,0 +1,6 @@
+Corresponding source for this build is included in this source kit:
+native/GridInventory, native/OuroborosHUD and native/OuroborosDialogue.
+Build-AIO.ps1 and build-tools/ contain the exact build and staging instructions.
+The CMake and vcpkg files pin external dependency sources.
+Publish this corresponding source together with any distributed binaries.
+Original GPL-3.0 license, linking exceptions and upstream credits are retained.

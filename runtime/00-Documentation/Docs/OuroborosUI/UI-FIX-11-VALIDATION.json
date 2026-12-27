@@ -1,0 +1,11 @@
+{
+  "version": "UI Fix 11",
+  "loading_controller_compiled": true,
+  "controller_and_dialogue_tests": 34,
+  "preview_fonts_and_spacing": "passed at 1500x1050 and 390x844, including long location name",
+  "font": "Supplied Carolingia",
+  "protected_native_hud_dialogue_files_unchanged": 213,
+  "grid_progression_unchanged": true,
+  "in_game_tested": false,
+  "windows_build_tested": false
+}

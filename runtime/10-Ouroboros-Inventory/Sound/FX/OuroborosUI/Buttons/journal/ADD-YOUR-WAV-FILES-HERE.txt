@@ -1,0 +1,24 @@
+Put individual WAV files here:
+
+journal.wav
+general_stats.wav
+system.wav
+quicksave.wav
+quick_save.wav
+save.wav
+load.wav
+settings.wav
+controls.wav
+help.wav
+quit.wav
+mcm.wav
+mod_configuration.wav
+quest_select.wav
+load_save.wav
+back.wav
+confirm.wav
+cancel.wav
+scroll_up.wav
+scroll_down.wav
+
+See ../README.txt for naming rules and playback requirements.

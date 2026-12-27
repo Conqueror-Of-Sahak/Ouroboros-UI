@@ -1,0 +1,29 @@
+{
+  "revision": "R40",
+  "method": "Reflected photon density from directional water waves onto a vertical wall",
+  "frames": 96,
+  "loop_seconds": 20,
+  "projected_coverage_fraction": [
+    0.5174153645833334,
+    0.5297444661458334
+  ],
+  "untouched_area_at_least": 0.47025553385416663,
+  "global_illumination_floor": 0,
+  "diffuse_mean": [
+    0.02924166010979504,
+    0.04500148166173604
+  ],
+  "adjacent_frame_change": [
+    0.04456693445224544,
+    0.08806718098939564
+  ],
+  "loop_seam_error": 5.525413621928848e-07,
+  "wrap_frame_change": 0.06482853941316441,
+  "diffuse_and_specular_share_reflection": true,
+  "scenes": [
+    "intro",
+    "main",
+    "loading"
+  ],
+  "runtime_world_lighting": false
+}

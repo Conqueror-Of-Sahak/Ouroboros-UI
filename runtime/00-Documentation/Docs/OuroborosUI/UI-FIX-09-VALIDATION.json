@@ -1,0 +1,21 @@
+{
+  "version": "UI Fix 09",
+  "menu_and_dialogue_checks": 34,
+  "engine_free_cpp_suites": [
+    "OuroborosProfileTests",
+    "OuroborosPackingTests"
+  ],
+  "actual_runtime_placer_migration_progression_cases": 350,
+  "random_sort_layouts": 469,
+  "layout_resolutions": 4,
+  "as2_controller_compiled": true,
+  "browser": "Chromium 133 desktop and 390px mobile",
+  "preview_interactions": "passed; no JS errors or failed asset requests; fixed board at 0, 1, 11, 33 investments",
+  "windows_native_compiled_here": false,
+  "in_game_tested": false,
+  "true_flasks_hud_configuration_unchanged": true,
+  "storage": {
+    "build_and_cache": "F:",
+    "temporary": "D:"
+  }
+}

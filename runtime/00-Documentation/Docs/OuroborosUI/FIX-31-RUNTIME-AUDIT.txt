@@ -1,0 +1,233 @@
+CRIMSON RELIC / OUROBOROS CRIMSON — FIX 31 RUNTIME AUDIT
+21 October 2026
+
+The nine supplied screenshots were inspected. They were readable from the
+workspace despite the attachment error messages in the conversation.
+
+FINDING
+
+The in-game result does differ materially from the HTML preview. The theme is
+loading: its carving, red frame, main-menu emblem, health orb and potion rack
+are all visible. This is not evidence that the build kit was put in the wrong
+folder. Several defects are in the delivered runtime styling code itself.
+
+The preview was inadequate as runtime validation. Most of its native menus
+are independently constructed HTML simulations. They do not execute the
+Scaleform controller that caused the red blocks and prompt collisions. HUD
+and subtitle web code is shared with the mod, but the browser renderer and
+sample-data path are different from Skyrim's embedded renderer and bridge.
+
+SCREENSHOT-BY-SCREENSHOT FINDINGS
+
+All names below begin "SkyrimSE 2026-10-21 ".
+
+17-55-08_2.png — Main menu / new-game confirmation
+  A solid burgundy strip covers the four main navigation plates. Enter and
+  Yes overlap; Tab and No collide. The confirmation uses a different opaque
+  leather treatment from the requested dark translucent carved material.
+  These are separate from the correctly loaded main emblem and outer frame.
+
+17-55-21_5.png — Main menu
+  The same full-width burgundy strip is present without the confirmation.
+  The fault is not caused by opening the confirmation dialog.
+
+17-55-43_6.png — Loading
+  The upper-right location text has no visible themed frame. A separate
+  large tip frame remains visible at the middle-right with no tip text.
+  The location is "???"; no model is visible in this single captured state.
+  A new-game loading snapshot cannot establish that model loading is broken
+  or that the location provider will always fail. Neither is fabricated here.
+
+17-58-40_8.png — Quest journal
+  Huge opaque burgundy rectangles cover the quest list and objective list.
+  Original gray journal framing remains inside the added red outer frame.
+  Bottom-left prompt plates are clipped/blank. Body text competes with the
+  title, and the title medallion is very subdued beneath the existing art.
+
+17-59-03_10.png — System menu
+  The left list is a large solid slab, with entries toward its lower-right.
+  Gray inner framing remains; prompt plates at the bottom are cut off.
+  An empty right pane before selecting a page is not itself missing content.
+
+17-59-40_11.png — MCM / voice selector
+  Long values overlap labels in both columns. The Exit label and its plate
+  are displaced relative to each other, and the plate extends past the popup.
+  Native gray decorations, black panels and red theme elements are mixed.
+  A divider extends below the outer frame. The dialog background is transparent
+  enough that underlying content competes with it; the requested transparency
+  is retained rather than silently replaced with an opaque panel.
+
+18-00-07_13.png — HUD
+  Health orb is present at 300/300, but the surrounding resource arcs are
+  mostly black. The character statue is missing. Three potion wells have
+  counters/labels but no bottle images. A faint Level Progress label appears
+  detached. The horizontal compass is partly themed at the top edge.
+  The minimap, clock, lower-center gold meter and Riverwood Has Walls notices
+  may have other mod owners. A screenshot alone cannot establish their owner.
+
+18-13-21_28.png — System menu, later
+  The same list slab and clipped footer persist. XP has changed to 35/100,
+  so this is not just one transient screenshot during initialization.
+
+18-13-25_29.png — Saves
+  The left list slab persists, plus a translucent red block in the save list.
+  Save thumbnail and metadata are loaded. No scrollbar is required to display
+  only three entries; its absence here is not proof of a scrollbar fault.
+
+CODE FINDINGS, CONFIDENCE AND REPAIRS
+
+1. Native transparency overwritten
+   OuroborosTheme.journalChrome assigned aa:100 in Color.setTransform. In AS2,
+   that multiplier is the clip's alpha: this re-exposed intentionally hidden
+   selection/background primitives. The repeated screenshot slab is exactly
+   RGB(69,24,31), or #45181f. Multiplying a neutral gray101 primitive by the
+   code's .68/.24/.31 produces this same rounded color.
+
+   Fix: preserve the live alpha transform, exclude masks/hit areas and their
+   children, and reject full-container selector geometry. Preserve the native
+   handlers, data, selection and scrolling logic. The stock gray journal frame
+   is an unnamed pure-art clip, not a named Border. Hide only that exact clip
+   after the replacement frame and panel load, guarded by parent, depth and
+   verified bounds. Generic Border clips can be invisible sizing proxies.
+   The mixed artwork/localized-text objectivesHeader is retained intact.
+   MCM headerDecor is separately replaced and follows its native width.
+
+2. Font metrics changed indiscriminately
+   The controller forced journal, MCM, HUD and loading fields to the engraved
+   font, multiplied every native size by .72 and imposed common caps. This
+   contradicted the fontconfig policy and flattened title/body hierarchy.
+   MCM's field widths were still designed for its native font metrics.
+
+   Fix: keep the original native face, size and weight in those menus, with
+   white text. Main menu/dialogue retain their intended Ouroboros font treatment.
+   Do not globally enlarge buttons or inventory text.
+
+3. Prompt replacement and geometry feedback
+   keyCaption put the full word "Enter" into a narrow native key-glyph box.
+   controlPlate measured the entire mutable node, including attached artwork,
+   rather than just its live label and glyphs. Repeated measurements could
+   include the theme's own decoration and produce displaced plates.
+
+   Fix: retain native key glyphs and spacing; tint supported controller glyphs
+   without replacing their mapping. Compute decoration from native content
+   bounds, including reversed MCM Exit panels, and keep themed artwork behind
+   labels. No button callbacks are replaced; empty prompts retire their plates.
+
+4. Loading location frame blackened
+   The authored frame is LocationFader.background. The generic menu walk
+   treated any "background" clip as a fill to make black, including this
+   already authored loading frame.
+
+   Fix: scope that background treatment to journal fills. The authored location
+   frame retains its own artwork and native top-right anchoring.
+
+5. Loading tip decoration outlives its content
+   The tip frame is a sibling of LoadingTextFader. Native SetLoadingText can
+   hide the text/fader without hiding this separate frame.
+
+   Fix: a small artwork-only frame driver mirrors the real tip's visibility
+   and fade, and hides the frame when its text is missing or whitespace-only.
+   Original loading actions, XP animation, imports, exports and model control
+   are preserved. No made-up location or model is inserted.
+
+6. HUD renderer compatibility
+   The web HUD relied on SVG/CSS masks, gradient/pattern strokes and normalized
+   pathLength dash behavior. Browser rendering did not establish support in
+   the game's older Ultralight renderer. A compatibility failure strongly fits
+   the absent statue, missing metal details and black resource arcs, but the
+   exact installed renderer has not been measured. This is a well-supported
+   diagnosis, not a reproduced Skyrim render test.
+
+   Fix: rasterize the existing static ornamental geometry/masks into transparent
+   high-resolution assets, preserving the approved artwork and coordinates.
+   Draw live curved resource regions with explicit geometry instead of the
+   unsupported dash/mask path. Retain real resource values and HUD options.
+
+7. Potion images deliberately absent in the live path
+   The preview forced OuroborosPotionModelPreview=true and supplied static bottle
+   images. Production started with empty wells until a native inventory-model
+   capture arrived. That capture depends on the inventory renderer being ready.
+
+   Fix: show an identified generic flask icon while a real installed-model
+   capture is unavailable; replace it when a valid capture arrives. Counts and
+   model identity remain separate. A fallback icon is not claimed to be a
+   captured image of an installed potion mesh. No unsafe background inventory
+   opening or forced model rendering is introduced.
+
+8. Main-menu confirmations use the wrong backing material
+   Art.panel used a stretched leather image and an opaque dark glaze, while
+   other message/dialogue surfaces used the requested carving.
+
+   Fix: use one cover crop of the same pre-darkened, translucent carving for
+   filled subpanels. Its source RGB is 30% of the original and alpha is 40%.
+   The main menu's approved full-screen leather design is retained.
+
+9. Journal and MCM backdrops can stack
+   SkyUI animates QuestJournalFader.Menu_mc and ConfigPanelFader.configPanel,
+   while the theme attached its backdrop to their fader parents. The parents
+   can remain fully opaque while a content child is invisible. Consequently,
+   both backdrops could be drawn over one another even with MCM closed.
+
+   Fix: synchronize the theme artwork with the live content-child fade and
+   visibility. Keep the native timeline and input handlers in control.
+
+PREVIEW CORRECTION
+
+All eight scenes, inventory, HUD layout/artwork choices and prompt controls
+remain available. Each build refreshes HUD/subtitle HTML, CSS, JavaScript and
+assets from the current runtime files. The potion-only preview bypass is
+removed. The preview identifies production web views with sample data versus
+simulated native menus. These labels describe a real limitation; browser
+success is not presented as Skyrim/Scaleform validation. The old loading
+preview also drew a full-screen frame symbol that is never placed or exported
+in the actual loading movie. That phantom frame is removed from the preview;
+native widget coordinates and the safe-area sample now follow the real movie.
+The loading preview's former bottom caption was also incorrect. In the game
+movie, the actual tip field lies fully inside the middle-right 400 x 143 frame:
+frame x848..1248/y276..419; field approximately x885..1211/y315..397, on a
+1280 x 720 stage. The preview now uses this frame and field placement.
+
+INSTALLATION
+
+For an already built and installed Fix30:
+  Install Ouroboros_UI_Fix_31_Runtime_Hotfix.zip as a separate MO2 mod.
+  Keep the Fix30 base enabled. Let this hotfix WIN the overlapping file
+  conflicts, then completely restart Skyrim. No rebuild is required.
+  The hotfix does not contain native DLLs or overwrite the two HUD option
+  scripts, so the installed layout and character selections remain.
+
+For a complete fresh build:
+  Use the Fix31 source build kit and RUN-ME.bat. Install the resulting
+  dist/Ouroboros_UI_AIO_v0.1_UI_Fix_31_FOMOD.zip. That complete package
+  replaces the previous AIO; do not stack multiple complete AIO versions.
+
+TEST LIMITS
+
+Validation results are recorded in UI-FIX-31-VALIDATION.json. No Windows DLL
+build or Skyrim in-game run is claimed. The repair changes web assets and
+compiled Scaleform artwork/controller files, not the native DLL interface.
+The new controller compiled successfully with MTASC. Final checks include
+67 menu-theme, 8 dialogue and 9 JavaScript FOMOD tests; 9 Python installer
+tests; 71 HUD tests; 3 HUD asset checks; 143 actual loading AVM1 state cases;
+and 184 main-menu matrix keyframes. Both rebuilt menu movies preserve their
+original game actions, imports and exports. All six HUD option combinations
+were checked. Detailed browser/preview checks appear in the validation JSON.
+
+No inventory or dialogue screenshot was supplied in this nine-image set.
+Their controls are retained and covered by existing checks, but these images
+do not certify their in-game state. Unknown third-party compass/notification
+owners are not disabled or overwritten blindly. A final in-game check of the
+same screens is still necessary to confirm the installed result. Journals
+with a different outer-frame geometry intentionally keep their native art;
+the strict stock-frame guard does not guess at unknown replacement layouts.
+The native objective-header gray lines remain because their parent also owns
+localized heading text.
+
+PRIMARY RENDERER REFERENCES
+
+Ultralight 2.0 changelog (changes since 1.4):
+https://ultralig.ht/docs/2.0/changelog
+PrismaUI framework build requirements:
+https://github.com/PrismaUI-SKSE/framework
+These support the compatibility diagnosis; the installed framework version
+and its actual GPU output have not been measured on the user's machine.

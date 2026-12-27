@@ -1,0 +1,39 @@
+CRIMSON RELIC OUROBOROS - FIX 03: F: BUILD, D: TEMP
+
+Keep the build-kit folder on F: and run BUILD-AIO.bat there.
+The compiler and start-menu fixes from Fix 02 are included.
+
+STORAGE
+- Source, native builds, new dependency caches, logs and finished ZIPs: the kit on F:.
+- TEMP, TMP and TMPDIR: retain the existing D: paths for this build process.
+  If one is not set to D:, use D:\OuroborosTemp (or the valid TEMP path).
+- Downloaded vcpkg tools and archives stay under .build\vcpkg\downloads.
+- New binary cache: .build\binary-cache.
+- Registry cache: .build\registry-cache. This was another possible AppData writer.
+- Native projects: .build\native-off-c. Old CMake files are not reused after moving.
+- Completed installer: dist\Ouroboros_UI_AIO_v0.1_AE1170_TEST.zip.
+
+The settings apply only to the launcher and its child tools. Windows environment
+settings are not changed permanently. No existing D: temporary files are deleted.
+An inherited VCPKG_ROOT on C: is ignored; the local checkout on F: is used by default.
+C: and Windows-drive storage folders, and directory junctions, are rejected.
+
+Existing .build files are retained. A clean CommonLib source checkout at the pinned
+commit can be reused from the relocated folder. The first configure/build on F:
+may recompile dependencies because the old generated projects contain C: paths.
+If the shared AppData vcpkg archive cache still exists, it is consulted READ-ONLY.
+All new archives go to F:. Deleted caches can be downloaded/rebuilt normally.
+
+This changes the mod's build storage. It does not relocate Visual Studio or Windows,
+and cannot stop Windows itself from writing its normal system logs/pagefile data.
+
+VALIDATION
+- All changed PowerShell files passed a PowerShell grammar syntax check.
+- Patch payload hashes and compatibility with the original/Fix 01/Fix 02 kit checked.
+- New native build paths and all cache/temp routes reviewed.
+- Windows execution, DLL compilation and Skyrim testing remain unverified here.
+
+References for the dependency-cache controls:
+https://learn.microsoft.com/en-us/vcpkg/users/config-environment
+https://learn.microsoft.com/en-us/vcpkg/reference/binarycaching
+https://github.com/microsoft/vcpkg-tool/blob/main/azure-pipelines/end-to-end-tests-dir/registries.ps1

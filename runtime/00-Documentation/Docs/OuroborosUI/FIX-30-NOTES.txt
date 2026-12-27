@@ -1,0 +1,63 @@
+OUROBOROS CRIMSON UI - FIX 30 / RECOVERED FROM FIX 27
+
+BASELINE
+This kit starts from the user-supplied Fix 27 archive and its full interactive
+HTML preview. Fix 29's replacement preview is discarded.
+
+VISUAL CHANGES
+- Pause/journal, dialogue speech and choice panels, message panels and quest
+  gallery backgrounds use one crop of the original Fix 27 carved bronze.
+  RGB brightness is 30% of the master (70% darker), with 40% opacity
+  (60% transparency). Text and controls are not faded.
+- No mirrored/repeated background composition and no baked repeating circle.
+- One original Fix 27 medallion sits centrally behind each quest title.
+  It has the same darkening/transparency rule. All eleven distinct quest
+  emblems remain, and native quest selection continues to choose them.
+- Menu/loading/inventory frame rails are 50% thinner. Corner caps are 35%
+  smaller around their existing attachment points. Content margins, frame
+  axes, button sizes, clicks and layout coordinates are unchanged.
+- Subtle pewter edge highlights strengthen the existing metallic carving.
+
+RECOVERED / PRESERVED
+- All eight preview screens: main menu, inventory, dialogue, HUD, pause/journal,
+  quest emblems, loading and messages.
+- The original Fix 27 preview interactions and all original CSS.
+  Only the offline asset loader is adapted for the extracted preview bundle.
+- Keyboard/Xbox prompt selector and coloured A/B/X/Y prompts.
+- Original font hierarchy and text sizes, button sizes and placements.
+- Inventory grid, stamina expansion demo, equipment footprints, colour coding,
+  spells, skills and active-effects preview tabs.
+- Full live HTML HUD preview, resource controls, potion buttons, both layouts
+  and all three characters (six combinations).
+- HUD runtime/source, dialogue reveal/input logic, native input bindings,
+  progression logic, font files and installer choice payloads.
+
+INSTALL / BUILD
+Preferred: extract the complete Fix 30 kit into a fresh folder, then RUN-ME.bat.
+Alternatively: extract the Fix 30 recovery update over the root of the existing
+Fix 27 or Fix 29 build kit and replace matching files. Keep the .build cache.
+The recovery update includes original Fix 27 files needed to undo Fix 29's
+changes as well as the new visual patch. Extra unused Fix 29 files can remain.
+RUN-ME.bat produces dist\Ouroboros_UI_AIO_v0.1_UI_Fix_30_FOMOD.zip.
+Install that generated FOMOD in MO2 and choose the usual HUD options.
+The source kit and recovery update are not directly installable MO2 mods.
+
+PREVIEW
+Open preview\Ouroboros_Fix_30_Preview.html in a desktop browser.
+Extract the entire ZIP first. Keep preview-assets next to the HTML file.
+The HTML is about 1.2 MB and loads its exact artwork from that local folder,
+instead of blocking startup on a 233 MB embedded data block. No server needed.
+Use the screen tabs and the Prompts selector (Keyboard / Xbox controller).
+The preview retains Fix 27's sample game data and limitations. It is not a
+Skyrim runtime test; Skills is an illustrative native-menu sample.
+
+VALIDATION LIMITS
+Compiled menu artwork/controller and automated checks are run here.
+The Windows C++ DLL build and Skyrim runtime/rendering must be checked on the
+Windows machine. RUN-ME.bat performs the actual DLL build/package step.
+
+BUILD / DIALOGUE TEXT REPAIR
+- Shared XP header include resolves for both native projects.
+- Preview dialogue choices match the 14 px subtitle; speaker titles remain 16 px.
+- APPLY-FIX-30-REPAIR.bat repairs old previews and resumes the normal build.
+  Keep .build. See BUILD-DIALOGUE-REPAIR.txt.

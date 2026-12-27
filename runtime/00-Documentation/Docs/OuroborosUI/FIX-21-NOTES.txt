@@ -1,0 +1,125 @@
+CRIMSON RELIC OUROBOROS - UI FIX 21
+Includes the complete Fix20 build kit and all earlier UI changes.
+
+OUROBOROS CRIMSON HUD REFINEMENT
+The health orb keeps its geometry, blood, glass and current/max number.
+Magicka and stamina keep the same live curved channels and flowing glow.
+All crossbars, rivets and broad endcaps over those channels are removed.
+The health rim and outer rails are thinner, with dark crimson steel and
+restrained worn highlights. The Crystal Bars option also has slimmer
+fitted frames and connected line ornaments in the Ouroboros Crimson palette.
+
+All three statues are much darker, more weathered marble. Fine grain,
+fissures, pitting and dark crevices retain readable carved relief. Dragon,
+male Paladin and Kawa keep their identities, silhouettes and positions;
+clothing, armor, weapons and Kawa's sun remain entirely stone. The new
+1024 x 1536 transparent PNGs are saved at their generated resolution.
+Slender metallic crimson vines connect the statues to the HUD frame.
+The orb vine mask excludes the health glass and both live liquid channels.
+
+The potion rack now uses thin joined crimson arches and a light foundation
+instead of the broad stretched metal panel. Counts, labels and controller
+prompts retain Ouroboros Carolingia. Controller letters keep their device
+colors, including green A and red B. No blanket blur or sharpening filter
+was added; the existing artwork-cache sampling is unchanged. Blood, glass
+and flowing-magic texture PNGs remain byte-identical to Fix20.
+
+INSTALLED SKYRIM POTION MODELS
+The three fixed Health, Magicka and Stamina wells now accept fresh images
+rendered from installed Skyrim potion forms through GridInventory's normal
+inventory renderer. Installed meshes and textures, including replacers,
+provide the appearance. Old shipped/disk icon caches and generated sample
+bottles are never substituted as if they were the installed model.
+
+True Flasks NG's public API identifies eligible resource-potion categories,
+but does not expose the exact selected potion form. The bridge therefore
+uses a stable owned/favorited representative until an actual consumed form
+is corroborated by the existing use/count observations. It reports this
+provenance honestly; it does not invent a selected-form getter or controls.
+
+Fresh image requests are serviced only while the normal Backpack inventory
+preview renderer is available and its ordinary icon work is finished.
+The HUD does not open a menu, change your selection, or start a gameplay
+3D scene to obtain art. Before an image is ready, its well shows a subdued
+dash with the live category and count. Opening the normal inventory lets
+the bounded capture queue run. A model change can require another fresh
+inventory render; no stale image is relabeled as a new potion form.
+
+Each captured model is displayed whole, in its natural colors and aspect
+ratio. Arbitrary potion replacers do not supply a reliable liquid-chamber
+mask, so the HUD does not repaint or clip their metal necks as liquid.
+An unobtrusive charge line below the bottle animates the existing charge
+fraction. Use/refill pulses, live counts and the last-used glowing selector
+remain active. This is a rendered model image with HUD effects, not a
+continuously spinning live 3D model. True Flasks NG still owns all controls.
+
+NATIVE HORIZONTAL COMPASS / INFINITY UI / CNO
+The circular corner compass is removed. Skyrim's installed horizontal
+compass is retained in its normal position and scale. The new decoration
+fits the actual static frame bounds, so it also follows the Compass loaded
+by Infinity UI and Compass Navigation Overhaul. Only the named static
+frame's RGB color is themed; its alpha is preserved. Crimson edgework and
+one central crest attach to that frame. Unknown static-frame layouts are
+left functional even if the additional decoration cannot be applied.
+
+Markers are no longer cloned or reprojected. Their textures, colors,
+positions, animation and focus behavior remain native. CNO's marker names,
+distances, height indicators and quest list remain under CNO's control.
+Skyrim/iHUD/CNO visibility is respected; parent alpha is never forced.
+The current Compass object is reacquired after UI replacement, with no
+retained Scaleform handles. A small Ouroboros text clock keeps the existing
+time/period calculation without circular artwork.
+
+For CNO features, keep BOTH of these separately installed mods enabled:
+Infinity UI: https://www.nexusmods.com/skyrimspecialedition/mods/74483
+Compass Navigation Overhaul:
+https://www.nexusmods.com/skyrimspecialedition/mods/74484
+The vanilla compass remains usable without them. This kit does not replace
+or redistribute their DLLs, Compass.swf, marker assets or scripts. No extra
+FOMOD choice is required for this integration.
+
+OuroborosHUD.ini uses ThemeCompass=1 to enable the decoration. ClockLeft
+and ClockBottom place the plain text clock. Legacy compass position/size
+settings no longer move, resize or reproject the native horizontal compass.
+
+PRESERVED OPTIONS AND EARLIER UI FIXES
+The same two independent FOMOD choices remain: Crystal Bars or Orb, then
+Marble Dragon, Marble Paladin or Marble Kawa. All six combinations include
+the entire mod; Crystal Bars + Marble Dragon is still the default.
+Health keeps real current/max Ouroboros text, including valid zero/over-max
+values. Magicka/stamina gauges have no numbers. The existing resource,
+flask, survival, shout, weapon-charge, poison, ammo, input, favorites and
+pickup behavior is retained. The last-used selector follows actual count
+decreases; refills and wheel motion alone do not select a potion.
+
+Inventory, journal, pause, magic, loading and dialogue preserve their
+previous connected ornaments, small ring slots, equipment layout, Ouroboros
+fonts, colored controller letters, visible XP values/bars, darker glossy
+inventory X marks and black grid backing at 20% opacity /80% transparency.
+All previously packaged menu SWFs and old PNG assets are preserved.
+GridInventory changes are limited to an additive bounded fresh-image API;
+the old HostServices ABI, cache/pak content and input behavior are retained.
+
+BUILD AND INSTALL
+Extract this complete update into the existing build-kit folder on F:.
+Replace matching files and keep .build and its caches. Run RUN-ME.bat.
+After successful Windows builds and validation, install this ZIP in MO2:
+dist\Ouroboros_UI_AIO_v0.1_UI_Fix_21_FOMOD.zip
+Choose the layout and figure, then disable older Ouroboros UI AIO/fix mods.
+Keep True Flasks NG and OuroborosStartMenu.esp enabled. Keep Infinity UI
+and CNO enabled if you use their enhanced compass. Existing F: build/cache,
+D: temporary handling and the two-job native build limit are preserved.
+
+This delivered archive is the complete SOURCE AND NATIVE BUILD KIT.
+The OuroborosHUD component is 0.4.13; the overall FOMOD metadata is 0.1.21.
+RUN-ME.bat must build and validate the three native Windows DLLs before an
+installable FOMOD is produced. New native bridge/compass code was checked
+with focused portable tests and source review here, but full Windows SKSE,
+PrismaUI, MO2 and in-game execution were not available. See the validation
+report and TEST-IN-GAME.txt for the exact scope and remaining runtime checks.
+
+The self-contained Fix21 HTML preview uses sample values and clearly
+labeled static potion art. It cannot read your installed Skyrim models.
+Its horizontal compass is a sample view of the decoration, not live CNO.
+Preview controls never write to the game. Internal QA screenshots are not
+included in the preview, archive or saved deliverables.

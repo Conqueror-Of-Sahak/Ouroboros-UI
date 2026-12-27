@@ -1,0 +1,30 @@
+UI FIX 33 — GRID AND INSTALLER CHANGES
+
+Inventory drawing
+- Raised the single Ouroboros board black backing from alpha 51 to 140/255
+  (20% to about 55%). It remains behind cell rails, item art and selections.
+- Darkened only the locked X facets and narrowed their highlight intensity;
+  the connected X shape, slot borders and triangle geometry are unchanged.
+- No changes to stamina thresholds, cell ownership, inventory packing,
+  resource/resistance colors, item previews or native control handlers.
+
+Release and installer
+- Build labels, archive gate, installer name and version are UI Fix33 / 0.1.33.
+- Built FOMOD: Ouroboros_UI_AIO_v0.1_UI_Fix_33_FOMOD.zip.
+- Independent Bars/Orb, Dragon/Paladin/Kawa, Crimson/CRIMSON SILVER selections
+  retain all twelve combinations. The material choice overrides only its
+  settings and declared PNG/SVG/SWF artwork; it cannot replace DLLs or controls.
+- Native HUD version stays 0.4.16; its Fix32 performance changes remain required.
+- The native Windows build and in-game tests have not run in this environment.
+
+Checks performed for this change
+- 17 Python installer cases passed.
+- 16 JavaScript installer checks passed, including all twelve combinations
+  and re-selection of each independent option.
+- Existing portable locked-X geometry test passed at seven cell scales with
+  connected geometry, cell containment, narrow contained gloss and invalid
+  size guards. These checks do not establish in-game brightness or FPS.
+
+Visual reference
+Screenshot 2026-10-22 020231.png requests darker locked-cell X marks and a
+black-tinted grid background. These are rendering-only changes.

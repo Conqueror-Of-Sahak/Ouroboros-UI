@@ -1,0 +1,46 @@
+{
+  "revision": "R39",
+  "method": "Snell-law refracted ray density on a receiving plane",
+  "runtime": "interpolated precomputed sequence; no live-world ray tracing",
+  "frame_width": 416,
+  "frame_height": 234,
+  "frames": 96,
+  "duration_seconds": 20.0,
+  "refractive_indices": [
+    1.0,
+    1.333
+  ],
+  "light_energy_mean": [
+    1.0,
+    1.0000000000000002
+  ],
+  "loop_seam_mean_error": 0.00016954210069444444,
+  "quarter_loop_mean_change": 38.534077962239586,
+  "screens": [
+    "intro",
+    "main",
+    "loading"
+  ],
+  "atlases": [
+    {
+      "file": "caustics-0.png",
+      "bytes": 1633051,
+      "sha256": "f61c04e9e563e0f7e809374693d00812f6fe19dd44d76cbff1808dbd1cfff8a3"
+    },
+    {
+      "file": "caustics-1.png",
+      "bytes": 1621955,
+      "sha256": "d506f3fb198309db05d87f447bc4e8a1694a889cbfe2c64c43d24c2a88109cd3"
+    },
+    {
+      "file": "caustics-2.png",
+      "bytes": 1612652,
+      "sha256": "af1b8b4cfbac7cb2cb2d9cca3612205a0e15aef4299906ff747469b5187b81b9"
+    },
+    {
+      "file": "caustics-3.png",
+      "bytes": 1626594,
+      "sha256": "b090def68ea6cc9f0b9c804989ccf21fe94405eecf35d474b0cd9515dedc9554"
+    }
+  ]
+}

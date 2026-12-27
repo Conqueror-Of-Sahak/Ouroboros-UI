@@ -1,0 +1,51 @@
+CRIMSON RELIC OUROBOROS - UI FIX 27
+
+ORIGINAL REPLACEMENT ARTWORK
+All 67 supplied PNG asset names receive newly authored replacement imagery.
+The source masters were generated from text descriptions without supplying
+the previous artist's images as visual references. New materials/components
+were packed into the existing texture contracts. Old bitmap pixels and old
+alpha silhouettes were not used to draw the replacement artwork.
+
+The metal-vine idea remains, with narrow pointed leaves, intertwined fine
+tendrils and new engraved hardware. New iron, leather, panel surfaces,
+medallions, inventory symbols and spell/skill artwork replace the supplied
+textures. Original filename aliases are retained because the UI uses them.
+Their new image payloads and rebuilt embedded menu copies are synchronized.
+
+WHAT IS PRESERVED
+Layout and frame attachment axes, texture sizes and atlas cell identities;
+Ouroboros Crimson tinting and the dark equipment frame tint;
+the journal's single centred medallion, brightness and transparency;
+inventory layouts, slot sizes and helmet placement, selection and sorting;
+XP behavior and current/required display, Ouroboros Engraved font and glyphs;
+controller input and button colors; spell/enchantment and charge behavior;
+the active HUD's figure subjects, orb/bar and potion composition, liquids,
+animation timing, model rendering, compass placement and integrations;
+all six Crystal Bars/Orb and Dragon/Paladin/Kawa installer combinations.
+
+No native C++/headers, ActionScript, live HUD JavaScript/CSS/HTML, control
+bindings, configuration values or fonts are changed. Build launchers and
+packaging scripts receive release labels only. Fix26's Windows.h repair,
+safe storage initialization, persistent console, logs, cached build reuse,
+fresh-success check and exact output-archive check remain intact.
+
+APPLY AND BUILD
+If the complete kit already includes Fix26, extract Update_From_Fix_26 into
+that same source-kit folder and replace matching files. Your existing folder
+can remain F:\Ouroboros_UI_Native_Build_Kit_UI_Fix_25. Keep its name
+and .build folder; the existing CMake cache records that path.
+If you have not applied Fix26, use the complete Fix27 kit contents to update
+the existing folder. Keep your caches and downloaded tools.
+
+Run RUN-ME.bat. After SUCCESS, install the newly completed archive in MO2:
+dist\Ouroboros_UI_AIO_v0.1_UI_Fix_27_FOMOD.zip
+Neither the source kit nor the update ZIP is itself an installable FOMOD.
+The console and logs retain exact failure details if a build cannot finish.
+
+VALIDATION SCOPE
+Source equality, original-art coverage, atlas dimensions/aliases, rebuilt
+menu structure and the offline preview are checked here. The preview uses
+sample data. Windows/MSVC compilation and in-game Skyrim execution are not
+available in this environment; they remain part of your normal build/test.
+See UI-FIX-27-VALIDATION.json for measured checks and limitations.

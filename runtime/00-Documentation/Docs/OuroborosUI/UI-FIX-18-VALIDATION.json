@@ -1,0 +1,260 @@
+{
+  "version": "UI Fix 18",
+  "includes_previous_fix": "UI Fix 17",
+  "changes": [
+    "Real rounded current/required XP, with a percent fallback when actual totals are unavailable",
+    "Read-only native XP snapshot for HUD, journal and loading text, including fresh paused level-up results",
+    "Inventory X surfaces 70% darker with restrained internal gloss",
+    "Single black inventory grid backing at 20% opacity / 80% transparency"
+  ],
+  "compiled_menu_controller": {
+    "compiler": "MTASC",
+    "version": 8,
+    "stage_size": [
+      1280,
+      720
+    ],
+    "fps": 30,
+    "compiled": true,
+    "source_sha256": "2032fd7568ce139ed6d3f431ede0b7ec82fd4e41febf585e76beee0e3fc36751",
+    "binary_sha256": "98cb4b0fb8cbd2e8bcd9ac5444854b7708949adcc4004c674b1db3435871f335",
+    "binary_bytes": 11223,
+    "native_dlls_compiled_here": false
+  },
+  "XP_bridge": {
+    "fix": 18,
+    "generated_utc": "2026-10-19T09:42:39.741016+00:00",
+    "baseline_archive": "output/Ouroboros_UI_Native_Build_Kit_UI_Fix_17.zip",
+    "source_sha256": {
+      "native/GridInventory/src/ui/OuroborosMenuTheme.h": "bd68b2f1eab5a0af7340594c27948bc49c093d0684ebb09257228231d05932b5",
+      "native/GridInventory/src/ui/OuroborosXPState.h": "621977b285d1711bb51b797211d4ffab0ddc222f8713ecc186a2b732748d7fc9",
+      "native/GridInventory/src/main.cpp": "fdc05149d8adabc0bcf26fa7ac4b553508969a9540cad456dfb221d7e8fbe8d9",
+      "native/GridInventory/src/game/OuroborosProgression.cpp": "1041dbc9ca05c383131ef26130425b8a1a8a51766cbe8c1875ec022097a8b961",
+      "native/GridInventory/tests/OuroborosXPStateTests.cpp": "437bae405023ef10f606ee891179d21910711b0d1f9ff42014fe2f5a4f75d67f",
+      "native/GridInventory/tests/OuroborosProgressionFlowTests.cpp": "ea904b3e42abb9404d3aca36527cfd125d672af894888d289e4ee9d47d394caf",
+      "authoring/theme/OuroborosTheme.as": "2032fd7568ce139ed6d3f431ede0b7ec82fd4e41febf585e76beee0e3fc36751",
+      "tests/menu-theme.test.cjs": "b154b1d875dc2247219b086ca531ae0b4c1b3c799958b0fc97a546fbb546a673"
+    },
+    "contract": {
+      "getter": "_root.__OuroborosReadXP()",
+      "result": "{valid:Boolean,current:Number,required:Number}",
+      "preferred_format": "rounded current/required, ASCII slash, no spaces; raw current may exceed required",
+      "fallback_format": "rounded original CurrentPercent plus %",
+      "capture": "Existing player update, one-shot on-open game task, and already-read scalar after-values from the successful paused attribute transaction. No retained player/movie handles or new polling thread.",
+      "loading": "Generation reset blocks previous-save publication; normal travel freezes the same-session pair. New/failed loads remain unavailable until a valid fresh capture.",
+      "font": "Carolingia regular, ivory #FFF4E4, existing dark outline and centering; shrink only if measured textWidth exceeds box.w-4."
+    },
+    "checks": {
+      "as2": {
+        "command": "node work/kit/tests/menu-theme.test.cjs",
+        "passed": 54,
+        "failed": 0,
+        "coverage": [
+          "Actual totals, decimal rounding, zero and overflow beyond threshold",
+          "Missing, invalid, throwing or reset getter falls back to original percentage",
+          "Original fill values, masks, timeline, alpha and handlers preserved",
+          "One getter read per update; 300 unchanged updates write no text",
+          "Long totals fit unchanged cavity; ordinary totals return to 14 px"
+        ]
+      },
+      "snapshot": {
+        "compile_command": "g++ -std=c++20 -Wall -Wextra -Werror -pthread -I work/kit/native/GridInventory/src work/kit/native/GridInventory/tests/OuroborosXPStateTests.cpp -o /tmp/crimson_fix18_xp_state_tests",
+        "run_command": "/tmp/crimson_fix18_xp_state_tests",
+        "exit_code": 0,
+        "coverage": [
+          "Finite current/required including true zero and overflow",
+          "Missing/invalid data clears old pair",
+          "Frozen same-session loading value",
+          "Pre-load, failed-load and new-session generation rejection",
+          "10000 concurrent publications with coherent pair reads"
+        ]
+      },
+      "production_progression_flow": {
+        "compile_command": "g++ -std=c++20 -Wall -Wextra -Werror -pthread -I work/kit/native/GridInventory/tests/engine_stub -I work/kit/native/GridInventory/src work/kit/native/GridInventory/tests/OuroborosProgressionFlowTests.cpp -o /tmp/crimson_fix18_progression_flow_tests",
+        "run_command": "/tmp/crimson_fix18_progression_flow_tests",
+        "exit_code": 0,
+        "coverage": [
+          "All original attribute/point/routing/cancellation/failure/reopen/stacked-level checks",
+          "Successful paused UI transaction publishes its actual updated XP threshold",
+          "Queued old-session publication rejected after generation reset"
+        ]
+      }
+    },
+    "preservation": {
+      "OuroborosProgression.cpp": {
+        "reverse_only_additions_byte_identical_to_fix17": true,
+        "crlf_preserved": true,
+        "baseline_sha256": "cec22ae39aca938a1ba4f5938871f2fc5dade88b5027150cb60121a789782ab7",
+        "current_sha256": "1041dbc9ca05c383131ef26130425b8a1a8a51766cbe8c1875ec022097a8b961",
+        "added_behavior": "Publish already-read after.xp/after.threshold only on successful ClaimAttribute using the pre-queue XP generation; no new player reads or transaction/route changes."
+      },
+      "main.cpp": {
+        "reverse_only_four_display_calls_byte_identical_to_fix17": true,
+        "baseline_sha256": "d3c2b2cae8f3a3296c2db21dc3005c5445bb3fe54d739dbfcd5fc49b3567e129",
+        "current_sha256": "fdc05149d8adabc0bcf26fa7ac4b553508969a9540cad456dfb221d7e8fbe8d9"
+      }
+    },
+    "api_verification": {
+      "checked": [
+        "GFxFunctionHandler::Call(Params&), Params.retVal and Params.movie",
+        "GFxMovie::CreateObject and CreateFunction signatures",
+        "GFxValue bool/double constructors and IsUndefined",
+        "GRefCount initial 1 and Release method"
+      ],
+      "primary_sources": [
+        "https://ng.commonlib.dev/GFxFunctionHandler_8h_source.html",
+        "https://ng.commonlib.dev/classRE_1_1GFxMovieView.html",
+        "https://ng.commonlib.dev/classRE_1_1GFxValue.html",
+        "https://ng.commonlib.dev/GRefCountImplCore_8h_source.html"
+      ],
+      "exact_pinned_headers": "Pinned GitHub/raw retrieval was unavailable; CommonLib primary documentation verified. Final Windows compile is the exact-pin compatibility gate."
+    },
+    "platform_limits": {
+      "windows_native_compile_run_here": false,
+      "skyrim_in_game_test_run_here": false,
+      "as2_controller_compile": "Root owns final MTASC compile after these source hashes.",
+      "tested_runtime": "Production AS2 method bodies with display-list doubles, portable synchronized scalar helper, and actual production progression task/adapter source with engine boundary stubs."
+    }
+  },
+  "locked_cell_presentation": {
+    "baseline": "Ouroboros_UI_Native_Build_Kit_UI_Fix_17.zip",
+    "only_grid_functions_changed": [
+      "DrawOuroborosLockedCell",
+      "DrawBoardGround"
+    ],
+    "other_grid_content_unchanged": true,
+    "x_outline_unchanged": true,
+    "ground_rgba": [
+      0,
+      0,
+      0,
+      51
+    ],
+    "x_face_rgba": [
+      53,
+      12,
+      18,
+      255
+    ],
+    "gloss_rgba": [
+      132,
+      84,
+      81,
+      30
+    ],
+    "gloss_edge_indices": [
+      0,
+      2,
+      3,
+      7,
+      10,
+      11
+    ],
+    "geometry_tests_passed": true,
+    "cell_sizes": [
+      16,
+      24,
+      28,
+      42.75,
+      64,
+      96,
+      171
+    ],
+    "mesh_triangles": 54,
+    "gloss_area_below_12_percent_of_X": true,
+    "original_opaque_X_footprint_preserved": true
+  },
+  "native_XP_display_review": {
+    "review_passed": true,
+    "Theme_declaration_Raster_helper_and_two_call_sites_consistent": true,
+    "actual_values_uncapped_and_rounded_with_slash_without_spaces": true,
+    "invalid_raw_values_use_percent_symbol_fallback": true,
+    "Ouroboros_font_balanced_stack_and_same_font_measurement": true,
+    "long_labels_fit_the_existing_cavity": true,
+    "original_XP_formulas_rectangles_fill_geometry_and_palette_preserved": true,
+    "changes_confined_to_XP_display_in_Theme_OuroborosRaster_UIRoot_Equip": true
+  },
+  "preservation": {
+    "baseline": "Ouroboros_UI_Native_Build_Kit_UI_Fix_17.zip",
+    "runtime_non_documentation_files_unchanged": 165,
+    "runtime_non_documentation_files_changed": [
+      "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf"
+    ],
+    "meter_and_loading_SWFs_byte_identical_to_Fix17": true,
+    "original_loading_scripts_and_140_animated_mask_placements_retained": true,
+    "game_source_files_unchanged": 22,
+    "game_source_files_with_display_only_additions": [
+      "native/GridInventory/src/game/OuroborosProgression.cpp"
+    ],
+    "native_HUD_and_dialogue_files_unchanged": 72,
+    "build_storage_helper_unchanged": true,
+    "OuroborosLayout_unchanged": true,
+    "XP_awards_thresholds_capacity_sorting_equipment_and_controls_unchanged": true
+  },
+  "preview": {
+    "file": "Ouroboros_Fix_18_Preview.html",
+    "bytes": 74192747,
+    "sha256": "a53959c9c2aa2762a5ff24683b4c3296cb9dbd8bb130147bb1997ea519483314",
+    "checks_passed": 19,
+    "checks": [
+      "fix17_interaction_code_retained",
+      "fix17_other_art_and_runtimes_retained",
+      "initial_sample_current_required",
+      "single_black_20_percent_grid_backing",
+      "native_dark_x_palette_and_internal_gloss",
+      "fixed_capacity_helmet_and_equipment_preserved",
+      "inventory_xp_counts_match_existing_fill_and_fit",
+      "inventory_unavailable_totals_use_percent_sign",
+      "hud_xp_counts_match_existing_fill_and_fit",
+      "hud_unavailable_totals_use_percent_sign",
+      "loading_xp_counts_match_existing_fill_and_fit",
+      "loading_unavailable_totals_use_percent_sign",
+      "banked_current_retained_above_required",
+      "raw_totals_round_like_native",
+      "extreme_counts_shrink_inside_existing_cavity",
+      "missing_current_also_uses_percent_sign",
+      "existing_sort_and_stamina_controls_preserved",
+      "existing_controller_letters_preserved",
+      "browser_errors"
+    ],
+    "javascript_errors": [],
+    "visually_inspected": [
+      "Inventory",
+      "HUD",
+      "Loading",
+      "Locked cells"
+    ],
+    "baseline_interaction_code_and_other_embedded_art_unchanged": true,
+    "sample_XP_pair": "9300/15000",
+    "sample_values_are_not_written_to_game": true,
+    "contains_QA_screenshots": false
+  },
+  "windows_native_DLLs_compiled_here": false,
+  "in_game_tested": false,
+  "remaining_platform_step": "RUN-ME.bat rebuilds and validates Windows DLLs before producing the installable UI Fix 18 AIO ZIP.",
+  "fixed_package_validation": {
+    "version": "UI Fix 18",
+    "fixed_components": [
+      "00-Documentation",
+      "10-Ouroboros-Inventory",
+      "11-Crimson-Inventory",
+      "15-Ouroboros-Menu-Theme",
+      "20-Main-Menu",
+      "30-Loading-Menu",
+      "41-Ouroboros-HUD",
+      "45-Dialogue"
+    ],
+    "packaged_files": 245,
+    "fomod": false,
+    "true_flasks_files_overwritten": false,
+    "pending_windows_build_or_game_font_extraction": [
+      "skse/plugins/gridinventory_fonts/skyrim_ui.ttf",
+      "skse/plugins/gridinventory_fonts/skyrim_ui_bold.ttf",
+      "skse/plugins/gridinventory.dll",
+      "skse/plugins/ouroboroshud.dll",
+      "prismaui/views/ouroboroshud/assets/skyrim_ui.ttf",
+      "prismaui/views/ouroboroshud/assets/skyrim_ui_bold.ttf",
+      "skse/plugins/ouroborosdialogue.dll"
+    ]
+  }
+}

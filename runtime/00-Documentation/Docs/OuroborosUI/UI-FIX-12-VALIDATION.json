@@ -1,0 +1,12 @@
+{
+  "version": "UI Fix 12",
+  "menu_controller_compiled": true,
+  "controller_and_dialogue_tests": 37,
+  "preview": "Journal, General Stats, Load, Settings, Controls and MCM: 1500x1050 and 390x844",
+  "native_background_masks": "inside ornate perimeter; fallback retains native fill if texture fails; controls and text bounds retained",
+  "artwork": "Supplied Ouroboros equipment rune engraving and crimson frame/plate/vine artwork",
+  "protected_native_hud_dialogue_files_unchanged": 216,
+  "grid_progression_unchanged": true,
+  "in_game_tested": false,
+  "windows_build_tested": false
+}

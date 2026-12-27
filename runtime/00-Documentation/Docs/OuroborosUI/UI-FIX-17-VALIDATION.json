@@ -1,0 +1,241 @@
+{
+  "version": "UI Fix 17",
+  "includes_previous_fix": "UI Fix 16",
+  "changes": [
+    "Attached inventory stat dividers",
+    "Brighter inventory, HUD/journal and loading XP bars",
+    "Plain 0 to 100 XP numbers in supplied Ouroboros Carolingia with no percent symbol",
+    "Ouroboros worn metal locked-cell frames and beveled red X marks",
+    "Preview helmet placement matches existing native position above cuirass"
+  ],
+  "compiled_menu_controller": {
+    "compiler": "MTASC",
+    "version": 8,
+    "stage_size": [
+      1280,
+      720
+    ],
+    "fps": 30,
+    "compiled": true,
+    "source_sha256": "d90d3b229057f332a88551ef1c5371c508b4bb8ef66a1c4caf91de3d0c308b36",
+    "binary_sha256": "f8f3b8558ad232a6210d80e681c22e73c58f57b3c0097d3c573b3080cd098f62",
+    "binary_bytes": 10895,
+    "native_dlls_compiled_here": false
+  },
+  "menu_controller_regressions": {
+    "passed": true,
+    "tests": 50,
+    "existing_tests": 46,
+    "new_XP_tests": 4,
+    "command": "node tests/menu-theme.test.cjs",
+    "covers": [
+      "HUD and journal model anchors",
+      "rounding and 0/100 bounds",
+      "plain digits with no suffix",
+      "Ouroboros font and dark vector outline",
+      "caption independent from fill scale",
+      "loading source alpha, timeline, mask and handlers",
+      "unavailable value hide/recover",
+      "300 unchanged frames reuse fields without text writes or depth growth"
+    ]
+  },
+  "loading_and_SWF_integrity": {
+    "baseline": "saved Fix16 kit ZIP",
+    "issues": [],
+    "loading": {
+      "original_symbol_ids_retained": 211,
+      "actions_text_fonts_buttons_imports_exports_byte_identical": true,
+      "unchanged_original_art_with_generated_id_renumbering": [
+        1001,
+        1217,
+        1219,
+        1221
+      ],
+      "mask_placement_records_byte_identical": 140,
+      "changed_placement_depths": [
+        2,
+        8
+      ],
+      "art_y_before": 11,
+      "art_y_after": 8.5,
+      "mask_y_extent": [
+        8.3,
+        27.0
+      ],
+      "fill_y_extent": [
+        8.5,
+        20.5
+      ],
+      "fill_inside_original_mask": true
+    },
+    "meter": {
+      "outer_size": [
+        320,
+        20
+      ],
+      "Fill_name_and_depth_preserved": true,
+      "Fill_bounds": [
+        8,
+        4,
+        304,
+        12
+      ],
+      "existing_CurrentPercent_fill_assignment_preserved": true
+    },
+    "runtime_swf_files_checked": 23,
+    "changed_runtime_swf_files": [
+      "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/meter.swf",
+      "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf",
+      "runtime/30-Loading-Menu/Interface/loadingmenu.swf"
+    ],
+    "other_runtime_swf_skins_byte_identical": true,
+    "stage_matches_runtime": true,
+    "in_game_tested": false,
+    "numeric_overlay": {
+      "compiled": true,
+      "same_existing_CurrentPercent_value": true,
+      "range": [
+        0,
+        100
+      ],
+      "rounding": "nearest integer",
+      "suffix": "",
+      "font": "Carolingia",
+      "colour": "#FFF4E4",
+      "parent": "sibling of scaled fill/native loading bar",
+      "changes_native_loading_mask_or_ownership": false,
+      "source_sha256": "d90d3b229057f332a88551ef1c5371c508b4bb8ef66a1c4caf91de3d0c308b36",
+      "binary_sha256": "f8f3b8558ad232a6210d80e681c22e73c58f57b3c0097d3c573b3080cd098f62"
+    },
+    "note": "Updated after latest user request: the controller now draws Ouroboros digits. Original loading scripts and all 140 mask placements remain unchanged."
+  },
+  "locked_cell_geometry": {
+    "baseline": "output/Ouroboros_UI_Native_Build_Kit_UI_Fix_16.zip",
+    "scope": "Ouroboros main-inventory locked-cell presentation only",
+    "source_files": {
+      "native/GridInventory/src/ui/Grid.cpp": "f3eec04807e8618aa689747385e46a56618dbb752861a016540a37d6670c91c8",
+      "native/GridInventory/src/ui/OuroborosLockedCell.h": "a8261fc55eb00ca3efe6c91ba443c48c17096488760a5dba439d50eaf1967287",
+      "native/GridInventory/tests/OuroborosLockedCellTests.cpp": "b747d950c7185a38f4d6301ca1c621ec95cb30f0e88c79ebbe269b4ea6b299b1"
+    },
+    "grid_outside_locked_display_changes_byte_identical_to_fix16": true,
+    "owned_cell_unlock_input_packing_scroll_unchanged": true,
+    "new_or_modified_raster_assets": [],
+    "existing_art": [
+      "ouroboros_worn_metal_face.png",
+      "ouroboros_socket_vignette.png",
+      "ouroboros_raster_equipment_source.png"
+    ],
+    "x_width_fraction_of_cell": 0.5,
+    "x_height_fraction_of_cell": 0.58,
+    "geometry_tests": {
+      "passed": true,
+      "cell_sizes": [
+        16,
+        24,
+        28,
+        42.75,
+        64,
+        96,
+        171
+      ],
+      "checks": [
+        "exact reserved mesh size",
+        "positive finite facets",
+        "entire geometry contained in its cell",
+        "filled area equals X outline",
+        "four diagonal arms connected through centre",
+        "no plus-shaped axis fill",
+        "invalid-size guards"
+      ],
+      "compiler": "g++ -std=c++20 -Wall -Wextra -Werror"
+    },
+    "windows_native_compiled_here": false,
+    "in_game_tested": false
+  },
+  "native_source_integrity": {
+    "UIRoot_outside_divider_and_XP_drawing_byte_identical": true,
+    "Equip_outside_player_XP_draw_call_byte_identical": true,
+    "Raster_outside_new_XP_helper_byte_identical": true,
+    "Theme_outside_new_XP_declaration_byte_identical": true,
+    "game_source_files_unchanged": 23,
+    "native/GridInventory/src/ui/OuroborosLayout.h_unchanged": true,
+    "unchanged_native_HUD_and_runtime_files": 91,
+    "native_compiled_here": false,
+    "in_game_tested": false,
+    "build_storage_helper_unchanged": true,
+    "unchanged_runtime_art_fonts_web_settings_plugin_data_files": 110,
+    "XP_helper_read_only_review": {
+      "declaration_and_both_calls_match": true,
+      "Ouroboros_CAROLING_font_selected": true,
+      "font_push_pop_balanced": true,
+      "UI_scale_applied_once": true,
+      "plain_rounded_numbers_with_no_suffix": true,
+      "original_XP_formulas_preserved": true
+    }
+  },
+  "preview": {
+    "file": "Ouroboros_Fix_17_Preview.html",
+    "sha256": "8bc618d4b6b153109b45d59c22117f30c6c70679299808445c2272ef3bc0dcf1",
+    "checks_passed": 23,
+    "javascript_errors": [],
+    "checks": [
+      "initial_progress_numbers",
+      "equipment_order_and_small_rings",
+      "helmet_centered_above_cuirass",
+      "inventory_rules_and_xp_native_geometry",
+      "native_locked_cell_x_art",
+      "fixed_grid_still_starts_half_locked",
+      "stamina_progression_unchanged",
+      "sort_controls_work",
+      "sorting_does_not_unlock_cells",
+      "inventory_meter_0_partial_100",
+      "inventory_ouroboros_progress_numbers",
+      "hud_meter_0_partial_100",
+      "hud_ouroboros_progress_numbers",
+      "loading_meter_0_partial_100",
+      "loading_ouroboros_progress_numbers",
+      "xp_progress_does_not_unlock_capacity",
+      "controller_letters_ouroboros_and_colored",
+      "hud_ouroboros_fonts",
+      "no_stale_wheel_keys",
+      "controller_hud_receives_sample_bindings",
+      "dialogue_clasp_removed_and_frame_anchored",
+      "settings_controls_work",
+      "browser_errors"
+    ],
+    "visually_inspected": [
+      "Inventory",
+      "HUD controller",
+      "Loading"
+    ],
+    "contains_QA_screenshots": false
+  },
+  "windows_native_Dlls_compiled_here": false,
+  "in_game_tested": false,
+  "remaining_platform_step": "RUN-ME.bat rebuilds and validates Windows DLLs before producing the installable UI Fix 17 AIO ZIP.",
+  "fixed_package_validation": {
+    "version": "UI Fix 17",
+    "fixed_components": [
+      "00-Documentation",
+      "10-Ouroboros-Inventory",
+      "11-Crimson-Inventory",
+      "15-Ouroboros-Menu-Theme",
+      "20-Main-Menu",
+      "30-Loading-Menu",
+      "41-Ouroboros-HUD",
+      "45-Dialogue"
+    ],
+    "packaged_files": 243,
+    "fomod": false,
+    "true_flasks_files_overwritten": false,
+    "pending_windows_build_or_game_font_extraction": [
+      "skse/plugins/gridinventory_fonts/skyrim_ui.ttf",
+      "skse/plugins/gridinventory_fonts/skyrim_ui_bold.ttf",
+      "skse/plugins/gridinventory.dll",
+      "skse/plugins/ouroboroshud.dll",
+      "prismaui/views/ouroboroshud/assets/skyrim_ui.ttf",
+      "prismaui/views/ouroboroshud/assets/skyrim_ui_bold.ttf",
+      "skse/plugins/ouroborosdialogue.dll"
+    ]
+  }
+}

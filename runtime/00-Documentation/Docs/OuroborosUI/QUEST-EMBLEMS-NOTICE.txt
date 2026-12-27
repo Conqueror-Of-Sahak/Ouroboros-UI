@@ -1,0 +1,21 @@
+CRIMSON RELIC QUEST EMBLEMS - SOURCE NOTICE
+
+The eleven original journal endpiece silhouettes are Skyrim artwork by
+Bethesda Game Studios. They were isolated from the journal vector assets
+maintained by SkyUI-Community (doodlum and contributors), building on SkyUI
+by schlangster and contributors. Existing quest/menu scripts are not copied
+into the isolated artwork source or replaced by this component.
+
+Retrieved source:
+https://github.com/doodlum/SkyUI-Community/blob/b7a24a936647e815269e34f4899e4b09768eff29/data/interface/quest_journal.swf
+Original upstream quest-type mapping:
+https://github.com/schlangster/skyui/blob/master/src/PauseMenu/QuestsPage.as
+
+Ouroboros UI adds a dark crimson metal gradient, crisp offset rims and
+engraved highlights while preserving each distinct original silhouette.
+The twelve native quest-type values select eleven unique designs;
+Miscellaneous and the general side-quest type share the original Misc art.
+Unknown custom quest types keep their own artwork with a crimson tint.
+
+The source-only mini-movie, reproducible authoring script and preview vectors
+are included in the build kit. The game loads only quest_emblems.swf.

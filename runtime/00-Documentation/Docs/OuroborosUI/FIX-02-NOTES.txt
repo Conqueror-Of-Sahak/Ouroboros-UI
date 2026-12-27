@@ -1,0 +1,32 @@
+CRIMSON RELIC OUROBOROS - FIX 02 INCLUDED
+
+The Native Build Kit now includes Build Fix 01 and the start-menu layout repair.
+Run BUILD-AIO.bat normally. Preserve any existing .build dependency cache.
+
+Native changes:
+- OuroborosHUD queries IsWeaponDrawn through the AE-aware AsActorState accessor.
+- Dialogue subtitle locking uses RE::BSSpinLockGuard.
+
+Start-menu changes:
+- Compact Ouroboros title/emblem above the content area; muted crimson, no ribbons.
+- Save/load and new-game settings panels at y=286, height=286 on a 1280x720 stage.
+- Panel footer controls below the lists/screenshots with adequate button spacing.
+- Main navigation begins at y=603; version text fits above the outer frame.
+- Confirmation body and buttons use separate vertical areas.
+- Original duplicate logo art and redundant footer rules are empty visual symbols.
+- All 184 affected matrix keyframes retain the new positions. Names, clip actions,
+  filters, opacity fades, ActionScript, imports and exports are preserved.
+
+Validation: SWF structure/reference checks, timeline-payload checks and geometry
+checks passed. Main/load/settings/confirmation layout proofs were inspected.
+See docs/START-MENU-LAYOUT-VALIDATION.json and preview/.
+Sample labels/data in the proofs are illustrative; they are not game screenshots.
+Windows native compilation, launcher execution and Skyrim testing remain pending.
+
+If applying the separate Fix 02 download to an older extracted kit, run that
+download's FIX_AND_BUILD.bat. It verifies and patches the exact build folder,
+backs up changed files and launches the existing build script. It retains .build.
+
+The optional standalone MO2 menu patch needs the existing main-menu mod and its
+OuroborosStartMenu.esp. Put the patch below that mod so Interface/startmenu.swf
+wins. Remove that patch when installing a later main-menu update.

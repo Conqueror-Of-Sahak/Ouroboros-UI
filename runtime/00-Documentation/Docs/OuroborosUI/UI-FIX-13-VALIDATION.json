@@ -1,0 +1,19 @@
+{
+  "version": "UI Fix 13",
+  "message_and_dialogue_artwork_rebuilt": true,
+  "preview": "Message, confirmation, choices and NPC speech backgrounds passed at 1500x1050 and 390x844",
+  "artwork": "Same supplied Ouroboros equipment rune engraving; source asset byte-for-byte identical",
+  "protected_native_hud_dialogue_logic_files_unchanged": 214,
+  "menu_controller_and_journal_skins_unchanged": true,
+  "in_game_tested": false,
+  "windows_build_tested": false,
+  "grid_compile_repair": {
+    "original_source_sha256": "a093278c733871bcccf951c45c8453f758a4ac94dec69722bf4783bb3b2481b3",
+    "fixed_source_sha256": "6a64d68d23cd95a48a563636727c9a233d0584119cbad41def29fde5cf52167a",
+    "source_diff": "Only g_activeTab changed to g_activeTab.load() in the page index clamp.",
+    "original_expression_compiles": false,
+    "fixed_expression_compiles": true,
+    "probe_compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0",
+    "full_windows_build_tested": false
+  }
+}

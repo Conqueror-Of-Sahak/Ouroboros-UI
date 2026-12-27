@@ -1,0 +1,20 @@
+UI FIX 09 - cumulative, includes Fixes 06-08
+Ouroboros plate artwork on dialogue selections and keyboard action prompts.
+Pause tabs use Carolingia; other body copy keeps the vanilla Skyrim font.
+Carved vine/leaf dividers, selectors and scroll hardware replace plain strokes.
+Backpack is a fixed 22x12 board, retaining the 25% smaller cells.
+132 cells start open and 132 are blacked out. Each permanent Stamina level-up
+investment unlocks four cells, capped at all 264 cells after 33 investments.
+Temporary Stamina, spent Stamina and Carry Weight do not unlock cells.
+Existing characters are credited from permanent Stamina above racial base,
+using the game's level-up increment and capped by character level minus one.
+Backpack, quest/key boards and merchant/container grids use pages, never wheel
+scrolling. Recovery pages retain pre-existing and scripted excess items;
+they are not additional owned capacity. Nothing is deleted from inventory.
+All physical item sizes use the shared item resolver and per-item record weight.
+Examples: a 30-weight heavy cuirass is 3x3; 50 weight is 4x4; 90 is 5x5.
+Normal potions remain 1x1. Category proportions, rotation, custom masks, stack
+rules, equipment slots and bag contents/capacities are preserved.
+Weight expansion is bounded to 6 cells per dimension for ordinary items.
+True Flasks NG integration, files, widget and hotkeys are unchanged.
+Windows compilation and an in-game check are still required for this revision.

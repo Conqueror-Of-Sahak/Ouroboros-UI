@@ -1,0 +1,382 @@
+{
+  "Interface/NavBar.swf": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "76e796120c901c13ef001ddc0f6c4056e81e615fcf09d12bea24f482afffe35d"
+  },
+  "Docs/OuroborosOuroborosUI/SkyUINavbar-LICENSE.txt": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "5546ad8e1dd114ed3772a1b530d530593ef3eea748f91837120767944e22259b"
+  },
+  "Docs/OuroborosOuroborosUI/GridInventory-EXCEPTIONS.txt": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "27a35e0c9d21cab2f07081660c9389c6bb990c210341aedbd2980de272e4893d"
+  },
+  "Docs/OuroborosOuroborosUI/GridInventory-CREDITS.md": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "8927ad42a9d303fef07e2555c8e42adf824c2cb33565373b265c30043926df0d"
+  },
+  "Docs/OuroborosOuroborosUI/ASSET-PROVENANCE.txt": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "1e7cdedf625283a49e4ccd4fcc61000807ec677e65c789149954ac6048da5eb0"
+  },
+  "Docs/OuroborosOuroborosUI/SkyUINavbar-NOTICE.md": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "59fe38b9c353af02d03f2e798967943c697c24101ba0c7d388802231e76f78f3"
+  },
+  "Docs/OuroborosOuroborosUI/GridInventory-LICENSE.txt": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  "SKSE/Plugins/SkyUINavbar.json": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "31c0e2fbf2046b75cfa1bf4730773fb079a6e09db1ef7138eb0871601d74d8cf"
+  },
+  "Interface/Translations/SkyUINavbar_english.txt": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "603ca700ab38210dd28dbc19b985daf920f8bebc3f92c34ea1dcad29fb6e70ce"
+  },
+  "Interface/Translations/SkyUINavbar_german.txt": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "bce6226892e50c430d68e585176b348e4f2936ef0c2c8b68eb3602c89aa4fb77"
+  },
+  "SKSE/Plugins/GridInventory_fonts/CAROLING.TTF": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "5043a6c0cd0c45024bad3848e2d53bc89f1ef9d5b5689fd1509c046825405bd6"
+  },
+  "SKSE/Plugins/GridInventory_fonts/OUROBOROS_READABLE.TTF": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "8f2c103bfa3fd5de71f1b92b18f21906b5a26871fb7e19a9a4c9af539c3cc7ab"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_circlet_ink.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "1f5f4b06d20f51bae5ef538d3e4ae26bd44a075f4f20843a5d77c83599822bb6"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_earring_ink.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "cb8198a53b4fa9f98cab01dc6520daed0104bcfa8df58c04e5e67aba90d890e1"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_body_ink.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "07e4cbdc6f237289e94f5c51cb0efa17d021c8d3bfedb13f06dd5ba1091fcdd2"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_weapon_ink.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "db48a88e8283dd859f7eb1834f67d8123bd41582e5d740ee52870f6668044eff"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_shield_ink.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "da803aa006fcdb9f6dc7c93f96597e995233ef57b75caf3e2410cba6d014593e"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_boots_ink.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "4ecf0c283d58cee0106f630d2b707469b0ac545d293afd50af20e0454757bdf4"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_ammo.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "7b180dff39b8942aa17a54e23e35ee2854e123301317a49c4bfa626d46ab3c8c"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_head.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "17cefa891332d6f3a4207965766c20d94bf02f3a0763c834c2f3351fc4cacdf4"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_necklace.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "e4e4fb97303d50dae65e3b3120aae8a153cac840ada3f721523d806d101440a0"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_weapon.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "db48a88e8283dd859f7eb1834f67d8123bd41582e5d740ee52870f6668044eff"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_shield.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "da803aa006fcdb9f6dc7c93f96597e995233ef57b75caf3e2410cba6d014593e"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_boots.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "4ecf0c283d58cee0106f630d2b707469b0ac545d293afd50af20e0454757bdf4"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_ammo_ink.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "7b180dff39b8942aa17a54e23e35ee2854e123301317a49c4bfa626d46ab3c8c"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_head_ink.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "17cefa891332d6f3a4207965766c20d94bf02f3a0763c834c2f3351fc4cacdf4"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_necklace_ink.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "e4e4fb97303d50dae65e3b3120aae8a153cac840ada3f721523d806d101440a0"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_ring.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "105907f15509e6e8668da9c817a3f00cc595a32415f6c4bdb28eea697d8c3231"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_acc_ink.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "cb8198a53b4fa9f98cab01dc6520daed0104bcfa8df58c04e5e67aba90d890e1"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_gaunt_ink.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "369deb3b37d65e9118a1de88af99d6ff37102768bc6083dbc6286acef7821504"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_circlet.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "1f5f4b06d20f51bae5ef538d3e4ae26bd44a075f4f20843a5d77c83599822bb6"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_earring.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "cb8198a53b4fa9f98cab01dc6520daed0104bcfa8df58c04e5e67aba90d890e1"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_body.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "07e4cbdc6f237289e94f5c51cb0efa17d021c8d3bfedb13f06dd5ba1091fcdd2"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_ring_ink.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "105907f15509e6e8668da9c817a3f00cc595a32415f6c4bdb28eea697d8c3231"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_acc.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "cb8198a53b4fa9f98cab01dc6520daed0104bcfa8df58c04e5e67aba90d890e1"
+  },
+  "SKSE/Plugins/GridInventory_slots/slot_gaunt.fic": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "369deb3b37d65e9118a1de88af99d6ff37102768bc6083dbc6286acef7821504"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_raster_equipment_source.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "8c550dc31a18ef33dfa5cafe22bcf10cc21646e45ef9667cff872156459a2ee7"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_panel_grit.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "fafccb1e76b387228471774ccf4ef9085e06335c734809610b1016c4d9a14aed"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_empty_boots.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "7ca123daf6a5c75907dbdbe44528c103d069f16047fbb69317b01e365134a1b5"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_xp_frame_source.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "816830dd6c3dfc28641c54e1c469431f742382c51646a1c115fef9bf9612404a"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_enchantment_runes.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "397125d1a9566af107f0347f5041a67d5e3beedfbc02edfa13da792b57159509"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_empty_amulet.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "a3bce1a21e1e4d3c42707aac120077ae6ac3a4b80fd49c354790a98b5e522ca9"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_frame_main_ice.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "8e0ed5b974864648c138b630a4c1d1fec080b00edb5fed8e6457278d9ee5d341"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_nordic_brown_translucent.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "cedb3deb2752fe46559d0fe5d2f96e06d411f57684cca888ff5050e64a7d448f"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_panel_joint_bracket.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "318ad27b316ba78b3573b37c021bba2c588593b57c5a640237df1dc72f347f2e"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_lore_frame_v024.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "2c4b79b42388f7ca7fa874888f5b813f7d24fce0b1ed7b0e57854009f1c38d7f"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_sort_restore_v024.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "96d33844cd72b34b8e46d404924f9ba02413cb6a4112e2270f8ae1f7ffdc497a"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_strip.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "43dc8f3836b4204956fd62d5d1b778f928202501379d00e9d98ffb4608690071"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_empty_ammo.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "83215995eb3813f6ac66cb24be495203a875ce275254f6e66b29b7e84a0e66d9"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_face.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "6b67ce3d8a46796abad6bc9c57f2669ab7b67fa4f719f31fc527ce647e079e63"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_tab_face_v023.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "813a002bb508c130ebff7718bdb976563cc545919b50dbfc1b06a83a1872bb2d"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_perk_magic_norse.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "057955f4e35a0131f8066f48c399bfce9f109c0d72c430dcc61e54ad006c69ce"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_gold_coins_v024.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "db0e81bde12210315b8a558fb06d6b81c5b20920e4a6d6884bb42c95cf313d6f"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_pearl_blue_fill.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "5978c1d5cda41f1fb5df8439c2c68fbce86c4d3372cbb5b642ca49805beccb52"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_frame_small_ice.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "c98bca62b07da4d90e93918842a42fdc5299e1c2f1bca15a84686da24aa1c43f"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_equipment_rune_brown.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "6aea12e1509e8dba5cc13aba86d9686a4dca8b1a64a0417501d27edd91ce28d2"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_carved_brown.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "549d7300e33c2b5146b03e29577b59d3f9c50ae164ad93d1c8c4f0573e5f095e"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_empty_shield.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "0f9ab46b65267f63c1011f9a513cbade2f99bf6a071fee97be7cda8dbed0a8be"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_skill_glyphs_norse.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "067e314e95c4897033f36536a0e9e69c74384916ffcc17545b197208daaa5683"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_tab_mount_v025.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "d2542bcc0b5c384920aa48374e1051c69db1f401c42ada42aaab761c989e4eb2"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_empty_weapon.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "d30d3d4f5752e355f9732abcbd69a71baf89fa8c416fc7385009838a96131078"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_compass_dial_frame.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "c08a4819bcbd0d62bef89897c138ebd2b4c1e55189639588fe4b92b1bca2df5f"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_clasp.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "9848f1182ecb827057e9df532ca0cfe276b5fbadb9ce5177e368737a841eee83"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_perk_nodes_norse.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "4b30a184988397d4863e8cc37a9d72ada16dfe1d315fdae5d8b254f7ca41e613"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_vine_rail.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "0ccfd5bec0f6def7c8021ab6196c6e8d2a69f056a4089333e000dcbb0714e236"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_tab_bolt_v024.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "5f07a4c7d614c8e6033005157b4033fab3d82af6d21bbd31d02e44ea0c95e529"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_raster_slot_source.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "51e7e70bdde4c13e042ad7c01eb0ca4abdcb27598857b6aceed9249372bd7dc7"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_empty_circlet.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "bba04475ba62315e80459cea8772d85922abc213de15753fcbad410533dc4bc4"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_centre.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "030c4cff7fcc4da548370515fc3043aa5e1ba40f4f97a14baae1487f7c42b8e5"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_enchantment_runes_v024.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "76b6188527b319cf87a1c059d41b84792180f40731956d9464a6ea23c1d5cbda"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_empty_body.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "d8880b94211373851da0d351652c0430324bc22a6b0dfc060db46a3135e85328"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_tab_plate_v024.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "5db223c7d125efbdcbe3087c7ff1eb1019f23826e64ad08c140a0a2a7f3c58d6"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_stats_equipment_joint.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "14292fba270731aee8beb5151bcb245b3a7315cab4305d13b4f5dcfa3f199f68"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_tab_rim.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "94c7ea037eec5f6b36eeb2098f8f82c1fb902016212f06ca706507b4e14a8e97"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_empty_ring.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "173a78c288cef81833db2666fc9a405b00310704f87575e40a114afe5449f61b"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_raster_main_source.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "1fab6d8fa2b48f11784db3232a244289a68ff7dfb090769b60e1514d91c91e43"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_sort_button_v025.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "977006af69923cf1e6f19b690c2a7f1256f78e328ab32ec208eabaefe991dd66"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_empty_gaunt.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "f22789d8fb56ec0955b6695760d2098fc336f3dc13ae0a29bc8d93ae4ca78733"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_raster_bar_source.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "816830dd6c3dfc28641c54e1c469431f742382c51646a1c115fef9bf9612404a"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_potion_consume_spark.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "59570b0568f0fd776fcb4b6ede18bd594de76bcef37722251189d604ecd8707a"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_gauge_fill.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "8c0b8cc02d147121258706ac89223d9c453a1eff239dbc36afb87f8ca4591f48"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_empty_belt.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "22be1616a036b37a4730e7a9d18ca6f3bdb17426dc068ad0f0bed2456cba641a"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_raster_portrait_source.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "d9f836371237a04cecead26d4e6de70b214f1f4fbe146346c5fc91729445529d"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_equipment_knot_dial.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "d5f370e34fb182b273b935cc00af76a52f691d31b9142f7e8b07258a22a7201d"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_levelup_plus_v027.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "607f5a634774583a06f53b87e683a8ea252cba8855da60e7cd91d90e6beb00e1"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_grid_metal_strip.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "2187ddf15bc03d47cf1853ce88d4e1b5d1f10c59cc425a1915300eb23f38eeb8"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_socket_vignette.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "17b8f976e9540c49c271cf55d6606f61e4383dc108b2040a4504f66690ea9b08"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_empty_head.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "92771c57d2674dc5c35a8ebd40c02de6633c4daff3c18a6907c93d0caaf0291d"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_empty_accessory.png": {
+    "source": "Ouroboros-GridInventory-SE1597-v0.30-MO2-TEST.zip",
+    "sha256": "dce8c2e4d68ed1c3af5e4a7b84c02bb6f16efabcae5fc423c89ab77984fd788f"
+  },
+  "SKSE/Plugins/GridInventory_OuroborosAudio.ini": {
+    "source": "OuroborosInventory-v0.33-Source-update-hotfixes.zip",
+    "sha256": "1cf5f4bc9e2206b9000e222813ae8a9a8f97a8b5191e46f307c2a9f671f241ca"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_constellation_iron_v033.png": {
+    "source": "OuroborosInventory-v0.33-Source-update-hotfixes.zip",
+    "sha256": "9384730d842db7b6b057df4aa6210c16a2caa991cac2215630f1c98d15fb27b6"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_perk_magic_v031.png": {
+    "source": "OuroborosInventory-v0.33-Source-update-hotfixes.zip",
+    "sha256": "e913682cbc61441c33d7cc4ca499035dbf9fb301d82ae08e734c9adce6f9eea0"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_folio_leather_v033.png": {
+    "source": "OuroborosInventory-v0.33-Source-update-hotfixes.zip",
+    "sha256": "964375ac8ad502fc8bc8c14ee1f1caf9edd90504d32a406e38c8502b5e11b4cf"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_skill_glyphs_v031.png": {
+    "source": "OuroborosInventory-v0.33-Source-update-hotfixes.zip",
+    "sha256": "8619d67e2ea3875eec7d895c4940002e332fb9d13bf81d0fcdf52568f2998ce0"
+  },
+  "SKSE/Plugins/GridInventory_ink/ouroboros_progress_frame_v033.png": {
+    "source": "OuroborosInventory-v0.33-Source-update-hotfixes.zip",
+    "sha256": "fac549dd516a7a3f4ea231c488a6e2aa7fdc8f9a0e191aabecbc496a9e45210d"
+  }
+}

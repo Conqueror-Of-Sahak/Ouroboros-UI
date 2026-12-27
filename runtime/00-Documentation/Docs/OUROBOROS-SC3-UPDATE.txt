@@ -1,0 +1,82 @@
+OUROBOROS UI - STABILITY CANDIDATE 3 / FIX 44
+Skyrim SE/AE 1.6.1170, PC, Crimson and Silver
+
+CUMULATIVE SOURCE UPDATE - WINDOWS BUILD REQUIRED
+Extract this update over the existing complete Ouroboros_UI_Source folder.
+It includes Build Repair 1 and Candidate 2. It is not an installable MO2 mod
+and contains no precompiled Windows DLLs.
+
+APPLY AND BUILD
+1. Close the game. Extract the CONTENTS directly into F:\Ouroboros_UI_Source,
+   beside the existing Build-AIO.ps1. Allow replacement; avoid a nested folder.
+2. Keep .build and the downloaded dependency/font caches.
+3. Run RUN-ME.bat. Visual Studio 2022 C++ Build Tools, Windows SDK, CMake and
+   Git are still required. The builder compiles all three plugins and checks
+   their hashes before creating dist\Ouroboros_UI_PC_FOMOD.zip.
+4. Install that generated ZIP in MO2 as a new entry. Disable earlier Ouroboros
+   entries/repairs. Keep base Grid Inventory and the existing dependencies;
+   the rebuilt GridInventory.dll from this package must win conflicts.
+5. Choose Full-body player camera for new player/follower portrait captures.
+
+NEW IN CANDIDATE 3
+- Map/Skills handoff now advances through the live Grid menu and an updating
+  transition menu. A clicked tab can leave a previously focused search field.
+  Unknown modal menus still block navigation; logs name the blocking reason.
+- Magic and Effects use the same opaque housing material as Dialogue. Pause
+  uses that material too. No background blur is added.
+- The early skin loader now recognizes InfinityUI's Quest%5FJournal.swf URL.
+  First presentation waits for the Pause frame/backing, with an 1800ms
+  fail-open limit so missing artwork cannot leave the menu unusable.
+- Pause text uses Carolingia, fitted inside the existing fields; controller,
+  dragon and symbol fonts are preserved. MCM keeps its metric-sensitive fonts.
+  A carved footer covers the white separator, and tab arrow art is hidden.
+- Main-menu artwork now has an opaque backing to cover the large vanilla
+  dragon behind it. Native menu actions and the approved title/frieze remain.
+- Live magic preview now passes the selected spell/shout to the documented
+  magic loader and sizes its capture against the bound D3D11 render target.
+  Failed first captures time out and log details instead of loading forever.
+  This native engine/GPU repair is a candidate, not an in-game verified fix.
+- Orb channel textures are projected into reusable ring images at authoring
+  time. Upward currents, glow, downward depletion and the camera-driven wave
+  solver remain. Hidden SVG paths and duplicate packet-driven paints are
+  skipped. New bounded render timing reports help check actual game results.
+
+RETAINED FROM CANDIDATE 2
+The package no longer rejects its own required OuroborosHUD.dll. Dependency
+package names stay lowercase; grid-only CMake flags go only to GridInventory.
+Named follower portrait tabs, square equipment positions, inventory pages,
+colour-coded stats, audio and both material variants are retained.
+Follower inventory/equipment inspection is read-only; use normal trading for
+transfers. Recruitment follows teammate state and supported Party Sheet
+include/exclude lists, not a hard-coded list of installed followers.
+A follower portrait is due after 7 levels since the last capture and waits
+3 seconds after selection. Player portraits retain five-level milestones.
+Only the latest image per actor is kept, with 32 stored portraits maximum.
+No new Party Sheet reskin or other optional-mod FOMOD patch is introduced.
+Existing mods' native Pause callbacks, including additional settings entries,
+remain in place. See the previous candidate notes for follower details.
+
+PREVIEW
+Open PC-Preview\Ouroboros_Crimson_Fix42_PC_Preview.html or the Silver equivalent.
+Keep the entire preview folder. The filenames remain compatible with existing
+shortcuts; the title and metadata say Candidate 3. Test Magic/Effects, Pause,
+Main, both HUD layouts, and follower tabs. Prompt selection remains manual.
+Map/Skills display an explicit native-menu handoff sample instead of a blank
+page. Live 3D spells, original Dragon_script extraction and real native map/
+skill rendering require Skyrim; the browser does not pretend to run them.
+
+VALIDATION AND LIMITS
+See docs\STABILITY-CANDIDATE-3.md and docs\qa-stability-candidate-3 for the
+latest log findings, primary-source research and actual verification results.
+The ActionScript skins are compiled. Portable code, browser and packaging
+checks are distinct from compiling the Windows SKSE plugins or running Skyrim.
+No claim is made that this eliminates the reported crash or all FPS drops.
+
+After building, the startup logs should identify Candidate 3; HUD is 0.4.19.
+Test Inventory -> Magic -> Map -> Skills -> Inventory, then Pause/System and
+several spells/shouts. New GridInventory.log lines report a preview's selected
+form, first captured frame or bounded timeout. OuroborosHUD.log reports liquid
+render work every 10 seconds when PerformanceLog is enabled. For a comparable
+HitchHunter capture, keep the save/location/settings consistent with the prior
+UI-off test. A further Windswept-removal test is not needed for this update.
+If Windows compilation fails, retain BUILD-STARTUP.log and BUILD-AIO.log.

@@ -1,0 +1,18 @@
+UI FIX 14 - includes all earlier fixes and the grid compile repair
+
+Restored inventory colour coding for resources, resistances, equipment,
+comparisons, enchantments, item tints, warnings, gold, spells and effects.
+
+All eleven original journal emblems now have individual crimson metal
+versions: Main, College, Thieves Guild, Dark Brotherhood, Companions,
+Favors, Daedric, Miscellaneous/Side, Civil War, Dawnguard and Dragonborn.
+The matching artwork follows the selected quest. Titles remain white.
+Ouroboros fonts, current layout, fixed grid and stamina progression retained.
+
+Extract the updater on F: and run RUN-ME.bat. Install the new UI_Fix_14 ZIP
+from the dist folder that opens after the build.
+Build/cache: F:. Temporary files: D:. Existing builds and downloads reused.
+Fixed AIO without FOMOD choices. True Flasks NG retained.
+
+Desktop/phone preview and 41 menu/dialogue checks passed.
+Full MSVC build and in-game verification remain on the Windows game PC.

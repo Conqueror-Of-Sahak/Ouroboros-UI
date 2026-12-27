@@ -1,0 +1,53 @@
+{
+  "version": "UI Fix 15",
+  "as2_compiled": true,
+  "menu_and_dialogue_tests_passed": 44,
+  "selection_geometry": {
+    "nonempty_3x3_masks_checked": 511,
+    "rectangular_equipment_sizes_checked": 25,
+    "no_patches_in_unoccupied_cells": true,
+    "source_art": "ouroboros_raster_equipment_source.png"
+  },
+  "controller_checks": [
+    "Default and remapped accept/cancel labels",
+    "Physical glyph colours follow remaps",
+    "Cancel cannot fall through to a primary click",
+    "Keyboard and gamepad glyph transitions",
+    "Multi-button SkyUI prompts",
+    "Glyph recreation and missing-art fallback",
+    "Pouch confirmation and release across modal close",
+    "Quantity slider Max and arrows",
+    "D-pad repeated cell navigation",
+    "Trigger rotation vs recharge/split",
+    "Shoulder tab switching/modal guard",
+    "Favourite, inspect and board switch"
+  ],
+  "face_colours": {
+    "A": "#64D666",
+    "B": "#EE5056",
+    "X": "#56A4F4",
+    "Y": "#F2CA4A"
+  },
+  "source_audit": {
+    "native": "native/GridInventory/src/ui/UIRoot.cpp; native/GridInventory/src/main.cpp; native/GridInventory/src/ui/GridMenu.cpp",
+    "SkyUI_MappedButton": "https://github.com/schlangster/skyui/blob/master/src/Common/skyui/components/MappedButton.as",
+    "CrossPlatformButtons": "https://github.com/schlangster/skyui/blob/master/src/Common/Components/CrossPlatformButtons.as"
+  },
+  "preview_checked_at": [
+    "1500x1050",
+    "390x844"
+  ],
+  "selection_corners": "22 logical pixels, capped for small/irregular footprints",
+  "preview_controller_switch": "Manual preview toggle; game runtime uses live input/platform state",
+  "previous_fixes_retained": [
+    "Inventory semantic colours",
+    "All eleven original quest emblems",
+    "Fixed grid and permanent stamina unlocks",
+    "Grid atomic clamp repair",
+    "True Flasks NG functionality",
+    "F build/cache and D temp redirection"
+  ],
+  "windows_msvc_build_tested": false,
+  "in_game_tested": false,
+  "physical_controller_tested": false
+}

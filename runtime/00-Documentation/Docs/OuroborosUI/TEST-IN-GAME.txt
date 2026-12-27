@@ -1,0 +1,100 @@
+UI FIX 27 TARGETED CHECKS
+- Build through RUN-ME.bat in the existing source-kit folder and wait for
+  SUCCESS plus the new Fix27 FOMOD in dist. Preserve the folder name/.build.
+- Confirm the new carved metal details on inventory, journal, menus,
+  dialogue, loading, compass, slots, XP frames and controller housings.
+- Confirm the journal has one centred medallion and its prior opacity.
+- Check that skill/spell symbols retain their correct categories and that
+  inventory slot symbols fit their previous bounds.
+- Verify the active HUD's figures, potion housing, orb/bar arrangement,
+  liquids, numbers and animations are unchanged in all six options.
+- Check navigation, mouse/keyboard/controller prompts, sorting, equipment,
+  spell selection and both weapon charges during ordinary gameplay.
+
+UI FIX 26 TARGETED CHECKS
+- Run RUN-ME.bat from the existing extracted source-kit folder on F:.
+  It must enter PowerShell and keep any failure visible in the open console.
+- Confirm OuroborosHUD compiles PotionModels.cpp without C3861 loader-name errors.
+- After all builds finish, confirm SUCCESS and the new Fix 26 FOMOD ZIP in dist.
+- Check connected four-sided carving in Journal/Stats/System/MCM, main-menu
+  saves/settings/confirmations, loading, message boxes and both dialogue panels.
+- Check inventory, Magic/Perks/Quests, stat/equipment panel and item lore frames.
+- Verify text, lists and prompts remain inside their existing bounds and accept
+  mouse/keyboard/controller input. Check subtitles with and without portraits.
+- Confirm the HUD still looks like Fix 25, including all six layout/figure choices,
+  and that equipment slots, XP styling/numbers and background opacity are retained.
+
+Short in-game check, using a backed-up MO2 profile:
+
+1. Main menu: Continue, New Game, Load, Quit, settings and confirmation dialogs.
+2. Inventory: open/close; inventory, magic, skills/perks, effects and map navigation;
+   equip either hand; transfer from a container; barter; then return to gameplay.
+3. HUD: health/magicka/stamina values; pause/map/loading hide; save and reload.
+
+Full native build only:
+4. Dialogue: talk to a nearby humanoid, wait for portrait, watch a full subtitle;
+   skip a line, change reply, switch speakers, open barter, close/reopen dialogue.
+   Check that native subtitles return afterward and that no movement/input sticks.
+5. Repeat with controller; test a nonhuman or offscreen speaker (emblem fallback),
+   a long/modded subtitle, and the user's usual camera/upscaling configuration.
+
+The FOMOD changes HUD layout and figure only; all base features are included.
+Check all six layout/figure combinations, including HP numbers and resource
+updates. If a problem appears, return to your backed-up MO2 profile and send the
+matching log under Documents\My Games\Skyrim Special Edition\SKSE plus details
+of the action. New source logs: OuroborosDialogue.log / OuroborosHUD.log.
+
+Fix21 native compass and installed-potion image checks:
+6. Check the normal horizontal compass with no CNO, then with Infinity UI and
+   Compass Navigation Overhaul enabled. Turn through 360 degrees; focus quest,
+   location and enemy markers; check names, distance/height text and quest list.
+   Confirm the crimson frame stays attached when a supported HUD skin changes
+   scale or position. Test compass hide/fade, dialogue, pause, map, fast travel,
+   loading, save/reload and an intentional iHUD/compass toggle.
+7. Open the normal Backpack inventory and allow its regular icon queue to finish.
+   Return to gameplay: all available potion model images should match the real
+   installed meshes/textures. Repeat with a potion replacer. An unrendered well
+   should retain its category/count and a dash until a fresh render is available.
+   Use and refill each flask: counts, charge line, pulse and last-used selector
+   should update without changing True Flasks controls or the active inventory
+   selection. Check a new representative model, a corroborated consumed form,
+   cache reset and save/reload; stale images must not reappear under a new form.
+8. Check Dragon, male Paladin and Kawa in both Bars and Orb. Dark marble detail
+   should stay sharp; crimson vines should meet the frames. Verify the health
+   current/max caption and empty/partial/full liquid arcs, with no crossbars.
+   Test keyboard and controller, including A/B/X/Y colors and favorites prompts.
+
+These are Windows/Skyrim runtime checks. The included validation report records
+which portable/source/browser checks were completed before this kit was built.
+
+Fix22 connected materials and loading XP checks:
+9. In Orb and Crystal Bars, check all three statues and three potion wells.
+   The carved housing and statue support should remain connected at the chosen
+   HUD scale. Potion names/counts must clear the lower sill. Empty, partial and
+   full health/magicka/stamina must not be covered by decorative metal. Hide
+   resources independently and confirm the potion wells still work.
+10. Check the journal-carved compass header, center leaf and side stems after
+    opening a save and after a supported UI replacement. Test native/CNO fades,
+    all markers and focused details. A failed decorative material load should
+    not affect marker behavior. The HTML preview's centered level-up panel is
+    shifted down; the separate native top-right medallion remains unchanged.
+11. Load between cells and fast travel. The loading XP fill should be deep
+    crimson throughout its progression, with readable Ouroboros current/required
+    values. Confirm the existing loading text and animations still work.
+
+Fix23 integrated statue and slim Bars checks:
+12. Choose each of Dragon, Paladin and Kawa in Orb and Crystal Bars.
+    Check the solid sculpted joins at the selected HUD scale. The figure
+    should meet the Orb rim or all three gauge shoulders and its lower
+    housing joint. Check the shout, weapon charge and first potion remain
+    clear. Inspect the dark marble and crimson trim on light and dark scenes.
+13. Check empty, partial and full resources. Bars fills should be smooth,
+    slim and correctly colored, with Ouroboros current/max Health numbers.
+    The Orb's blood/glass and both live curved energy fills must retain
+    their original behavior. Test resource-only HUD visibility and confirm
+    that potion controls, counts and selector still work independently.
+14. Check inventory stats, native HUD LevelUpMeter and loading Level XP meters against the journal
+    theme: connected carved rails/end ornaments, a deep crimson fill and
+    readable Ouroboros current/required numbers. Progress and level values must
+    retain their normal updates. The offline preview's LEVEL UP notice uses
+    the same treatment and still clears the compass above it.

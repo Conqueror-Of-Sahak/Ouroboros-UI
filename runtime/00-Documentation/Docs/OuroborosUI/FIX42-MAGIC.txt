@@ -1,0 +1,82 @@
+FIX42 — MAGIC, SHOUTS, EFFECTS AND SHARED HOUSING
+Revision: portrait-stats-camera-fluid-audio-magic-1
+Native GridInventory: 0.1.8. Target runtime: Skyrim SE/AE 1.6.1170.
+
+NAVIGATION
+Main row: INVENTORY | MAGIC | SKILL TREE | MAP.
+LB/RB or Num 5/8 cycle this row. Effects is no longer a main tab.
+Inside Magic: SPELLS | POWERS | SHOUTS | EFFECTS.
+LT/RT switch the inner tabs; every tab also accepts a mouse click. Width and
+height are each 85% of the main tabs: 166.6 x 40.8 versus 196 x 48 logical
+units. Trigger presses are edge-gated, with text-entry/pop-up guards. Existing
+controller cursor and click behavior is retained. Effects retains its old
+internal destination ID only for compatibility; callers are routed into Magic.
+
+LAYOUT AND MATERIAL
+The names list is on the left, the live preview is inside the existing arched
+housing in the middle, and all information is to its right. The original
+Crimson/Silver material textures, metal surface and carved detail are used.
+Major native panels, authored Scaleform skins and the production dialogue
+perimeter use the pause housing's 29.45-unit cap at a 1280 x 720 stage, scaled
+proportionally. Compact controls retain proportional caps to avoid overlap.
+Magic/Effects use the same sharp, tiled 40% pause-menu surface without a blur.
+Five spell rows or six effect rows per page keep lists free of scrollbars.
+Long descriptions also have page controls, so text is not silently truncated.
+
+LIVE GAME CONTENT
+The list enumerates the player's actual spells, powers and shouts, including
+mod-added records. Each spell shows its full resolved description, school,
+rank and current player magicka cost; concentration spells include /s. Hand
+equip controls and favourites remain. Powers and shouts use the voice slot.
+Effects retain their source, description, remaining time, permanence and
+strength. No fixed list of vanilla spell names drives the native menu.
+
+The preview uses the record's own native menu display object, with the same
+first-effect fallback used by the existing inventory renderer. Shouts use their
+own display object or a variation's spell. Animated NIF controllers advance
+with UI time. Rendering is limited to 30 captures per second, uses GPU copies
+and premultiplied blending, and performs no per-frame CPU pixel readback.
+The capture position/extent stays stable after the initial fit so moving
+particles do not make the framing wobble. Preview ownership suspends the icon
+capture queue; leaving Magic restores it. The source node is hidden outside
+its manual capture to avoid a second floating preview behind the interface.
+A record with no usable native display model shows an explicit message.
+
+EXACT DRAGON SCRIPT
+RUN-ME reads fonts_en.swf directly from the player's Skyrim - Interface.bsa.
+It copies the ORIGINAL Dragon_script DefineFont2/3 tag byte for byte into the
+private Interface/Ouroboros/dragon_script.swf resource. Loose UI font mods
+therefore do not silently replace the dragon glyphs. No game font or generated
+substitute is distributed in this source kit. The normal build extracts it.
+The renderer reads original glyph outlines/code points/advances and applies
+the installed quest-emblem metal inside their alpha mask. The shape, strokes,
+letter sequence and translations come from the game. Shout variations provide
+the three original TESWordOfPower names and translations, unlock state and
+recharge times, including the player's current shout-recovery multiplier.
+No image-generated rune designs or approximate fan font are used in runtime.
+If extraction/material loading fails, the menu reports it rather than drawing
+invented glyphs. The builder stops when original font extraction is missing.
+
+INCLUDED AND CHECKED HERE
+Both complete PC previews, both authored material skins, the previous portrait,
+equipment and liquid work, and all three supplied sounds remain in the kit.
+The offline previews explicitly label live-model and dragon-script placeholders;
+they cannot run Skyrim's model renderer or verify the player's actual font.
+See qa42-magic and qa42-audio for current results: 192 JavaScript tests, 17
+installer unit tests, all 96 installer selections, portable native rules,
+sanitized font-outline parsing/rasterisation, and mouse/gamepad browser checks.
+The synthetic one-letter font fixture is testing data and is never installed.
+The Windows builder also runs a raw-font-tag preservation/truncation check.
+
+BUILD AND GAME VERIFICATION STILL REQUIRED
+This environment cannot compile or run the Windows SKSE DLLs or Skyrim. These
+are updated source/art/previews, not an already compiled, in-game-tested mod.
+RUN-ME.bat builds all three native DLLs, extracts the actual game fonts, runs
+its checks and creates the FOMOD ZIP only after success. The new PowerShell
+extraction path and live rendering must be exercised on that Windows build.
+After installation, compare Flames, Healing, Invisibility and several shouts
+with vanilla: animation, description/rank/cost, exact word shapes/translation,
+locked words and recharge. Check both paused/unpaused inventory, rapid tab
+changes, closing while a model loads, and returning to the inventory icon queue.
+Test with the actual graphics/upscaler configuration: transparent live capture
+is not yet verified with D3D12 proxies, frame generation or HDR render targets.

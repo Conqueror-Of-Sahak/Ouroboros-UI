@@ -1,0 +1,49 @@
+MAIN-MENU COMPANION TEXT - FIX 60
+
+One line appears beside the focused button. The button label remains unchanged.
+Select a complete set in FOMOD page 8. Your journey is the default.
+
+Your journey (default)
+Your requested wording, with a matching farewell.
+  Continue: Continue your journey
+  New Game: The road ahead calls to you
+  Load: Remember your path
+  Quit: Rest until the road calls again
+
+The Long Road
+Original journey and homecoming lines inspired by the atmosphere of The Lord of the Rings; not Tolkien quotations.
+  Continue: The road remembers your footsteps
+  New Game: Beyond the hearth, the world awaits
+  Load: Return to a tale unfinished
+  Quit: Rest awhile; the road will wait
+
+Beyond the Veil
+Original gothic lines about darkness, memory and the unknown; not attributed quotations.
+  Continue: The dark has kept your place
+  New Game: Step softly beyond the veil
+  Load: Wake the echoes of another life
+  Quit: Let the night keep its secrets
+
+Embers in the Dark
+Original adventurous lines about carrying light into darkness.
+  Continue: Carry your fire a little farther
+  New Game: Where the light ends, your story begins
+  Load: Gather the embers of a former hour
+  Quit: Leave one ember for your return
+
+Edgar Allan Poe
+Short excerpts from Eldorado and Dream-Land. Attribution and source links are included in Docs/OuroborosUI/MAIN-MENU-TEXT.txt.
+  Continue: Ride, boldly ride
+  New Game: I have reached these lands but newly
+  Load: Sheeted memories of the past
+  Quit: Out of space — out of time
+  Source: Edgar Allan Poe, Eldorado - https://eapoe.org/WorkS/poems/eldrdoa.htm
+  Source: Edgar Allan Poe, Dream-Land - https://eapoe.org/WORKS/poems/drmlandd.htm
+
+No companion text
+Keep the vertical menu and artwork, with only the engraved button labels.
+  Continue: (hidden)
+  New Game: (hidden)
+  Load: (hidden)
+  Quit: (hidden)
+

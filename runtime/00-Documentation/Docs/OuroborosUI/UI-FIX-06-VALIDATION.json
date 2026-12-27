@@ -1,0 +1,19 @@
+{
+  "version": "UI Fix 06",
+  "as2_compiled": true,
+  "javascript_logic_tests_passed": 22,
+  "main_menu_layout_checks_passed": 184,
+  "main_loading_actions_imports_exports_preserved": true,
+  "proportional_item_cpp_test_passed": true,
+  "powershell_syntax_files_passed": 4,
+  "flask_and_reveal_state_machines_preserved": [
+    "native/OuroborosHUD/src/TrueFlasksAPI.h",
+    "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/flasks-core.js",
+    "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/hud.js",
+    "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/reveal-core.js"
+  ],
+  "true_flasks_widget_interception_removed": true,
+  "fomod_removed": true,
+  "native_windows_compilation": "requires RUN-ME.bat on Windows",
+  "in_game_visual_tested": false
+}

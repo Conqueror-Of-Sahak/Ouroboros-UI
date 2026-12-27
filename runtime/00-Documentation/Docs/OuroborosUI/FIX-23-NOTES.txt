@@ -1,0 +1,93 @@
+CRIMSON RELIC OUROBOROS - UI FIX 23
+Includes the complete Fix22 build kit and all earlier UI work.
+
+POTION-SURROUND MATERIALS THROUGHOUT THE HUD
+The accepted three-potion shrine remains the material reference: deep
+crimson carved ornament, black recesses and restrained worn edges. Its
+housing, wells, labels, selector and bottle placement retain their Fix22
+source. The new statue frames use the same carving family. The slim gauge
+trim and common Orb foundation reuse the shrine's actual lower-rail PNG
+pixels through an SVG viewport at their original aspect ratio.
+
+FULLY JOINED STATUE RELIEFS
+Dragon, male Paladin and Kawa now each have an integral sculpted frame
+for Orb and a separately fitted frame for Bars. The dark weathered marble
+figures emerge from their own continuous structural molding. The Orb
+version has a concave carved collar fitted to the existing health rim.
+The Bars version has solid shoulders joining the three gauges and a
+lower mounting foot meeting the potion housing.
+
+The old separate corbel, loose SVG vine connections and freestanding
+statue cutouts are removed from the active HUD. Their historical source
+assets remain in this cumulative build kit. The new carvings use detailed
+transparent PNGs at their generated native resolution. Runtime placement
+and clearance masks fit the artwork around the existing live resources;
+the source PNG bytes are preserved without raster editing or added blur.
+Six layout-specific relief assets are included, one for each FOMOD choice.
+
+SLIM, SMOOTH BARS
+The Bars layout's Health, Magicka and Stamina fills are smooth red, blue
+and green. The bitmap texture, facets and repeating grain are removed
+from those three fills. Health is 16 logical pixels high; Magicka and
+Stamina are 12. Fine crimson edges replace the former heavier outlines.
+The original bar lengths, centerlines and live fill values are retained.
+Health keeps readable Ouroboros current/max text. Magicka and Stamina keep
+their existing behavior without number overlays.
+
+JOURNAL-STYLED XP METERS
+The inventory stats XP meter, HUD LevelUpMeter and loading Level panel
+receive the journal's carved rails and connected end ornaments. The
+offline preview's three XP displays use the corresponding treatment.
+Deep crimson fills, dark inset tracks and narrow worn highlights replace
+the plain boxed appearance. Ouroboros current/required numbers remain clear.
+Progress values, mask behavior and panel placement are preserved, including
+the existing gap between the preview's level-up notice and the compass.
+
+PRESERVED BEHAVIOR
+The Orb keeps its original dark blood, glass, liquid animation, health
+numbers and continuous Magicka/Stamina arcs. Native resource, survival,
+shout, weapon-charge, poison, ammo, pickups, input, favorites and potion
+logic are unchanged. The installed-potion image bridge and live counts,
+charge lines, use/refill effects and selector remain intact. A normal
+eligible Backpack render still supplies images of the installed potion
+models. This remains a captured model image with HUD animation; the
+offline HTML preview uses explicitly labeled sample potion artwork.
+
+The Ouroboros font, controller letters and their conventional colors are
+retained. The journal-themed horizontal compass and its Infinity UI/CNO
+support remain as in Fix22. The loading XP fill stays deep crimson, and
+all XP values keep their live Ouroboros current/required text. Other inventory,
+equipment, dialogue, magic, journal, pause and menu behavior is preserved.
+
+INSTALLER AND BUILD
+All six FOMOD combinations remain: Crystal Bars or Orb, paired with
+Marble Dragon, Marble Paladin or Marble Kawa. Crystal Bars + Marble Dragon
+remains the default. All eight mandatory components are retained.
+
+Extract this complete archive into the existing build-kit folder on F:,
+replacing matching files. Keep .build and its caches, then run RUN-ME.bat.
+After successful Windows builds and validation, install the generated ZIP
+in MO2:
+dist\Ouroboros_UI_AIO_v0.1_UI_Fix_23_FOMOD.zip
+Choose the layout and statue, and disable older Ouroboros UI AIO/fix mods.
+Keep True Flasks NG and OuroborosStartMenu.esp enabled. Infinity UI and
+Compass Navigation Overhaul remain separate installations when used.
+
+This is the complete SOURCE AND NATIVE BUILD KIT. OuroborosHUD is 0.4.15;
+FOMOD metadata is 0.1.23. RUN-ME.bat must build and validate the Windows
+DLLs before producing the installable FOMOD. Existing build paths, cache
+handling and native build parallelism are retained. No historical flat
+stage DLL is presented as a newly compiled component.
+
+VALIDATION AND PREVIEW
+The Fix23 validation report records the frontend regression suite, all
+six installer choices, browser layout checks, selected asset hashes and
+byte comparisons against the complete Fix22 archive. Windows compilation,
+MO2 installation and Skyrim execution were unavailable in this environment.
+Complete TEST-IN-GAME.txt after building on Windows.
+
+The self-contained Fix23 HTML preview includes the same six visual options
+and sample values. Its controls do not write to Skyrim. It cannot inspect
+the user's installed potion meshes or verify native Scaleform behavior.
+Internal QA screenshots, rejected art candidates and reference images
+are excluded from the deliverables.

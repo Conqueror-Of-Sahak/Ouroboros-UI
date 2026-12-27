@@ -1,0 +1,42 @@
+{
+  "frieze_source_bytes_embedded_unchanged": true,
+  "material_texture_not_upscaled": true,
+  "revision": "main-menu-frieze-material-1",
+  "original_contours_verified": true,
+  "title_uniform_scale": true,
+  "native_code_unchanged_since_fix39": true,
+  "in_game_tested": false,
+  "materials": {
+    "crimson": {
+      "swf_sha256": "4d8d63312417721b496a54cc459bafbcbb425c6a27a31d3a341c7682ed248394",
+      "title_png_sha256": "6fdc269e875eaabf9a5c6e8e80601e83c600d6ab38c2e1bc6fb124c07bd72a33",
+      "compiled_pixels_match": true,
+      "frieze_and_button_pixels_match_material": [
+        "ouroboros_menu_logo_pc_reflow.png",
+        "ouroboros_main_button_continue_pc.png",
+        "ouroboros_main_button_new_game_pc.png",
+        "ouroboros_main_button_load_pc.png",
+        "ouroboros_main_button_quit_pc.png"
+      ],
+      "transparent_padding_verified": true,
+      "source_pixels_per_stage_pixel": 4,
+      "source_exceeds_4k_display_density": true
+    },
+    "silver": {
+      "swf_sha256": "6afae9e927e143ab4d7187d63ba0e5d1caa1d4339bd62b6a0d5f2573e119050c",
+      "title_png_sha256": "7d5534723d886305ba22fd3cb939cddc0c053d1330626ad79562bbe703029120",
+      "compiled_pixels_match": true,
+      "frieze_and_button_pixels_match_material": [
+        "ouroboros_menu_logo_pc_reflow.png",
+        "ouroboros_main_button_continue_pc.png",
+        "ouroboros_main_button_new_game_pc.png",
+        "ouroboros_main_button_load_pc.png",
+        "ouroboros_main_button_quit_pc.png"
+      ],
+      "transparent_padding_verified": true,
+      "source_pixels_per_stage_pixel": 4,
+      "source_exceeds_4k_display_density": true
+    }
+  },
+  "unchanged_native_files": 284
+}

@@ -1,0 +1,10 @@
+UI FIX 07 VALIDATION
+- 24 JavaScript behavior checks: font exceptions, journal/MCM, dialogue and meters.
+- Loading location frame: actual shipped AVM1 executed against 60 name/safe-area cases.
+- All original loading/menu ActionScript, imports and exports retained. One background-only frame driver added.
+- Font bridge compiled and tested against 24 BSA fixtures (v104/v105, compressed/uncompressed, embedded paths, compression inversion, raw LZ4/frames).
+- Actual pinned JPEXS 26.3.0 font export and Light/Bold selection tested using synthetic font fixtures. Test fonts are not shipped.
+- AS2 compiled; SWF definitions/references checked; PowerShell parsed; update archive checksums validated.
+- Main-menu SWF, dialogue assets and native True Flasks integration are unchanged from Fix 06.
+
+Not performed here: Windows DLL compilation, Windows launcher execution, extraction from this player's game, or an in-game render check.

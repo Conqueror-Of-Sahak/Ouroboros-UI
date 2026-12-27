@@ -1,0 +1,7 @@
+CRIMSON RELIC PROJECT FILES
+Copyright (c) 2026 GuerrillaZ. All rights reserved.
+
+This notice applies only to Crimson Relic project-specific source code, UI layout, configuration, branding, and original frame artwork included in this package.
+It does not apply to third-party dependencies, libraries, APIs, fonts, Skyrim, SKSE, Prisma UI, CommonLibSSE-NG, or any other third-party material, all of which remain subject to their respective owners and licenses.
+
+No permission is granted by this notice to redistribute, resell, relicense, or publish modified copies of the Crimson Relic project-specific files without permission from the copyright holder.

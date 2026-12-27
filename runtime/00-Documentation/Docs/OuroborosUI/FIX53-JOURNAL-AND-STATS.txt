@@ -1,0 +1,39 @@
+OUROBOROS UI - FIX 53 - COMPACT QUEST CARD / ONE STATS CATEGORY BOX
+
+CORRECTION
+Fix52 still drew a separate right-hand General Stats panel. That panel is now
+removed from the actual menu controller and both complete PC previews.
+Only the left category list has its own box. The overall menu frame, category
+selection highlight, statistics, and thin row separators remain.
+
+The journal quest-title book container now fits the original ornaments and
+the rendered title, with 12 logical pixels of horizontal padding on each side.
+The familiar Before the Storm preview card is 548px wide instead of 775px.
+The artwork and lettering keep their size, proportions and center position.
+Different quest emblems receive appropriately sized containers; longer text
+remains enclosed. The existing 40% book-border brightness gain is retained.
+
+All eleven original questline designs and their 44 contour records per
+material are preserved byte-for-byte. HUD notification containers retain their
+existing layout. The System tab keeps its existing frame. Ironbound typography,
+40% enlarged titles/buttons/tabs, selection brightness and mist are unchanged.
+
+INSTALL / BUILD
+Extract the Fix52-to-Fix53 source-update ZIP into the parent of the existing
+complete Fix52 source folder, allowing matching files to be replaced.
+Or extract all three current full-source parts together into a fresh folder.
+Run RUN-ME.bat, then install the resulting dist\Ouroboros_UI_PC_FOMOD.zip in MO2.
+The revised menu SWFs are already compiled. Fix53 adds no native C++ changes;
+the complete kit retains the existing native build and all previous features.
+
+PREVIEW / VALIDATION
+Open PC-Preview/START.html for either full Silver or Crimson preview.
+132 controller/installer checks pass. Browser checks cover all 22 questline
+cards, all 12 Stats category states, System-to-Stats transitions, three viewport
+sizes and both complete eight-scene previews. The compact cards retain their
+original ornament scale, font size and brightness, with proportional borders.
+Both theme controllers and quest-emblem SWFs have been rebuilt and inspected.
+See docs/qa-fix53/validation-summary.json for the recorded checks.
+
+Skyrim and the Windows build were not run here. These are source/build files
+and compiled menu assets; in-game rendering still needs a local check.

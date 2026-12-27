@@ -1,0 +1,84 @@
+CRIMSON RELIC OUROBOROS - UI FIX 16
+All earlier fixes are included.
+
+BUILD AND INSTALL
+Extract this kit into your existing build-kit folder on F:, replacing matching
+files and keeping .build and its caches. Double-click RUN-ME.bat. Install the
+completed dist\Ouroboros_UI_AIO_v0.1_UI_Fix_16.zip in MO2 as a new mod.
+Disable the previous Ouroboros UI AIO/fix mods. Keep True Flasks NG enabled.
+The kit itself is source and build inputs; it is not an installable AIO ZIP.
+Existing F: build/cache and D: temporary storage handling is preserved.
+
+EQUIPMENT AND JOINED ORNAMENT
+- Rings use small circular Ouroboros frames. Other equipment frames follow the
+  shape and proportion of their item type. A ring in an accessory slot also
+  receives the small ring frame.
+- The original crimson frame tint is reduced by 20%: (230,96,112) becomes
+  (184,77,90). Item artwork, rarity/status colors and selection behavior retain
+  their existing treatment.
+- Original slot IDs, click targets, controller focus, drag/drop and equip
+  handlers are retained. Only the visible frame and icon placement change.
+- Journal header and wide panel dividers join the relevant outer frame.
+  The magic-page dividers use the original repeating vine and centered leaf,
+  matching the ornamental language of the dialogue frame.
+- The annotated diamond between the dialogue portrait and speech frame is
+  removed. The existing joined portrait and speech frames remain in place.
+
+JOURNAL / PAUSE BACKGROUND
+- One centered medallion, composed from the supplied Ouroboros engraved material.
+  The surrounding material repeats only the circle-free portion of that art.
+- Background RGB is 30% darker than its prior glazed treatment.
+- Background alpha is 70% (30% transparency); the authored PNG stores alpha179.
+  Shared journal backdrops are not stacked behind each other. Text-well frames
+  retain their separate treatment and native backgrounds remain as a fallback
+  if replacement art cannot load.
+- The background is authored at 2408 x 1272 for a 1204 x 636 logical surface.
+
+SHARPNESS AND OUROBOROS FONT
+- Removes the explicit 3x3 blur pass from the HUD artwork cache. The existing
+  pigment darkening and bottle transparency logic are preserved.
+- Cached HUD art uses 4x the required output footprint when source resolution
+  allows, follows display scale, and stops at the original source resolution.
+  It refreshes on a real size increase rather than repeatedly on every update.
+- Native textures accept the supplied artwork up to an 8192-pixel edge, within
+  a checked 128MiB decoded-image budget. This fixes rejection of existing artwork
+  that exceeded the old 2048-pixel edge limit. Sampling uses 8x anisotropy without
+  a negative mip bias.
+- Original source textures are preserved; this update does not claim to invent
+  missing image detail. Repeated ornament keeps its natural aspect ratio.
+- The bundled CAROLING Ouroboros face now covers the marked HUD text, including
+  level notifications, charge labels, clock, counters, ammo and flask hints.
+
+CONTROLLER LETTERS AND PROMPTS
+- Actual A/B/X/Y letters use the Ouroboros face on the native prompt bar, themed
+  Scaleform menu prompts and the HUD when those buttons are mapped there.
+- Physical button colors are preserved: A green #64D666, B red #EE5056,
+  X blue #56A4F4 and Y yellow #F2CA4A. Labels follow the mapped button, not the
+  action name. Original non-face glyphs remain available.
+- HUD prompts read Skyrim's current gameplay ControlMap. A passive observer
+  switches the displayed device on real keyboard/mouse/controller input.
+  It always continues event dispatch and never edits or consumes events.
+- Left/right charge prompts follow the mapped attack controls. Extra potion
+  prompts use actual mapped hotkeys when available, plus the mapped Favorites
+  hint. The external True Flasks API does not expose its own control bindings.
+- The stale preview-only Q/E Rotate and R Drink claims are removed. True Flasks
+  NG still owns flask controls; the old disabled wheel handler remains disabled.
+- The HTML preview uses sample controller bindings. In game, prompts follow
+  the player's controls. The preview is not an in-game capture.
+
+VALIDATION AND BUILD STATUS
+Menu ActionScript is compiled into the included theme SWF. Automated menu and
+HUD frontend checks cover fallback backgrounds, resizing, connected rails,
+controller remapping/device switching, colors/fonts and existing UI behavior.
+Engine-free native regression checks and browser preview checks are included
+in the validation record. Original inventory game-source files and the storage
+helper are compared to the supplied kit.
+
+Windows native compilation, SKSE loading and physical controller testing have
+not been performed in this environment. RUN-ME rebuilds the native DLLs on
+Windows and checks that the packaged DLL hashes match the successful builds.
+The final installable ZIP receives its name only after the build, staging
+checks and compression succeed. An old successful ZIP is retained if a later
+attempt fails; RUN-ME reports failure and does not open it as a new build.
+
+See UI-FIX-16-VALIDATION.json for the exact completed checks and pending gates.

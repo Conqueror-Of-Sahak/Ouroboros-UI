@@ -1,0 +1,7 @@
+R18 supplied intro composition: title_screen.wav
+32.680 seconds, PCM 16-bit stereo, 48 kHz. Plays once (Loop=0).
+The title animation follows playback, peaking at 25.909s and settling at 26.850s.
+Skipping the intro seeks both sound and animation to 26.850s.
+A replacement recording needs its own authored cue timings.
+Restart Skyrim after changes. Configure [TitleScreenMusic] in OuroborosButtonSounds.ini.
+The existing main_menu.wav remains the main-menu track.

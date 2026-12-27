@@ -1,0 +1,11 @@
+{
+  "version": "UI Fix 10",
+  "compiled_control_art_bounds": "passed; 5 assets, all leaf clasps inside perimeter",
+  "menu_and_dialogue_tests": 34,
+  "desktop_preview": "1500x1050 passed",
+  "phone_preview": "390x844 passed",
+  "fixed_inventory_and_stamina_progression": "browser checked; native source unchanged",
+  "native_and_hud_files_unchanged": 203,
+  "in_game_tested": false,
+  "windows_build_tested": false
+}

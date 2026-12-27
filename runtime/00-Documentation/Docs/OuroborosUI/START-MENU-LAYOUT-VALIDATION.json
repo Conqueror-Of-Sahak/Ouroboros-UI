@@ -1,0 +1,46 @@
+{
+  "matrix_keyframes_checked": 184,
+  "input_filters_names_and_opacity_preserved": true,
+  "body_footer_navigation_separation": true,
+  "vertical_navigation_retained_while_browsing": true,
+  "save_panel_uniform_scale": 0.75,
+  "confirmation_text_and_buttons_separated": true,
+  "duplicate_logo_and_footer_art_removed": true,
+  "first_frame_white_text_definitions": 58,
+  "native_disabled_alpha_and_localisation_preserved": true,
+  "button_state_sizes_equal_px": 14,
+  "engraved_nav_native_text_alpha_zero": true,
+  "panel_bounds_px": [
+    334.0,
+    1198.0,
+    310.0,
+    524.5
+  ],
+  "button_plate_bounds_px": [
+    [
+      134.81082153320312,
+      277.9255065917969,
+      382.0,
+      417.775332624279
+    ],
+    [
+      134.81082153320312,
+      277.9255065917969,
+      436.0,
+      471.775332624279
+    ],
+    [
+      134.81082153320312,
+      277.9255065917969,
+      490.0,
+      525.7753326242789
+    ],
+    [
+      134.81082153320312,
+      277.9255065917969,
+      544.0,
+      579.7753326242789
+    ]
+  ],
+  "in_game_tested": false
+}

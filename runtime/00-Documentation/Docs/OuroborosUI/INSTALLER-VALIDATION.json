@@ -1,0 +1,49 @@
+{
+  "version": "UI Fix 33",
+  "package_type": "fixed FOMOD",
+  "result": "PASS: source installer graph, independent settings and declared payload paths; no Windows build or game execution",
+  "configurations_validated": 12,
+  "defaults": {
+    "layout": "bars",
+    "character": "dragon",
+    "material": "crimson"
+  },
+  "choices": {
+    "layout": [
+      "bars",
+      "orb"
+    ],
+    "character": [
+      "dragon",
+      "paladin",
+      "kawa"
+    ],
+    "material": [
+      "crimson",
+      "crimson-silver"
+    ]
+  },
+  "material_artwork_overrides": {
+    "crimson": 0,
+    "crimson-silver": 83
+  },
+  "independent_setting_files_per_install": 5,
+  "python_installer_tests_passed": 17,
+  "node_installer_tests_passed": 16,
+  "all_existing_base_components_required": true,
+  "layout_character_previews_retained": true,
+  "material_options_cannot_overwrite_dlls_or_controls": true,
+  "true_flasks_files_overwritten": false,
+  "pending_windows_build_or_game_font_extraction": [
+    "skse/plugins/gridinventory_fonts/skyrim_ui.ttf",
+    "skse/plugins/gridinventory_fonts/skyrim_ui_bold.ttf",
+    "skse/plugins/gridinventory.dll",
+    "skse/plugins/ouroboroshud.dll",
+    "prismaui/views/ouroboroshud/assets/skyrim_ui.ttf",
+    "prismaui/views/ouroboroshud/assets/skyrim_ui_bold.ttf",
+    "skse/plugins/ouroborosdialogue.dll"
+  ],
+  "powershell_executed": false,
+  "native_compilation_performed": false,
+  "skyrim_executed": false
+}

@@ -1,0 +1,62 @@
+@font-face{font-family:SkyrimUI;src:url('assets/Ouroboros-Ironbound-Regular.ttf');font-weight:700}
+@font-face{font-family:SkyrimUI;src:url('assets/Ouroboros-Ironbound-Regular.ttf');font-weight:400}
+*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden;background:transparent!important}body{user-select:none;-webkit-user-select:none;pointer-events:none;font-family:SkyrimUI,sans-serif;color:#d6dfdf}img{pointer-events:none;-webkit-user-drag:none}#hud{position:fixed;inset:0;opacity:0}#hud.live{opacity:1}#stage{position:absolute;width:1920px;height:1080px;transform-origin:0 0}#corner{position:absolute;left:22px;top:22px;width:1774px;height:887px;transform:scale(.293122886);transform-origin:0 0}.avatar{position:absolute;left:155px;top:147px;width:372px;height:575px;object-fit:cover;object-position:50% 32%;opacity:.96}.corner-art{position:absolute;inset:0;width:100%;height:100%;z-index:3}.resource{position:absolute;left:686px;width:978px;height:30px;background:rgba(6,13,17,.85);overflow:hidden;clip-path:polygon(0 50%,1% 0,99% 0,100% 50%,99% 100%,1% 100%)}.resource.health{top:255px;--bar:#912b31;--light:#d17d79}.resource.magicka{top:366px;--bar:#346f91;--light:#9dcbe3}.resource.stamina{top:477px;--bar:#55774b;--light:#a9be8a}.resource i{position:absolute;left:0;top:0;height:100%;display:block;width:0}.resource .fill{background:linear-gradient(to bottom,var(--light),var(--bar) 27%,var(--bar) 68%,#162126)}.resource .phantom{background:linear-gradient(#d5d5d5,#9a9a9a 55%,#555555);opacity:.8}.resource .penalty{left:auto;right:0;background:repeating-linear-gradient(120deg,#4d5960 0,#4d5960 4px,#182026 4px,#182026 9px);opacity:.9}.resource .flash{width:100%;background:#dceef1;opacity:0}#shout-orb{position:absolute;left:684px;top:603px;width:132px;height:132px;border-radius:50%;overflow:hidden;z-index:1}#shout-orb svg{display:block;width:100%;height:100%}.orb-shine{opacity:.4}#shout-orb.cooling .orb-shine{opacity:.8}#shout-orb.ready-flash{animation:shout-ready .85s ease-out}@keyframes shout-ready{0%{filter:brightness(1)}20%{filter:brightness(3) drop-shadow(0 0 12px #92d9ff)}100%{filter:brightness(1)}}.charge{position:absolute;top:640px;width:300px;height:42px;display:flex;align-items:center;gap:16px;font-size:35px;color:#a1b2bc;text-shadow:0 2px 5px #000;z-index:4}.charge[hidden]{display:none}#charge-left{left:925px}#charge-right{left:1320px}.charge-track{width:235px;height:13px;border:2px solid #78858c;background:rgba(6,13,17,.8)}.charge-track i{display:block;height:100%;background:linear-gradient(#b9d8e3,#568199)}.charge b{display:none;font-size:27px;color:#9caf75;font-weight:normal}.charge.poisoned b{display:block}.charge.low .charge-track i{background:#929292}#compass-cluster{position:absolute;width:1400px;height:1400px;left:16px;top:742px;transform:scale(.228571429);transform-origin:0 0}
+.compass-art{position:absolute;left:240px;top:240px;width:920px;height:920px;z-index:2;image-rendering:auto}
+#compass-track-shade{position:absolute;inset:0;width:1280px;height:1160px;z-index:3}
+/* Clock is the same day/night artwork. Engraving exists only in the icon annulus. */
+#clock-face{position:absolute;left:490px;top:490px;width:420px;height:420px;border-radius:50%;overflow:hidden;background:#111b27;z-index:1}
+#clock-face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#clock-day{opacity:1;transition:opacity .3s linear}
+.clock-vignette{position:absolute;inset:0;border-radius:50%;background:linear-gradient(transparent 52%,rgba(7,13,22,.65))}
+#clock-readout{position:absolute;left:0;right:0;bottom:48px;text-align:center;color:#e2e6df;text-shadow:0 3px 8px #050c13}
+#clock-time{display:block;font:58px/1.1 SkyrimUI,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.06em}
+#clock-period{display:block;font:26px/1.4 SkyrimUI,sans-serif;letter-spacing:.22em;color:#c1cdd2;margin-bottom:8px}
+.flask{position:absolute;width:212px;height:212px;z-index:6;--colour:185,58,66;--tint:0deg}
+.flask[data-type="1"]{--colour:137,188,94}.flask[data-type="2"]{--colour:105,180,224}
+.flask[data-type="3"]{--colour:225,168,66;--tint:55deg}.flask[data-type="4"]{--colour:192,136,232;--tint:275deg}.flask[data-type="5"]{--colour:109,206,185;--tint:150deg}
+.potion-socket{position:absolute;left:-39px;top:-17px;width:290px;height:290px;transform-origin:145px 123px}
+.bottle{position:absolute;left:44px;top:10px;width:124px;height:186px;transform-origin:50% 90%;opacity:1}
+.bottle img{position:absolute;left:0;top:0;display:block;width:124px;height:186px;object-fit:contain;image-rendering:auto}
+.potion-empty{opacity:1}
+.potion-fill{position:absolute;left:0;bottom:0;width:124px;height:0;overflow:hidden}
+.potion-fill img{top:auto;bottom:0}
+.potion-neck{position:absolute;left:0;top:0;width:124px;height:101.12px;overflow:hidden}
+.charge-count{position:absolute;left:50px;top:177px;width:112px;height:65px;color:#eeeeee;text-align:center;font:bold 66px/63px SkyrimUI,sans-serif;font-variant-numeric:tabular-nums;text-shadow:0 3px 3px #000;background:linear-gradient(#192127,#090e12);border:3px solid #7e8584;border-radius:9px;box-shadow:0 3px 5px #000}
+
+.slot-key{position:absolute;left:150px;top:140px;min-width:36px;padding:0 2px;color:#d3e1e7;font:28px/34px SkyrimUI,sans-serif;text-align:center;background:rgba(4,10,13,.8);border:1px solid #777a76;border-radius:3px}
+.slot-key:empty{display:none}.slot-name{position:absolute;left:230px;top:75px;width:340px;max-height:82px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#dedede;font:32px/1.2 SkyrimUI,sans-serif;text-shadow:0 2px 5px #000,0 0 4px #000}
+.empty-slot{display:none;position:absolute;left:0;right:0;top:70px;text-align:center;font:55px/1 SkyrimUI,sans-serif;color:#677477;text-shadow:0 2px 3px #000}
+.unassigned .empty-slot{display:block}.unassigned .bottle{display:none}
+.shared-cooldown .charge-count:after{content:'•';color:#8fc9da;font-size:26px;position:absolute;right:-2px;top:0}
+.glow{position:absolute;inset:5px;border-radius:50%;opacity:0;border:3px solid rgba(var(--colour),.85);box-shadow:0 0 24px 6px rgba(var(--colour),.55),inset 0 0 28px rgba(var(--colour),.3)}
+.flask.used .glow{animation:consume-glow .9s ease-out}.flask.used .bottle{animation:consume-bottle .7s ease-out}.flask.refilled .glow{animation:refill-glow .65s ease-out}.flask.unavailable .bottle{opacity:.6}.flask.no-charges .charge-count{color:#94a8ae}
+@keyframes consume-glow{0%{opacity:0;transform:scale(.98)}15%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.06)}}
+@keyframes consume-bottle{0%{opacity:.9}20%{opacity:1}100%{opacity:.9}}
+@keyframes refill-glow{0%{opacity:0}30%{opacity:.5}100%{opacity:0}}
+#ammo{position:absolute;left:354px;bottom:106px;display:flex;align-items:center;gap:5px;height:36px;text-shadow:0 1px 3px #000}
+#ammo[hidden]{display:none}#ammo svg{width:30px;height:30px;color:#b5c6ce}#ammo-count{font-size:23px}#ammo-kind{font-size:11px;letter-spacing:.08em;color:#9dabb3;margin-left:4px}
+@media(prefers-reduced-motion:reduce){.potion-fill{transition:none!important}.flask.used .bottle{animation:none}#clock-day{transition:none}}
+[hidden]{display:none!important}
+
+/* One rigid carrier rotates its bolted cups; their contents counter-rotate. */
+#flasks{position:absolute;inset:0;width:1400px;height:1400px;transform-origin:700px 700px;z-index:6}
+.flask-content{position:absolute;inset:0;transform-origin:106px 106px}
+.selection-rim{position:absolute;inset:0;border-radius:50%;border:5px solid transparent;pointer-events:none}
+.selected .selection-rim{border-color:#a8d9e5;box-shadow:0 0 15px rgba(124,191,213,.4),inset 0 0 12px rgba(124,191,213,.2)}
+.selected .charge-count{border-color:#b0c7ce;color:#f9f9f9}
+.slot-key,.slot-name{display:none}
+#compass-cluster .glow{inset:2px}
+#compass-cluster .unassigned .charge-count{color:#718085}
+#compass-cluster .empty-slot{top:78px}
+#wheel-caption{position:absolute;bottom:42px;left:354px;max-width:260px;text-shadow:0 2px 4px #000,0 0 4px #000}
+#wheel-caption strong{display:block;font:16px/1.4 SkyrimUI,sans-serif;color:#d5dfdf;max-width:260px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#wheel-hint{display:block;font:12px/1.6 SkyrimUI,sans-serif;color:#a7b7bd}
+@media(prefers-reduced-motion:reduce){#flasks,.flask-content{transition:none!important}}
+
+#pickup-log{position:absolute;right:32px;bottom:188px;width:365px;display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.pickup-row{position:relative;display:flex;align-items:center;justify-content:flex-end;gap:14px;min-height:38px;max-width:365px;padding:4px 11px 4px 22px;background:linear-gradient(90deg,rgba(10,12,16,0),rgba(14,17,22,.84) 25%,rgba(14,17,22,.92));border-right:2px solid #8a949e;color:#dde2e6;animation:pickup-enter 180ms ease-out}
+.pickup-row:before,.pickup-row:after{content:'';position:absolute;right:-3px;width:6px;height:6px;transform:rotate(45deg);background:#6b7680;border:1px solid #aab4be}
+.pickup-row:before{top:-2px}.pickup-row:after{bottom:-2px}
+.pickup-label{font:17px/1.4 SkyrimUI,sans-serif;text-align:right;overflow-wrap:anywhere;text-shadow:0 1px 3px #000}
+.pickup-row svg{flex:0 0 27px;width:27px;height:29px;color:#b8c4ce;opacity:.9}
+@keyframes pickup-enter{from{opacity:0;transform:translateX(8px)}to{opacity:1;transform:translateX(0)}}

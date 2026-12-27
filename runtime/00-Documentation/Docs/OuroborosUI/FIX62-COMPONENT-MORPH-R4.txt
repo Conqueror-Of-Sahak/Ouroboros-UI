@@ -1,0 +1,57 @@
+OUROBOROS UI — FIX62 R4 / COMPONENT MORPH
+
+If you already have the complete Fix62 source:
+1. Close the builder.
+2. Extract Ouroboros_Fix62_R4_Component_Morph_Update.zip directly INTO the
+   existing source folder that contains RUN-ME.bat. Replace matching files.
+3. Run RUN-ME.bat. Keep the existing .build dependency/compiler caches.
+4. After SUCCESS, install the newly built dist\Ouroboros_UI_PC_FOMOD.zip in MO2.
+
+For a fresh full-source installation:
+Extract all FOUR current full-source ZIPs into the same empty parent folder.
+Open Ouroboros_UI_Fix62_Full_Source and run RUN-ME.bat. These four parts already
+include R4 and the prior Fix62 changes; no older patch/source is required.
+
+Preview: PC-Preview\START.html. Sample UI states, not a Skyrim recording.
+
+R4 CHANGES
+- Rename the visible Skill Tree destination to PERK TREE. Both material sets
+  include newly engraved labels, current previews and compiled button assets.
+  Internal skill_tree asset names and the native Skills destination stay compatible.
+- Morph only authored UI: frames, ornaments, text, bars, panel fills and their
+  book borders. Never capture or mask the game scene or main-menu wallpaper.
+- Inventory panel backgrounds share the foreground transition clock and shader
+  while remaining behind the native character. The model/scene is not captured.
+- Opening and exit transitions last 1.075 seconds (about 7% slower than R3).
+  Backing out retains outgoing UI until the transition completes. Native journal
+  page switches use half the interval to leave and half to enter.
+- Keep the water ring shapes. Position them slightly higher in the painted pool,
+  ease them in, and animate the existing painted water. Icon, pool, rings and
+  rising mist belong to the same morph component and disappear together.
+- Correct panel interior coverage. Fit book corners and repeated rails inside
+  the decorative frame; crop central leather proportionally without stretching.
+- Remove the duplicate book selection rectangle that covered dialogue choices
+  and button frames. Plain selected rows receive a restrained wash; framed
+  controls highlight their existing art. No fourfold selection brightness.
+- Main wallpaper uses a quieter display brightness, without extra sharpening.
+- Refresh both material branches of the installer previews from the current UI.
+- Keep the prior crystal resource bars, frameless ruby loading progress, vertical
+  main-menu/load layout, 20% icon/button pop, fixed neighbouring controls, black
+  and white fog options, and the earlier compatibility/source-build repairs.
+
+CHECKS AND LIMITS
+Both material themes, main/loading SWFs, fitted panels, selectors and Perk Tree
+assets compiled. Loading progress frames, masks and original AVM1 actions remain
+unchanged. Native render code passed compile checks with real ImGui headers;
+render-flow checks include closing, reopening, UI backdrop timing and no idle
+GPU capture passes. The 28 engine-free native tests passed, plus fitted-interior
+geometry and emitted surface-bytecode checks. Browser checks cover both themes,
+four viewport sizes, unchanged neighbouring hover pixels, identical wallpaper
+pixels during morph, lower-tab exit capture and removal of duplicate borders.
+All 24 Python and 18 Node installer tests passed. PowerShell source preflight
+validated 204 supplied runtime inputs, dependency manifests, launcher and syntax.
+
+Windows DLL compilation, Skyrim rendering/input and in-game FPS were not run in
+this environment. Rebuild this source on Windows before installing the mod.
+The existing main texture is 3840x2160, upscaled from the image generator's
+1672x941 source; R4 does not claim newly generated native-4K detail.

@@ -1,0 +1,103 @@
+FIX 32: JOURNAL / MCM CANDIDATE AUDIT
+
+Scope and confidence
+--------------------
+The supplied SkyUI archive was inspected directly. It is a concrete candidate,
+not a proven MO2 winning movie. The current mod list identifies enabled mods;
+it does not identify the physical file winning Interface/quest_journal.swf or
+its separately resolved imported Interface/skyui/ConfigPanel.swf.
+
+Evidence
+--------
+User archive: SkyUI-12604-6-11-1778020881(1).zip
+Library file: libfile_458987fd253c8191ada6df3fa5ae9b56
+Container: SkyUI_SE.bsa, BSA version 105, uncompressed archive flags 3.
+The directory/file table contains 71 files. Relevant extracted candidates:
+
+Interface/quest_journal.swf
+SHA256 0f5a76185c3db9701645dd46f8295d77e19bedee4593e4c641a20c103fb04b01
+Interface/skyui/configpanel.swf
+SHA256 ff6af56bb4fc8aade1dee5ff6f6892ac30ef5bc922ed51560d144e8744b7c48a
+
+The journal imports ConfigPanelFader from skyui\ConfigPanel.swf. A loose file
+with that path can therefore change MCM even if the main journal is original.
+The supplied button-art archive contains skyui/buttonart.swf and BTPS_menu.swf,
+not a journal or ConfigPanel replacement.
+
+Latest supplied MO2 mod list: modlist(20261021-135120).txt, 4,880 lines.
+Enabled examples: Fix 31 Runtime Hotfix, Fix 30, SkyUI, PhotoMode, MCM Helper,
+and Colored And Animated Celtic Icons For SkyUI SE. Main Dragonborn UI,
+Untarnished UI, Dear Diary Dark Mode and Extended UI entries are disabled.
+This narrows candidates but does not prove which loose file/archive wins.
+The older mods.rar contains only startmenu/loadingmenu SWFs, no journal movie.
+The older mo_interface.log identifies MO2 2.5.2 and does not list SWF winners.
+
+Direct SWF findings and targeted changes
+---------------------------------------
+1. Journal sprite 635 (QuestJournalBase) has an unnamed sprite 630 at authored
+   depth 1 and position (157.1, 46.3). Sprite 630 contains only shape 629.
+   Shape bounds are (0,0) to (965.8,552.4), producing parent bounds
+   (157.1,46.3) to (1122.9,598.7). It draws the gray angular native frames.
+   These match the existing strict geometry guard. A new guessed shape alias
+   was therefore not added. Fix 32 searches bounded direct children and known
+   depth/name candidates at the verified parent, using the same shape guard.
+   It rejects text-bearing/control-bearing roots and masks/previews. A matched
+   frame follows replacement readiness between discovery passes, and its saved
+   alpha is restored if the replacement fails or the guard stops matching.
+   This does not establish why the gray frame remained in the user's Fix 31
+   screenshots. The live SWF, live hierarchy and loaded theme version still
+   require the optional diagnostic or an MO2 winner export.
+
+2. MCM configPanel.titlebar.background uses sprite 135 / shape 134. Its local
+   authored height is 46 pixels. The help plate at
+   configPanel.contentHolder.infoPanel.background uses sprite 127 / shape 126
+   at a Y scale of approximately 0.55865, producing about 45 pixels.
+   The general journalBackground path required at least 90 pixels in height,
+   leaving these two gray plates untouched. Fix 32 skins only these exact
+   structural paths with a material plaque, retaining the native text fields,
+   positions, dimensions and parent callbacks. Native art remains visible if
+   the material fails to load. No generic short background replacement exists.
+
+3. MCM ModListPanel's title animation contains decorNormal (sprite 115),
+   decorTitle and textHolder. decorNormal was detected as decoration but was
+   absent from the rail-replacement branch and explicit non-enumerable names.
+   Fix 32 replaces that narrow rail too. The clickable text-bearing title and
+   selectArea remain native; the added material does not hit-test.
+
+4. The objective heading (sprite 479) contains raw DefineShape 477 at depth 1
+   and an unnamed native DefineEditText 478 at depth 2. Its gray flourishes
+   cannot safely be removed by hiding the whole objectivesHeader MovieClip.
+   No broad shape-slot deletion or replacement of the native text parent was
+   introduced. The screenshot's objective flourishes remain a specific
+   unresolved compatibility/visual item for the actual winning movie.
+
+Opt-in diagnostic for the next in-game observation
+-------------------------------------------------
+Default stays off in Data/SKSE/Plugins/OuroborosUI.ini:
+
+  [MenuTheme]
+  Diagnostics=0
+
+For one observation session set Diagnostics=1 and restart Skyrim, then open
+Journal, System and MCM. The existing GridInventory.log or
+OuroborosDialogue.log (whichever plugin binds the shared callback first)
+will contain lines prefixed "Crimson menu diagnostic:". Capture both logs.
+Return Diagnostics to 0 after that session and restart.
+
+The report includes the loaded theme revision, virtual root movie URL, and at
+most 48 decoration names/paths, depths, bounds and visibility values per movie.
+Native callback safety limits are 64 lines and 768 characters per line.
+It does not log quest/save/menu text or add a second display-list traversal.
+It does not identify the physical MO2 mod supplying a virtual URL; that still
+requires MO2's winning-file information or the winning SWF export.
+
+Verification and limits
+-----------------------
+80 AS2-controller behavior cases pass, including unchanged native callbacks,
+exact geometry rejection, moved art depths, material-load fallback, short MCM
+plate paths, non-enumerable decorNormal, diagnostic off state and output cap.
+The shipped AS2 compiles with mtasc and the compiled SWF decodes with swfmill.
+The journal candidate decodes cleanly. swfmill warned on two ClipAction-bearing
+PlaceObject2 records in the imported ConfigPanel; no input code was rewritten.
+This is source/bytecode validation, not a Skyrim or Scaleform rendering test.
+The new native diagnostic must be compiled by the supplied Windows build kit.

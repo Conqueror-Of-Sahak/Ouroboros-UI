@@ -1,0 +1,420 @@
+{
+  "version": "UI Fix 30",
+  "baseline": "Ouroboros_UI_Native_Build_Kit_UI_Fix_27 (1).zip",
+  "baseline_sha256": "0fdbfca37408c72c945fe4624ccfaeb8a5caf14bb48777ea36ee61235a2b4ae5",
+  "preview": {
+    "all_original_8_screens": true,
+    "original_interaction_script_identical": false,
+    "asset_loader_only_changed": true,
+    "interaction_code_after_asset_loader_identical": true,
+    "startup": {
+      "ready_ms": 1690,
+      "state": {
+        "startup": {
+          "ready": true,
+          "failed": false
+        },
+        "noticeHidden": true,
+        "nav": 8,
+        "items": 15
+      },
+      "errors": []
+    },
+    "original_CSS_retained": true,
+    "original_HUD_runtime_and_assets_identical": true,
+    "browser": {
+      "scenes": [
+        {
+          "scene": "main",
+          "originalSizingMatched": 4,
+          "brokenImages": 0
+        },
+        {
+          "scene": "inventory",
+          "originalSizingMatched": 6,
+          "brokenImages": 0
+        },
+        {
+          "scene": "dialogue",
+          "originalSizingMatched": 1,
+          "brokenImages": 0,
+          "requestedChoiceFontPx": 14,
+          "choiceFontMatchesSubtitle": true
+        },
+        {
+          "scene": "hud",
+          "originalSizingMatched": 0,
+          "brokenImages": 0
+        },
+        {
+          "scene": "pause",
+          "originalSizingMatched": 9,
+          "brokenImages": 0
+        },
+        {
+          "scene": "questart",
+          "originalSizingMatched": 11,
+          "brokenImages": 0
+        },
+        {
+          "scene": "loading",
+          "originalSizingMatched": 4,
+          "brokenImages": 0
+        },
+        {
+          "scene": "messages",
+          "originalSizingMatched": 3,
+          "brokenImages": 0
+        }
+      ],
+      "errors": [],
+      "interactions": {
+        "colouredGamepadPrompts": true,
+        "pauseSystemControls": true,
+        "staminaUnlock": {
+          "before": 132,
+          "after": 92
+        },
+        "allInventoryTabs": true,
+        "hud": {
+          "children": 18,
+          "broken": [],
+          "api": "object"
+        },
+        "hudTools": "Layout\nCrystal bars\nHealth orb\nArtwork\nDragon\nPaladin\nKawa\nHealth\n86\nMagicka\n61\nStamina\n78\nDrink Health\nDrink Magicka\nDrink Stamina\nLevel-up notice\nStatic potion artwork in this preview.",
+        "hudCombinations": [
+          "bars-dragon",
+          "bars-paladin",
+          "bars-kawa",
+          "orb-dragon",
+          "orb-paladin",
+          "orb-kawa"
+        ],
+        "hudResourcesAndPotions": true,
+        "dialogueReveal": true,
+        "messageAction": true,
+        "responsive": true
+      }
+    },
+    "material_only_final_adjustment": "Narrowed header divider background-size; content sizing unchanged."
+  },
+  "build_dialogue_repair": {
+    "include_resolution": {
+      "before": {
+        "exit_code": 1,
+        "diagnostic": "In file included from /workspace/scratch/ced5af7b55f8/qa/fix30-build-dialogue-repair/before/native/OuroborosDialogue/src/include_check.cpp:1:\n/workspace/scratch/ced5af7b55f8/qa/fix30-build-dialogue-repair/before/native/OuroborosDialogue/src/../../GridInventory/src/ui/OuroborosMenuTheme.h:9:10: fatal error: ui/OuroborosXPState.h: No such file or directory\n    9 | #include \"ui/OuroborosXPState.h\"\n      |          ^~~~~~~~~~~~~~~~~~~~\ncompilation terminated."
+      },
+      "after": {
+        "exit_code": 0,
+        "diagnostic": ""
+      },
+      "xp_state_test": "XP snapshot: real totals, overflow, missing data, frozen travel, load/new-session generations and coherent concurrent reads passed",
+      "full_windows_dll_build_run_here": false
+    },
+    "browser": {
+      "choices": [
+        {
+          "text": "What news from the road?",
+          "size": "14px",
+          "lineHeight": "18.2px",
+          "minHeight": "42px"
+        },
+        {
+          "text": "Tell me about Whiterun.",
+          "size": "14px",
+          "lineHeight": "18.2px",
+          "minHeight": "42px"
+        },
+        {
+          "text": "Any work to be found nearby?",
+          "size": "14px",
+          "lineHeight": "18.2px",
+          "minHeight": "42px"
+        },
+        {
+          "text": "What supplies should I bring?",
+          "size": "14px",
+          "lineHeight": "18.2px",
+          "minHeight": "42px"
+        },
+        {
+          "text": "Where does this road lead?",
+          "size": "14px",
+          "lineHeight": "18.2px",
+          "minHeight": "42px"
+        },
+        {
+          "text": "Have there been any dragon sightings?",
+          "size": "14px",
+          "lineHeight": "18.2px",
+          "minHeight": "42px"
+        },
+        {
+          "text": "Can you tell me about the holds?",
+          "size": "14px",
+          "lineHeight": "18.2px",
+          "minHeight": "42px"
+        },
+        {
+          "text": "I should be going.",
+          "size": "14px",
+          "lineHeight": "18.2px",
+          "minHeight": "42px"
+        }
+      ],
+      "speech": {
+        "subtitle": "14px",
+        "speaker": "16px"
+      },
+      "exit": {
+        "text": "B",
+        "color": "rgb(238, 80, 86)"
+      },
+      "reply_click_passed": true,
+      "scroll_passed": true,
+      "exit_to_hud_passed": true,
+      "inventory_retained": true,
+      "errors": []
+    },
+    "menu_dialogue_tests_passed": 63,
+    "PowerShell_repair_helper_executed_here": false
+  },
+  "preserved": {
+    "HUD runtime and source": {
+      "files": 186,
+      "byte_identical": true
+    },
+    "Font sources and inventory fonts": {
+      "files": 4,
+      "byte_identical": true
+    },
+    "Native dialogue logic": {
+      "files": 6,
+      "byte_identical": true
+    },
+    "Installer choice payloads": {
+      "files": 5,
+      "byte_identical": true
+    }
+  },
+  "native_changes": [
+    "native/GridInventory/src/ui/OuroborosMenuTheme.h",
+    "native/GridInventory/src/ui/OuroborosRaster.cpp"
+  ],
+  "material": {
+    "RGB_gain": 0.3,
+    "opacity": 0.4,
+    "maximum_RGB_quantization_error": 1.9000000000000057,
+    "nonrepeating_source_matches_Fix27_master": true
+  },
+  "tests": {
+    "node_pass": 72,
+    "python_installer_pass": 9,
+    "package": {
+      "version": "UI Fix 30",
+      "archive": "Ouroboros_UI_AIO_v0.1_UI_Fix_30_FOMOD.zip",
+      "package_type": "fomod",
+      "fixed_components": [
+        "00-Documentation",
+        "10-Ouroboros-Inventory",
+        "11-Crimson-Inventory",
+        "15-Ouroboros-Menu-Theme",
+        "20-Main-Menu",
+        "30-Loading-Menu",
+        "41-Ouroboros-HUD",
+        "45-Dialogue"
+      ],
+      "packaged_base_files": 307,
+      "staged_installer": false,
+      "true_flasks_files_overwritten": false,
+      "pending_windows_build_or_game_font_extraction": [
+        "skse/plugins/gridinventory_fonts/skyrim_ui.ttf",
+        "skse/plugins/gridinventory_fonts/skyrim_ui_bold.ttf",
+        "skse/plugins/gridinventory.dll",
+        "skse/plugins/ouroboroshud.dll",
+        "prismaui/views/ouroboroshud/assets/skyrim_ui.ttf",
+        "prismaui/views/ouroboroshud/assets/skyrim_ui_bold.ttf",
+        "skse/plugins/ouroborosdialogue.dll"
+      ],
+      "installer": {
+        "choices": {
+          "layout": [
+            "bars",
+            "orb"
+          ],
+          "character": [
+            "dragon",
+            "paladin",
+            "kawa"
+          ]
+        },
+        "defaults": {
+          "layout": "bars",
+          "character": "dragon"
+        },
+        "combinations": [
+          {
+            "layout": "bars",
+            "character": "dragon",
+            "setting_overrides": 2,
+            "required_base_preserved": true
+          },
+          {
+            "layout": "bars",
+            "character": "paladin",
+            "setting_overrides": 2,
+            "required_base_preserved": true
+          },
+          {
+            "layout": "bars",
+            "character": "kawa",
+            "setting_overrides": 2,
+            "required_base_preserved": true
+          },
+          {
+            "layout": "orb",
+            "character": "dragon",
+            "setting_overrides": 2,
+            "required_base_preserved": true
+          },
+          {
+            "layout": "orb",
+            "character": "paladin",
+            "setting_overrides": 2,
+            "required_base_preserved": true
+          },
+          {
+            "layout": "orb",
+            "character": "kawa",
+            "setting_overrides": 2,
+            "required_base_preserved": true
+          }
+        ],
+        "all_six_installations_valid": true,
+        "qa_screenshots_in_installer": false
+      }
+    },
+    "movies": [
+      {
+        "file": "startmenu.swf",
+        "defined_symbols": 1025,
+        "referenced_symbols_checked": 1022,
+        "missing_symbols": [],
+        "original_actions_imports_exports_unchanged": true,
+        "added_background_frame_drivers": 0
+      },
+      {
+        "file": "loadingmenu.swf",
+        "defined_symbols": 553,
+        "referenced_symbols_checked": 547,
+        "missing_symbols": [],
+        "original_actions_imports_exports_unchanged": true,
+        "added_background_frame_drivers": 1
+      }
+    ],
+    "start_menu": {
+      "matrix_keyframes_checked": 184,
+      "input_filters_names_and_opacity_preserved": true,
+      "body_footer_navigation_separation": true,
+      "confirmation_text_and_buttons_separated": true,
+      "duplicate_logo_and_footer_art_removed": true,
+      "panel_bounds_px": [
+        64.0,
+        1216.0,
+        286.0,
+        572.0
+      ],
+      "button_plate_bounds_px": [
+        [
+          81.29999999999995,
+          334.73945312499995,
+          603.1,
+          658.1392199680209
+        ],
+        [
+          369.29999999999995,
+          622.739453125,
+          603.1,
+          658.1392199680209
+        ],
+        [
+          657.3,
+          910.739453125,
+          603.1,
+          658.1392199680209
+        ],
+        [
+          945.3,
+          1198.739453125,
+          603.1,
+          658.1392199680209
+        ]
+      ],
+      "in_game_tested": false
+    },
+    "loading_menu": {
+      "actual_avm1_frame_driver": true,
+      "location_frame_bounds": [
+        -340.0,
+        -60.0,
+        55.0,
+        100.0
+      ],
+      "text_bounds": [
+        -324.0,
+        -77.0,
+        62.0,
+        91.5
+      ],
+      "name_and_safe_area_cases": 60,
+      "in_game_render_tested": false
+    }
+  },
+  "limits": {
+    "Windows_CPP_build_completed": false,
+    "Skyrim_runtime_test_completed": false
+  },
+  "changed_existing": [
+    "BUILD-AIO.bat",
+    "Build-AIO.ps1",
+    "RUN-ME.bat",
+    "START-HERE.txt",
+    "authoring/build_journal_surface.py",
+    "authoring/build_menu_frame_svg.py",
+    "authoring/build_movies.py",
+    "authoring/build_quest_emblems.py",
+    "authoring/build_theme.py",
+    "authoring/quest_emblems.json",
+    "authoring/theme/OuroborosTheme.as",
+    "authoring/theme/journal_centered.svg",
+    "build-tools/FixedPackage.json",
+    "build-tools/Stage-FixedPackage.ps1",
+    "build-tools/make_fomod.py",
+    "build-tools/validate_package.py",
+    "docs/CHANGELOG.txt",
+    "docs/FIXED-PACKAGE-VALIDATION.json",
+    "docs/SWF-VALIDATION.json",
+    "installer/fomod/ModuleConfig.xml",
+    "installer/fomod/info.xml",
+    "native/GridInventory/src/ui/OuroborosMenuTheme.h",
+    "native/GridInventory/src/ui/OuroborosRaster.cpp",
+    "runtime/00-Documentation/Docs/OuroborosUI/START-HERE.txt",
+    "runtime/00-Documentation/Docs/OuroborosUI/SWF-VALIDATION.json",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_journal_centered.png",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/dialogue_choices.swf",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_frame.swf",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_panel.swf",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_surface.swf",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_well.swf",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/message_panel.swf",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_centre.swf",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_tile.swf",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/quest_emblems.swf",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ouroboros_theme.swf",
+    "runtime/20-Main-Menu/Interface/startmenu.swf",
+    "runtime/30-Loading-Menu/Interface/loadingmenu.swf",
+    "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_menu_frame_v26.svg",
+    "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/dialogue.css",
+    "tests/menu-theme.test.cjs"
+  ]
+}

@@ -1,0 +1,31 @@
+CRIMSON RELIC CHANGELOG
+
+v0.4.0
+- Standalone Prisma UI player HUD architecture.
+- Dedicated OuroborosHUD SKSE plugin and Prisma view.
+- New project-specific crimson / dark-metal frame artwork.
+- Default HUD scale set to 0.50.
+- Health, Magicka and Stamina values update from the native game state.
+- Current and maximum values can be shown or hidden.
+- Maximum-stat scaling can expand or contract meter length.
+- Improved build and packaging scripts.
+
+0.8 TEST
+- Removed remaining skull/horn/bone remnants around HUD orbs without changing the HUD layout or bar styling.
+- Original HUD fill CSS remains unchanged.
+
+0.9 TEST
+- Player HUD geometry, fonts, fills, orb colors, shading and existing ornament language remain unchanged.
+- Removed the last skull-removal scar area around the orb.
+- Added a direct-edited tattered-crimson cloth cradle around each orb using existing Ouroboros UI cloth pixels only.
+- Preserved the orb as a separate, untouched asset so Magicka/Stamina hue handling stays exactly as before.
+- Added a narrow retained chain connection from the orb cradle into the existing frame.
+
+Ouroboros UI AIO v0.10 TEST: precision alignment/orb-junction correction; no generated artwork used.
+
+v1.1 TEST
+- Added Prisma UI Settings Menu integration for live in-game layout configuration.
+- Added HUD size slider.
+- Added horizontal and vertical position sliders.
+- Settings are applied to the approved HUD as a single uniform transform; artwork, bar geometry, ornaments, fills, fonts and orb assets are unchanged.
+

@@ -1,0 +1,11 @@
+CRIMSON RELIC - UI FIX 07
+Run BUILD-AIO.bat from the kit on F:.
+If asked, select your game's Data\Skyrim - Interface.bsa.
+Install dist\Ouroboros_UI_AIO_v0.1_UI_Fix_07.zip as a new MO2 mod.
+Disable previous Ouroboros UI AIO/fix mods. Keep True Flasks NG enabled.
+
+Vanilla Skyrim fonts; Ouroboros text stays on dialogue and main menu.
+Loading location box stays together inside the top-right safe area.
+Includes Fix 06. Existing design, colour, outlines and gameplay stay intact.
+Build/cache: F:. Temporary files: D:. No FOMOD choices.
+Windows build and in-game verification are still required.

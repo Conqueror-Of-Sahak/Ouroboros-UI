@@ -1,0 +1,10 @@
+THIRD-PARTY NOTICE
+
+This runtime build uses menu architecture derived from:
+Start Menu Redesigned by lecdabster
+https://www.nexusmods.com/skyrimspecialedition/mods/192119
+
+The upstream author permits modification and redistribution with credit, but their
+Nexus permissions do not allow assets from that mod to be used in sold mods/files.
+
+SKSE is an external requirement and is not distributed in this package.

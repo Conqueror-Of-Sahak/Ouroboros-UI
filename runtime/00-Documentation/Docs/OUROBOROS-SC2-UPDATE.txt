@@ -1,0 +1,89 @@
+OUROBOROS UI - STABILITY CANDIDATE 2 / FIX 43
+Skyrim SE/AE 1.6.1170, PC, Crimson and Silver
+
+SOURCE UPDATE - WINDOWS BUILD REQUIRED
+This ZIP updates your existing complete Ouroboros_UI_Source folder. It is not
+an installable MO2 mod and does not contain precompiled Windows DLLs.
+
+APPLY AND BUILD
+1. Extract the CONTENTS of this update directly into F:\Ouroboros_UI_Source,
+   where your existing Build-AIO.ps1 is. Allow replacement. Do not create a
+   second nested source folder. Build Repair 1 is included in this update.
+2. Keep your existing .build folder and font/dependency caches.
+3. Run RUN-ME.bat (or BUILD-AIO.bat). Visual Studio 2022 C++ Build Tools,
+   Windows SDK, CMake and Git remain required. The builder compiles all three
+   plugins and checks the final DLL hashes before creating an installable ZIP.
+4. After SUCCESS, install dist\Ouroboros_UI_PC_FOMOD.zip in MO2 as a new entry.
+   Disable the previous Ouroboros UI entry/repairs. Keep base Grid Inventory
+   and existing dependencies enabled; our rebuilt GridInventory.dll must win.
+5. Choose Full-body player camera to enable portrait capture. Current camera
+   mode keeps existing photos but does not take new ones.
+
+CHANGES
+- Fixes the packaging check that required OuroborosHUD.dll and then rejected
+  that same file as a conflicting component. Unknown DLLs are still rejected.
+- Keeps the lowercase vcpkg package-name repair. Grid-only CMake switches are
+  now passed only to GridInventory, removing the two unused-option warnings.
+- Adds named party portrait tabs above the stats panel. Five appear per page.
+  Previous/Next party controls occupy the clear space beside those tabs.
+- Selecting a follower shows their inventory, equipped items, level, resources,
+  resistances, regeneration and gold. Equipment slots stay square and retain
+  their existing positions. Inventory overflow uses pages rather than a scroll
+  bar. Player inventory/equipment return when Player is selected.
+- Restores colour-coded stat text in both materials: health red, magicka blue,
+  stamina green; fire orange, frost cyan, shock gold and magic violet.
+
+FOLLOWER PORTRAITS AND DATA
+Select a loaded follower and leave the inventory camera settled for 3 seconds.
+The first photo is captured then. A replacement becomes due after that follower
+has gained 7 levels since their previous capture. Player photos retain the
+existing five-level milestones. Each actor's latest portrait is saved in the
+SKSE cosave with a resolved actor ID. The limit is 32 stored actor portraits,
+including the player; this is not a photo-history gallery.
+An empty photo well stays dark. There are no substitute emblems. An unloaded
+follower can be inspected, but a new photo needs that actor loaded and visible.
+
+This is a read-only follower inventory/equipment view. It does not transfer,
+equip or drop a follower's items. Damage is explicitly labelled BASE DAMAGE;
+carry slots show occupied cells, not a fabricated follower capacity limit.
+Recruitment comes from Skyrim's teammate state plus explicit include lists.
+It does not hard-code installed followers as currently recruited companions.
+
+PARTY SHEET / MODLIST
+Your supplied list includes Skyrim Party Sheet 3.7, its Generic Avatar setup,
+Inigo, Lucien, Auri, Taliesin and Serana mods, among other follower tools.
+This update adds the Ouroboros inspector to our own inventory. It does not
+reskin Party Sheet's ImGui menu or call an undocumented private DLL API.
+Party Sheet can remain installed. No new Party Sheet FOMOD patch is included.
+The inspector reads party_whitelist.ini / party_blacklist.ini and modular
+*_party_whitelist.ini / *_party_blacklist.ini files under Data\SKSE\Plugins.
+Supported entries are hexadecimal FormID or Plugin.esp|0xLocalID, optionally
+followed by =1; =0 is ignored. Both actor-reference and NPC-base IDs are matched.
+Other Party Sheet filters/quest allies and private follower states are not
+mirrored, and parity with its exact roster still needs in-game verification.
+
+PREVIEW
+Open PC-Preview\Ouroboros_Crimson_Fix42_PC_Preview.html or the Silver equivalent.
+The existing filenames are retained so shortcuts and material switching work;
+the page title now identifies Candidate 2. Keep the whole preview folder.
+Click a follower, wait 3 seconds, then test +6 and +1 levels. Clear sample
+portraits resets that demonstration. The HTML uses labelled sample stats and
+a shared sample photograph; only Skyrim can capture your real followers.
+The centre remains the in-game character view. Input prompts change manually
+in the preview. New follower controls do not repurpose Magic's LT/RT tabs.
+
+VALIDATION AND LIMITS
+209 Node tests, 20 portable GridInventory C++ test executables and 21 FOMOD
+regression tests passed. The actual PowerShell stager passed all 96 installer
+combinations using the real supplied assets and isolated placeholders for
+Windows-generated DLL/font inputs. Those placeholders are not in this update.
+Both Crimson and Silver browser previews passed capture cadence, selection,
+pagination, colour, square-slot and manual-prompt checks with no page errors.
+The dependency guard and all 170 supplied runtime inputs also passed checks.
+
+The NEW Windows native integration has not been compiled here or run in
+Skyrim. Actual follower camera framing, cosave reload, gamepad routing,
+Party Sheet coexistence and FPS remain unverified in game. Your last log
+shows the prior DLLs compiled and then packaging failed; it does not validate
+this new native code. If this build fails, retain BUILD-STARTUP.log and
+BUILD-AIO.log. Candidate 1's prior fixes are inherited, not newly benchmarked.

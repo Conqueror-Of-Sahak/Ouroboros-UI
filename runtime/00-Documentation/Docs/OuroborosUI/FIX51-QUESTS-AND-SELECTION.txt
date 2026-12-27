@@ -1,0 +1,42 @@
+OUROBOROS UI - FIX 51 - CENTERED QUEST TITLES AND CLEARER SELECTIONS
+
+HUD quest titles are centered inside their existing book-cover plaques. Their
+Ironbound font, 40% larger display size, automatic fitting and objective
+spacing are retained. New/reused CNO rows receive the same centered format.
+
+The journal's eleven original questline emblems now have subdued carved-metal
+highlights matching the HUD reference, backed by the same book-border style.
+Every original contour, left/right asymmetry and open title gap is retained.
+Category selection, quest tracking, fades and native callbacks are preserved.
+
+Selection borders use a 4x RGB brightness transform across native inventory,
+menu and dialogue skins, and both previews. Alpha and proportional corner
+fitting are unchanged. Ordinary backgrounds and passive quest plaques keep
+their original brightness. Source PNGs are unchanged. The native transform
+runs once on texture decode, before mip generation, not on every frame.
+
+The builder, launcher and FOMOD version metadata now consistently identify
+Fix51. The custom font, enlarged titles/buttons/tabs, subdued frieze, moving
+main-menu mist, loading animation and all other Fix50 features are retained.
+
+APPLY THIS SOURCE UPDATE
+With a complete Fix50 source kit, extract the Fix50-to-Fix51 update ZIP into
+the parent of Ouroboros_UI_SC4_Full_Source and allow file replacement.
+Alternatively, extract all three current Fix51 full-source ZIPs into the
+same fresh directory. Do not mix full-source parts from different revisions.
+Run RUN-ME.bat again, then install dist/Ouroboros_UI_PC_FOMOD.zip after SUCCESS.
+The native inventory texture change requires rebuilding GridInventory.dll.
+These source ZIPs are not directly installable MO2 mods.
+
+PREVIEW AND VERIFICATION
+Open PC-Preview/START.html for the two complete material previews. Inspect HUD,
+Journal and Quest Art, then change the selected quest to compare its border.
+Both complete eight-scene previews passed font, image and layout checks.
+Focused checks covered centered HUD titles, all 22 material/category journal
+transitions, selection changes and unbrightened passive plaques.
+129 controller/installer checks passed; the engine-free C++ selection test
+passed brightness saturation, preserved alpha, unaffected backgrounds and
+20 proportional frame sizes. Original quest geometry was checked byte-for-byte.
+See docs/qa-fix51/validation-summary.json for the recorded results.
+The Windows SKSE DLLs and Skyrim cannot be run in this environment; an actual
+Windows build and in-game rendering check remain necessary.

@@ -1,0 +1,95 @@
+OUROBOROS RASTER TEXTURES — v0.13
+
+ACTIVE SOURCES
+raster-equipment-source.png — seventh user frame, for left stats/equipment.
+raster-main-source.png — supplied large inventory frame, without stretched jewels.
+raster-portrait-source.png — supplied portrait frame for HUD.
+raster-bar-source.png — supplied ornate status-bar metal/endcaps for HUD and tabs.
+compass-dial-frame.png — supplied compass ring, also used for round ring sockets.
+
+Use Shared Theme/texture-frames.js or the native OuroborosRaster.cpp assembler.
+Only plain rail sections repeat. Corners and ornaments always scale uniformly.
+Main corner size is 42 UI pixels (was 36); small-frame size is 34 (was 27).
+The added bottom leaf is not drawn. The lower inventory rail is plain.
+Decorative Frames contains ready-made 1200x460 and 300x660 reference exports;
+do not stretch a whole export to another aspect. Assemble from source pieces.
+ouroboros-frame-stats-equipment-joined.png is a 300x660 convenience export with
+a shared crossbar at y304, joined to the side rails by small riveted brackets.
+
+SUPPLIED PEARLY BLUE AND XP FRAME
+Texture Masters/user-skyrim-xp-reference.jpg preserves 59h8eszolp5d1.jpeg.
+pearl-blue-fill.png — exact RGB crop: x254, y136, width348, height19.
+xp-frame-source.png — the supplied ornate status-bar artwork, 2008x124.
+The vanilla outline is removed; only its inner blue fill is retained.
+level-progress-frame.png — ready-made transparent 300x38 matching metal frame.
+tab-idle.png / tab-hover.png / tab-active.png — supplied blue in every state.
+The same blue pixels fill XP and all three tabs; no recolouring or new texture.
+The unfilled XP track is a darkened copy of that same blue.
+
+JOINED STATS AND EQUIPMENT
+panel-joint-bracket.png — transparent 128x320 assembly. The strap is a 100x20
+crop of worn-metal-strip.png, rotated uniformly. Two metal bosses are cropped
+from raster-portrait-source.png at x8,y43,width52,height56 and scaled uniformly.
+stats-equipment-joint.png — ready-made 326x36 crossbar with a bracket at each end.
+Shared Theme/texture-frames.js supports kind 'joint' for other panel widths.
+The solid crossbar reaches both side rails; it replaces the floating divider
+between stats and equipment. The subtle internal stats divider is retained.
+
+DARKER BACKGROUND
+Texture Masters/nordic-brown-carving-master-v0.9.png — approved original master.
+Runtime PNG/ouroboros-carved-brown.png — 1024x1024 RGB, graded with luminance
+L'=clamp((L-52)*1.65,0,255), preserving channel ratios and the carving pattern.
+Draw at 60% opacity.
+Runtime PNG/nordic-brown-translucent.png — same material with 153/255 alpha already
+applied. Draw this export at 100% opacity to avoid multiplying its alpha twice.
+Native and browser material pattern size is 420 UI pixels. Both panels use it.
+
+DETAILS
+- grape-leaf-clasp.png is archived; not used on the inventory bottom rail.
+- grape-leaf-centre.png is its compact centre for subtle stat-divider accents.
+- vine-rail.png provides the textured divider filigree.
+- worn-metal-strip.png is a crop of the seventh frame's actual iron rail.
+- grid-metal-strip.png is a five-pixel crop of that rail, graded to near-black.
+- worn-metal-face.png is the approved v0.9 matte iron material matched to
+  the supplied rail; it supplies all equipment wells beneath a depth mask.
+  Its 192-pixel square pattern stays proportional in all consumers.
+- raster-slot-source.png is assembled from the plain iron strip, square with a
+  transparent centre. No pearls or bulky corners on equipment sockets.
+- tab-rim.png is the proportion-preserving status rail assembled as a button.
+- Shared Theme/equipment-layout.js defines all 17 native slots within 263x330.
+  Long gear has tall slots; round ring sockets are adjacent below the amulet.
+
+The physical materials are raster PNGs. Vector Source and old vector-derived
+runtime exports are retained only as earlier drafts; the active preview and
+native skin do not use them to replace the supplied metal. Item glyphs and skill
+connections are content, not window textures. Native item renders are untouched.
+
+PREVIEWS
+PREVIEW-v0.13.png — design composition with ghosted empty equipment slots.
+MATERIAL-PREVIEW-v0.13.png — imprints, matching XP frame and joined-panel hardware.
+EMPTY-SLOTS-v0.13.png — equipment at 1x; EMPTY-SLOTS-DETAIL-v0.13.png — 3x detail.
+These are design renderings, not in-game or browser screenshots.
+
+PROVENANCE
+Frames, round rims and blue: supplied images, cropped and assembled.
+Brown carving, matte iron and divider ornament: approved project artwork from
+earlier versions. v0.13 adds recreated equipment imprints. Original masters,
+earlier prompts, draft vectors and clasp alternatives remain for history.
+Native item renders, equipment identities and inventory capacity are retained.
+
+TYPOGRAPHY AND REFERENCE-DERIVED EFFECTS
+Fonts/CAROLING.TTF — supplied font, byte-for-byte unchanged.
+Fonts/caroling.css — shared font declaration for all UI text.
+Runtime PNG/socket-vignette.png — 128x128 black alpha lighting mask; darkest at
+the edges/corners, translucent at centre. Layer over the existing material.
+Runtime PNG/empty-*.png — 12 recreated faint equipment imprints, including a
+ghosted Nordic helmet. Texture Masters/empty-imprints-atlas-v0.13.png is the
+active source. tools/prepare-empty-imprints.cjs slices and copies its alpha
+overlays. Preserve aspect, draw at 0.40 opacity over the recessed well, and
+show only when empty. See EMPTY-IMPRINTS-v0.13.txt for mapping and regeneration.
+Runtime PNG/potion-consume-spark.png — transparent pale-gold star crop from
+Texture Masters/user-potion-sparkle-reference.png.
+Shared Theme/potion-sparkles.js — seven short-lived particles, no input capture.
+When using this loose copy, set data-sparkle-source on its script tag to the
+URL of Runtime PNG/potion-consume-spark.png. Call play(element) after consumption.
+POTION-SPARKLE-v0.12.gif — sample effect timing and a 4-to-3 charge transition.

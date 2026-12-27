@@ -1,0 +1,16 @@
+CRIMSON RELIC — START MENU
+CHANGELOG
+
+v1.0
+- Added self-contained translation-loader plugin and English translation file.
+- Removed runtime dependency on external start-menu mods.
+- Reduced main menu label size by 20%.
+- Increased main menu button frame size slightly.
+- Corrected cumulative horizontal button/background misalignment.
+- Retained previous save/load and confirmation-window alignment cleanup.
+
+v0.9 TEST
+- Kept the existing $SkyrimBooks font and 300-twip main-menu label height unchanged.
+- Shifted Continue / New / Load / Quit label bounds upward by 40 twips (2 px) for cleaner vertical centering.
+- Removed crimson cloth from the reusable main-menu button plates while retaining the dark panel and aged-bronze filigree.
+- No change to button behavior or menu logic.

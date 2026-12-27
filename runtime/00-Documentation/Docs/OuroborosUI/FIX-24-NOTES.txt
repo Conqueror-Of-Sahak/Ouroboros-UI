@@ -1,0 +1,61 @@
+CRIMSON RELIC OUROBOROS - UI FIX 24
+
+INVENTORY XP FRAME
+Fix 23 still painted the inventory's old pointed XP frame underneath small
+journal ornaments. This left a different silhouette from the HUD and loading
+meters. Fix 24 replaces that frame paint with the same journal equipment-frame,
+rail and leaf-endcap recipe as those meters, fitted around the original cavity.
+The same shared native drawing function is used by both inventory XP callers.
+The preview uses the corresponding geometry. Current/required XP values,
+progression reads, fill fraction, input and surrounding layout are kept. Text
+now uses the supplied Ouroboros Crimson Engraved v0.2 font described below.
+
+OUROBOROS CRIMSON ENGRAVED FONT
+The user-supplied v0.2 TTF is bundled byte-for-byte as the active Ouroboros typeface.
+It replaces the previous Ouroboros title/body font payloads and their embedded
+menu glyphs. The existing internal loader names are retained for compatibility.
+HUD, dialogue, inventory, XP numbers, controller letters and authored menu text
+use the new font. Existing language/symbol fallbacks and button colors remain.
+No font installation into Windows is needed. The original supplied TTF is also
+included at authoring/fonts/OuroborosCrimson-Engraved-v0.2.ttf for future authoring.
+The canonical font SHA256 is:
+bdc9ff9efc6e1e4437d3dca5b52f8111331f31c697e7e5cac5f7c69550df07ca
+
+COMPACT HUD ENCHANTMENT BAR
+The marked gap above the potion housing is closed. The enchantment display uses
+one slim Ouroboros Crimson frame beneath the resource/hand area. Visible LT/RT and
+L/R text is removed; the input bindings and controller colors are retained.
+With one charged weapon, that hand uses the complete rail. With two, the rail
+shows both live values in adjoining halves so neither charge reading is lost.
+The rail hides when neither hand has an enchantment-charge value. Existing
+poison indicators and the separate shout cooldown remain functional.
+
+WINDOWS LAUNCHER
+RUN-ME opens a persistent build console with command extensions enabled and
+delayed expansion disabled. It runs the builder from its own extracted folder
+without passing the folder through a second CALL expansion. Startup failures
+remain visible. The native Windows PowerShell path is checked explicitly.
+BUILD-STARTUP.log records missing files, unavailable D: temporary folders,
+PowerShell startup errors and exit status. The PowerShell build transcript
+starts before storage initialization; missing-helper failures are caught.
+The previous native transcript is cleared before each launch, and a successful
+exit must include this attempt's SUCCESS record and the exact Fix 24 archive.
+The existing .build caches, F: build paths and D: temporary-folder policy remain.
+
+CONTENTS AND LIMITS
+All UI Fix 23 files and all six FOMOD combinations are retained. Game rendering
+changes are limited to the inventory XP frame, the requested font replacement
+and the compact HUD enchantment display. Statues, potion surrounds, resource
+bar styling, compass, menu frames, button colors, XP data and gameplay behavior
+are preserved. FOMOD version: 0.1.24. The native OuroborosHUD DLL remains version
+0.4.15; its bundled HUD frontend includes the requested layout update.
+This is a complete source/native build kit. New Windows DLL compilation, MO2
+installation and in-game validation still require the included Windows build.
+See UI-FIX-24-VALIDATION.json for the precise checks completed for this release.
+
+INSTALL
+Extract the complete kit into the existing build folder on F:, replacing matching
+files and retaining .build. The smaller Update_From_Fix_23 ZIP contains the same
+changed files and can be applied to a complete Fix 23 kit. Older/incomplete kits
+should use the complete Fix 24 build kit. Run RUN-ME.bat and install the newly
+completed dist\Ouroboros_UI_AIO_v0.1_UI_Fix_24_FOMOD.zip in MO2.

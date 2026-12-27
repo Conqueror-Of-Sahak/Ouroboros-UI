@@ -1,0 +1,139 @@
+{
+  "version": "UI Fix32",
+  "silver_movie_count": 19,
+  "checks": [
+    {
+      "path": "Interface/Ouroboros/dialogue_choices.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 45,
+      "sha256": "20bdb7c30066bfb776becfeff13bd94cd28c5a3434105432dd9b4886c3826f5f"
+    },
+    {
+      "path": "Interface/Ouroboros/dialogue_exit.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 5,
+      "sha256": "9a52277bf9116fb09f13f665b3dad4622dda7adfdc47a25ff68435fc85367b09"
+    },
+    {
+      "path": "Interface/Ouroboros/dialogue_selection.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 5,
+      "sha256": "bc7caca200122727c2f350acc931f158f2a910efbf45c877546f1f676a611127"
+    },
+    {
+      "path": "Interface/Ouroboros/journal_frame.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 98,
+      "sha256": "ea0d554abc9cd88a567890045867445cf094b36ebe27b255462e05880187e66d"
+    },
+    {
+      "path": "Interface/Ouroboros/journal_panel.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 99,
+      "sha256": "3553d9dc9377acd79bf710e5206cd647046e91d8dcdfca6c10f5dac1f6c0277f"
+    },
+    {
+      "path": "Interface/Ouroboros/journal_surface.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 1,
+      "sha256": "c01da9d1d3fc58b86cbe4fb69b130ffd8e1da3ff9c5425298417a81cc5fa9245"
+    },
+    {
+      "path": "Interface/Ouroboros/journal_well.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 76,
+      "sha256": "f81b99b1f05279c417915e25bb8d508ab50c94e4ac632270adc727d2b081c912"
+    },
+    {
+      "path": "Interface/Ouroboros/message_panel.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 59,
+      "sha256": "e676543116b7724ef2939f28b63be039e3fd7c7aa71936efcb4f9b37c1e39ff1"
+    },
+    {
+      "path": "Interface/Ouroboros/meter.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 49,
+      "sha256": "a95bf3c63cfc9e1a27cdc16ad8e15fbc6ee6864776ef2181066203bfcc35f81b"
+    },
+    {
+      "path": "Interface/Ouroboros/ornate_rail_centre.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 2,
+      "sha256": "24c0167578d8e2b751a5e61e77d0064caa31a6bdc8569d214c445f448b57948e"
+    },
+    {
+      "path": "Interface/Ouroboros/ornate_rail_h.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 9,
+      "sha256": "fb9cb9236c65509f7ee50fbe2ebcecdd73f91ab3d91f99d18a78f6f4bf69c126"
+    },
+    {
+      "path": "Interface/Ouroboros/ornate_rail_tile.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 4,
+      "sha256": "ceb2687ecebb5eeac5d75ada5c589d3cc106a019972cbeaf83f9392f39e27c0b"
+    },
+    {
+      "path": "Interface/Ouroboros/ornate_rail_v.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 11,
+      "sha256": "7b6a88e51fbb2ab529f654a7ee5245dc85454680b6d0a363c4db00db2002b1b5"
+    },
+    {
+      "path": "Interface/Ouroboros/prompt_plate.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 5,
+      "sha256": "a6b4cc4beb43cba4e327fea5131de6d8561129fd04309ac15f08a79e04eaa1dc"
+    },
+    {
+      "path": "Interface/Ouroboros/quest_emblems.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 90,
+      "sha256": "edb169dbd0bdbf930a9bc4659d3373e453da4ac375f1caeba40d631bde1ccce3"
+    },
+    {
+      "path": "Interface/Ouroboros/scroll_thumb.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 5,
+      "sha256": "fc60808353e41bf7077c00401e244d0921843b211fee2d593186ebd4b63c76af"
+    },
+    {
+      "path": "Interface/Ouroboros/selection_plate.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 5,
+      "sha256": "bc7caca200122727c2f350acc931f158f2a910efbf45c877546f1f676a611127"
+    },
+    {
+      "path": "Interface/loadingmenu.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 1096,
+      "sha256": "7d979eac1f74777ef1472ddbe0426b74b9f134a5927ddbfc8690ff095fb03daf"
+    },
+    {
+      "path": "Interface/startmenu.swf",
+      "native_actions_placements_exports_labels_preserved": true,
+      "header_identical": true,
+      "critical_tags": 1652,
+      "sha256": "e26479e95469d2b50f8336075a240e996d41cdbf98a47cd32abe3ac98657a4c9"
+    }
+  ]
+}

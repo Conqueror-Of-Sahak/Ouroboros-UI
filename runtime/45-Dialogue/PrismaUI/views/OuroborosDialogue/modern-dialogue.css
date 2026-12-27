@@ -1,0 +1,55 @@
+/* KCD2 Medieval Codex Dialogue Presentation (Silver & Crimson editions + live Skyrim). */
+@font-face{font-family:OuroborosDialogueSerif62;src:url('assets/concepts-v2/ConceptRoman-Regular.ttf') format('truetype');font-display:swap}
+:root{
+ --dialogue-concept-unit:min(.05980861244vw,.10626992561vh);
+ --ui-unit:var(--dialogue-concept-unit);
+ --kcd2-gold:#cfb06f;
+ --kcd2-gold-bright:#ebd08c;
+ --kcd2-gold-dim:rgba(207,176,111,.48);
+ --kcd2-gem:#d8ba76;
+ --kcd2-vellum:linear-gradient(180deg,rgba(22,19,14,.90) 0%,rgba(12,10,8,.95) 100%);
+}
+html[data-material="crimson"]{
+ --kcd2-gold:#d4ad5b;
+ --kcd2-gold-bright:#f0ce82;
+ --kcd2-gold-dim:rgba(212,173,91,.50);
+ --kcd2-gem:#b82534;
+ --kcd2-vellum:linear-gradient(180deg,rgba(26,14,15,.92) 0%,rgba(13,8,8,.96) 100%);
+}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent;pointer-events:none}
+body{font-family:OuroborosDialogueSerif62,Georgia,serif;color:#f4efe2;font-synthesis:none}
+[hidden]{display:none!important}
+#dialogue{position:absolute;left:calc(var(--dialogue-concept-unit)*48);bottom:calc(var(--dialogue-concept-unit)*70);display:flex;align-items:center;gap:calc(var(--dialogue-concept-unit)*14);width:56vw;max-width:calc(var(--dialogue-concept-unit)*940);min-width:0;isolation:isolate}
+
+/* R92 2K Silver Nordic Fretwork Portrait Frame */
+.portrait-frame{position:relative;flex:0 0 calc(var(--dialogue-concept-unit)*156);height:calc(var(--dialogue-concept-unit)*166);isolation:isolate;background:rgba(8,9,11,.95);clip-path:none;filter:drop-shadow(0 calc(var(--dialogue-concept-unit)*6) calc(var(--dialogue-concept-unit)*16) rgba(0,0,0,.88))}
+.portrait-frame::after{content:'';display:block;position:absolute;inset:0;pointer-events:none;z-index:6;background:url('../../../../../15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/dialogue_portrait_frame_9slice.png') center / 100% 100% no-repeat}
+.portrait-window{position:absolute;inset:calc(var(--dialogue-concept-unit)*8);overflow:hidden;background:#07080a;clip-path:none}
+.portrait-window::after{content:'';position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 calc(var(--dialogue-concept-unit)*18) calc(var(--dialogue-concept-unit)*4) rgba(5,6,8,.86),inset 0 calc(var(--dialogue-concept-unit)*-18) calc(var(--dialogue-concept-unit)*16) rgba(5,6,8,.88);z-index:2}
+#portrait{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+#portrait-missing{position:absolute;inset:0;background:#07080a}
+.portrait-clasp,.pause-housing{display:none}
+.portrait-frame>.portrait-book-frame,.speech>.speech-book-frame{display:none!important}
+.speech>.speech-book-cover{position:absolute;inset:0;display:block;width:100%;height:100%;pointer-events:none;filter:none}
+
+/* R92 2K Silver Nordic Fretwork Speaker + Subtitle Banner */
+.speech{position:relative;flex:1;min-width:0;height:calc(var(--dialogue-concept-unit)*166);margin:0;padding:calc(var(--dialogue-concept-unit)*18) calc(var(--dialogue-concept-unit)*32) calc(var(--dialogue-concept-unit)*16);isolation:isolate;overflow:visible;background:linear-gradient(180deg,rgba(14,15,18,.94) 0%,rgba(8,9,11,.97) 100%);border-radius:calc(var(--dialogue-concept-unit)*2);box-shadow:0 calc(var(--dialogue-concept-unit)*8) calc(var(--dialogue-concept-unit)*24) rgba(0,0,0,.84),inset 0 0 calc(var(--dialogue-concept-unit)*24) rgba(0,0,0,.68)}
+.speech::after{content:'';display:block;position:absolute;inset:0;pointer-events:none;z-index:-1;background:url('../../../../../15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/dialogue_subtitle_frame_9slice.png') center / 100% 100% no-repeat}
+.speech>.speech-book-cover{z-index:-2;inset:calc(var(--dialogue-concept-unit)*7);width:calc(100% - var(--dialogue-concept-unit)*14);height:calc(100% - var(--dialogue-concept-unit)*14);opacity:calc(var(--background-opacity,1)*.18);background-color:#08090b;background-repeat:no-repeat;background-size:cover;clip-path:none;border-radius:1px;overflow:hidden}
+.speech>.speech-book-cover::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,rgba(24,26,30,.16) 0%,rgba(8,9,11,.85) 85%,rgba(5,6,8,.96) 100%)}
+header{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--dialogue-concept-unit)*3);min-width:0;height:auto;margin:0 0 calc(var(--dialogue-concept-unit)*6);z-index:2}
+header::before,header::after{display:none}
+.line-rule{display:block;position:relative;width:min(84%,calc(var(--dialogue-concept-unit)*540));height:calc(var(--dialogue-concept-unit)*16);background:url('../../../../../15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/dialogue_speaker_triple_diamond_divider.png') center / 100% 100% no-repeat;opacity:.96}
+.line-rule::after{display:none!important;content:none!important}
+h1{font:normal calc(var(--dialogue-concept-unit)*22)/1.12 OuroborosDialogueSerif62,Georgia,serif;color:#ece6d8;margin:0;letter-spacing:.15em;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 3px #000,0 0 10px rgba(0,0,0,.85);min-width:0;max-width:86%;text-transform:uppercase}
+.subtitle-well{position:relative;z-index:2;height:calc(var(--dialogue-concept-unit)*88);padding:calc(var(--dialogue-concept-unit)*2) calc(var(--dialogue-concept-unit)*6);overflow-y:auto;scrollbar-width:thin;scrollbar-color:rgba(207,176,111,.55) transparent;overscroll-behavior:contain}
+#subtitle{font:normal calc(var(--dialogue-concept-unit)*24)/1.36 OuroborosDialogueSerif62,Georgia,serif;color:#f4efe2;margin:0;white-space:pre-wrap;overflow-wrap:anywhere;text-shadow:0 1px 2px #000,0 0 6px rgba(0,0,0,.65)}
+.no-portrait .portrait-frame{display:none}
+.no-portrait .speech{margin:0}
+.nordic-frame71{z-index:6;overflow:visible;filter:drop-shadow(0 1px 2px rgba(0,0,0,.9))}
+@keyframes r92DialogueEnter{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes r92DialogueSheen{0%,100%{filter:brightness(1)}50%{filter:brightness(1.055)}}
+#dialogue:not([hidden]){animation:r92DialogueEnter .26s cubic-bezier(.22,1,.36,1) both}
+#dialogue:not([hidden]) .portrait-frame::after,#dialogue:not([hidden]) .speech::after{animation:r92DialogueSheen 4.2s ease-in-out .26s infinite}
+@media(prefers-reduced-motion:reduce){#dialogue:not([hidden]),#dialogue:not([hidden]) .portrait-frame::after,#dialogue:not([hidden]) .speech::after{animation:none!important}}

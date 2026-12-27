@@ -1,0 +1,344 @@
+{
+  "version": "UI Fix 16",
+  "status": "Authored assets and source ready; Windows native build required",
+  "as2": {
+    "compiled": true,
+    "compiler": "mtasc, ActionScript 2 targeting SWF 8",
+    "bytes": 10232,
+    "sha256": "b191327053b477f3b613c668372000b706f29988a67cab4eb9bd33e433ec29e7",
+    "menu_controller_regressions_passed": 46,
+    "regressions_failed": 0
+  },
+  "hud_frontend": {
+    "test_files": 8,
+    "passed": true,
+    "mirrors_identical": true
+  },
+  "native_portable_checks": [
+    {
+      "name": "OuroborosProgressionTests",
+      "passed": true,
+      "output": "Perk success/failure, duplicate clicks, external charging, requirements, cancellation and reload checks passed\nAll attributes, unchanged displayed level, XP/threshold commits, carry weight and refused-advance rollback passed\nZero/banked points, missing/extra engine awards, byte limits, duplicate claims and multiple pending levels passed"
+    },
+    {
+      "name": "OuroborosProgressionFlowTests",
+      "passed": true,
+      "output": "Production flow: choose each attribute, award point, route to Skills, spend point without vanilla menus passed\nHidden chooser, duplicate clicks, queued cancellation, failed advance, reopen and stacked levels passed\nPerk and level-up cues fire once after success, never after cancellation, refusal or duplicate claims passed"
+    },
+    {
+      "name": "OuroborosPackingTests",
+      "passed": true,
+      "output": "Packing: deterministic type bands, rotations, masks, failure rollback; 469 random layouts verified. Layout: 4 resolutions passed."
+    },
+    {
+      "name": "OuroborosPageModelTests",
+      "passed": true,
+      "output": "Authored constellation geometry, OR groups, rank progress and anchored smooth zoom passed"
+    },
+    {
+      "name": "OuroborosMenuSoundsTests",
+      "passed": true,
+      "output": "Separate menu cues: defaults, overrides, per-cue mute, section isolation and invalid-ID fallback passed"
+    },
+    {
+      "name": "OuroborosProfileTests",
+      "passed": true,
+      "output": "Physical item sizes, preserved bag/custom shape data and mixed-item packing passed."
+    },
+    {
+      "name": "OuroborosSelectionTests",
+      "passed": true,
+      "output": "511 footprint masks, 25 equipment sizes and device-specific button colours passed."
+    },
+    {
+      "name": "equipment_bounds",
+      "passed": true,
+      "output": "16 original equipment input rectangles retained; artwork centered, positive and non-overlapping at 6 scales; jewelry remains compact."
+    }
+  ],
+  "preservation": {
+    "original_gridinventory_game_source_files_unchanged": 23,
+    "build_storage_helper_unchanged": true,
+    "input_observer_consumes_events": false,
+    "legacy_wheel_controls_changed": false,
+    "true_flasks_ownership_changed": false
+  },
+  "journal_background": {
+    "dimensions": [
+      2408,
+      1272
+    ],
+    "alpha": 179,
+    "requested_opacity": 0.7,
+    "background_rgb_gain_relative_to_prior_glaze": 0.7,
+    "medallions": 1,
+    "source": "Original ouroboros_equipment_rune_brown.png, composed by authoring/build_journal_surface.py"
+  },
+  "equipment_frame_rgb": {
+    "original": [
+      230,
+      96,
+      112
+    ],
+    "fix16": [
+      184,
+      77,
+      90
+    ]
+  },
+  "controller_letters": {
+    "font": "Bundled CAROLING / Carolingia",
+    "A": "#64D666",
+    "B": "#EE5056",
+    "X": "#56A4F4",
+    "Y": "#F2CA4A",
+    "runtime_bindings": "Live Skyrim gameplay ControlMap",
+    "preview_bindings": "Illustrative sample defaults"
+  },
+  "package_preflight": {
+    "version": "UI Fix 16",
+    "fixed_components": [
+      "00-Documentation",
+      "10-Ouroboros-Inventory",
+      "11-Crimson-Inventory",
+      "15-Ouroboros-Menu-Theme",
+      "20-Main-Menu",
+      "30-Loading-Menu",
+      "41-Ouroboros-HUD",
+      "45-Dialogue"
+    ],
+    "packaged_files": 241,
+    "fomod": false,
+    "true_flasks_files_overwritten": false,
+    "pending_windows_build_or_game_font_extraction": [
+      "skse/plugins/gridinventory_fonts/skyrim_ui.ttf",
+      "skse/plugins/gridinventory_fonts/skyrim_ui_bold.ttf",
+      "skse/plugins/gridinventory.dll",
+      "skse/plugins/ouroboroshud.dll",
+      "prismaui/views/ouroboroshud/assets/skyrim_ui.ttf",
+      "prismaui/views/ouroboroshud/assets/skyrim_ui_bold.ttf",
+      "skse/plugins/ouroborosdialogue.dll"
+    ]
+  },
+  "pending": [
+    "Windows compilation and linkage of GridInventory, OuroborosHUD and OuroborosDialogue",
+    "Existing game-font extraction step on Windows",
+    "SKSE loading and visual confirmation in Skyrim AE1.6.1170",
+    "Physical controller and live remapping checks in game"
+  ],
+  "native_compiled_in_this_environment": false,
+  "in_game_tested": false,
+  "preview": {
+    "file": "Ouroboros_Fix_16_Preview.html",
+    "sha256": "23cf17ed675aaa0f5e7b57e643580e7f66fe660ca2392319867eda2f9f337d93",
+    "bytes": 67144730,
+    "checks_passed": 12,
+    "browser_errors": [],
+    "checks": {
+      "equipment_order_and_small_rings": {
+        "pass": true,
+        "details": {
+          "count": 9,
+          "order": [
+            "head",
+            "amulet",
+            "ring",
+            "weapon",
+            "body",
+            "shield",
+            "gaunt",
+            "boots",
+            "ring"
+          ],
+          "frames": [
+            {
+              "w": 80,
+              "h": 86
+            },
+            {
+              "w": 55,
+              "h": 70
+            },
+            {
+              "w": 38,
+              "h": 38
+            },
+            {
+              "w": 64,
+              "h": 143
+            },
+            {
+              "w": 86,
+              "h": 150
+            },
+            {
+              "w": 79,
+              "h": 140
+            },
+            {
+              "w": 73,
+              "h": 53
+            },
+            {
+              "w": 80,
+              "h": 72
+            },
+            {
+              "w": 38,
+              "h": 38
+            }
+          ],
+          "capacity": "132 / 264 cells unlocked \u00b7 132 sealed",
+          "gridScroll": "hidden",
+          "colors": {
+            "health": "rgb(222, 94, 78)",
+            "magicka": "rgb(102, 158, 230)",
+            "stamina": "rgb(112, 190, 116)",
+            "fire": "rgb(232, 112, 62)",
+            "frost": "rgb(116, 190, 232)",
+            "poison": "rgb(99, 194, 105)",
+            "shock": "rgb(112, 154, 242)",
+            "disease": "rgb(181, 183, 90)",
+            "gold": "rgb(226, 198, 103)"
+          }
+        }
+      },
+      "fixed_grid_still_starts_half_locked": {
+        "pass": true,
+        "details": "132 / 264 cells unlocked \u00b7 132 sealed"
+      },
+      "stamina_progression_unchanged": {
+        "pass": true,
+        "details": [
+          "136 / 264 cells unlocked \u00b7 128 sealed",
+          "264 / 264 cells unlocked \u00b7 0 sealed",
+          "132 / 264 cells unlocked \u00b7 132 sealed"
+        ]
+      },
+      "sort_controls_work": {
+        "pass": true,
+        "details": "Restore"
+      },
+      "controller_letters_ouroboros_and_colored": {
+        "pass": true,
+        "details": [
+          {
+            "text": "A",
+            "color": "rgb(100, 214, 102)",
+            "font": "OuroborosPreview, Georgia, serif"
+          },
+          {
+            "text": "X",
+            "color": "rgb(86, 164, 244)",
+            "font": "OuroborosPreview, Georgia, serif"
+          },
+          {
+            "text": "Y",
+            "color": "rgb(242, 202, 74)",
+            "font": "OuroborosPreview, Georgia, serif"
+          },
+          {
+            "text": "B",
+            "color": "rgb(238, 80, 86)",
+            "font": "OuroborosPreview, Georgia, serif"
+          }
+        ]
+      },
+      "hud_ouroboros_fonts": {
+        "pass": true,
+        "details": {
+          "font": "OuroborosPreview, Georgia, serif",
+          "runtimeFonts": [
+            {
+              "selector": "#clock-time",
+              "font": "OuroborosHUD, Georgia, serif"
+            },
+            {
+              "selector": "#ammo-count",
+              "font": "OuroborosHUD, Georgia, serif"
+            },
+            {
+              "selector": "#wheel-label",
+              "font": "OuroborosHUD, Georgia, serif"
+            },
+            {
+              "selector": ".charge-count",
+              "font": "OuroborosHUD, Georgia, serif"
+            }
+          ],
+          "hint": "Q Favourites"
+        }
+      },
+      "no_stale_wheel_keys": {
+        "pass": true,
+        "details": "Q Favourites"
+      },
+      "controller_hud_receives_sample_bindings": {
+        "pass": true,
+        "details": {
+          "charges": [
+            "LT",
+            "RT"
+          ],
+          "hint": "D-Up Favourites",
+          "keys": [
+            {
+              "text": "LT",
+              "color": "rgb(255, 255, 255)",
+              "font": "OuroborosHUD, Georgia, serif"
+            },
+            {
+              "text": "RT",
+              "color": "rgb(255, 255, 255)",
+              "font": "OuroborosHUD, Georgia, serif"
+            },
+            {
+              "text": "D-Up",
+              "color": "rgb(255, 255, 255)",
+              "font": "OuroborosHUD, Georgia, serif"
+            }
+          ]
+        }
+      },
+      "dialogue_clasp_removed_and_frame_anchored": {
+        "pass": true,
+        "details": {
+          "anchor": {
+            "top": 509.609375,
+            "clasp": "none"
+          },
+          "after": 509.609375
+        }
+      },
+      "settings_controls_work": {
+        "pass": true,
+        "details": "Checkbox toggled"
+      },
+      "browser_errors": {
+        "pass": true,
+        "details": []
+      },
+      "magic_frame_joins": {
+        "pass": true,
+        "method": "Rendered close-up visual inspection of both ends at 2 device pixels per CSS pixel.",
+        "details": {
+          "css_margin_left_native_units": -20,
+          "css_width_extra_native_units": 54,
+          "outer_detail_frame_css_insets": {
+            "left": -35,
+            "right": -50
+          },
+          "art_insets_from_frame_outer_box": {
+            "left": 15,
+            "right": 16
+          },
+          "native_endpoint_equivalence": false,
+          "native_endpoint_note": "The CSS nine-slice border contains transparent margins; endpoints finish beneath visible metal spines. Do not infer a native \u00b15*s change from these CSS offsets.",
+          "centre_and_content_positions": "unchanged",
+          "exterior_tails": false
+        }
+      }
+    },
+    "in_game_capture": false
+  }
+}

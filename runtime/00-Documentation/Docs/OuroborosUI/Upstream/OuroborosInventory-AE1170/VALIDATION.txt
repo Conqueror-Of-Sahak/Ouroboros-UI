@@ -1,0 +1,54 @@
+OUROBOROS INVENTORY AE 1.6.1170 SOURCE PORT - LOCAL VALIDATION
+
+Completed on Linux; no Windows DLL compilation or Skyrim session was performed.
+
+SOURCE / ART PRESERVATION: PASS
+- 95 merged original runtime assets verified against SHA-256 manifests.
+- 217 original source/build/interface files verified unchanged.
+- Exactly six existing files changed: the two plugin entry files, three
+  CMake files and the Navbar shipped-configuration test. PORT-CHANGES.patch contains their complete diff.
+- No old SE DLLs/PDBs, generated build trees or external dependency caches are
+  included in the source package. The original NavBar.swf is included intact.
+
+ORIGINAL ENGINE-FREE C++ TESTS: 16 SUITES PASSED
+Compiled with g++ and assertions enabled, without modifying the test sources.
+Grid: OuroborosPackingTests, OuroborosProgressionTests, OuroborosProgressionFlowTests,
+OuroborosPageModelTests, OuroborosMenuSoundsTests.
+Navbar: AnimationState, BinaryContract, Cycle, FadeDuration, HoldNavigation,
+MenuFade, MenuRoute, MovieAssetPath, SkillsInput, TransitionInput,
+TranslationCatalog.
+
+TARGET METADATA: PASS
+Both production metadata initializers were compiled in an isolated harness
+using the exact PluginVersionData declaration from their pinned CommonLib.
+Verified the 1.6.1170 allowlist, zero unused entries, updated-structure flag,
+no version-independent bypass, and rejection of other runtimes/editor/null.
+This compiles only metadata and the runtime guard, not the complete DLLs.
+
+POWERSHELL / BINARY PACKAGING GUARD: PASS
+PowerShell 7.4.6 parsed the scripts and ran the preservation checks.
+The non-executing PE verifier accepted two valid metadata fixtures and rejected
+wrong-runtime, broad-compatibility and missing-marker fixtures. It also rejected
+both actual original 1.5.97 DLLs supplied in the base runtime archive.
+
+BUILD WORKFLOW SIMULATION: PASS
+The actual PowerShell launcher ran with an isolated fake compiler/toolchain,
+using metadata-only fixture DLLs. Full packaging preserved all 95 original
+assets and included both output plugins. Verified Grid resume succeeded;
+changed source blocked resume; a simulated Navbar failure left no install ZIP.
+This checks orchestration and packaging only, not native compilation.
+
+Still requires Windows/MSVC compilation and actual 1.6.1170 in-game testing.
+The Windows launcher runs the original CTest targets, validates both newly
+compiled DLLs and packages them with the original assets. Linux checks cannot
+validate native hooks, vtables, graphics, mouse/gamepad dispatch, external mod
+conflicts or gameplay. No claim of in-game stability is made by this source port.
+
+NAVBAR CONFIG TEST FIX - 2026-10-10
+The original ConfigTests.cpp was compiled with the real ConfigData.cpp and
+nlohmann/json 3.12.0, then reproduced the failure: shipped durations match
+fallback. The corrected test passed all 149 checks against both unchanged
+source and runtime copies of Ouroboros's SkyUINavbar.json. The generic fallback
+and invalid-input checks remain active. Only the shipped-config expectations
+were changed. RESUME-NAVBAR.bat also caps dependency jobs at two.
+Windows rerun of the corrected test and in-game validation remain required.

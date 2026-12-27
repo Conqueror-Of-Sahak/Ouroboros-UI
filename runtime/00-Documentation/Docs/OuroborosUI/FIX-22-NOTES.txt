@@ -1,0 +1,109 @@
+CRIMSON RELIC OUROBOROS - UI FIX 22
+Includes the complete Fix21 build kit and every earlier UI change.
+
+CONNECTED OUROBOROS CRIMSON HUD
+The three fixed Health, Magicka and Stamina potions now sit in one carved
+shrine housing: shared top and lower rails, deep dark niches, narrow relief
+dividers and a shaped left joint. In the Orb layout the joint meets the orb
+edge, and a common engraved foundation runs beneath the orb and potion rack.
+The rack's clearance mask protects the blood orb and both live liquid arcs.
+The same three-well housing supports the Crystal Bars option.
+
+A dark weathered marble corbel now supports each statue. Narrow textured,
+beveled crimson stems and small sculpted journal leaves join the statue to
+the frame. The Dragon, male Paladin and Kawa PNGs retain their Fix21 pixels,
+silhouettes and all-marble materials. The original health orb, blood, glass,
+magicka and stamina geometry, fill masks and animated texture pixels remain.
+
+The health rim uses detailed engraved crimson relief inside an exact thin
+annulus. Crystal Bars reuse the actual journal vine-rail and center-leaf
+artwork. These sit on the existing bar boundaries and their attachment
+points. The palette is dark blood-crimson with narrow worn highlights.
+The potion labels sit slightly higher to clear the lower carved sill.
+
+Three new transparent RGBA PNGs are included at their native resolution:
+- Three-well shrine: 1536 x 1024.
+- Marble statue corbel: 1536 x 1024.
+- Engraved circular rim: 1254 x 1254, clipped to the exact live rim bounds.
+The journal rail and leaf PNGs are copied unchanged from the existing mod.
+No global artwork blur, blur-cache change, upscaling or destructive raster
+recoloring was added. Small contact shadows give the support and bottles
+depth; the actual image pixels and live liquid masks stay sharp.
+
+JOURNAL-THEMED NATIVE COMPASS
+The compass now uses the same carved vine rail and center leaf as the
+journal. It loads the already shipped ornate_rail_tile.swf and
+ornate_rail_centre.swf into private decorative clips. A joined header,
+small side stems, dark recess and narrow offset bevels give it depth.
+The decoration fits the installed static compass frame and follows its
+normal position, scale and visibility. Marker art, focus, names, distance,
+height information, quest list and projection remain under native/CNO control.
+
+Each decorative asset is requested once per owned clip. Its actual loaded
+bounds are checked before it is displayed. Failed material loading settles
+after a bounded number of checks. The current Compass is reacquired after
+an Infinity UI replacement; no long-lived native GFx handle is retained.
+
+The verified overlapping LEVEL UP panel in the HTML preview moves from
+top 42 to 66 pixels, clearing the compass by 5.25 logical pixels. This
+panel is a preview element. The separate native top-right level medallion
+is unchanged; no unverified vanilla notification path was moved.
+
+Keep Infinity UI and Compass Navigation Overhaul installed separately if
+you use their features. The vanilla horizontal compass also remains usable.
+No CNO/Infinity UI DLL, Compass.swf or marker assets are redistributed.
+
+DEEP CRIMSON LOADING XP BAR
+The loading-screen level bar no longer has the pale pink pearl wash.
+Its solid base is #9c121e, with a dark crimson texture tint and restrained
+warm red highlights. The lower bevel is nearly black, keeping the fill
+clear against its track. Ouroboros current/required XP numbers remain live.
+
+Only five graphical fill definitions differ in loadingmenu.swf from Fix21.
+Its timeline, placements, 140 progress masks, ActionScript, imports, exports,
+text values and progress source remain byte-identical. The loading-only
+palette branch does not recolor the separate inventory/journal/HUD XP meters.
+All other previously packaged menu SWFs remain byte-identical to Fix21.
+
+FUNCTIONALITY AND INSTALLER OPTIONS
+This is a presentation update. Resource reducers, survival, shout, weapon
+charge, poison, ammo, pickups, input, favorites and potion-use behavior are
+preserved. Health retains Ouroboros current/max text; magicka and stamina
+have no number overlay. Controller letters retain their normal colors.
+
+The installed-potion image bridge from Fix21 remains unchanged. A normal
+Backpack inventory render supplies fresh images of installed meshes and
+textures. Until available, the well retains its category/count and dash.
+Whole model images keep their own colors and aspect ratio. Existing live
+counts, charge lines, use/refill feedback and last-used selection glow stay
+active. The housing is separate from every bottle, label, count and control.
+The three potions remain visible when resource-only HUD visibility is off.
+This remains a captured model image with HUD effects, not continuous live
+NIF animation. True Flasks NG continues to own its controls.
+
+All six FOMOD combinations remain: Crystal Bars or Orb, independently paired
+with Marble Dragon, Marble Paladin or Marble Kawa. Crystal Bars + Marble
+Dragon remains the default. All eight mandatory components and all earlier
+inventory, journal, pause, magic, dialogue, font and controller fixes remain.
+
+BUILD AND INSTALL
+Extract into the existing build-kit folder on F:, replacing matching files.
+Keep .build and its caches, then run RUN-ME.bat. After successful Windows
+builds and validation, install this completed ZIP in MO2:
+dist\Ouroboros_UI_AIO_v0.1_UI_Fix_22_FOMOD.zip
+Choose the layout and statue, then disable older Ouroboros UI AIO/fix mods.
+Keep True Flasks NG and OuroborosStartMenu.esp enabled. Existing build
+paths, temporary handling and native build parallelism are unchanged.
+
+This archive is the complete SOURCE AND NATIVE BUILD KIT. OuroborosHUD is
+0.4.14 and FOMOD metadata is 0.1.22. RUN-ME.bat must build and validate the
+three Windows DLLs before producing an installable FOMOD. Portable native,
+frontend, SWF, installer and browser checks are recorded in the Fix22
+validation report. Windows SKSE/PrismaUI compilation, MO2 installation and
+Skyrim execution were not available here. See TEST-IN-GAME.txt.
+
+The self-contained Fix22 HTML preview uses sample values and explicitly
+labeled static potion art. It cannot read installed Skyrim models. Its
+compass reproduces the native decoration geometry as an offline sample.
+Preview controls never write to the game. Internal QA screenshots are not
+included in the preview, archive or saved deliverables.

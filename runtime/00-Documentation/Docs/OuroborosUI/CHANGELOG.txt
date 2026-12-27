@@ -1,0 +1,166 @@
+UI Fix 27
+- Replaced all 67 supplied artwork assets with original text-prompt masters and new component assemblies, including exact PNG aliases and embedded menu copies.
+- Retained Ouroboros Crimson colors, the metal-vine concept, all layouts and attachment contracts, and all existing UI functionality.
+- Preserved active HUD composition, figures/liquids/potions, live model capture, animations, XP logic, fonts, inputs and all six installer options.
+- Retained the Fix26 launcher and native-header build repairs. Build scripts change only release/version/archive labels to Fix 27 / 0.1.27.
+- Windows native build and Skyrim validation remain required before installation.
+
+UI Fix 26
+- Applied the existing journal's carved crimson strip to connected non-HUD menu perimeters, including journal, main/loading menus, messages, dialogue and inventory pages.
+- Preserved the accepted HUD presentation, equipment slots, XP meters, font, control bindings, opacity and all six installer choices.
+- Fixed TrueFlasksAPI.h missing Windows declarations that stopped PotionModels.cpp compilation.
+- Removed fragile TEMP/TMP/TMPDIR substring expansion from the batch launcher; the existing PowerShell helper now owns storage initialization.
+- Retained persistent console, startup/build logs, fresh-success and exact-archive gates, F:/D: paths, caches and --parallel 2.
+- FOMOD 0.1.26. Windows native build and Skyrim verification remain required.
+
+UI Fix 25
+- Fitted the three-potion housing to the Orb assembly with a visible carved Ouroboros Crimson mounting joint.
+- Finished the open magicka/stamina channel ends with matching frame details.
+- Removed the pale outer stamina halo while retaining green energy fill and animation.
+- Added restrained crimson accents to Dragon, Paladin and Kawa in both Orb and Crystal Bars layouts.
+- Retained dark weathered marble, the blood orb, potion models/counts/selection, controller prompts and the shared enchantment rail.
+- Preserved the Engraved font, inventory/HUD/loading XP styling, menu art, compass, input/gameplay and all six FOMOD choices.
+- Updated release labels to FOMOD 0.1.25; Fix 24 launcher behavior and F:/D: build/cache rules are unchanged.
+- Native OuroborosHUD DLL remains 0.4.15; the included frontend contains this artwork update. Windows build and in-game verification remain required.
+
+UI Fix 24
+- Replaced the inventory XP bar's retained pointed frame with the same slim journal frame recipe as HUD/loading XP.
+- Preserved current/required XP, fill behavior, both inventory callers and the surrounding layout.
+- Replaced Ouroboros lettering throughout the UI with the supplied Ouroboros Crimson Engraved v0.2 font, including menu glyphs, XP values and controller letters.
+- Closed the marked HUD gap, joined enchantment charge into one frame beneath the bars and removed visible LT/RT labels without changing bindings.
+- Repaired launcher startup visibility, explicit Windows PowerShell lookup, temporary-folder errors and early logging.
+- Kept the build console open and required a fresh successful build record before opening the completed FOMOD.
+- Preserved statue/potion artwork, menu frames, game behavior, six installer choices and F:/D: build/cache locations.
+- FOMOD 0.1.24; native OuroborosHUD DLL 0.4.15 with the updated frontend. Windows native build remains required.
+
+UI Fix 23
+- Used the approved potion surround's deep crimson carving and worn edges as the HUD material reference.
+- Rebuilt Dragon, male Paladin and Kawa as integrated frame reliefs, fitted separately to Orb and Bars.
+- Replaced the separate statue corbel and loose SVG vine connections with solid sculpted joins.
+- Slimmed Health/Magicka/Stamina Bars and removed their bitmap, facet and repeating fill textures.
+- Matched inventory, HUD level-up and loading XP meters to the journal's carved frames and deep crimson finish.
+- Retained the original blood Orb, live arcs, potion housing, model bridge, Ouroboros text and controls.
+- Preserved all six FOMOD choices, previous menu work, compass support and deep crimson loading XP bar.
+- OuroborosHUD 0.4.15 / FOMOD 0.1.23; complete source kit, Windows build still required.
+
+UI Fix 22
+- Attached the fixed three-potion wells with a shared carved crimson shrine and orb joint.
+- Added weathered statue supports, slimmer textured vines and sculpted journal leaves.
+- Fitted a detailed engraved health rim without changing the original orb or live arcs.
+- Matched Crystal Bars and the native compass to the journal's actual carved materials.
+- Lowered the preview level-up panel slightly so it clears the compass.
+- Replaced the loading XP bar's pink wash with a deep crimson fill and warm red glints.
+- Preserved potion-model capture, all gameplay/input behavior and all six FOMOD choices.
+- OuroborosHUD 0.4.14 / FOMOD 0.1.22; complete source kit, Windows build still required.
+
+UI Fix 21
+- Restored the native horizontal compass; removed circular marker cloning.
+- Added static Ouroboros Crimson frame decoration for vanilla / Infinity UI / CNO.
+- Preserved native marker colors, transforms, focused details and visibility.
+- Added fresh installed-potion model imagery through the existing inventory renderer.
+- Kept natural model colors, live charge/count effects and last-used selector.
+- Slimmed crimson HUD/rack frames and removed magicka/stamina crossbars.
+- Darkened/weathered all three marble statues; connected them with fitted crimson vines.
+- Retained all six installer combinations and the complete previous menu/inventory UI.
+- OuroborosHUD native component 0.4.13; complete source kit, Windows build still required.
+
+UI Fix 20
+- Darker weathered marble figures, including carved armor and Kawa's stone sun.
+- Separate high-resolution blood, smoky glass, worn metal and flowing magic PNGs.
+- Thick aged orb cage supports with narrow crimson inlays and exact live openings.
+- Taller connected potion wells, substantial decorated vessels and Ouroboros counters.
+- New HUD-only bottle assets preserve the original inventory potion artwork.
+- All six FOMOD choices and existing native logic, state, controls and cache retained.
+- Includes every Fix19 change; see FIX-20-NOTES.txt for build and material details.
+
+UI Fix 19
+- Two independent FOMOD choices: Crystal Bars/Orb and Marble Dragon/Paladin/Kawa.
+- High-resolution marble figures stand left and overlap the orb rim.
+- Animated dark blood health, blue magicka arc and outer green stamina arc.
+- Actual Ouroboros current/max health inside the orb; no magicka/stamina numbers.
+- Three fixed potion compartments in a joined crimson rack with last-used glow.
+- Existing True Flasks controls, clock/compass alignment and other features retained.
+- Includes every Fix18 change; see FIX-19-NOTES.txt for build and behavior details.
+
+UI Fix 18
+- XP labels show actual current/required totals in Ouroboros Carolingia.
+- Raw totals unavailable: the original progress number includes a percent symbol.
+- Locked-cell X marks are 70% darker with restrained gloss, keeping their shape.
+- The Ouroboros grid background is black at 20% opacity, without stacked washes.
+- Includes all Fix17 artwork and behavior; see FIX-18-NOTES.txt.
+
+UI Fix 17
+- Inventory stat ornaments connect to the sidebar frame without obscuring text.
+- Brighter crimson pearl level fills and dark tracks improve inventory, HUD/journal and loading bars.
+- Live XP numbers use Ouroboros Carolingia with a dark outline and no percent symbol.
+- Locked inventory cells gain Ouroboros metal frames and beveled metallic red X marks.
+- Preview helmet corrected to match the native position above the cuirass.
+- XP values, loading animation masks, stamina unlocks, item handling and controls are preserved.
+- Includes Fix16. Windows native build is still required; see FIX-17-NOTES.txt.
+
+UI Fix 16
+- Proportional equipment artwork, small ring frames and 20% darker crimson frames.
+- One centered journal medallion with 30% darker RGB and 30% transparency.
+- Journal and magic dividers connect to their frames using the Ouroboros vine rail.
+- Annotated dialogue portrait diamond removed; original joined frames retained.
+- Explicit HUD cache blur removed, larger source-bounded caches and improved native sampling.
+- Ouroboros font on marked HUD text and actual colored controller button letters.
+- Read-only HUD prompts follow current bindings and the active input device.
+- Existing gameplay, slot interactions, True Flasks NG ownership and build storage retained.
+- Windows native build and in-game validation remain required; see FIX-16-NOTES.txt.
+
+UI Fix 07
+- Vanilla Skyrim font aliases restored; only dialogue/start menu use Carolingia.
+- Native inventory and Ouroboros HUD use Futura extracted from the player's game.
+- Original books, handwriting, symbols and alphabet-specific aliases retained.
+- Loading location plate and text share native top-right safe-area placement.
+- Old name-length ribbon offset is neutralized on the background artwork only.
+- Includes Fix 06; no change to dialogue design, crimson outlines or True Flasks NG.
+- Portable font tools are SHA256-pinned and cached on F:. Temporary files use D:.
+
+UI Fix 06
+- Live menu-open attachment for journal, pause/System and MCM, including replacement movie URLs.
+- Smaller Ouroboros lettering; non-enumerable menu anchors and late-loaded pages are styled.
+- Original decorative shapes gain crimson colour and a stronger outline.
+- Black dialogue/speech backgrounds, white readable dialogue, thicker crimson Ouroboros frames.
+- Crimson and thicker existing inventory/HUD/main/loading chrome; proportional items retained.
+- Fixed Data-root AIO, no FOMOD or option presets. Full Ouroboros HUD and portrait dialogue included.
+- True Flasks NG CreateView interception removed. No blank True Flasks widget or hotkey takeover.
+- F: build/cache and D: temporary storage unchanged.
+
+UI Fix 05: Ouroboros dialogue-choice panel, muted crimson selection, Ouroboros Exit prompt, duplicate subtitle/speaker suppression and restoration. Includes UI Fix 04.
+UI Fix 04: Ouroboros item sizing, menu fonts, Journal/System/MCM frames, level meters, loading layout and duplicate subtitle repair.
+
+CRIMSON RELIC — OUROBOROS EDITION 0.1
+
+Direction: Ouroboros materials and layout first; muted oxblood accents; slim frames;
+moderate ornament; no ribbon art. Original Ouroboros art is reused without generating
+new raster assets. Main-menu SKYRIM heading uses vector outlines from Carolingia.
+
+READY CORE
+Preserves both native Ouroboros DLLs exactly. Full original runtime textures, fonts,
+slot .fic art, translations and navbar configuration are retained. PDBs are left
+in the original uploaded package, not installed as runtime data.
+Replaces all ribbon-bearing bitmap references in the supplied startmenu.swf and
+loadingmenu.swf with new Ouroboros-framed symbols. Original ActionScript is unchanged.
+Reuses OuroborosHUD.dll and its existing callback with a rewritten slim HUD view.
+No old OuroborosMagicMenu.dll, old GridInventory.dll variants, old book views,
+Magelight shell, cloth, orb ribbons or legacy HUD frame images are installed.
+
+NATIVE BUILD KIT
+Includes the cumulative Ouroboros Inventory v0.33 source, modified only for explicit
+AE 1.6.1170 targeting and restrained palette changes. The supplied AE Grid DLL
+remains a separate installer option. SkyUINavbar.dll is not rebuilt or altered.
+Includes Ouroboros HUD source with AE-only CMake/runtime metadata and crimson CSS.
+Includes new OuroborosDialogue source and web view. Native snapshots read the
+subtitle manager; text display uses textContent. Dialogue never takes Prisma focus.
+Portrait capture copies a bounded on-screen head crop at Present; no actor cloning,
+no camera mutation, no whole-screen files and no per-frame portrait generation.
+Repeated UI updates send only a heartbeat unless the line or portrait changes.
+
+NOT VALIDATED HERE
+Windows compilation/linking, SKSE loading of the new builds, actual Skyrim menu
+behavior, portrait framing/order, HDR formats outside supported RGB/RGB10 buffers,
+controller behavior, ultrawide layout and interactions with other UI/camera mods.
+The existing game control logic is retained where available; that is not a claim
+that every function has been tested in game.

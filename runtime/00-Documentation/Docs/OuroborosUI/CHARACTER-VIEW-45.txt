@@ -1,0 +1,32 @@
+CHARACTER DISPLAY
+- Your actual equipped character is copied into Skyrim's lit menu scene,
+  centred between the existing inventory grid and stats/equipment sidebar.
+- The gameplay camera is never moved, switched to free camera or restored.
+- The character is visible only on Inventory, including the selected follower
+  view. It hides for Magic/Effects, Map, Skills, dialogue, console, books,
+  blocking windows, loading and menu close. Equipment slots stay square.
+- Rebuilds on opening/actor change and detected appearance changes; equipment
+  events are debounced with one delayed follow-up for body morphs. No per-frame
+  body clone or live CPU/GPU screenshot loop. One extra native actor draw is
+  still required while the view is visible; actual FPS needs in-game testing.
+- Existing random-idle button remains an unpaused-inventory feature. The
+  display mirrors that idle; no second actor animation/physics simulation is
+  started. This is a live equipped model, not a full duplicate physics actor.
+- Player portraits retain the three-second delay and five-level milestones;
+  followers retain seven-level intervals. Capture is from the menu model.
+- Inventory Reforged is NOT required. Credit: LayMovi, Inventory Reforged 1.5.0,
+  GPL-3.0. Modified source and licence are included.
+
+HTML PREVIEW
+Open PC-Preview/START.html, then Inventory in either material. The centred
+layout mannequin is explicitly a browser fixture: Skyrim meshes and SKSE do
+not execute in HTML. Test the character toggle, Inventory/Magic/Map/Skills,
+party selection and unchanged square equipment layout. Input hints remain
+manually selected in the browser. In-game use is the actual equipped model.
+
+VALIDATION LIMITS
+This candidate has not been compiled with Windows/MSVC or run in Skyrim in
+this environment. Portable rules, preview/browser and installer tests are
+recorded in docs/qa-character-view-45. First-person body/head visibility,
+custom skeletons, armor physics meshes and your exact runtime require an
+in-game check. No FPS or crash-free guarantee is implied by these offline tests.

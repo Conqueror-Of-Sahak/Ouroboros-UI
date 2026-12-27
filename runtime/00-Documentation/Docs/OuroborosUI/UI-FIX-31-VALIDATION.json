@@ -1,0 +1,438 @@
+{
+  "version": "UI Fix 31",
+  "date_utc": "2026-10-21",
+  "screenshots_inspected": 9,
+  "menu_dialogue_fomod_node_tests_passed": 84,
+  "menu_dialogue_fomod_node_tests_failed": 0,
+  "fomod_python_tests_passed": 9,
+  "hud": {
+    "node_test_cases_passed": 71,
+    "potion_safety_checks_within_node_suite": 14,
+    "baked_asset_tests_passed": 3,
+    "browser_layout_character_combinations": 6,
+    "browser_js_errors": 0,
+    "original_source_assets_byte_identical": 84,
+    "native_cpp_headers_byte_identical": 26,
+    "Windows_DLL_compile_performed": false,
+    "Skyrim_Ultralight_render_performed": false,
+    "browser_visual_comparison": "Original vs repaired Dragon Orb/Bars inspected; same artwork and geometry. All6variants load valid images; whiteHP text and coloredresourcefills visible."
+  },
+  "movies": [
+    {
+      "file": "startmenu.swf",
+      "defined_symbols": 1022,
+      "referenced_symbols_checked": 1019,
+      "missing_symbols": [],
+      "original_actions_imports_exports_unchanged": true,
+      "added_background_frame_drivers": 0
+    },
+    {
+      "file": "loadingmenu.swf",
+      "defined_symbols": 553,
+      "referenced_symbols_checked": 547,
+      "missing_symbols": [],
+      "original_actions_imports_exports_unchanged": true,
+      "added_background_frame_drivers": 2
+    }
+  ],
+  "loading": {
+    "actual_avm1_frame_drivers": 2,
+    "location_frame_bounds": [
+      -340.0,
+      -60.0,
+      55.0,
+      100.0
+    ],
+    "text_bounds": [
+      -324.0,
+      -77.0,
+      62.0,
+      91.5
+    ],
+    "name_and_safe_area_cases": 60,
+    "loading_tip_visibility_cases": 83,
+    "native_loading_state_unmodified": true,
+    "in_game_render_tested": false
+  },
+  "main_menu": {
+    "matrix_keyframes_checked": 184,
+    "input_filters_names_and_opacity_preserved": true,
+    "body_footer_navigation_separation": true,
+    "confirmation_text_and_buttons_separated": true,
+    "duplicate_logo_and_footer_art_removed": true,
+    "panel_bounds_px": [
+      64.0,
+      1216.0,
+      286.0,
+      572.0
+    ],
+    "button_plate_bounds_px": [
+      [
+        81.29999999999995,
+        334.73945312499995,
+        603.1,
+        658.1392199680209
+      ],
+      [
+        369.29999999999995,
+        622.739453125,
+        603.1,
+        658.1392199680209
+      ],
+      [
+        657.3,
+        910.739453125,
+        603.1,
+        658.1392199680209
+      ],
+      [
+        945.3,
+        1198.739453125,
+        603.1,
+        658.1392199680209
+      ]
+    ],
+    "in_game_tested": false
+  },
+  "preview": {
+    "preview": "Ouroboros_Fix_31_Preview.html",
+    "scenes": [
+      {
+        "name": "main",
+        "note": "Native menu simulation \u00b7 Sample saves and controls"
+      },
+      {
+        "name": "inventory",
+        "note": "Native inventory simulation \u00b7 Sample items and controls"
+      },
+      {
+        "name": "dialogue",
+        "note": "Production subtitle panel \u00b7 Simulated choices \u00b7 Sample dialogue"
+      },
+      {
+        "name": "hud",
+        "note": "Production HUD \u00b7 Sample values \u00b7 Same pending-model fallback as the game"
+      },
+      {
+        "name": "pause",
+        "note": "Native journal / MCM simulation \u00b7 Sample quests and settings"
+      },
+      {
+        "name": "questart",
+        "note": "Exported quest artwork \u00b7 Gallery view"
+      },
+      {
+        "name": "loading",
+        "note": "Native loading-layout simulation \u00b7 Sample model and location"
+      },
+      {
+        "name": "messages",
+        "note": "Native message simulation \u00b7 Sample message and controls"
+      }
+    ],
+    "confirm": {
+      "left": 340,
+      "top": 320,
+      "width": 600,
+      "height": 200
+    },
+    "loading": {
+      "outer": "none",
+      "level": {
+        "x": 23,
+        "y": 12,
+        "width": 244,
+        "height": 64
+      },
+      "spinnerReady": true,
+      "tipFrame": {
+        "x": 848,
+        "y": 276,
+        "width": 400,
+        "height": 143,
+        "ready": true
+      },
+      "tipText": {
+        "x": 884.9963,
+        "y": 315.0118,
+        "width": 325.984,
+        "height": 81.9844,
+        "fontSize": "10.8px"
+      },
+      "emptyTipHidesFrame": true
+    },
+    "hudVariants": [
+      {
+        "layout": "orb",
+        "character": "dragon",
+        "preview": false,
+        "flasks": [
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          },
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          },
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          }
+        ],
+        "brokenImages": [],
+        "avatar": 1328,
+        "maskNodes": 0
+      },
+      {
+        "layout": "orb",
+        "character": "paladin",
+        "preview": false,
+        "flasks": [
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          },
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          },
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          }
+        ],
+        "brokenImages": [],
+        "avatar": 1328,
+        "maskNodes": 0
+      },
+      {
+        "layout": "orb",
+        "character": "kawa",
+        "preview": false,
+        "flasks": [
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          },
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          },
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          }
+        ],
+        "brokenImages": [],
+        "avatar": 1328,
+        "maskNodes": 0
+      },
+      {
+        "layout": "bars",
+        "character": "dragon",
+        "preview": false,
+        "flasks": [
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          },
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          },
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          }
+        ],
+        "brokenImages": [],
+        "avatar": 1024,
+        "maskNodes": 0
+      },
+      {
+        "layout": "bars",
+        "character": "paladin",
+        "preview": false,
+        "flasks": [
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          },
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          },
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          }
+        ],
+        "brokenImages": [],
+        "avatar": 1024,
+        "maskNodes": 0
+      },
+      {
+        "layout": "bars",
+        "character": "kawa",
+        "preview": false,
+        "flasks": [
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          },
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          },
+          {
+            "source": "fallback",
+            "model": "waiting",
+            "count": "3",
+            "ready": true
+          }
+        ],
+        "brokenImages": [],
+        "avatar": 1024,
+        "maskNodes": 0
+      }
+    ],
+    "controllerModes": [
+      "gamepad",
+      "keyboard"
+    ],
+    "errors": []
+  },
+  "package": {
+    "version": "UI Fix 31",
+    "archive": "Ouroboros_UI_AIO_v0.1_UI_Fix_31_FOMOD.zip",
+    "package_type": "fomod",
+    "fixed_components": [
+      "00-Documentation",
+      "10-Ouroboros-Inventory",
+      "11-Crimson-Inventory",
+      "15-Ouroboros-Menu-Theme",
+      "20-Main-Menu",
+      "30-Loading-Menu",
+      "41-Ouroboros-HUD",
+      "45-Dialogue"
+    ],
+    "packaged_base_files": 321,
+    "staged_installer": false,
+    "true_flasks_files_overwritten": false,
+    "pending_windows_build_or_game_font_extraction": [
+      "skse/plugins/gridinventory_fonts/skyrim_ui.ttf",
+      "skse/plugins/gridinventory_fonts/skyrim_ui_bold.ttf",
+      "skse/plugins/gridinventory.dll",
+      "skse/plugins/ouroboroshud.dll",
+      "prismaui/views/ouroboroshud/assets/skyrim_ui.ttf",
+      "prismaui/views/ouroboroshud/assets/skyrim_ui_bold.ttf",
+      "skse/plugins/ouroborosdialogue.dll"
+    ],
+    "installer": {
+      "choices": {
+        "layout": [
+          "bars",
+          "orb"
+        ],
+        "character": [
+          "dragon",
+          "paladin",
+          "kawa"
+        ]
+      },
+      "defaults": {
+        "layout": "bars",
+        "character": "dragon"
+      },
+      "combinations": [
+        {
+          "layout": "bars",
+          "character": "dragon",
+          "setting_overrides": 2,
+          "required_base_preserved": true
+        },
+        {
+          "layout": "bars",
+          "character": "paladin",
+          "setting_overrides": 2,
+          "required_base_preserved": true
+        },
+        {
+          "layout": "bars",
+          "character": "kawa",
+          "setting_overrides": 2,
+          "required_base_preserved": true
+        },
+        {
+          "layout": "orb",
+          "character": "dragon",
+          "setting_overrides": 2,
+          "required_base_preserved": true
+        },
+        {
+          "layout": "orb",
+          "character": "paladin",
+          "setting_overrides": 2,
+          "required_base_preserved": true
+        },
+        {
+          "layout": "orb",
+          "character": "kawa",
+          "setting_overrides": 2,
+          "required_base_preserved": true
+        }
+      ],
+      "all_six_installations_valid": true,
+      "qa_screenshots_in_installer": false
+    }
+  },
+  "native_cpp_and_headers_unchanged": 134,
+  "changed_native_hud_and_runtime_files_identical": 15,
+  "theme_compiler": "Motion-Twin ActionScript 2 Compiler 1.14, SWF version 8",
+  "theme_sha256": "c000b74f38fbc42f80fe0076fc2651a4b832d802957291add9808c33f0310e35",
+  "theme_source_sha256": "166bcc63242134e9152633d3a0c26fc3f04e6600ef40914a99e1923b86a374d1",
+  "windows_native_build_performed_here": false,
+  "skyrim_in_game_test_performed_here": false,
+  "scope_limits": [
+    "Browser renderer checks do not certify Skyrim Ultralight/Scaleform output.",
+    "Unknown journal frame layouts retain their native artwork.",
+    "Native objective-heading ornament shares a parent with localized text and remains.",
+    "Loading location and model are provided by game/upstream callbacks, not fabricated.",
+    "Generic potion fallback icons are not native installed-mesh captures."
+  ]
+}

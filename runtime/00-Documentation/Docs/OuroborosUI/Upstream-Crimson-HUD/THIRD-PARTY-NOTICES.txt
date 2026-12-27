@@ -1,0 +1,15 @@
+CRIMSON RELIC — THIRD-PARTY NOTICES
+
+Prisma UI
+Ouroboros UI uses Prisma UI as an external runtime dependency. Prisma UI itself is not bundled in the release package.
+The build script downloads the public Prisma UI API header from the official PrismaUI-SKSE example repository.
+Use and redistribution of Prisma UI and its API materials remain subject to their upstream license and terms.
+
+CommonLibSSE-NG
+The native plugin is built against CommonLibSSE-NG. The build script clones it from its upstream repository.
+CommonLibSSE-NG remains subject to its upstream license and copyright notices.
+
+DejaVu Serif
+The HUD bundles DejaVu Serif as a font resource. The complete font license is included at:
+PrismaUI/views/OuroborosHUD/crimson/FONT-LICENSE.txt
+The font is a third-party component and is not claimed as Ouroboros UI project artwork.

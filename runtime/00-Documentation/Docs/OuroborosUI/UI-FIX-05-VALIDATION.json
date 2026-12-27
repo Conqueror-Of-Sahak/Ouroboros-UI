@@ -1,0 +1,28 @@
+{
+  "update": "UI Fix 05",
+  "runtime": "1.6.1170",
+  "includes": "UI Fix 04",
+  "windows_native_build_performed_here": false,
+  "in_game_tested": false,
+  "checks": {
+    "dialogue_reveal_logic_tests": 8,
+    "menu_skin_logic_tests": 11,
+    "AS2_controller_compilation": "passed (MTASC 1.14, SWF8)",
+    "dialogue_skin_SWF_symbol_references": "passed",
+    "dialogue_skin_artwork_render": "visually inspected",
+    "native_API_signatures": "checked against both pinned CommonLib headers",
+    "FOMOD_full_configurations": 1344,
+    "FOMOD_core_configurations": 64
+  },
+  "changes": [
+    "Ouroboros leather and metal reply-choice panel with muted crimson active selection",
+    "Carolingia reply text, chosen-topic transition text and Exit prompt",
+    "Native input handlers and visited/disabled topic states preserved",
+    "Subtitle and speaker-name alpha restored using per-field state shared by native and AS2 controllers",
+    "Dialogue plugin also supplies menu skins when original Ouroboros Inventory is selected"
+  ],
+  "limits": [
+    "Windows DLL compilation is performed by the included F:/D: build script, not by this environment.",
+    "Skyrim/Scaleform rendering and mod interactions require an in-game check."
+  ]
+}

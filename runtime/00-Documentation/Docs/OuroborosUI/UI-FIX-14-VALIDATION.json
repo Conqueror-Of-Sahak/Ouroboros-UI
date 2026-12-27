@@ -1,0 +1,31 @@
+{
+  "version": "UI Fix 14",
+  "inventory_colour_override_removed": 103,
+  "inventory_semantic_palette": "Restored existing colour arguments; ordinary skin labels stay white",
+  "grid_atomic_clamp_repair_retained": true,
+  "quest_emblem_labels": [
+    "Main",
+    "MagesGuild",
+    "ThievesGuild",
+    "DarkBrotherhood",
+    "Companion",
+    "Favor",
+    "Daedric",
+    "Misc",
+    "CivilWar",
+    "DLC01",
+    "DLC02"
+  ],
+  "quest_type_values_covered": 12,
+  "quest_art_shapes": 33,
+  "quest_art_frames": 11,
+  "quest_controls": "Original native quest selection/input handlers retained",
+  "menu_and_dialogue_checks_passed": 41,
+  "as2_controller_compiled_with_mtasc": true,
+  "preview_checked_at": [
+    "1500x1050",
+    "390x844"
+  ],
+  "windows_build_tested": false,
+  "in_game_tested": false
+}

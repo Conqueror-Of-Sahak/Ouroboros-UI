@@ -1,0 +1,92 @@
+OUROBOROS CRIMSON HUD — FIX 32 / native 0.4.16
+
+Status
+Source changes and local logic checks complete. Windows DLL compilation and
+Skyrim 1.6.1170 testing are still required. No FPS improvement has been measured
+in this environment and the reported in-game fault is not declared solved.
+
+Evidence
+HitchHunter_Report_With_Fixes(2).log contains 1,006 OuroborosHUD.dll tasks in
+reported slow frames: median 15.3 ms, maximum 58.8 ms. These are selected slow
+frames, not an unbiased average of all game frames. There are 1,279 mentions
+of PrismaUI.dll waiting for another thread in that report.
+
+Fix 31 calls CaptureContext from the game capture, from a UI precheck, and
+again inside UpdateUI. Each calls HasAnyActiveFocus. The official PrismaUI
+ViewManager implementation submits a focus query to its Ultralight executor
+and synchronously waits with future.get(). Thus the original high-frequency
+SKSE tasks contain multiple renderer waits. This is a concrete blocking code
+path matching the profiler symptom. The user's installed PrismaUI binary
+and the relative contribution of other costs have not been instrumented yet.
+
+Implementation
+1. One worker performs HasAnyActiveFocus. Game/UI tasks read a small cached
+   sample; it fails closed after 250 ms or a menu-visibility epoch change.
+   The worker holds no game/GFx object and calls no game-state APIs.
+2. The UI task publishes one latest frame containing owned JSON and optional
+   owned potion-image JSON. The worker sends only the newest frame after its
+   next focus query. The official executor's FIFO focus completion fences
+   the previous InteropCalls, preventing an unbounded stale-packet stream.
+3. Native game tasks and UI tasks each permit only one queued/running task.
+   Menu refreshes share the same bounded UI lane. Loading skips polling work.
+4. Duplicate state is not sent. State updates already refresh the watchdog,
+   so they no longer also send a redundant heartbeat in the same tick.
+5. Input labels are cached for one second and immediately refreshed for a
+   device or menu epoch change. Keyboard/controller binding sources stay native.
+6. Native actor values remain on the game thread. A hidden-menu capture keeps
+   the last safe resource values for a paused inventory; a new game clears them.
+7. HUDMenu AdvanceMovie (slot 05) and ProcessMessage (slot 04) chain the original
+   method and then hide only the specific replaced vanilla indicator children.
+   This closes the gameplay-only polling gap during menu transitions. Hooks use
+   the current native HUD movie; loading/main menu are excluded, and no native
+   control/event is consumed or menu flag changed. No TrueHUD movie traversal.
+8. Packets and hide notices carry a monotonic visibility epoch. The frontend
+   rejects an old queued packet/hide after a newer menu transition.
+9. The material-option.js load is independent of layout/artwork selections.
+10. The worker handles and both loaded modules have process lifetime. Windows
+    module pins prevent hot unloading the HUD or Prisma while a worker can use
+    them. The small worker-owner allocation is intentionally reclaimed by the
+    OS; no static jthread destructor joins an uncancellable Prisma query during
+    DLL teardown. Windows terminates other threads before DLL_PROCESS_DETACH.
+    This does not cancel or time out HasAnyActiveFocus. Neither plugin may be
+    hot unloaded; restart Skyrim to update them (the native hooks already need
+    that lifetime). A failed module pin leaves the HUD worker disabled.
+
+Diagnostics
+The INI [Layout] setting PerformanceLog=1 writes a summary every 10 seconds:
+capture, native-ui, serialize, browser-send, focus-worker-wait, native-suppress.
+Each reports count/average/max in milliseconds. The same line reports focus
+sample age, coalesced game/UI/browser work and stale sample/frame counters.
+The renderer wait can still be visible in focus-worker-wait; it is now outside
+the SKSE game/UI tasks. Set PerformanceLog=0 after the in-game comparison.
+
+Validation run here
+- All 12 existing HUD JavaScript test files passed, including new delayed
+  pre-menu packet / older-hide rejection checks and existing stationary DOM,
+  watchdog, drain, resource colour, controller, flask and potion-model checks.
+- native_rules.cpp built and passed with g++ -std=c++23 -Wall -Wextra -pedantic
+  -UNDEBUG, including fresh/stale/unknown/mismatched-epoch focus cases.
+- This does not compile the Windows plugin or exercise Scaleform/Prisma in-game.
+
+Next game check
+Build the matching 0.4.16 DLL and frontend 0.4.16-ui-fix32 together. Revisit the
+same outdoor scene, record the same Hitch Hunter comparison, then test rapid
+inventory/journal/message-box transitions, controller prompts, health changes,
+potion previews, loading and a new game. Compare task durations and the new
+stage timings before concluding how much of the FPS loss this patch removes.
+
+Primary implementation references inspected on 2026-10-22
+https://github.com/PrismaUI-SKSE/framework/blob/main/src/PrismaUI/ViewManager.cpp
+  HasAnyActiveFocus: worker submit followed by future.get().
+https://github.com/PrismaUI-SKSE/framework/blob/main/src/PrismaUI/Communication.cpp
+  InteropCall: owned strings captured into renderer executor submission.
+https://github.com/PrismaUI-SKSE/framework/blob/main/src/Utils/SingleThreadExecutor.h
+  Stable FIFO ordering within the same priority.
+https://github.com/CharmedBaryon/CommonLibSSE-NG/blob/b93280e832f263dbef44e44cbe2936622a02f91a/include/RE/I/IMenu.h
+  Exact build-kit dependency: virtual slots 04/05.
+https://learn.microsoft.com/en-us/windows/win32/api/libloaderapi/nf-libloaderapi-getmodulehandleexw
+  FROM_ADDRESS accepts an address in a module; PIN keeps it loaded until exit.
+https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-exitprocess
+  Other threads terminate before loaded DLLs receive DLL_PROCESS_DETACH.
+https://learn.microsoft.com/en-us/windows/win32/dlls/dynamic-link-library-best-practices
+  Do not synchronize with worker threads from DLL detach/loader-lock teardown.

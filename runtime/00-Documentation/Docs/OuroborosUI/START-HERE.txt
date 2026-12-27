@@ -1,0 +1,5 @@
+OUROBOROS UI R81 — ORIGINAL MENU ASSETS
+
+Install the built FOMOD through your mod manager. Replace the previous Ouroboros
+mod to remove obsolete files. The source release contains README-R81.txt with
+build and verification details. HUD, loading and main-menu design is unchanged.

@@ -1,0 +1,27 @@
+{
+  "version": "UI Fix 08",
+  "menu_and_dialogue_checks": 30,
+  "hud_and_flasks_checks": 23,
+  "engine_free_cpp_suites": [
+    "OuroborosProgressionTests",
+    "OuroborosProgressionFlowTests",
+    "OuroborosPackingTests",
+    "OuroborosPageModelTests",
+    "OuroborosMenuSoundsTests",
+    "OuroborosProfileTests"
+  ],
+  "random_packing_layouts": 469,
+  "layout_resolutions": 4,
+  "loading_location_cases": 60,
+  "as2_compiled": true,
+  "swf_original_actions_imports_exports_preserved": true,
+  "native_cpp_parse_check": "no new syntax errors relative to Fix 07",
+  "windows_native_compiled_here": false,
+  "in_game_tested": false,
+  "visual_review": "Rebuilt main-menu SWF artwork rendered; HTML and in-game render not available here",
+  "true_flasks_configuration_unchanged": true,
+  "storage": {
+    "build_and_cache": "F:",
+    "temporary": "D:"
+  }
+}

@@ -1,0 +1,33 @@
+OUROBOROS INVENTORY v0.33 - AE 1.6.1170 SOURCE PORT
+
+Ouroboros's Inventory UI, artwork, layout, controls and gameplay code are retained.
+This is source to compile, not an already compiled install ZIP.
+
+BUILD
+1. Extract this folder somewhere short, for example D:\OuroborosAE.
+2. Double-click BUILD-AE1170.bat.
+3. After SUCCESS, install OuroborosInventory-v0.33-AE1170-WINDOWS.zip in MO2.
+
+Uses Visual Studio 2022 C++ Build Tools, CMake, Git and the Windows SDK.
+The script downloads the original pinned dependencies and builds both DLLs.
+No Java/Flash tooling is needed: the original NavBar.swf is already included.
+
+INSTALL
+Let this mod win GridInventory.dll, SkyUINavbar.dll and its supplied assets.
+Keep Grid Inventory 1.6.5 base assets/ESP, SkyUI and their requirements enabled.
+Use SKSE and the AE Address Library appropriate for Skyrim 1.6.1170.
+Disable old Ouroboros UI menu-host/hotfix mods while testing Ouroboros.
+If a combined mod also contains the approved HUD, hide only its
+SKSE/Plugins/OuroborosMagicMenu.dll in MO2; keep the HUD files.
+Keep the original DLL filenames. No renamed duplicate copies.
+
+The Inventory port itself uses native ImGui/Scaleform, not Magelight/Prisma.
+Keep either framework if another enabled mod needs it. This package contains
+no HUD redesign and does not port or install Ouroboros's separate HUD DLL.
+
+If Grid succeeds but Navbar fails, the log is BUILD-AE1170.log. After correcting
+the build error, this command can resume using the verified Grid result:
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Build-AE1170.ps1 -ResumeAtNavbar
+
+Windows compilation and in-game testing are still required. PORT-NOTES.md
+records exactly what was changed and what was checked locally.

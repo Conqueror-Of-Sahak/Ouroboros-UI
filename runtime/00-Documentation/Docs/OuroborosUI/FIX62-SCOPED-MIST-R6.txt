@@ -1,0 +1,65 @@
+OUROBOROS UI — FIX62 R6 / SCOPED MIST + BLUE-SILVER XP
+
+INSTALL THE SOURCE UPDATE
+1. Close the builder.
+2. Extract Ouroboros_Fix62_R6_Scoped_Mist_Update.zip directly into your existing
+   complete Fix62 source folder, beside RUN-ME.bat. Replace matching files.
+3. Run RUN-ME.bat and install the newly built dist/Ouroboros_UI_PC_FOMOD.zip.
+
+The update includes R3, R4 and R5. Keep your existing source, dependencies and
+build cache. This ZIP is a source update, not an archive to install in MO2.
+It contains compiled menu SWFs, but the native inventory changes require the
+Windows builder to produce GridInventory.dll. No Windows DLL build or Skyrim
+execution was performed in this environment.
+
+PREVIEW
+Open PC-Preview/START.html after applying the source update. Both Crimson and
+Silver are included. The separate complete preview comes as two ordinary ZIPs;
+extract BOTH into the SAME empty folder, then open its START.html. A Windows
+build is not needed for the browser preview. It uses sample data; native
+Skyrim models, input dispatch and game performance are not reproduced.
+
+MIST BEHAVIOUR
+- Opening Load forms the save panel while the main buttons stay visible.
+  Back dissolves that panel and restores the native menu focus.
+- New Game keeps the surrounding menu during confirmation/settings. The full
+  exit runs when the native game-start command is actually committed.
+- Inventory/Magic switches retain shared top tabs, their water and rising mist,
+  and the backdrop. Changing magic categories also retains category tabs and
+  panel artwork; only changed content dissolves and reforms.
+- Journal page changes affect their content. Full screen exits retain the
+  existing sequential dissolve and reveal; the 1075 ms timing is preserved.
+- Repeated input cannot duplicate the queued native action. Delayed save/load
+  callbacks, native validation, Back press/release pairs and controller
+  confirmation routes are retained. A resize clears masks without losing the
+  queued action. Reduced-motion preview activation also works.
+
+FRAMES AND BARS
+- Loading uses full book-cover corners around the screen and separate source
+  crops for small panels. Long rails keep their proportions and crop the last
+  section. The full screen's 100-pixel source corner occupies 100 pixels at
+  3840 x 2160; it is no longer shrunk to a tiny bright border.
+- Border gain is 1.65 instead of 2.8. The loading level frame has sufficient
+  room for its existing text. The approved artwork is used directly.
+- Stats resources use the actual HUD health/magicka/stamina textures and
+  continuous glass shading. XP uses the HUD's original neutral energy art
+  with a blue-silver tint and a stronger glass reflection.
+- The material spans the full cavity. Changing a value moves its clipping
+  boundary; it never scales or repeats the texture according to the value.
+- Stats, loading and fitted menu XP meters share this treatment. The original
+  native XP owner, progress timeline and loading actions remain intact.
+- Both material options are packaged. The existing HUD artwork is byte-for-
+  byte unchanged. Main wallpaper source resolution is unchanged; this update
+  does not claim newly generated native-4K wallpaper detail.
+
+VALIDATION
+See docs/qa-fix62-r6/validation-summary.json for the final checks and limits.
+Checks cover real AS2 handler bodies, compiled menu SWFs, real-ImGui draw calls,
+scoped native render flow, artwork hashes, matching native/preview frame
+geometry, both browser themes, and the installer/source preflight.
+
+IN-GAME CHECK STILL NEEDED
+After rebuilding: open Load and Back; cancel New Game; switch Inventory/Magic
+and several magic schools; then load a save and inspect the loading XP/frame.
+Confirm mouse, keyboard and your gamepad. Browser/engine-free tests do not
+establish Skyrim input compatibility, GPU output or FPS.
