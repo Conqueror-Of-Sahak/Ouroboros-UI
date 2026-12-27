@@ -1,0 +1,14 @@
+{
+  "revision": "R27",
+  "track": "title_intro_r20_original.mp3",
+  "duration_ms": 30000,
+  "reveal_ms": 4000,
+  "ready_ms": 6000,
+  "prompt_period_ms": 5000,
+  "title_position": [
+    640,
+    360
+  ],
+  "title_scale": 1,
+  "musical_impacts": false
+}

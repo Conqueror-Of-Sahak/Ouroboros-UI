@@ -1,0 +1,43 @@
+{
+  "name": "GlyphCarry",
+  "bounds": [
+    1390,
+    481,
+    34,
+    36
+  ],
+  "keep": [
+    [
+      [
+        1390,
+        481
+      ],
+      [
+        1424,
+        481
+      ],
+      [
+        1424,
+        517
+      ],
+      [
+        1390,
+        517
+      ]
+    ]
+  ],
+  "holes": [],
+  "target": [
+    1479.5833333333333,
+    360.0,
+    19.833333333333336,
+    21.0
+  ],
+  "notes": "Original monochrome carry symbol. Separate draw owner; no baked caption/value included. Resistance medallion rim remains in Stats component.",
+  "sourceImage": "authoring/reference-approved/20_inventory_tooltip.png",
+  "sourceSize": [
+    1585,
+    992
+  ],
+  "sourcePixelsChanged": false
+}

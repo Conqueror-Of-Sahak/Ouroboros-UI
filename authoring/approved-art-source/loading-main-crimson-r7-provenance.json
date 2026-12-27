@@ -1,0 +1,9 @@
+{
+  "purpose": "crimson material variation of logo-free main menu background",
+  "output": "ouroboros_loading_main_crimson_r7.png",
+  "width": 1672,
+  "height": 941,
+  "native_4k": false,
+  "post_generation_processing": "none; byte-for-byte copies only",
+  "sha256": "a37fc20a575751ba7166bd87a601beebb85b54a617763ccb968498285c189257"
+}

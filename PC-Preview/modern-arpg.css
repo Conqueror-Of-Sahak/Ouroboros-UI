@@ -1,0 +1,306 @@
+@font-face{font-family:OuroborosModernSerif;src:url("../runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_fonts/OUROBOROS_REFERENCE_SERIF.ttf")}
+/* R61: component-sized metal, live content and the native inventory geometry.
+   Artwork is a foreground owner. Removed legacy rims are never stacked below it. */
+html[data-modern-arpg="r61"] {
+ --modern-ink:#e7e3d8; --modern-muted:#b6b5ad; --modern-focus:#dce8e9;
+ --modern-rule:#8a939666; --modern-leather:url("../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-leather.png");
+ --modern-type:OuroborosModernSerif,Georgia,serif;
+}
+html[data-modern-arpg] .modern-metal { position:absolute!important; inset:0!important; width:100%!important; height:100%!important; display:block!important; pointer-events:none!important; z-index:5!important; filter:none!important; }
+html[data-modern-arpg] [data-modern-frame] { isolation:isolate; }
+html[data-modern-arpg] [data-modern-frame]>.modern-metal { opacity:1; }
+html[data-modern-arpg] [data-modern-frame]>:is(.book-frame-canvas,.reference-frame37,.concept-frame43,.wire-rim44,.choice-metal,.frame34,.perimeter46,.fit52-layer,.magic42-frame,.ornate-border22,.hooked-frame-r25,.control47-frame) { display:none!important; }
+html[data-modern-arpg] [data-modern-frame="panel"],html[data-modern-arpg] [data-modern-frame="tooltip"] { background:var(--modern-leather) center/cover no-repeat!important; border:0!important; box-shadow:none!important; }
+html[data-modern-arpg] [data-modern-frame="panel"]>:is(.component-book64,.book-material-canvas,.surface47,.menu-skin) { display:none!important; }
+html[data-modern-arpg] #screen .modern-surface { background:var(--modern-leather) center/cover no-repeat!important; filter:none!important; }
+html[data-modern-arpg] #screen .modern-surface::before,html[data-modern-arpg] #screen .modern-surface::after { background-image:none!important; }
+
+/* One outer frame and one open character arch. The figure itself remains owned
+   by the existing character controller. Only its surrounding layout changes. */
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #equipment { left:1074px!important; }
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #character45 { left:1167px!important; }
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #characterPanel46,
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #characterPanel46:not(:has(>.oa50-art[data-original="0"][data-ready="1"])) { left:1173px!important; top:85px!important; width:271px!important; height:699px!important; }
+html[data-modern-arpg] #modernCharacterArchitecture { position:absolute; left:1064px; top:85px; width:489px; height:699px; pointer-events:none; z-index:2; object-fit:contain; }
+html[data-modern-arpg] #screen #modernCharacterArchitecture[hidden] { display:none!important; }
+html[data-modern-arpg] #screen #equipment>.slot42[data-forged-slot] { border:0!important; border-radius:15% 15% 9% 9%!important; background:linear-gradient(135deg,#151719ca,#080a0ac4)!important; box-shadow:inset 0 0 0 1px #a9ada877!important; }
+html[data-modern-arpg] #screen #equipment>.slot42[data-forged-slot]::before { display:none!important; }
+html[data-modern-arpg] #screen #equipment>.slot42[data-forged-slot]>.modern-metal { z-index:4!important; }
+html[data-modern-arpg] #screen #equipment>.slot42[data-pad-focus]::after { inset:3px!important; border:1px solid var(--modern-focus)!important; border-radius:13% 13% 8% 8%; box-shadow:inset 0 0 7px #cfe7e526!important; background:transparent!important; }
+
+/* Native layout contract: Quest/Keys six columns by three visible rows, 41 px
+   cells. The complete fourteen-stat sheet has a 246 by 653 px reading area. */
+html[data-modern-arpg] #screen #sideStorage65 { left:806px!important; top:-25px!important; width:246px!important; height:160px!important; }
+html[data-modern-arpg] #screen #specialTabs65 { left:0!important; top:0!important; width:246px!important; height:30px!important; gap:5px; }
+html[data-modern-arpg] #screen #specialTabs65 button { height:30px; font:normal 18px/28px var(--modern-type)!important; color:var(--modern-ink); text-transform:uppercase; padding:0 5px!important; border-bottom:0!important; background:#111414b8!important; }
+html[data-modern-arpg] #screen #specialTabs65 button[aria-selected=true] { color:#f7f4e9; background:linear-gradient(0deg,#71868b37,#111414d0)!important; }
+html[data-modern-arpg] #screen #sideStorage65>section,html[data-modern-arpg] #screen #sideStorage65>section+section { left:0!important; top:37px!important; width:246px!important; height:123px!important; }
+html[data-modern-arpg] #screen #sideStorage65 .side-viewport65 { width:246px!important; height:123px!important; outline:1px solid #a4acac88; outline-offset:-1px; scrollbar-width:thin; background:transparent; }
+html[data-modern-arpg] #screen #sideStorage65 .side-cells65 { width:198px!important; min-height:99px!important; zoom:1.242424242424!important; }
+html[data-modern-arpg] #screen #sideStorage65 .side-cells65 .bag-item { max-width:none; }
+html[data-modern-arpg] #screen #characterIdentity { left:806px!important; top:149px!important; width:246px!important; height:653px!important; overflow:visible!important; background:var(--modern-leather) center/cover no-repeat!important; border:0!important; color:var(--modern-ink)!important; font-family:var(--modern-type)!important; font-variant-numeric:tabular-nums; }
+html[data-modern-arpg] #screen #characterIdentity :is(h2,p) { color:var(--modern-ink)!important; font-family:var(--modern-type)!important; text-shadow:0 1px 1px #000!important; }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityName { left:10px!important; top:8px!important; width:226px!important; height:32px!important; font:normal 25px/32px var(--modern-type)!important; text-align:center!important; text-transform:uppercase; letter-spacing:.25px; }
+html[data-modern-arpg] #screen #characterIdentityPortraitFrame { left:89px!important; top:46px!important; width:68px!important; height:66px!important; border:1px solid #949d9a99!important; background:#060809; box-shadow:inset 0 0 0 2px #0a0b0c; }
+html[data-modern-arpg] #screen #characterIdentityPortrait { inset:3px!important; width:60px!important; height:58px!important; object-fit:cover!important; object-position:center 24%; }
+html[data-modern-arpg] #screen #characterIdentityPending { font:12px/1.2 var(--modern-type); }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityRace { left:10px!important; top:53px!important; width:72px!important; height:38px!important; font:normal 18px/38px var(--modern-type)!important; text-align:center!important; }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityLevel { left:164px!important; top:53px!important; width:72px!important; height:38px!important; font:normal 17px/38px var(--modern-type)!important; text-align:center!important; }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityXPText { left:12px!important; top:117px!important; width:222px!important; height:20px!important; font:normal 18px/20px var(--modern-type)!important; }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityXP { left:16px!important; top:142px!important; width:214px!important; height:8px!important; border-radius:4px; background:#080b10!important; box-shadow:0 0 0 1px #9daaa8,0 0 0 3px #121719,inset 0 1px 2px #000; }
+html[data-modern-arpg] #screen #characterIdentityXPFill { background:linear-gradient(#d5f4ff 0%,#66a9d1 30%,#246388 66%,#97d6ec 100%)!important; box-shadow:inset 0 1px #edfcff99!important; }
+html[data-modern-arpg] #screen #characterIdentityPools { left:10px!important; top:164px!important; width:226px!important; height:91px!important; }
+html[data-modern-arpg] #screen #characterIdentityEquipment { left:10px!important; top:261px!important; width:226px!important; height:91px!important; }
+html[data-modern-arpg] #screen #characterIdentity :is(#characterIdentityPools,#characterIdentityEquipment) { display:grid!important; grid-template-columns:repeat(3,minmax(0,1fr))!important; grid-template-rows:91px!important; grid-auto-rows:auto!important; gap:0!important; border:0!important; }
+html[data-modern-arpg] #screen #characterIdentity :is(#characterIdentityPools,#characterIdentityEquipment)>div { position:relative!important; min-width:0; color:var(--modern-ink)!important; padding:0!important; }
+html[data-modern-arpg] #screen #characterIdentity :is(#characterIdentityPools,#characterIdentityEquipment)>div>:is(img,.modern-stat-icon) { position:absolute!important; left:calc(50% - 15px)!important; top:10px!important; width:30px!important; height:30px!important; }
+html[data-modern-arpg] #screen #characterIdentity :is(#characterIdentityPools,#characterIdentityEquipment)>div>span { position:absolute!important; left:2px!important; top:43px!important; width:calc(100% - 4px)!important; height:19px!important; font:normal 16px/19px var(--modern-type)!important; text-align:center!important; text-transform:uppercase; color:var(--modern-ink)!important; }
+html[data-modern-arpg] #screen #characterIdentity :is(#characterIdentityPools,#characterIdentityEquipment)>div>b { position:absolute!important; left:2px!important; top:63px!important; width:calc(100% - 4px)!important; height:25px!important; font:normal 23px/25px var(--modern-type)!important; text-align:center!important; color:var(--modern-ink)!important; }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityEquipment [data-stat="carry"]>span { font-size:14px!important; letter-spacing:-.15px; }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityEquipment [data-stat="carry"]>b { font-size:20px!important; }
+html[data-modern-arpg] #screen #characterIdentityResists { left:10px!important; top:358px!important; width:226px!important; height:151px!important; display:grid!important; grid-template-columns:repeat(2,minmax(0,1fr))!important; grid-template-rows:repeat(2,minmax(0,1fr))!important; grid-auto-rows:auto!important; gap:4px 0!important; border:0!important; }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityResists>div { position:relative!important; color:var(--modern-ink)!important; }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityResists>div>:is(img,.modern-stat-icon) { position:absolute!important; left:calc(50% - 13px)!important; top:4px!important; width:26px!important; height:26px!important; }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityResists>div>span { position:absolute!important; left:3px!important; top:32px!important; width:calc(100% - 6px)!important; height:18px!important; font:normal 17px/18px var(--modern-type)!important; text-align:center!important; text-transform:uppercase; color:var(--modern-ink)!important; }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityResists>div>b { position:absolute!important; left:3px!important; top:51px!important; width:calc(100% - 6px)!important; height:21px!important; font:normal 21px/21px var(--modern-type)!important; text-align:center!important; color:var(--modern-ink)!important; }
+html[data-modern-arpg] #screen #characterIdentityRegen { left:10px!important; top:517px!important; width:226px!important; height:87px!important; grid-auto-rows:29px!important; border-top:1px solid var(--modern-rule)!important; }
+html[data-modern-arpg] #screen #characterIdentityGold { left:10px!important; top:610px!important; width:226px!important; height:31px!important; grid-auto-rows:31px!important; border-top:1px solid var(--modern-rule)!important; }
+html[data-modern-arpg] #screen #characterIdentity :is(#characterIdentityRegen,#characterIdentityGold)>div { color:var(--modern-ink)!important; }
+html[data-modern-arpg] #screen #characterIdentity :is(#characterIdentityRegen,#characterIdentityGold)>div>:is(img,.modern-stat-icon) { left:1px!important; top:4px!important; width:21px!important; height:21px!important; }
+html[data-modern-arpg] #screen #characterIdentity :is(#characterIdentityRegen,#characterIdentityGold)>div>span { left:28px!important; top:3px!important; width:144px!important; height:24px!important; font:normal 17px/24px var(--modern-type)!important; color:var(--modern-ink)!important; }
+html[data-modern-arpg] #screen #characterIdentity :is(#characterIdentityRegen,#characterIdentityGold)>div>b { left:174px!important; top:2px!important; width:50px!important; height:25px!important; font:normal 19px/25px var(--modern-type)!important; text-align:right!important; color:var(--modern-ink)!important; }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityGold>div>span { width:80px!important; }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityGold>div>b { left:113px!important; width:110px!important; font-size:21px!important; }
+html[data-modern-arpg] #screen #characterIdentity [hidden] { display:none!important; }
+html[data-modern-arpg] #screen #capacity,html[data-modern-arpg] #screen #forgedTools,html[data-modern-arpg] #screen .r52-ledger { display:none!important; }
+
+/* Portraits retain the player's ouroboros. Each live party member gets an intact
+   arch with a readable name strip; old binding and divider images are retired. */
+html[data-modern-arpg] #screen #partyBookBinding,html[data-modern-arpg] #screen #inventoryBookCrest { display:none!important; }
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] .side-stats .party43-tab { overflow:visible!important; border:0!important; border-image:none!important; box-shadow:none!important; background:#080b0dd9!important; border-radius:42% 42% 0 0; }
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] .side-stats .party43-tab::before,
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] .side-stats .party43-tab::after { display:none!important; }
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] .side-stats .party43-tab .photo { left:5px!important; right:5px!important; top:5px!important; width:auto!important; height:53px!important; border-radius:44% 44% 0 0; overflow:hidden; }
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] .side-stats .party43-tab .name { left:3px!important; right:3px!important; bottom:1px!important; height:17px!important; line-height:17px!important; background:#0b0e10ed!important; font-family:var(--modern-type)!important; font-size:12px!important; }
+html[data-modern-arpg] #screen .party43-tab[aria-selected=true] { box-shadow:inset 0 -2px #dce8e9!important; }
+
+/* Shared full-screen pages: live rows stay on the original input owners. */
+html[data-modern-arpg] #screen #menuWindow48 :is(.pause-head,.pause-content,.pause-footer44,.magic42-panel) { color:var(--modern-ink); }
+html[data-modern-arpg] #screen #menuWindow48 .magic42-panel { border:0!important; box-shadow:none!important; background:transparent!important; }
+html[data-modern-arpg] #screen #menuWindow48 .magic42-panel>.magic42-surface { background:transparent!important; }
+html[data-modern-arpg] #screen #menuWindow48 .magic42-panel>.magic42-surface>.component-book64 { display:none!important; }
+html[data-modern-arpg] #screen #menuWindow48 :is(.selectable,.magic42-row,.magic61-category,.spell62-row) { text-shadow:0 1px #000; }
+html[data-modern-arpg] #screen #menuWindow48 :is(.selectable,.magic42-row,.magic61-category,.spell62-row):is(.active,[aria-selected="true"],:focus-visible) { outline:0!important; box-shadow:inset 2px 0 #d5dfdc!important; background:linear-gradient(90deg,#aab9b529,#8f999a0b)!important; }
+html[data-modern-arpg] #screen #menuWindow48 :is(.selectable,.magic42-row,.magic61-category):is(.active,[aria-selected="true"],:focus-visible)::after { background:none!important; border:0!important; }
+html[data-modern-arpg] #screen #menuWindow48 .pause-content { overflow:visible!important; }
+html[data-modern-arpg] #screen #menuWindow48 .folio59::before { opacity:.25!important; }
+html[data-modern-arpg] #screen #menuWindow48 .pause-footer44 { clip-path:none!important; }
+html[data-modern-arpg] #screen #scene-pause .quest-heading>img,html[data-modern-arpg] #screen #scene-pause .quest-card>:is(img,.modern-stat-icon) { object-fit:contain!important; filter:none!important; }
+
+/* Tooltip title and model occupy an honest header. The body grows and scrolls;
+   neither the title nor the model is reduced to make longer descriptions fit. */
+html[data-modern-arpg] #viewport #inventoryInspect57 { width:420px!important; min-height:216px!important; padding:32px 26px 28px!important; gap:14px!important; font:18px/1.35 var(--modern-type)!important; color:var(--modern-ink)!important; overflow:hidden!important; }
+html[data-modern-arpg] #viewport #inventoryInspect57>.inspect-art { z-index:-1!important; }
+html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-header { display:grid!important; grid-template-columns:minmax(0,1fr) 112px; grid-template-rows:auto auto auto; column-gap:16px; min-height:112px; align-content:start; }
+html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-name { grid-column:1; grid-row:1; color:var(--modern-ink)!important; font:normal 24px/1.18 var(--modern-type)!important; min-width:0; }
+html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-rarity { grid-column:1; grid-row:2; color:var(--inspect-metal)!important; font:normal 19px/1.25 var(--modern-type)!important; margin:6px 0 0!important; }
+html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-category { grid-column:1; grid-row:3; margin:5px 0 0; color:var(--modern-muted); font:normal 17px/1.3 var(--modern-type); }
+html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-model { grid-column:2; grid-row:1 / span 3; position:relative; width:112px; height:112px; overflow:hidden; align-self:start; isolation:isolate; }
+html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-model canvas { position:absolute; inset:0; width:100%; height:100%; display:block; }
+html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-model-placeholder { position:absolute; inset:0; display:grid; place-content:center; text-align:center; color:#aaa99f; font:14px/1.25 var(--modern-type); padding:8px; border:1px solid #6c747044; border-radius:4px; background:#090b0a66; }
+html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-model-placeholder small { margin-top:5px; color:#858b89; font-size:11px; }
+html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-body { font:18px/1.35 var(--modern-type)!important; padding-right:4px!important; }
+html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-facts { gap:5px 16px!important; padding:11px 0!important; margin:0 0 12px!important; }
+html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-fact>b { font:normal 19px/1.3 var(--modern-type)!important; }
+html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-effects h3 { font:normal 16px/1.3 var(--modern-type)!important; color:var(--modern-muted)!important; }
+html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-effects li { padding-left:17px!important; margin-bottom:10px!important; }
+html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-effects li::before { content:'◇'!important; color:var(--inspect-metal)!important; font-size:13px; top:3px!important; }
+html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-score { flex:0 0 auto; margin:2px 0 0; border-top:1px solid var(--modern-rule); padding-top:12px; text-align:center; color:#c8c6b8; font:normal 17px/1.3 var(--modern-type); }
+html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-reading-hint { font:14px/1.25 var(--modern-type)!important; color:var(--modern-muted)!important; }
+html[data-modern-arpg] #viewport #inventoryInspect57[data-narrow-model="true"] .inspect-header { grid-template-columns:minmax(0,1fr); }
+html[data-modern-arpg] #viewport #inventoryInspect57[data-narrow-model="true"] .inspect-model { grid-column:1; grid-row:1; justify-self:center; margin-bottom:10px; }
+html[data-modern-arpg] #viewport #inventoryInspect57[data-narrow-model="true"] .inspect-name { grid-row:2; }
+html[data-modern-arpg] #viewport #inventoryInspect57[data-narrow-model="true"] .inspect-rarity { grid-row:3; }
+html[data-modern-arpg] #viewport #inventoryInspect57[data-narrow-model="true"] .inspect-category { grid-row:4; }
+
+/* Confirmations use measured text and one decorative owner. Prompts remain
+   outside item tooltips and are intentionally absent from the yes/no choices. */
+html[data-modern-arpg] #screen :is(.sample-message,#popup:not(.actions34):not(.spell-archive62)) { padding:30px 34px 24px!important; background:var(--modern-leather) center/cover no-repeat!important; }
+html[data-modern-arpg] #screen :is(.sample-message,#popup:not(.actions34):not(.spell-archive62))::before,
+html[data-modern-arpg] #screen :is(.sample-message,#popup:not(.actions34):not(.spell-archive62))::after { display:none!important; }
+html[data-modern-arpg] #screen :is(#messageText,#popupText) { font-family:var(--modern-type)!important; color:var(--modern-ink)!important; }
+html[data-modern-arpg] #screen #popup.actions34 { padding:30px!important; }
+html[data-modern-arpg] #screen #popup.actions34 h2 { font:26px/1.2 var(--modern-type)!important; }
+html[data-modern-arpg] #screen #popup.actions34 button { min-height:36px; font-family:var(--modern-type)!important; }
+
+/* The dialogue choice list has two quiet side rails and a fixed footprint;
+   wrapping replies cannot push its frame or the speaker portrait around. */
+html[data-modern-arpg] #screen #scene-dialogue .choices { background:linear-gradient(90deg,#090b0dc4,#090b0d7a)!important; border:0!important; padding:14px 20px!important; overflow:visible!important; }
+html[data-modern-arpg] #screen #scene-dialogue .choice-list { scrollbar-width:thin!important; scrollbar-color:#8b9491 transparent!important; }
+html[data-modern-arpg] #screen #scene-dialogue .choice-list .choice { font:23px/1.35 var(--modern-type)!important; padding:9px 13px!important; color:var(--modern-ink)!important; }
+html[data-modern-arpg] #screen #scene-dialogue .choice-list .choice.active { background:linear-gradient(90deg,#b5c4ba34,transparent)!important; box-shadow:inset 2px 0 #d9e1d9!important; }
+html[data-modern-arpg] #screen #scene-dialogue .exitbox { background:none!important; border:0!important; box-shadow:none!important; }
+html[data-modern-arpg] #screen #scene-dialogue .exitbox button { font-family:var(--modern-type)!important; }
+
+/* Fullscreen remains a viewport fit. Frame and typography scales are uniform;
+   the extra horizontal area on ultrawide displays belongs to the world. */
+html[data-modern-arpg] #viewport { overflow:hidden; }
+html[data-modern-arpg] #screen :is(button,[role="option"],[role="tab"]):focus-visible { outline:1px solid var(--modern-focus); outline-offset:-2px; }
+@media (prefers-reduced-motion:reduce) { html[data-modern-arpg] .modern-metal { transition:none!important; } }
+/* The composite arch already contains every socket border. Hit targets occupy
+   its actual alpha openings and never draw a second legacy frame. */
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #equipment>.slot42[data-forged-slot] { background:#080b0c8c!important; border-radius:14px!important; border:0!important; }
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #equipment>.slot42[data-forged-slot]::before { content:none!important; display:none!important; }
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #equipment .equipment-symbol-r31 { inset:5px!important; }
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #characterPanel46 { visibility:hidden!important; }
+html[data-modern-arpg] #screen #modernCharacterArchitecture { object-fit:fill; z-index:4; }
+html[data-modern-arpg] #viewport>#unifiedNav44 { font-family:var(--modern-type)!important; }
+html[data-modern-arpg] #viewport>#unifiedNav44 :is(button,span,.menu-title45) { font-family:var(--modern-type)!important; }
+html[data-modern-arpg] #viewport>#unifiedNav44>.book-frame-canvas,
+html[data-modern-arpg] #screen #menuFrame48>.book-frame-canvas,
+html[data-modern-arpg] #screen #referenceControls34>.book-frame-canvas { display:none!important; }
+html[data-modern-arpg] #screen #referenceControls34 :is(button,span,.caption34) { font-family:var(--modern-type)!important; }
+html[data-modern-arpg] #screen #characterIdentityName { overflow:hidden!important; text-overflow:ellipsis!important; white-space:nowrap!important; }
+html[data-modern-arpg] #screen :is(.sample-message,#popup) .keyline button:hover { transform:none!important; }
+html[data-modern-arpg] #screen [data-modern-frame]>.modern-metal { display:block!important; }
+
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas #characterIdentity :is(h2,p,span,b),
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas .side-stats .party43-tab .name,
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas #specialTabs65 button { font-family:var(--modern-type)!important; }
+html[data-modern-arpg] #viewport>#unifiedNav44 .modern-metal { overflow:visible!important; }
+html[data-modern-arpg] #screen #referenceControls34 button { transform:none!important; }
+
+html[data-modern-arpg] #screen .modern-stat-icon { position:absolute; overflow:hidden; display:block; pointer-events:none; }
+html[data-modern-arpg] #screen #popup.actions34.item-details61 { width:944px!important; max-width:calc(100% - 40px)!important; max-height:calc(100% - 40px)!important; padding:24px 22px 18px!important; display:flex; flex-direction:column; gap:14px; overflow:hidden!important; }
+html[data-modern-arpg] #screen #popup.item-details61 .details61-title { flex:none; margin:0!important; text-align:center; font:26px/1.2 var(--modern-type)!important; }
+html[data-modern-arpg] #screen #popup.item-details61 .details61-cards { display:grid; grid-template-columns:repeat(2,minmax(0,420px)); gap:18px; justify-content:center; align-items:stretch; min-height:0; flex:1 1 auto; }
+html[data-modern-arpg] #screen #popup.item-details61 .details61-cards[data-count="1"] { grid-template-columns:minmax(0,420px); }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-card { position:relative; display:flex; flex-direction:column; min-width:0; min-height:220px; max-height:550px; padding:24px 26px; color:var(--modern-ink); font:18px/1.35 var(--modern-type)!important; overflow:hidden; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-card[data-focused="true"] { outline:1px solid #d4ddd688; outline-offset:3px; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-card-kind { margin-bottom:12px; color:#b2b9b1; font:15px/1.2 var(--modern-type)!important; text-transform:uppercase; letter-spacing:.5px; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-header { display:grid; grid-template-columns:minmax(0,1fr) 112px; column-gap:16px; min-height:112px; align-content:start; margin-bottom:14px; flex:none; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-name { grid-column:1; grid-row:1; margin:0!important; text-align:left!important; font:24px/1.18 var(--modern-type)!important; overflow-wrap:anywhere; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-rarity { grid-column:1; grid-row:2; font:19px/1.25 var(--modern-type)!important; margin:6px 0 0; color:var(--inspect-metal); }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-category { grid-column:1; grid-row:3; font:17px/1.3 var(--modern-type)!important; margin:5px 0 0; color:var(--modern-muted); }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-model { grid-column:2; grid-row:1 / span 3; position:relative; width:112px; height:112px; overflow:hidden; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-model-placeholder { position:absolute; inset:0; display:grid; place-content:center; text-align:center; font:14px/1.25 var(--modern-type)!important; color:#aaa99f; padding:8px; border:1px solid #6c747044; border-radius:4px; background:#090b0a66; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-model-placeholder small { display:block; margin-top:5px; color:#858b89; font-size:11px; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-body { flex:1 1 auto; min-height:0; overflow:auto; overscroll-behavior:contain; padding-right:4px; scrollbar-width:thin; scrollbar-color:var(--inspect-metal) #141818; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-body:focus { outline:none; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-facts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:5px 16px; padding:10px 0; border-top:1px solid var(--modern-rule); border-bottom:1px solid var(--modern-rule); margin-bottom:12px; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-fact { display:flex; justify-content:space-between; gap:10px; white-space:nowrap; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-fact b { font:19px/1.3 var(--modern-type)!important; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-qualifiers p,html[data-modern-arpg] #screen #popup.item-details61 .inspect-description { margin:0 0 10px; font:18px/1.35 var(--modern-type)!important; overflow-wrap:anywhere; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-effects h3 { color:var(--modern-muted); font:16px/1.3 var(--modern-type)!important; margin:0 0 6px; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-effects ul { list-style:none; margin:0; padding:0; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-effects li { position:relative; padding-left:17px; margin:0 0 10px; font:18px/1.35 var(--modern-type)!important; overflow-wrap:anywhere; }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-effects li::before { content:'◇'; position:absolute; top:3px; left:0; font-size:13px; color:var(--inspect-metal); }
+html[data-modern-arpg] #screen #popup.item-details61 .inspect-score { flex:none; border-top:1px solid var(--modern-rule); margin:14px 0 0; padding-top:10px; text-align:center; font:17px/1.3 var(--modern-type)!important; color:#c8c6b8; }
+html[data-modern-arpg] #screen #popup.item-details61 .details61-footer { display:flex; align-items:center; justify-content:space-between; gap:16px; flex:none; }
+html[data-modern-arpg] #screen #popup.item-details61 .details61-hint,html[data-modern-arpg] #screen #popup.item-details61 .details61-note { font:15px/1.3 var(--modern-type)!important; color:var(--modern-muted); margin:0; }
+html[data-modern-arpg] #screen #popup.item-details61 #popupNo { width:auto!important; min-width:90px; margin:0!important; padding:6px 14px; }
+/* The source kit deliberately pins its old typeface in an important cascade
+   layer. Replace that rule within the same layer, scoped away from Player HUD. */
+@layer ouroborosPlayerFont {
+ html[data-modern-arpg] #screen :is(#scene-main,#scene-inventory,#scene-pause,#scene-dialogue,#scene-loading,#scene-messages,#popup) :where(button,span,small,strong,em,b,div,p,h1,h2,h3,h4,kbd,li,label,input,select,textarea,option,figcaption,td,th,section,.t,legend,summary,fog-text-r26) { font-family:var(--modern-type)!important; }
+ html[data-modern-arpg] #screen :is(#scene-main,#scene-inventory,#scene-pause,#scene-dialogue,#scene-loading,#scene-messages,#popup) :is(kbd,.key,.key34,.key34 svg text) { font-family:Arial,sans-serif!important; }
+}
+html[data-modern-arpg] #viewport #inventoryInspect57 :is(span,p,small,li,h3),html[data-modern-arpg] #viewport #inventoryInspect57 .inspect-model-placeholder * { font-family:var(--modern-type)!important; }
+/* Readability checks use the actual serif advances, not the retired narrow
+   blackletter metrics. Carry Slots is deliberately two lines at normal size. */
+html[data-modern-arpg] #screen #characterIdentity :is(#characterIdentityPools,#characterIdentityEquipment)>div>span { font-size:13px!important; letter-spacing:0!important; text-overflow:clip!important; }
+html[data-modern-arpg] #screen #characterIdentity :is(#characterIdentityPools,#characterIdentityEquipment)>div>b { font-size:21px!important; text-overflow:clip!important; }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityEquipment [data-stat="carry"]>:is(img,.modern-stat-icon) { left:calc(50% - 13px)!important; top:6px!important; width:26px!important; height:26px!important; }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityEquipment [data-stat="carry"]>span { top:34px!important; height:30px!important; font-size:14.5px!important; line-height:15px!important; white-space:pre-line!important; }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityEquipment [data-stat="carry"]>b { top:65px!important; height:23px!important; font-size:19px!important; line-height:23px!important; white-space:nowrap; }
+html[data-modern-arpg] #screen #characterIdentity #characterIdentityLevel { font-size:15px!important; }
+html[data-modern-arpg] #screen #specialTabs65 button { font-size:14.5px!important; line-height:30px!important; white-space:nowrap!important; }
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas #referenceControls34>[data-action]>.key34+span { font-size:17px!important; line-height:24px!important; letter-spacing:0!important; }
+html[data-modern-arpg] #viewport>#unifiedNav44 .shoulder44 { font-size:calc(21 * var(--u))!important; }
+html[data-modern-arpg] #viewport>#unifiedNav44 .shoulder44 kbd { font-family:Arial,sans-serif!important; }
+html[data-modern-arpg] #viewport>#unifiedNav44 .prev kbd { left:calc(50% - 122 * var(--u))!important; }
+html[data-modern-arpg] #viewport>#unifiedNav44 .next kbd { left:calc(50% + 122 * var(--u))!important; }
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #board .locked-cell { background:#080a0b55!important; }
+html[data-modern-arpg] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #board .locked-cell::before { content:''!important; position:absolute; inset:0; background:url('../runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/lock.png') center/14px 21px no-repeat!important; opacity:.62!important; }
+html[data-modern-arpg] #screen #popup.actions34.item-details61 { left:50%!important; top:50%!important; transform:translate(-50%,-50%) scale(.65)!important; transform-origin:50% 50%!important; max-width:calc((100% - 32px) / .65)!important; max-height:calc((100% - 32px) / .65)!important; }
+html[data-modern-arpg] #screen #popup.item-details61 :is(.details61-title,.inspect-name,.inspect-rarity,.inspect-category,.inspect-qualifiers,.inspect-effects,.inspect-score,.inspect-card-kind) { text-align:left; }
+
+/* Four reference pixels keep the complete nav metal inside the viewport. */
+html[data-modern-arpg] #viewport>#unifiedNav44 { top:calc(4 * var(--u))!important; }
+
+/* Legacy Item Actions made its close button static. Decorative child layers
+   must be relative to the button, otherwise they cover the entire modal. */
+html[data-modern-arpg] #screen #popup.item-details61 #popupNo { position:relative!important; isolation:isolate; }
+
+/* Loading controller, progress, location, tip cycling and sword-water clock are
+   unchanged. Bounds below are native1536 reference units adapted by5/6. */
+html[data-modern-arpg] #screen #scene-loading .level-banner { left:40px!important; top:40px!important; width:300px!important; height:66.666667px!important; padding:8px 20px!important; }
+html[data-modern-arpg] #screen #scene-loading .level-banner>label { height:30px!important; font-size:22px!important; line-height:30px!important; }
+html[data-modern-arpg] #screen #scene-loading .level-banner .xp-track { left:22px!important; right:22px!important; top:auto!important; bottom:10px!important; width:auto!important; height:10px!important; transform:none!important; }
+html[data-modern-arpg] #screen #scene-loading .level-banner .xp-value { font-size:13px!important; line-height:15px!important; }
+html[data-modern-arpg] #screen #scene-loading .location-banner { left:880px!important; right:auto!important; top:40px!important; width:360px!important; height:53.333333px!important; padding:10px 20px!important; font-size:24px!important; line-height:33px!important; text-align:center!important; }
+html[data-modern-arpg] #screen #scene-loading .load-caption { left:600px!important; right:auto!important; top:210px!important; bottom:auto!important; width:590px!important; height:291.666667px!important; }
+html[data-modern-arpg] #screen #scene-loading .loading-tip-text { left:33.333333px!important; top:33.333333px!important; width:523.333333px!important; height:190px!important; align-items:flex-start!important; justify-content:flex-start!important; font:20px/1.38 var(--modern-type)!important; text-align:left!important; overflow:auto!important; scrollbar-width:thin; }
+html[data-modern-arpg] #screen #scene-loading .loading-tip-text>span { font:20px/1.38 var(--modern-type)!important; }
+html[data-modern-arpg] #screen #scene-loading .loading-tip-text>span:first-line { font-size:25px!important; }
+html[data-modern-arpg] #screen #scene-loading .loading-prompts59 { left:33.333333px!important; right:33.333333px!important; top:241.666667px!important; bottom:auto!important; height:23.333333px!important; }
+html[data-modern-arpg] #screen #scene-loading .loading-prompts59 button { font:18px/23.333333px var(--modern-type)!important; }
+html[data-modern-arpg] #screen #scene-loading .loading-prompts59 .key { font:15px/23.333333px Arial,sans-serif!important; }
+html[data-modern-arpg] #screen #scene-loading .load-object { left:133.333333px!important; top:120px!important; width:366.666667px!important; height:500px!important; object-fit:contain!important; filter:none!important; }
+html[data-modern-arpg] #screen #scene-loading .modern-metal { opacity:var(--loading-frame-alpha42)!important; }
+html[data-modern-arpg] #screen #scene-loading [data-modern-frame]>.reference-frame37 { display:none!important; }
+
+/* Main and Save/Load retain their original title gate, list, selected screenshot,
+   settings and callbacks. The new plaque changes only their presentation. */
+html[data-modern-arpg] #screen #scene-main #modernMainPlaque { position:absolute; left:10px; top:15px; width:300px; height:690px; z-index:2; pointer-events:none; }
+html[data-modern-arpg] #screen #scene-main[data-title-gated] #modernMainPlaque { visibility:hidden!important; }
+html[data-modern-arpg] #screen #scene-main #titleMainLogo20>:not(.modern-main-title) { display:none!important; }
+html[data-modern-arpg] #screen #scene-main .modern-main-title { display:flex; flex-direction:column; align-items:center; text-align:center; color:#e8e1d4; }
+html[data-modern-arpg] #screen #scene-main .modern-main-title small { font:12.5px/20px var(--modern-type)!important; letter-spacing:1px!important; text-transform:uppercase; white-space:nowrap; }
+html[data-modern-arpg] #screen #scene-main .modern-main-title strong { font:37px/49px var(--modern-type)!important; letter-spacing:4px!important; text-transform:uppercase; }
+html[data-modern-arpg] #screen #scene-main .modern-main-title span { font:15px/30px var(--modern-type)!important; text-transform:uppercase; letter-spacing:6px!important; border-top:1px solid #b9beb077; margin-top:6px; width:90%; }
+html[data-modern-arpg] #screen #scene-main .main-actions { z-index:6!important; }
+html[data-modern-arpg] #screen #scene-main .main-actions button[data-main] { min-height:0!important; }
+html[data-modern-arpg] #screen #scene-main .main-actions button[data-main]>.portal-label49 { left:0!important; top:0!important; width:100%!important; height:100%!important; font:19px/36.666667px var(--modern-type)!important; text-align:center!important; letter-spacing:1px!important; }
+html[data-modern-arpg] #screen #scene-main .main-actions button[data-main]>:not(.portal-label49) { display:none!important; }
+html[data-modern-arpg] #screen #scene-main .main-actions button[data-main]:after { content:''!important; display:block!important; position:absolute; left:12px; right:12px; bottom:-3px; height:1px; background:linear-gradient(90deg,transparent,#dce4da,transparent); opacity:0; }
+html[data-modern-arpg] #screen #scene-main .main-actions button[data-main]:is(.active,:focus-visible,[data-locked-r51]):after { opacity:1; }
+html[data-modern-arpg] #screen #scene-main #mainCaption60 { left:47px!important; top:565px!important; width:206px!important; font:14px/1.45 var(--modern-type)!important; text-align:center!important; color:#d5d1c3!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad { left:400px!important; top:148.333333px!important; width:833.333333px!important; height:491.666667px!important; transform:none!important; overflow:visible!important; padding:0!important; box-shadow:none!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad>.modern-metal { display:block!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad .load-content { inset:0!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad .load-content>div:first-child { left:25px!important; top:0!important; width:370.833333px!important; height:420px!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad .load-content>div:first-child>div:first-child { left:0!important; top:15px!important; width:783.333333px!important; height:35px!important; font:27px/35px var(--modern-type)!important; text-align:center!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad #mainSaves { left:0!important; top:60px!important; width:370.833333px!important; height:350px!important; padding:0 12px 0 0!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad #mainSaves button { min-height:46px!important; height:46px!important; margin:0 0 6px!important; padding:8px 14px!important; font:20px/29px var(--modern-type)!important; border-bottom:1px solid #a6b4ac33!important; background:none!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad #mainSaves button:is(.active,:focus-visible,:active) { background:linear-gradient(90deg,#a7c5c231,#98a9a111)!important; box-shadow:inset 2px 0 #cad8d0!important; color:#f4f6ed!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad .save-shot { left:433.333333px!important; top:60px!important; width:366.666667px!important; height:201.666667px!important; overflow:hidden!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad .save-shot>.load-well-r51 { display:none!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad .save-empty-r51 { font:17px/1.3 var(--modern-type)!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad #shotName { left:16px!important; right:16px!important; bottom:14px!important; font:16px/20px var(--modern-type)!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad .save-detail { left:433.333333px!important; top:280px!important; width:366.666667px!important; height:160px!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad .save-detail h2 { height:29px!important; margin-bottom:10px!important; font:22px/29px var(--modern-type)!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad .facts { grid-template-columns:100px minmax(0,1fr)!important; gap:3px 12px!important; font:16px/21px var(--modern-type)!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad .facts>div { min-height:21px!important; padding:0!important; font:16px/21px var(--modern-type)!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad .keyline { left:25px!important; right:25px!important; top:443.333333px!important; height:30px!important; justify-content:center!important; gap:20px!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad .keyline button { min-width:0!important; height:30px!important; padding:1px 8px!important; font:16px/28px var(--modern-type)!important; background:none!important; border:0!important; box-shadow:none!important; }
+html[data-modern-arpg] #screen #scene-main #mainLoad .keyline .key { font:15px/20px Arial,sans-serif!important; }
+html[data-modern-arpg] #screen #scene-main #portalSettings49 { left:420px!important; top:220px!important; width:430px!important; padding:30px!important; font:20px/1.5 var(--modern-type)!important; }
+
+/* Quest notices are a separate UI owner: single cropped left Skyrim ornament +
+   frameless two-line column (white status above warm gold quest title). */
+html[data-modern-arpg] #screen #scene-hud #questNotice46 { left:0!important; right:0!important; top:86px!important; margin-inline:auto!important; width:fit-content!important; max-width:760px!important; height:auto!important; display:inline-flex!important; align-items:center!important; justify-content:center!important; gap:18px!important; padding:4px 8px!important; transform:none!important; background:none!important; border:0!important; box-shadow:none!important; }
+html[data-modern-arpg] #screen #scene-hud #questNotice46[hidden] { display:none!important; }
+html[data-modern-arpg] #screen #scene-hud #questNotice46::before,
+html[data-modern-arpg] #screen #scene-hud #questNotice46::after { content:none!important; display:none!important; }
+html[data-modern-arpg] #screen #scene-hud #questNotice46>:is(.component-book64,.quest-frame-r27,.surface47,.fit52-layer,.book-frame-canvas,.book-material-canvas,.notice63-objective) { display:none!important; }
+html[data-modern-arpg] #screen #scene-hud #questNotice46 .notice57-copy { position:relative!important; inset:auto!important; left:auto!important; right:auto!important; width:auto!important; max-width:560px!important; display:flex!important; flex-direction:column!important; align-items:flex-start!important; justify-content:center!important; gap:4px!important; text-align:left!important; text-shadow:0 2px 6px rgba(0,0,0,.95),0 0 12px rgba(0,0,0,.85)!important; }
+html[data-modern-arpg] #screen #scene-hud #questNotice46 .notice57-status { position:relative!important; inset:auto!important; left:auto!important; top:auto!important; width:auto!important; height:auto!important; margin:0!important; transform:none!important; color:#ffffff!important; font-size:19px!important; line-height:1.15!important; letter-spacing:.9px!important; text-transform:uppercase!important; text-align:left!important; }
+html[data-modern-arpg] #screen #scene-hud #questNotice46 .notice57-name { position:relative!important; inset:auto!important; left:auto!important; top:auto!important; width:auto!important; height:auto!important; margin:0!important; transform:none!important; color:#efd7a0!important; font-size:27px!important; line-height:1.14!important; letter-spacing:.5px!important; text-transform:uppercase!important; text-align:left!important; overflow-wrap:break-word!important; }
+@layer ouroborosPlayerFont { html[data-modern-arpg] #screen #scene-hud #questNotice46 :is(.notice57-status,.notice57-name) { font-family:var(--modern-type)!important; } }
+
+/* Retire the old densely carved journal footer raster, not the original quest
+   emblem. The continuous measured metal rail is shared with native chrome. */
+html[data-modern-arpg] #screen #menuWindow48 #scene-pause .pause-footer44 { display:none!important; }
+html[data-modern-arpg] #screen #menuWindow48 #scene-pause .pause-foot::before { content:''!important; display:block!important; height:2.6px!important; top:-18px!important; background:var(--modern-rail)!important; }
+html[data-modern-arpg] #screen #menuWindow48 #scene-pause #pauseRight label::after { height:2px!important; background:var(--modern-rail)!important; background-repeat:no-repeat!important; background-size:100% 100%!important; }

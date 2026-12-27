@@ -1,0 +1,246 @@
+{
+  "menu_inventory": {
+    "file": "ouroboros_menu_inventory_r45.png",
+    "source": "menu-emblems",
+    "crop": [
+      14,
+      1,
+      442,
+      446
+    ],
+    "size": [
+      428,
+      445
+    ],
+    "sha256": "97519e716b8e2c80c11a50ba14089d41b92c75c2fcdfcbc5c9cfd52ec37e2261"
+  },
+  "menu_magic": {
+    "file": "ouroboros_menu_magic_r45.png",
+    "source": "menu-emblems",
+    "crop": [
+      501,
+      0,
+      829,
+      445
+    ],
+    "size": [
+      328,
+      445
+    ],
+    "sha256": "538851fb971adc1e2ebe735670f9dc309b5d7f002c5e4c0da2153b162075d5b3"
+  },
+  "menu_perks": {
+    "file": "ouroboros_menu_perks_r45.png",
+    "source": "menu-emblems",
+    "crop": [
+      904,
+      0,
+      1313,
+      446
+    ],
+    "size": [
+      409,
+      446
+    ],
+    "sha256": "9b6c94d1be75f6dc2df7f7d2d75034148533eb5c3a49fa34d98488d412a5a27f"
+  },
+  "menu_map": {
+    "file": "ouroboros_menu_map_r45.png",
+    "source": "menu-emblems",
+    "crop": [
+      1340,
+      6,
+      1774,
+      428
+    ],
+    "size": [
+      434,
+      422
+    ],
+    "sha256": "a392cdfd77507b6a85eecfb239b82b8db533321b5e9ee73a16d2d9b2d5af2823"
+  },
+  "menu_journal": {
+    "file": "ouroboros_menu_journal_r45.png",
+    "source": "menu-emblems",
+    "crop": [
+      14,
+      451,
+      435,
+      887
+    ],
+    "size": [
+      421,
+      436
+    ],
+    "sha256": "5f4fadead002c7f6edbbc215a431d978468620fe9ddfe342c2ad965d2013351d"
+  },
+  "menu_stats": {
+    "file": "ouroboros_menu_stats_r45.png",
+    "source": "menu-emblems",
+    "crop": [
+      454,
+      446,
+      876,
+      881
+    ],
+    "size": [
+      422,
+      435
+    ],
+    "sha256": "96f202862a511b48377437d824961dd7a473569609af3f6e5e047eddb09dc566"
+  },
+  "menu_system": {
+    "file": "ouroboros_menu_system_r45.png",
+    "source": "menu-emblems",
+    "crop": [
+      891,
+      467,
+      1298,
+      869
+    ],
+    "size": [
+      407,
+      402
+    ],
+    "sha256": "6df591c7456de5858ea0ae3840b8ddca3bc131b8a63dd557f393b644b8ad79fb"
+  },
+  "pauldron": {
+    "file": "ouroboros_pauldron_r45.png",
+    "source": "equipment-and-column",
+    "crop": [
+      754,
+      25,
+      1357,
+      681
+    ],
+    "size": [
+      603,
+      656
+    ],
+    "sha256": "920f29af03aebb9b234cebd55b15993e3e9c753c7437380c8ecc3014a2b19b62"
+  },
+  "cape": {
+    "file": "ouroboros_cape_r45.png",
+    "source": "equipment-and-column",
+    "crop": [
+      1463,
+      37,
+      2115,
+      698
+    ],
+    "size": [
+      652,
+      661
+    ],
+    "sha256": "9bf38817ca2256855b9c305a783f1a196629637f89344360b85393c09879bc08"
+  },
+  "column_top": {
+    "file": "ouroboros_column_top_r45.png",
+    "source": "equipment-and-column",
+    "crop": [
+      279,
+      13,
+      491,
+      191
+    ],
+    "size": [
+      212,
+      178
+    ],
+    "sha256": "4ba170c6e6632e7e67dfaf3cc6f1de8da34d20bd08d1f97abfe455705ad056bb"
+  },
+  "column_shaft": {
+    "file": "ouroboros_column_shaft_r45.png",
+    "source": "equipment-and-column",
+    "crop": [
+      279,
+      191,
+      491,
+      425
+    ],
+    "size": [
+      212,
+      234
+    ],
+    "sha256": "5d479df28257b69e392c19588835d15b13a11f019134325cfc7a95970941de95"
+  },
+  "column_foot": {
+    "file": "ouroboros_column_foot_r45.png",
+    "source": "equipment-and-column",
+    "crop": [
+      279,
+      530,
+      491,
+      718
+    ],
+    "size": [
+      212,
+      188
+    ],
+    "sha256": "9e23d4a3fc72192d8c0ea95caaebd510798085ae77495505841c6983cc9f8cb5"
+  },
+  "hero_top": {
+    "file": "ouroboros_hero_top_r45.png",
+    "source": "character-arch",
+    "crop": [
+      88,
+      35,
+      937,
+      213
+    ],
+    "size": [
+      849,
+      178
+    ],
+    "sha256": "c1c0d8e097e2509388c4885085b3eed86e79a80c3c45aaf96de03b79777e2a34",
+    "material": "r53/inventory.png"
+  },
+  "hero_bottom": {
+    "file": "ouroboros_hero_bottom_r45.png",
+    "source": "character-arch",
+    "crop": [
+      88,
+      1321,
+      937,
+      1496
+    ],
+    "size": [
+      849,
+      175
+    ],
+    "sha256": "0e1e6596446c42bf45b04cad98875f5a5c39c39ae5647cbdcd858f2d19196464",
+    "material": "r53/inventory.png"
+  },
+  "hero_left": {
+    "file": "ouroboros_hero_left_r45.png",
+    "source": "character-arch",
+    "crop": [
+      88,
+      240,
+      115,
+      560
+    ],
+    "size": [
+      27,
+      320
+    ],
+    "sha256": "bf6677fdb8a7b384dd1d3049f3477ffc51d85a4ee077a2f8e1ad03663c9830bd",
+    "material": "r53/inventory.png"
+  },
+  "hero_right": {
+    "file": "ouroboros_hero_right_r45.png",
+    "source": "character-arch",
+    "crop": [
+      910,
+      240,
+      937,
+      560
+    ],
+    "size": [
+      27,
+      320
+    ],
+    "sha256": "bea790c32d43f908ab0f0d10c5af20cf062d5906711e8cb8f931cda52866c573",
+    "material": "r53/inventory.png"
+  }
+}

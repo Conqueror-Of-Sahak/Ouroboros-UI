@@ -1,0 +1,43 @@
+{
+  "name": "GlyphStamina",
+  "bounds": [
+    1387,
+    349,
+    36,
+    39
+  ],
+  "keep": [
+    [
+      [
+        1387,
+        349
+      ],
+      [
+        1423,
+        349
+      ],
+      [
+        1423,
+        388
+      ],
+      [
+        1387,
+        388
+      ]
+    ]
+  ],
+  "holes": [],
+  "target": [
+    1479.8076923076924,
+    282.0,
+    19.384615384615383,
+    21.0
+  ],
+  "notes": "Original monochrome stamina symbol. Separate draw owner; no baked caption/value included. Resistance medallion rim remains in Stats component.",
+  "sourceImage": "authoring/reference-approved/20_inventory_tooltip.png",
+  "sourceSize": [
+    1585,
+    992
+  ],
+  "sourcePixelsChanged": false
+}

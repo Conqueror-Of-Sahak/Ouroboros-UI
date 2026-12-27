@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ouroboros R85 | Recessed Inventory Preview</title>
+<style>body{max-width:57rem;margin:8vh auto;padding:0 1.4rem;background:#101416;color:#e3e3e3;font:18px/1.6 Georgia,serif}small{color:#b5b5b5}h1{font-weight:400;margin:.3rem 0}table{margin:2rem 0;border-collapse:collapse;width:100%}th,td{text-align:left;padding:.55rem;border-bottom:1px solid #494c49}th{font-size:.88rem}a{color:#d4d4d4;text-underline-offset:4px}a:focus-visible{outline:1px solid #ccd4c6} @media(max-width:600px){body{font-size:14px}th,td{padding:.25rem}}</style><style>#ouro-preflight{font-size:.82rem;margin:1.2rem 0;color:#bec7c2}#ouro-preflight[data-failed]{color:#ffbda8}</style>
+<p id="ouro-preflight" role="status">Checking R85 preview assets…</p>
+<script id="ouro-preview-preflight">
+(()=>{
+ const paths=[
+  'preview-assets/modern-arpg/shared-frame.png',
+  'preview-assets/modern-arpg/tooltip-common-frame.png',
+  'preview-assets/modern-arpg/arch-equipment.png',
+  '../runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r82/menu-leather.png'
+ ];
+ const load=path=>new Promise(resolve=>{
+  const image=new Image();
+  image.onload=()=>resolve(null);
+  image.onerror=()=>resolve(path);
+  image.src=path;
+ });
+ Promise.all(paths.map(load)).then(results=>{
+  const missing=results.filter(Boolean),node=document.getElementById('ouro-preflight');
+  if(!node)return;
+  if(missing.length){
+   node.setAttribute('data-failed','');
+   node.textContent='Missing preview image: '+missing.join(', ')+'. Run PREPARE-SOURCE.bat in the R85 source folder, then reopen this page.';
+  }else node.textContent='Preview image dependencies are present. Open Silver or Crimson below.';
+ });
+})();
+</script>
+<small>OUROBOROS UI &nbsp; / &nbsp; R85 · RECESSED INVENTORY AND MENU PARITY</small><h1>Ouroboros UI — R85</h1><p>Recessed textured inventory cells, usable space between carried items and locked rows, and the preserved darkened shared frame. Equipment pads now fill their tall slots. Hover tooltips appear over the character area. Full Details retains its model panel. This preview uses sample records. The source includes 2K menu texture exports, the approved darkened frame and rebuilt menu adapters; Windows compilation and in-game verification are still required.</p><p>Open a complete Silver or Crimson page in its desktop preview. On Magic, A opens a school and B returns to schools; another B exits. The spell image is native-only, not a fake browser render. Use the shoulder buttons or click a neighbouring menu name to switch pages. Map and Perk Tree fill the game viewport. Use Fullscreen to expand the preview.</p><table><thead><tr><th>Material</th><th>Inventory</th><th>Magic</th><th>Journal</th><th>General Stats</th><th>System</th></tr></thead><tbody><tr><th>Silver (Recommended)</th><td><a href="Ouroboros_Silver_Fix62_PC_Preview.html?scene=inventory">Inventory</a></td><td><a href="Ouroboros_Silver_Fix62_PC_Preview.html?scene=inventory&amp;tab=magic">Magic</a></td><td><a href="Ouroboros_Silver_Fix62_PC_Preview.html?scene=pause&amp;tab=journal">Journal</a></td><td><a href="Ouroboros_Silver_Fix62_PC_Preview.html?scene=pause&amp;tab=stats">Stats</a></td><td><a href="Ouroboros_Silver_Fix62_PC_Preview.html?scene=pause&amp;tab=system">System</a></td></tr><tr><th>Crimson</th><td><a href="Ouroboros_Crimson_Fix62_PC_Preview.html?scene=inventory">Inventory</a></td><td><a href="Ouroboros_Crimson_Fix62_PC_Preview.html?scene=inventory&amp;tab=magic">Magic</a></td><td><a href="Ouroboros_Crimson_Fix62_PC_Preview.html?scene=pause&amp;tab=journal">Journal</a></td><td><a href="Ouroboros_Crimson_Fix62_PC_Preview.html?scene=pause&amp;tab=stats">Stats</a></td><td><a href="Ouroboros_Crimson_Fix62_PC_Preview.html?scene=pause&amp;tab=system">System</a></td></tr></tbody></table><p><a href="Ouroboros_Silver_Fix62_PC_Preview.html?scene=main">Intro and Main</a> &nbsp; · &nbsp; <a href="Ouroboros_Silver_Fix62_PC_Preview.html?scene=loading">Loading</a></p><small>The preview uses offline sample records and scene illustrations. Skyrim supplies live quests, save games, stats, the world behind the character, NPC portraits and actual item models. Use this START.html from the extracted full-source PC-Preview folder so all runtime artwork and fonts resolve.</small></html>

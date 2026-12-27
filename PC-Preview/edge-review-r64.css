@@ -1,0 +1,18 @@
+/* Review-only backdrop. The panel materials, artwork, content and native game
+   background policy are unchanged; grey exposes gaps and stray edge pixels. */
+html[data-edge-review-r64="grey"] #viewport,
+html[data-edge-review-r64="grey"] #screen {background-color:#303030!important;}
+html[data-edge-review-r64="grey"] #screen,
+html[data-edge-review-r64="grey"] #mainArt,
+html[data-edge-review-r64="grey"] #scene-dialogue .world,
+html[data-edge-review-r64="grey"] #conceptPerks62,
+html[data-edge-review-r64="grey"] #conceptMapTerrain62,
+html[data-edge-review-r64="grey"] #scene-loading {background-image:none!important;}
+html[data-edge-review-r64="grey"] :is(#conceptMainWorld63,#conceptSystemWorld62,#conceptMessageWorld62,#conceptLoadingGround63) {visibility:hidden!important;}
+html[data-edge-review-r64="grey"] #screen .dynamic-sunlight-r13,
+html[data-edge-review-r64="grey"] #scene-main .main50-mist,
+html[data-edge-review-r64="grey"] #scene-main>.water-caustics37 {visibility:hidden!important;}
+html[data-edge-review-r64="grey"] #screen::before,
+html[data-edge-review-r64="grey"] #screen::after,
+html[data-edge-review-r64="grey"] #scene-dialogue .world::before,
+html[data-edge-review-r64="grey"] #scene-dialogue .world::after {background:none!important;box-shadow:none!important;}

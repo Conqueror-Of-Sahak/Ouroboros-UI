@@ -1,0 +1,1 @@
+class NordicFit43_reference_tab_r37 { static function main(mc:MovieClip):Void { mc.__fit43=new OuroborosReferenceFitR43(mc,{cx:224,cy:160,parts:{TL43:[224,160],TR43:[224,160],BL43:[224,160],BR43:[224,160],T43:[1668,120],B43:[1668,120],L43:[120,12],R43:[120,12]},offsets:{top:0,bottom:120,left:0,right:120},scale:0.05357142857142857,fill:false,frame:true,iw:1254,ih:1254}); }}

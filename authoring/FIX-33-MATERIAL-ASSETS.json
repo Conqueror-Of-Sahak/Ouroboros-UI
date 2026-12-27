@@ -1,0 +1,2080 @@
+{
+  "version": "UI Fix 33",
+  "long_edge": 2048,
+  "reference": "authoring/material-source/potion-housing-reference.png",
+  "reference_size": [
+    1536,
+    1024
+  ],
+  "resolution_note": "All shipped raster UI art is at most 2048px per edge. Generated menu masters and original HUD art retain their source detail; resampling is not new painted detail.",
+  "material_master": "authoring/material-source/housing-menu-atlas-fix33.png",
+  "legacy_vine_and_leather_art_replaced": true,
+  "records": [
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_ammo.png",
+      "source_size": [
+        107,
+        264
+      ],
+      "export_size": [
+        830,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_empty_ammo.png",
+      "source_sha256": "e5622b7d195991b84fec2e2512f2f0f9c9c956107afda04703c1bd1b6f533af2",
+      "sha256": "c5667ee9d11f0ec4d4ff1397d0c8fc6020a9880d857c69219840083813da9571"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_amulet.png",
+      "source_size": [
+        205,
+        264
+      ],
+      "export_size": [
+        1590,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_empty_amulet.png",
+      "source_sha256": "0fd729bd5f73f4a3ca7e079a760b02ff5887432dc47cb70db4e26fb3018fbefd",
+      "sha256": "42c643ea16816d910acbd56151d75727ad6463c832ecf35063b48666f70fd287"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_accessory.png",
+      "source_size": [
+        237,
+        207
+      ],
+      "export_size": [
+        2048,
+        1789
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_empty_accessory.png",
+      "source_sha256": "00f4bc5d3c2a9948d2d52f2bc76f1a721dd70df6f2dd1a95a679b7991ed08d80",
+      "sha256": "0a87c1ae360b93b3c29af810cb59c2d79a73d641cbb2197c44d4d0eb64c3096f"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_belt.png",
+      "source_size": [
+        264,
+        119
+      ],
+      "export_size": [
+        2048,
+        923
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_empty_belt.png",
+      "source_sha256": "a48edd8546ae5bd39a7f9f997cd7eea0d025929c35c2ab132f4c4e81e9e0f460",
+      "sha256": "1f6f4e98c3b722a0fa7d1f0e37b4fb1e9534e49683714118054e6611ceb125be"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_compass_dial_frame.png",
+      "source_size": [
+        300,
+        294
+      ],
+      "export_size": [
+        2048,
+        2007
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "933bbfb1d881a45fd8c95effd81115976a60d5a9416fb4fc155ecbe898fe8c07"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_circlet.png",
+      "source_size": [
+        264,
+        121
+      ],
+      "export_size": [
+        2048,
+        939
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_empty_circlet.png",
+      "source_sha256": "2b20e01cdab9c343400d2449fc066a162a5530f557fa209997defc7cda9b0b8d",
+      "sha256": "4ac52dc932ce3bc38f5abc693360fa645d9a51f157580fbd18614c38eac53031"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_boots.png",
+      "source_size": [
+        238,
+        264
+      ],
+      "export_size": [
+        1846,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_empty_boots.png",
+      "source_sha256": "21b2a330e29fa80ba27b8f92bbfe719d4fa7230e16a1d46c444b08f668a31d42",
+      "sha256": "bdd547c644474f7f888b07b65090608e8c5da2919d3f0a47aac6a44638dd9f9c"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_body.png",
+      "source_size": [
+        245,
+        264
+      ],
+      "export_size": [
+        1901,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_empty_body.png",
+      "source_sha256": "216958aba9b228a97e433f2a36b859214c82b8cf255e745f9735bfe947221c90",
+      "sha256": "b9fe5ea0b9b1737bfb8d6eeb7feee1a21c827bfe1538dd6870f70d3059118a13"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_constellation_iron_v033.png",
+      "source_size": [
+        1448,
+        1086
+      ],
+      "export_size": [
+        2048,
+        1536
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_constellation_iron_v033.png",
+      "source_sha256": "ca2d07bdaf49871a644c02e997e0be9d3faa1395e9154fc8f3ecb65db46a0268",
+      "sha256": "dc0e749a7791026e6fb5d3e216b81655024f4089535f643249b662f8decc1a0e"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_carved_brown.png",
+      "source_size": [
+        1024,
+        1024
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "4ac9ac648a22ee8fe06904fe5a2b47643b2c5e2a624eba613f954e2fc0717c72"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_weapon.png",
+      "source_size": [
+        120,
+        264
+      ],
+      "export_size": [
+        931,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_empty_weapon.png",
+      "source_sha256": "7538108ec69a505b0d35c6d946d18e76ad9893dc29c222c300589c6000ad896d",
+      "sha256": "c54c3725444a20ebd67e03d470ac405b6e449ac6a2b4a7ed7a745513ec989490"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_head.png",
+      "source_size": [
+        264,
+        173
+      ],
+      "export_size": [
+        2048,
+        1342
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_empty_head.png",
+      "source_sha256": "3ef9f6fbdea22e394a3cbc2134241ac5b23981784a97a5cf6a03dcdfa2dce773",
+      "sha256": "e98838ba6564eac12d0320bc6d938360c3cdbc1ad2323d50325c02b6bc4cf64e"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_gaunt.png",
+      "source_size": [
+        257,
+        263
+      ],
+      "export_size": [
+        2001,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_empty_gaunt.png",
+      "source_sha256": "76efdf0bc9ee4bbbe3dfbb6695da0bed5fa7c83a4b313f349f8f66b543d407b2",
+      "sha256": "2e7109c421f8e679f412c6e98bb428d47a86d1089911cc8a11d2cd89c7805b92"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_ring.png",
+      "source_size": [
+        203,
+        159
+      ],
+      "export_size": [
+        2048,
+        1604
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_empty_ring.png",
+      "source_sha256": "823abd610f3f15021b296d8877e13f8af3152861840e83af9f2e35d821ccc169",
+      "sha256": "0152c526e2b8067527da5bf26c71ac2a74e1c4c225e227aa636c4736d904ab13"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_shield.png",
+      "source_size": [
+        183,
+        264
+      ],
+      "export_size": [
+        1420,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_empty_shield.png",
+      "source_sha256": "5b6bfa459561fba7fb7afec0cb248ac177f41364b18a2a3da1d0d32e0817379e",
+      "sha256": "9e08e85265941a35fed432cbb93131eb8e25a2b35bee2ebaa36ffdfde16ef20d"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_enchantment_runes.png",
+      "source_size": [
+        384,
+        256
+      ],
+      "export_size": [
+        2048,
+        1365
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_enchantment_runes.png",
+      "source_sha256": "779f7f0c60d852c3279718d6bcf4a4fa913497d35ebb26c769b179e83d6f56f5",
+      "sha256": "474a9d91203b6331a30572b6e7af37ade57aca1cf8fb26ba3719d5a0019fbfdf"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_frame_main_ice.png",
+      "source_size": [
+        1200,
+        460
+      ],
+      "export_size": [
+        2048,
+        785
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "1fc0713441b3458ecfeac3a3aee221e1928105d3f6a3aa9bf1d9c377727c3933"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_enchantment_runes_v024.png",
+      "source_size": [
+        384,
+        256
+      ],
+      "export_size": [
+        2048,
+        1365
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_enchantment_runes_v024.png",
+      "source_sha256": "80398e744cefe7c3e290be060eee6554bf7f9a98eac557edd0fb28360d9a880b",
+      "sha256": "8feafb417c423799f1dc33696893ae99df1a87de5e29f12ddf88518aac866916"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_equipment_knot_dial.png",
+      "source_size": [
+        512,
+        512
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "9e8f3b9bbdedc5f2931df71730c34508a6f38bb07bb9aae8f67ba537fff1476f"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_gauge_fill.png",
+      "source_size": [
+        385,
+        42
+      ],
+      "export_size": [
+        2048,
+        223
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_gauge_fill.png",
+      "source_sha256": "0581bcff5fe744781af47a487c6bff887640535c7ab4f6304d0a147bdf26db54",
+      "sha256": "0fd86fe4620232bcb09cf78a44f2bd219b0cdcd50ece5ab931ea7f4cd968aefc"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_equipment_rune_brown.png",
+      "source_size": [
+        512,
+        1152
+      ],
+      "export_size": [
+        910,
+        2048
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "c0482a123da6dfc30795ef2ac635c812add7ab7cd361b4c5687350d5d51491a3"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_frame_small_ice.png",
+      "source_size": [
+        300,
+        660
+      ],
+      "export_size": [
+        931,
+        2048
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "122208e6753cc226c29a0fa320cab5e0164356472b90e558fd4a1052682bd63d"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_centre.png",
+      "source_size": [
+        745,
+        400
+      ],
+      "export_size": [
+        2048,
+        1100
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "8186f4d0ac39282110def31693915b774b9c99353c2b76df5c1fbfa13a9169f0"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_clasp.png",
+      "source_size": [
+        1990,
+        400
+      ],
+      "export_size": [
+        2048,
+        412
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "36a1fa688e7e012cf87ef65adfecd3e25fdc111eb6b95dec59eec332aa504314"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_gold_coins_v024.png",
+      "source_size": [
+        144,
+        112
+      ],
+      "export_size": [
+        2048,
+        1593
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_gold_coins_v024.png",
+      "source_sha256": "db0e81bde12210315b8a558fb06d6b81c5b20920e4a6d6884bb42c95cf313d6f",
+      "sha256": "2d2b98b3891962ea8924024531f55d4e5be6b0f2b3038e40c0d0fa29983c665a"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_grid_metal_strip.png",
+      "source_size": [
+        320,
+        5
+      ],
+      "export_size": [
+        2048,
+        32
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "b9c156f5a55a44336f01976f8c5c3a9f622b1bcab42bd213d9449bcd738fe443"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_folio_leather_v033.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "4ac9ac648a22ee8fe06904fe5a2b47643b2c5e2a624eba613f954e2fc0717c72"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_housing_arch.png",
+      "source_size": [
+        422,
+        635
+      ],
+      "export_size": [
+        1361,
+        2048
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "ef00ea64d0bebe041128857f0728de922170048fa3b65a4c176ad04e8309d53b"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_housing_frame.png",
+      "source_size": [
+        646,
+        623
+      ],
+      "export_size": [
+        2048,
+        1975
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "3e67bf583522ebf13a8f32c6e90ebc8c6a436cb057760834a8ef88024ef532f6"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_lore_frame_v024.png",
+      "source_size": [
+        724,
+        543
+      ],
+      "export_size": [
+        2048,
+        1536
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "985fd4a57c8efdb70a873ecdd52f77aca3a9a45a7049ea6a010a39a5dae2545d"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_journal_centered.png",
+      "source_size": [
+        2408,
+        1272
+      ],
+      "export_size": [
+        2048,
+        1082
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "9bd3664e51a6d4eb978b78c4bb06d0985424b1f67bad9d8b67c4db649ae018fb"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_levelup_plus_v027.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_levelup_plus_v027.png",
+      "source_sha256": "9c854b830d679e6da3503586ddc17e7cfd363f5ca8e680fcd685de77893a6a97",
+      "sha256": "bc837e5f784e486cd135bcd84e263ed812f4e7ffe81bae624c59516a1919d461"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_panel_joint_bracket.png",
+      "source_size": [
+        128,
+        320
+      ],
+      "export_size": [
+        819,
+        2048
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "4d4329aa2aad88d0788c1f9bdd348f58378eacb7b1ed65290ba617a1d41e95b6"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_menu_carved_v030.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "302486163ccceb56ea9d09d90264ab699cbab60355b00a147112708f29c2be69"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_pearl_blue_fill.png",
+      "source_size": [
+        348,
+        19
+      ],
+      "export_size": [
+        2048,
+        112
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_pearl_blue_fill.png",
+      "source_sha256": "5978c1d5cda41f1fb5df8439c2c68fbce86c4d3372cbb5b642ca49805beccb52",
+      "sha256": "99b292b80c73955f3570684f4a758b2e857256aeddb70610660d57c0f04759e2"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_nordic_brown_translucent.png",
+      "source_size": [
+        1024,
+        1024
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "302486163ccceb56ea9d09d90264ab699cbab60355b00a147112708f29c2be69"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_panel_grit.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "4ac9ac648a22ee8fe06904fe5a2b47643b2c5e2a624eba613f954e2fc0717c72"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_raster_bar_source.png",
+      "source_size": [
+        2008,
+        124
+      ],
+      "export_size": [
+        2048,
+        126
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "ad30c7ae5e1c7a47d4fce736086aeef817a5236e29110d89eee7b0d2d84973f1"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_perk_magic_norse.png",
+      "source_size": [
+        512,
+        512
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_perk_magic_norse.png",
+      "source_sha256": "d43762345aaf909830cfe7c22e3a117e730cfab6d0690b21e99d76fd0392d19f",
+      "sha256": "071c3f212eec10e9d1fb73d98785b0799d607107ee12a6e314345b2a042e5112"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_progress_frame_v033.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "export_size": [
+        2048,
+        683
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "8e2b04557825cf50a255ce64e0e873d9124134d95e4bef87417439aae43a2ade"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_perk_nodes_norse.png",
+      "source_size": [
+        512,
+        512
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_perk_nodes_norse.png",
+      "source_sha256": "20d5bb25a574ba5ca86379087db7292fcb6eb1608028b74792318ded29da5341",
+      "sha256": "9dfe8d9863242907161e7a9d93d325b372de1608037c641c3a17252e26d86239"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_raster_equipment_source.png",
+      "source_size": [
+        2047,
+        482
+      ],
+      "export_size": [
+        2048,
+        482
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "1e2ca16a10977de205b0b1c19cd259dabfc1e5f6c2756c7ab371f3bd18688828"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_raster_main_source.png",
+      "source_size": [
+        1420,
+        921
+      ],
+      "export_size": [
+        2048,
+        1328
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "4662d5a18d18a4001f2576b54fd1ba2e6ed2b63176f99865abfa4ab090cff816"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_perk_magic_v031.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_perk_magic_v031.png",
+      "source_sha256": "48791ec00c0f746b4a70941ac86e3947e13262ebfc205380734f428517fa47cd",
+      "sha256": "a07af7c56d5587191cb0deb1f170229173b3e91bcd5b69520fb080173187fd98"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_potion_consume_spark.png",
+      "source_size": [
+        29,
+        28
+      ],
+      "export_size": [
+        2048,
+        1977
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_potion_consume_spark.png",
+      "source_sha256": "59570b0568f0fd776fcb4b6ede18bd594de76bcef37722251189d604ecd8707a",
+      "sha256": "a981aec1da0a332ebc42f5552fa3d2822f34d23422b172f4b09c0ad8510b2046"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_raster_slot_source.png",
+      "source_size": [
+        96,
+        96
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "c05b9ada79e2764f0f74e92a5ae6dba6e54d5a162900af95db15b1b065cd3cbf"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_raster_portrait_source.png",
+      "source_size": [
+        937,
+        1283
+      ],
+      "export_size": [
+        1496,
+        2048
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "b6bfb918148ca0f00163774880ba9c9fb30054f38aaa5d1456569b68a36ab757"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_socket_vignette.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_socket_vignette.png",
+      "source_sha256": "1900d1966b136fcfecee7c0a48763f4054a92a31c23e07f8a6a6562f2f3c4610",
+      "sha256": "81db3bc7ed9078df2446e7e9382ac0b85ffb5ec4998984cca2aefb931e1139d2"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_skill_glyphs_norse.png",
+      "source_size": [
+        768,
+        512
+      ],
+      "export_size": [
+        2048,
+        1365
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_skill_glyphs_norse.png",
+      "source_sha256": "067e314e95c4897033f36536a0e9e69c74384916ffcc17545b197208daaa5683",
+      "sha256": "524bcbafa6bd2edc98f99e2175d3cefa67614ab4243702871ee0ad8bb01e7399"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_stats_equipment_joint.png",
+      "source_size": [
+        326,
+        36
+      ],
+      "export_size": [
+        2048,
+        226
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "11043ab467d74db759303093cd2415dccd5ef8a9ecd650ec6b7558a606590023"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_skill_glyphs_v031.png",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "export_size": [
+        2048,
+        1365
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_skill_glyphs_v031.png",
+      "source_sha256": "8871d69688259c525a856b14e19669ae62ae98c5eca7266a301b247edc67fd29",
+      "sha256": "96dbd5856c17911cc766a0c2c3f7b6aa215d1a2939b199d1d4616cf21ab17aeb"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_sort_restore_v024.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_sort_restore_v024.png",
+      "source_sha256": "0524e9a6f323a6dd030a03d78f28e5dd3cc9dcd2b496eef1d02ebd549bd3e078",
+      "sha256": "bcae151031299ee1144a3c2f38822f1ae6cfb8831f13516333ed04620e79c653"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_mount_v025.png",
+      "source_size": [
+        510,
+        102
+      ],
+      "export_size": [
+        2048,
+        410
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "250609bfcc2c4d412fec3033b00613aa64721a6836c3a3457e01cd7530a3bb00"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_sort_button_v025.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/inventory/ouroboros_sort_button_v025.png",
+      "source_sha256": "db4ddf3d59c1e934849d7c2f8334d4bd9108ea6d2aad773bd2d4eed6a1d71d08",
+      "sha256": "ceeff8c1faffe30c9d440c658056cf8b3d4dc94d2ce571896487a3980e1da62e"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_rim.png",
+      "source_size": [
+        440,
+        64
+      ],
+      "export_size": [
+        2048,
+        298
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "cd8f671aa0be4889b992abbccfba047ef33c2574bbcfaa3acfb9cec0877c94b6"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_plate_v024.png",
+      "source_size": [
+        800,
+        200
+      ],
+      "export_size": [
+        2048,
+        512
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "977ed3fe25252ae0bcb5577449a5471ef5148c60592f704335b0653578a6cd2d"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_bolt_v024.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "45abad467d68618ab384d6c118dd0452378511e672974016930fdcd1612f050c"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_vine_rail.png",
+      "source_size": [
+        580,
+        109
+      ],
+      "export_size": [
+        2048,
+        385
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "3fa58d614b1bc05add1cb81244ed9cf353471882cb1e769ba4c7da524b931a12"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_strip.png",
+      "source_size": [
+        320,
+        20
+      ],
+      "export_size": [
+        2048,
+        128
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "a42acd1e70fc83c4584e23e26070931f4e293ab1b3f425ac59c2c81b8d4862a8"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_title_medallion_v030.png",
+      "source_size": [
+        768,
+        768
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "07759bc8d0dd9ad11a2ff2eab05e1d48a07e27c2e680020804427722f531310b"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_xp_frame_source.png",
+      "source_size": [
+        2008,
+        124
+      ],
+      "export_size": [
+        2048,
+        126
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "ad30c7ae5e1c7a47d4fce736086aeef817a5236e29110d89eee7b0d2d84973f1"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_face_v023.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "27fe467dadc5287add0e2e909ae361339ccfdccfda3a6948659f69cab91be737"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_face.png",
+      "source_size": [
+        1024,
+        1024
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "housing-master-assembly",
+      "source": "authoring/material-source/housing-menu-atlas-fix33.png",
+      "source_sha256": "a5ec337ef1bfe55bfa53f313852c0a02e0abbc44ea9d25d107baebd4d6cb1f58",
+      "sha256": "27fe467dadc5287add0e2e909ae361339ccfdccfda3a6948659f69cab91be737"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/avatar.png",
+      "source_size": [
+        1086,
+        1448
+      ],
+      "export_size": [
+        1536,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/avatar.png",
+      "source_sha256": "93bd99c4943d698a8d3ebbbd6fa5a4cc1a623606e33eec9e7da198f93e0f6b2a",
+      "sha256": "0df4310d45ad4920c395bfbab42cc5301527b510381642c766ddb104748e529b"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/clock-day.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/clock-day.png",
+      "source_sha256": "64fac40874276cd3c65976879b0ab0c90dec9079b38da068763e575770a3a5f3",
+      "sha256": "112d8d1e12cab233ddeda2b6d333116abf846cdeb43a77132f529415727c1e53"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-bars-frame-v31.png",
+      "source_size": [
+        2080,
+        1140
+      ],
+      "export_size": [
+        2048,
+        1122
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-bars-frame-v31.png",
+      "source_sha256": "938963309219f90fa170b347825255ecfaa5d8bb0e724f751ae2e55f8bb7f87c",
+      "sha256": "b8f998159d7f5fc2e665b86850839d53c2bbd1a6c3e3064e2350a6ef42fd6d9b"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/compass-ring.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/compass-ring.png",
+      "source_sha256": "439982f8539c2b9cc7cb3a098dff6d74dcc476419517adf5d0f1fc1a7202f044",
+      "sha256": "d63ba71e519b0908901cd1fab4292734fb5581d6972494e7e53233516e8b8373"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/clock-night.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/clock-night.png",
+      "source_sha256": "3499166866877932dadc2c51bc4d42e9c2aa14ef302d23146f3ffc35ee41bf9b",
+      "sha256": "35e95d98e979143040c6ad3d95826384481799f4c514d4342d66b8e39f87d29f"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-character-dragon-v21.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-character-dragon-v21.png",
+      "source_sha256": "ac9493ee2be3df78a262f7276a108266c32989a6039d665dea1ffb3c64bbfd31",
+      "sha256": "b774d81514ac591510d038af58a7fa83a8ec2ac4d8104fa24446b40943a84996"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-character-dragon.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-character-dragon.png",
+      "source_sha256": "91881e690aa70e30ff693e74c165bff2b2fb7e7b36cf5b6ab9e2dc51bad7cbe0",
+      "sha256": "3159c6ad3d1472123a4f3575142d8b4bb0992c622f0d14d6989487dc23ed7922"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-blood-depth-v20.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-blood-depth-v20.png",
+      "source_sha256": "41fea8138bf8957f0e1c832c2d6dc6674965b19ec1ec84574a2fe9fa45d788f1",
+      "sha256": "034ec4211c0a98737e8f346b7c502e19258d2173fdd88e8b3c7b6b85cf848296"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-aged-metal-v20.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-aged-metal-v20.png",
+      "source_sha256": "5f94bc4d691d51da4377df2d2f47fd09055542a8b09bc28bfcf46df17e9fb98c",
+      "sha256": "a5007ec7050a84b8e967d466f43a04088c4805e92657b4f030cb40b18caba91f"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-character-kawa.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-character-kawa.png",
+      "source_sha256": "cae2ad6061e2d5f9b98334daf1a336dd61f82ae1e16392a5feddbc1763957779",
+      "sha256": "402d44244043fa66957daf7e49f09377ebe43e0a0ab1216508ee0480fd43bc35"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-character-kawa-v21.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-character-kawa-v21.png",
+      "source_sha256": "62ac4d5f5c274136ef7b54b34225a71bccb10d819d6c9f761d322e6b1d03151c",
+      "sha256": "d55aa3f1527172827ce1652be7c7539fbb2029f3923d544360abf323eaed4a57"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-character-paladin-v21.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-character-paladin-v21.png",
+      "source_sha256": "4268c82d363a84ee2b6c1d4c8641f34b705c7cfa78da06931928d8f66fb666d4",
+      "sha256": "221ecd60dba417ad252c95d5b2ad538daf51a91dd04c7bb630f393420c1e2e68"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-character-paladin.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-character-paladin.png",
+      "source_sha256": "b99ef3a379f50c7e5f05b462bdb06718b93b03f58bd9522cfee14182bb54e06e",
+      "sha256": "cacfbaa607f2f9b2296244421dd49d42772c55d12f518c92b89b7c8079db4dfb"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-energy-blue-v31.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-energy-blue-v31.png",
+      "source_sha256": "de89cf2d0466fb1587b6500f54338756e9dc3832a7c5648d27a879d8d7066ce8",
+      "sha256": "cfcc748d4b8d3a22a25b3310561dc642ab75dddcc420e74af293761694cb323d"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-flask-health-v20.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-flask-health-v20.png",
+      "source_sha256": "725967fe05654a97ed68cd0570620f4389d228361bf0b0f5e46b620951a5280a",
+      "sha256": "9d162563d4abd0095884d1ec16de990b26b680bbe14a33e59c75a1ae6965fd87"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-flask-magicka-v20.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-flask-magicka-v20.png",
+      "source_sha256": "e46a6fa732dcebede59742eec12a08e07cb3ed26551c44374df66f4632088d22",
+      "sha256": "51f7b3591f28b7978809aa068a28bda20bb72a8da0e721bf9996d79c142fd1c8"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-energy-green-v31.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-energy-green-v31.png",
+      "source_sha256": "a22841d247ca8340bdc32c8a121f69be08d4f5bdf48b36b5dadaac0bc39d18b0",
+      "sha256": "a7d547bcccdc3d20c7be01ce30363c3ee0f6a61d78b7a71bc31f6787ed758c83"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-energy-liquid-v20.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-energy-liquid-v20.png",
+      "source_sha256": "235d411b2a06003d0103a73ae7b2ac17607c5ab35f778bccf54a562eb9b0a435",
+      "sha256": "52e423e6970b41467a1e9d8dedc3b998b6305a0c0aa6c23e46913b51bba64091"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-frame.png",
+      "source_size": [
+        1774,
+        887
+      ],
+      "export_size": [
+        2048,
+        1024
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-frame.png",
+      "source_sha256": "69bb2058ae60e094870f33b855187c122cbde2978d13676533f4c5e0383b3247",
+      "sha256": "66694d9cc251214140a9c5e25f8ee588d8d295fdd6326471d2e42817bf7bd6ff"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-journal-bars-v31.png",
+      "source_size": [
+        2640,
+        1360
+      ],
+      "export_size": [
+        2048,
+        1055
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-journal-bars-v31.png",
+      "source_sha256": "b1e653b86770d20ca8273edaa575bb45eedac2a46e1774096d4dfa228c385445",
+      "sha256": "e63e63646dc722e8c1c5909714a80789ca2bed913905b8aed7893445982cfe37"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-journal-orb-v31.png",
+      "source_size": [
+        2640,
+        1360
+      ],
+      "export_size": [
+        2048,
+        1055
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-journal-orb-v31.png",
+      "source_sha256": "f24d946dd5ed36e370daee4949ae8d1b0fbcabdcca3e3c688f03cfb5f66ae4ca",
+      "sha256": "a0a9ce47b81ddf416fecd2cbf24a734397bb2dccea25ae220abf98d7910889e0"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-orb-fittings-v31.png",
+      "source_size": [
+        1560,
+        1280
+      ],
+      "export_size": [
+        2048,
+        1680
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-orb-fittings-v31.png",
+      "source_sha256": "19b2a3924881bf4e11870fbf49693c23c92c992eb8064c1a7d256163ae3ab0e8",
+      "sha256": "7a500a8dd7a17a848ce8dcab0cd13a9218fb37c8277f069cbb6617514493fe95"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-orb-cage-v20.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-orb-cage-v20.png",
+      "source_sha256": "7afd6b48167af31b83abaa1538ff6ed1dc05c157db7dc840e44dd48210ec1488",
+      "sha256": "203fe92bd7922f1bdbc605d1fcec346bd572b3d615025a963afaec9cfa11b72a"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-flask-stamina-v20.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-flask-stamina-v20.png",
+      "source_sha256": "c3c1b4d4c64508a55775e3340f539b4dcd63aeca450e0ad86baaa6cbeaeddb7e",
+      "sha256": "a8971c64b3c4c32365fad50beb81ebe0fd3b1dca16160e28309b9902c32543ae"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-orb-metal-v31.png",
+      "source_size": [
+        1560,
+        1280
+      ],
+      "export_size": [
+        2048,
+        1680
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-orb-metal-v31.png",
+      "source_sha256": "a454b2e725371b913189873bcc605574dd7f530986c492270ad655a5def56548",
+      "sha256": "a73a8ac2e7c889c5a7bb6d8fc7334977a12b10722cffbf1926a5daa8b32b8dda"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-orb-glass-v20.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-orb-glass-v20.png",
+      "source_sha256": "962bfa6a23155caac46dd17941c6ff70ab103d76177c7c2f89dfb40d3790aaf8",
+      "sha256": "fd2c8f2e5a47a2b833b8ec493a1631155940ed1874bad71150d670edb954ed0a"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-orb-rim-v22.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-orb-rim-v22.png",
+      "source_sha256": "ee9afba3191cd8e4614a5b788d2a2e099f9bfc01bda559d41355d31dc38bbdb0",
+      "sha256": "273a7c322de0f58d7f9cedc6262e1cb0636e0b0981d07840ddd9fcf4a2cf16d5"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-leaf-v22.png",
+      "source_size": [
+        745,
+        400
+      ],
+      "export_size": [
+        2048,
+        1100
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-ouroboros-leaf-v22.png",
+      "source_sha256": "a85d853c7a61f1917030d2863800260bd2ec9bc10f85acc16a778022b0dc9822",
+      "sha256": "288efe63634d14394704503d49d0062c9370777c3b3cfc202575a0ec3ddf92bb"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-vine-rail-v22.png",
+      "source_size": [
+        580,
+        109
+      ],
+      "export_size": [
+        2048,
+        385
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-ouroboros-vine-rail-v22.png",
+      "source_sha256": "6ad88dcc4304c78d349e9ac9a5299a533f75347be9774d331f63cdcbb6c4fc95",
+      "sha256": "69e6a8f198c085bd1a8bd742cad07f1bc25152c7de1cc13092c8615bdc8bd5d2"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-potion-rack-v20.png",
+      "source_size": [
+        2007,
+        784
+      ],
+      "export_size": [
+        2048,
+        800
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-potion-rack-v20.png",
+      "source_sha256": "9552568ca15c2a5a8aee48feeedc3c1c6be27334c717da1d0b7e4f1906f35f7d",
+      "sha256": "7a758f2dc418ad5727fda53e4703db6a2f1251523d94a96c904bfbb711807d45"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-potion-shrine-v22.png",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "export_size": [
+        2048,
+        1365
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-potion-shrine-v22.png",
+      "source_sha256": "7620897c0cba250e2f8c94c8ea605f93156fd01240bca796cadec2a61353c690",
+      "sha256": "ca0e6619a8bec9bfbb809526a2e6cdbce18406a62b4056f023d0a0f629b5d201"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-dragon-v23.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-statue-bars-dragon-v23.png",
+      "source_sha256": "f279dfb434a6745bf5b4006842ea76eb3b8b22fb1d9671c77e0bb37287d3d161",
+      "sha256": "06d3b03e07041939234ae6ea2ad670f23f71ec777ea723baaba5c86a5d32acda"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-dragon-v25.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-statue-bars-dragon-v25.png",
+      "source_sha256": "58fd62b0f752d05e3a2b39003306259b8d64386f23240ceffa17ffded386e9e6",
+      "sha256": "12a5addc19f3fb2b100ec0dac990064825ffdbf5e2dce6215d3eac39465371a2"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-kawa-v23.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-statue-bars-kawa-v23.png",
+      "source_sha256": "eec14d4a7cd0fdc6b7c8521dcf6bfc92ee22fbb5330a963896893ba3eb227a1d",
+      "sha256": "ee20e2a9b27498651730b122e9f53eb5b416119bc93e3071ae15fc7792f1781b"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-kawa-v25.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-statue-bars-kawa-v25.png",
+      "source_sha256": "112e9b88895763bca09028f2770828bd2ed71a9c2388e5965812e3462195b3d9",
+      "sha256": "5f01ec18fd2e6c91a86d9ff06f13803b48e3ee19102f2ecd742c58638078ddd8"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-paladin-v23.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-statue-bars-paladin-v23.png",
+      "source_sha256": "e25d232101a664bc8310b5d602f342c1a865c22b4b2ff086ff5f5d4f43953ff4",
+      "sha256": "862f6a51b9e6e815a599d6425a731ad1a4b41c6c5b6a7e82c54f25a1426e4061"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-paladin-v25.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-statue-bars-paladin-v25.png",
+      "source_sha256": "2bb4e73eb33164f409b16bdf3a8c54bac9e609d2bef68d852b588acb8d12acd0",
+      "sha256": "aac885b542a34b47d9fcb9674d0a94ad6b4101974124494352d315287b5653ce"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-compat-v31.png",
+      "source_size": [
+        1328,
+        1568
+      ],
+      "export_size": [
+        1735,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-statue-orb-dragon-compat-v31.png",
+      "source_sha256": "92af8157c4f2ff6883eedd0d2b90754ec8d84307f91985c513e5f2c6bf18ee2d",
+      "sha256": "5e78e280e631163528a2a2658763bc47c27e806602241314fa441a5d9875407d"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-corbel-v22.png",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "export_size": [
+        2048,
+        1365
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-statue-corbel-v22.png",
+      "source_sha256": "bea7baf908f78642e97ce20d3d3df7a821e13ebd8265002d37af6c7d7d29a8ff",
+      "sha256": "9bfc7d1a497b04334b0a8c5fbd888e0c00deeec11cbd3b88d0af1cbab0e04d5a"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-v23.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-statue-orb-dragon-v23.png",
+      "source_sha256": "ea749ebfa752fd8bc2bb9044060025c0f102ca3fb4e5a80f7402979174b775be",
+      "sha256": "73708572e1736f0ae0b37acd3d0796084621e53aee9c507fe27a580f248084d1"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-v25.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-statue-orb-dragon-v25.png",
+      "source_sha256": "4fed994f2cedb341bab9c0df010534f103b3dfe87bdda4b83a1400b53fab465e",
+      "sha256": "73bff7713594d299403d747fce79203684fd99b403c538ad6d7e9d5a88a65c25"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-compat-v31.png",
+      "source_size": [
+        1328,
+        1568
+      ],
+      "export_size": [
+        1735,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-statue-orb-kawa-compat-v31.png",
+      "source_sha256": "bc3b47874fce4ce405141abe5a0b5bc53e90fd26b4abe9b54be736673b53f345",
+      "sha256": "1d3e67651512593bf6e7531d813d2be56aa20f2102a5c90662c0ca557e139fa1"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-v23.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-statue-orb-kawa-v23.png",
+      "source_sha256": "3dba118b86f38f1f5687ed64e6b3eb6664e2fa436480ba6f14ea0c985bc0ec1e",
+      "sha256": "7d61ad2d4670b43832109443ca6814135adc989bec507e775cb53eb3ac15ad10"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-v25.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-statue-orb-kawa-v25.png",
+      "source_sha256": "976b17130fde36a8f0f4b36b0deb9f5e20e4e97fe7759c6f5ab081f109623122",
+      "sha256": "fa123c8f1d3c3b2bef70cbb3e41660b050adbc5cfc68222ef90af74c62ec95ee"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-compat-v31.png",
+      "source_size": [
+        1328,
+        1568
+      ],
+      "export_size": [
+        1735,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-statue-orb-paladin-compat-v31.png",
+      "source_sha256": "4cc09c47737fba95c391c0ddffe5e18404d669aa37d1342faadf45811c4b147b",
+      "sha256": "c305a5bc81cd2384749de36971d132c6f0c78c688fa418a18086dea50f9172a8"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-v23.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-statue-orb-paladin-v23.png",
+      "source_sha256": "d8f9c9f2e25c812bf501023cd82affdda34653b9811bf439fac962c77581b593",
+      "sha256": "360074bb280345e3f797f25ac64c2766d403cbcc1faa2ab6ba7fab3e04eed113"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-v25.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/hud-statue-orb-paladin-v25.png",
+      "source_sha256": "76e3da934586c14e3e5da56902c6ea43939547f9dcb2d29c0baf4a9188d924a0",
+      "sha256": "d60e126c07774b96af652b59b10a26484b3dafbb3076480681b300209b2f85f4"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/potion-health.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/potion-health.png",
+      "source_sha256": "c36782f2983899cb551d3a451bee75bda6a73de98a561ed1260a8fa388645153",
+      "sha256": "ca6cfe5cd951894c73ba885c82304f7427ce407466909e4862c9f356729c8863"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/potion-magicka.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/potion-magicka.png",
+      "source_sha256": "32c72c381479bce7822a0feed9251b2aa1244b0a8c7eca641761b7b7b243f209",
+      "sha256": "c973aa65296d4ad583eb4220be27c1c17e5357251a34b686b44a321c55df3d0c"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/potion-stamina.png",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "export_size": [
+        1365,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/potion-stamina.png",
+      "source_sha256": "92c9075078b236fd9c3cee4988e8c580f5a0ce98b14d436486497128fcb24825",
+      "sha256": "5ab97b89d2701133be5a8a338564f06c61ed7b277408200d83b1522cef0a4660"
+    },
+    {
+      "path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/potion-socket.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "export_size": [
+        2048,
+        2048
+      ],
+      "mode": "design-preserving-resample",
+      "source": "authoring/material-source/hud/potion-socket.png",
+      "source_sha256": "c69788a4d8ea189acbd149d5fb688fae905a48fee9175ebd74823149009d6ec3",
+      "sha256": "c5c7d4d798a693bc6de3cc0c1620b456f08cde7934d2933fdeedda9b782a859e"
+    }
+  ],
+  "silver_asset_files": [
+    "Interface/Ouroboros/dialogue_choices.swf",
+    "Interface/Ouroboros/dialogue_exit.swf",
+    "Interface/Ouroboros/dialogue_selection.swf",
+    "Interface/Ouroboros/engraved_backpack.swf",
+    "Interface/Ouroboros/engraved_continue.swf",
+    "Interface/Ouroboros/engraved_effects.swf",
+    "Interface/Ouroboros/engraved_general_stats.swf",
+    "Interface/Ouroboros/engraved_journal.swf",
+    "Interface/Ouroboros/engraved_load.swf",
+    "Interface/Ouroboros/engraved_new_game.swf",
+    "Interface/Ouroboros/engraved_quit.swf",
+    "Interface/Ouroboros/engraved_skills.swf",
+    "Interface/Ouroboros/engraved_spells.swf",
+    "Interface/Ouroboros/engraved_system.swf",
+    "Interface/Ouroboros/journal_frame.swf",
+    "Interface/Ouroboros/journal_panel.swf",
+    "Interface/Ouroboros/journal_surface.swf",
+    "Interface/Ouroboros/journal_well.swf",
+    "Interface/Ouroboros/message_panel.swf",
+    "Interface/Ouroboros/meter.swf",
+    "Interface/Ouroboros/ornate_rail_centre.swf",
+    "Interface/Ouroboros/ornate_rail_h.swf",
+    "Interface/Ouroboros/ornate_rail_tile.swf",
+    "Interface/Ouroboros/ornate_rail_v.swf",
+    "Interface/Ouroboros/prompt_plate.swf",
+    "Interface/Ouroboros/quest_emblems.swf",
+    "Interface/Ouroboros/ouroboros_theme.swf",
+    "Interface/Ouroboros/scroll_thumb.swf",
+    "Interface/Ouroboros/selection_plate.swf",
+    "Interface/loadingmenu.swf",
+    "Interface/startmenu.swf",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_carved_brown.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_equipment_knot_dial.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_equipment_rune_brown.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_frame_small_ice.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_grape_leaf_centre.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_arch.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_cap_bottom_v035.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_cap_top_v035.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_finial_v035.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_frame.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_rail_v035.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_side_v035.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_surface_v035.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_lock_x_v035.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_menu_carved_v030.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_menu_frame_v26.svg",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_quest_metal_v035.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_raster_equipment_source.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_vine_rail.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_worn_metal_face.png",
+    "PrismaUI/views/OuroborosDialogue/dialogue.css",
+    "PrismaUI/views/OuroborosHUD/assets/hud-aged-metal-v20.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-bars-frame-v31.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-journal-bars-v31.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-journal-orb-v31.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-orb-cage-v20.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-orb-fittings-v31.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-orb-metal-v31.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-orb-rim-v22.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-potion-rack-v20.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-potion-shrine-v22.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-leaf-v22.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-vine-rail-v22.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-dragon-v23.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-dragon-v25.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-kawa-v23.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-kawa-v25.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-paladin-v23.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-paladin-v25.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-corbel-v22.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-compat-v31.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-v23.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-v25.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-compat-v31.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-v23.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-v25.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-compat-v31.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-v23.png",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-v25.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_carved_brown.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_compass_dial_frame.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_continue_idle_approved.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_continue_pressed_approved.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_equipment_knot_dial.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_equipment_rune_brown.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_frame_main_ice.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_frame_small_ice.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_centre.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_clasp.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_grid_metal_strip.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_housing_arch.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_housing_cap_bottom_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_housing_cap_top_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_housing_finial_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_housing_frame.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_housing_rail_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_housing_side_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_housing_surface_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_backpack_glow_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_backpack_hover_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_backpack_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_continue_glow_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_continue_hover_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_continue_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_effects_glow_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_effects_hover_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_effects_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_general_stats_glow_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_general_stats_hover_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_general_stats_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_journal_glow_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_journal_hover_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_journal_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_load_glow_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_load_hover_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_load_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_new_game_glow_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_new_game_hover_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_new_game_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_quit_glow_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_quit_hover_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_quit_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_skills_glow_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_skills_hover_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_skills_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_spells_glow_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_spells_hover_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_spells_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_system_glow_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_system_hover_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_system_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_lock_x_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_lore_frame_v024.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_main_button_continue_pc.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_main_button_load_pc.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_main_button_new_game_pc.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_main_button_quit_pc.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_menu_carved_v030.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_menu_logo_approved.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_menu_logo_pc_reflow.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_norse_journal_approved.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_norse_stats_approved.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_panel_joint_bracket.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_progress_frame_v033.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_quest_metal_v035.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_raster_bar_source.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_raster_equipment_source.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_raster_main_source.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_raster_portrait_source.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_raster_slot_source.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_stats_equipment_joint.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_tab_bolt_v024.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_tab_face_v023.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_tab_mount_v025.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_tab_plate_v024.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_tab_rim.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_title_medallion_v030.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_vine_rail.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_face.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_strip.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_xp_frame_source.png",
+    "Interface/Ouroboros/scroll_track.swf",
+    "Interface/Ouroboros/scroll_up.swf",
+    "Interface/Ouroboros/scroll_down.swf",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_track_v036.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_up_v036.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_thumb_v036.png",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_down_v036.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_scroll_track_v036.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_scroll_up_v036.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_scroll_thumb_v036.png",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_scroll_down_v036.png",
+    "Interface/Ouroboros/quest_tracked_knot.swf",
+    "Interface/Ouroboros/quest_tracker_heading.swf",
+    "Interface/InfinityUI/HUDMenu/HUDMovieBaseInstance/QuestItemList.swf"
+  ],
+  "silver_asset_hashes": {
+    "Interface/Ouroboros/dialogue_choices.swf": "c5052a6345286f3b40ddda686d1ff70d3c7712a29001ce3559f73350991a83fe",
+    "Interface/Ouroboros/dialogue_exit.swf": "0b1ae967e74bdc3e839dc18385edc2a585ab7d8442777af1cce510d11aa6809f",
+    "Interface/Ouroboros/dialogue_selection.swf": "e82c2ef37bf66385082d2b80953e84e6a38dab479171f3cf480d00cdf34d4ee0",
+    "Interface/Ouroboros/engraved_backpack.swf": "f4f294529a5631dc6a476f1a1334cfaf08f478469b5fd87f80c35d3bc223b4fd",
+    "Interface/Ouroboros/engraved_continue.swf": "76bbca2213869090f9151d77efa4664cb0a8ee23caa5dd51fd073e39ff456b32",
+    "Interface/Ouroboros/engraved_effects.swf": "0e91b3903a293218b27f8f25763674e1e0bc6198a599b9c5f2632aeb57219a53",
+    "Interface/Ouroboros/engraved_general_stats.swf": "6ef43c742f5b2d52ccda806007f595eddcd4b76110dad944c5ca93f90f819e78",
+    "Interface/Ouroboros/engraved_journal.swf": "27abb39748619558e001f3c6fc64307d6c8aba80e4cc98bf0473c904263dc678",
+    "Interface/Ouroboros/engraved_load.swf": "ec6a40cb860a773ad4709824294049c0afb0580cdbb2192c1e504d0df980391a",
+    "Interface/Ouroboros/engraved_new_game.swf": "cfa03ff9993b55a1ac5c693ec479fd2dfba3cbd0dd1e025e181ef2f9d0756299",
+    "Interface/Ouroboros/engraved_quit.swf": "528c7e02f8bdd5b254ddd96c8c47790168f502f0f1e93e6965040837fc01ecd3",
+    "Interface/Ouroboros/engraved_skills.swf": "c9352eb893a2540b97e37a29213cad087cc67a5df8ce4c4def2900676b66a048",
+    "Interface/Ouroboros/engraved_spells.swf": "339440084385723efd52e9a1d525f71b1a7ca047a3d0880b7d458a885a49a60f",
+    "Interface/Ouroboros/engraved_system.swf": "b83bfb7d31d4c4a73159b9c0c1d4bff25281acc8748f9389c7e1d3a7fd37868d",
+    "Interface/Ouroboros/journal_frame.swf": "2eac07749133544ea6cd61728cd2200e4e0e9e74e2d68b7ba1d5251978b5f640",
+    "Interface/Ouroboros/journal_panel.swf": "63148b069e9f66f382bfce41f156cbc00282c452fdcd23cc26eb2b69eb480c22",
+    "Interface/Ouroboros/journal_surface.swf": "a709bd51bba2e6dfd40b23650995570f47193de9a26f53825c7e73bbf31cc372",
+    "Interface/Ouroboros/journal_well.swf": "d912eb43684429c5c36cfecfac43253ad16b838252bb0ed2540c8e27de89859d",
+    "Interface/Ouroboros/message_panel.swf": "c065d89142dde8ae4a39b034b1eb991a079b718081b1153297ed7cc72c838cc7",
+    "Interface/Ouroboros/meter.swf": "bb8275529564991494a723056eb4bbe5e60fa3c0ab36ae9a21b066f1ed7d898a",
+    "Interface/Ouroboros/ornate_rail_centre.swf": "eb4845208517931c88df78373fb44d4cf9dc0c8db0efc223a1363b4e723bdd61",
+    "Interface/Ouroboros/ornate_rail_h.swf": "153d6ea95ddd47e779b3eccdf7ee8eb125234d209dd0d5e7c867dd35bdce061a",
+    "Interface/Ouroboros/ornate_rail_tile.swf": "a06c664722cebf8ebc556e7d0cf7235fef2d8b9df7b94b4aae530ce908cee2cd",
+    "Interface/Ouroboros/ornate_rail_v.swf": "b4bc52cea8eb136b99cbdde0631301024a49e822deaf34b0381a5da8617c69ba",
+    "Interface/Ouroboros/prompt_plate.swf": "e1a3401bc41e091bb9095fe66b424900d74ff0c317fec7b976ce50ab7fd621fa",
+    "Interface/Ouroboros/quest_emblems.swf": "eee16fe1ad8e65b6ad766e3a9ab8872da2bbcc660336c2fced42a3b02ca04e96",
+    "Interface/Ouroboros/ouroboros_theme.swf": "4d09332f81a27afac02c2271501e1e4675a6e506d4ec91591e5e6c102af7b798",
+    "Interface/Ouroboros/scroll_thumb.swf": "910a8aeed83a9d8ecd75b5e5a37cb7580fbf2ce1d3135272925df12f38b857d0",
+    "Interface/Ouroboros/selection_plate.swf": "e82c2ef37bf66385082d2b80953e84e6a38dab479171f3cf480d00cdf34d4ee0",
+    "Interface/loadingmenu.swf": "0b915b23141f446f56adf9f37f864b850b58d32acb7002f0c6d9baa227f9ca47",
+    "Interface/startmenu.swf": "6aed555be512ef5aed79ac078e9dae4a292b2be3144df419a274ba87ccb4ba02",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_carved_brown.png": "5121218b468d1dfb9ae0324f5f46d8ded28ea23c78e72f6e0381457d4aed17b8",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_equipment_knot_dial.png": "478ba6cc5ee3e462a872d821e4fe360a496c756b54ee3686bc16fca4d4248b8f",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_equipment_rune_brown.png": "5121218b468d1dfb9ae0324f5f46d8ded28ea23c78e72f6e0381457d4aed17b8",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_frame_small_ice.png": "881dfd0bc4e7b92ea9015949016757ef0715e7be22a05a379be66e7329c1b90e",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_grape_leaf_centre.png": "9790ba3599c3a9769f75f3fe3ebeab076ee4b0e5921e1c6d57956f54ed342798",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_arch.png": "fb1f2c2f82790f11d557d6bde0403d36d0be45ee8ccbbe05217825046d6f632f",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_cap_bottom_v035.png": "04d50ec344b7ddbcdcb3cd0d9ff504fe1e8599c1a800cf1e8e5ced823b782e62",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_cap_top_v035.png": "956e71b7b02296e346f91bd5ccdd0101405317067c0918a6aef22e95c9eb3484",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_finial_v035.png": "9051300b2e5461a77d51a1740fb970c090a2dd679823cc909bf462760e1e80f3",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_frame.png": "2c691a9d7f67d065cb227a97d58c612375f2076ca85f0875cb9797067fd067bd",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_rail_v035.png": "9b987215510288ceb9a8bc08b8f443728c08bd1e0b9f398ad4186dd4b7c27106",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_side_v035.png": "f871aed1fbc76c232d8b6e612c0b46b78062fb965637ae67696fc480617e8abb",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_surface_v035.png": "5121218b468d1dfb9ae0324f5f46d8ded28ea23c78e72f6e0381457d4aed17b8",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_lock_x_v035.png": "e1b9f4bcb7bb1f0995c89b79565225a74223ad7869a2c271ed7bd859f6909535",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_menu_carved_v030.png": "5121218b468d1dfb9ae0324f5f46d8ded28ea23c78e72f6e0381457d4aed17b8",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_menu_frame_v26.svg": "2f8fae8b9b4c5892f4a0e7d15df55ba1f3c013d37c1f6181656aa3ebf60bec06",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_quest_metal_v035.png": "d73d4a2a80fa6ebceb1d5630ec0e396e1b46f8ffabb8d9dcb4f29b7e4910ce6e",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_raster_equipment_source.png": "8ddb340d140ccc2e27cce8eddb55fc99fe5eca0c3fb8e44b8e75b60a8be48d57",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_vine_rail.png": "9b987215510288ceb9a8bc08b8f443728c08bd1e0b9f398ad4186dd4b7c27106",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_worn_metal_face.png": "d73d4a2a80fa6ebceb1d5630ec0e396e1b46f8ffabb8d9dcb4f29b7e4910ce6e",
+    "PrismaUI/views/OuroborosDialogue/dialogue.css": "0ce2c1a61ca0cc9a4e6d4a3b9b466f4abd2444e7b98b4ba5c0f7e4c16d365040",
+    "PrismaUI/views/OuroborosHUD/assets/hud-aged-metal-v20.png": "8e00ca0d4756d66a1ad05797a838cdd913b064ff2eb8c602c1d7a2696093e99a",
+    "PrismaUI/views/OuroborosHUD/assets/hud-bars-frame-v31.png": "7f3ea83423e5551f330caeece57a7a19f5d25ff9e700aa1d3c0afdf5acbf6e46",
+    "PrismaUI/views/OuroborosHUD/assets/hud-journal-bars-v31.png": "5e3a96a6f8a7ae9adec94906e8b48258cbd652b5406dca895a09b5c14f49db99",
+    "PrismaUI/views/OuroborosHUD/assets/hud-journal-orb-v31.png": "adabd83ac59297280921333f11f1026998fd7f4de82c0ea26ce2a19507dfbaca",
+    "PrismaUI/views/OuroborosHUD/assets/hud-orb-cage-v20.png": "620b45a434da51ffa2ceb673686bb62c873713c09abb73bc22bfc05c3a4ef9bf",
+    "PrismaUI/views/OuroborosHUD/assets/hud-orb-fittings-v31.png": "2b62e5a32e8da426a0a52d5cced80f9cab5712505fc80a81d033b23d2bf7c29b",
+    "PrismaUI/views/OuroborosHUD/assets/hud-orb-metal-v31.png": "babf8262f1d1d5941f02e56591df3bd351d39caf21f287ae6b0f751dfbe017d8",
+    "PrismaUI/views/OuroborosHUD/assets/hud-orb-rim-v22.png": "503d764e525f9b5e94d0049206967639c1611ef4c9953561435f385b84b2a299",
+    "PrismaUI/views/OuroborosHUD/assets/hud-potion-rack-v20.png": "13e512104d4fc512785469dbf2180cdc762d32cb111fd608640ac46b9809bb7c",
+    "PrismaUI/views/OuroborosHUD/assets/hud-potion-shrine-v22.png": "9fafbd53ae10853e649d94708634326aecff779f5b6df48adc5d94c7a03bab4a",
+    "PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-leaf-v22.png": "54cc8e7e260376dac3903bc2b3275094f9c193826483e00f5a9fd80ccebaa8d5",
+    "PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-vine-rail-v22.png": "155cbb024a69a52eb21669440cbec25192f5b691745c05acded00962a9271058",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-dragon-v23.png": "242f27994a614e57ad9099e64fd27427d8812d0920b3f04ee6d50c0854ffc563",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-dragon-v25.png": "078176f952e8c1a9e093988b076bf46fc63e472b23d360ceea84dbfec1926195",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-kawa-v23.png": "2d25ac26468717b196c284d0d353c51e1f97997e5353a3326e7463a81de47501",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-kawa-v25.png": "54ed6f06d48c9ed4a985bd096acae7413a14f5c67ec02a1dcf0dff7c3b9e4453",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-paladin-v23.png": "2638d970c08c1cf0bbc0c242ed9cfc0f105ea4762224420069fc279fd6c5497f",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-paladin-v25.png": "85cd7447f431cfb38d7b563eafec082b5b46aab195648910cbf2a0e79c14cd26",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-corbel-v22.png": "4bc4dd95f28108ca2168e1be94dd1e9492da1ab3d4f23afc3cb77bef5228d8b7",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-compat-v31.png": "9ae5ee7a59af524476d7be706599c12f354c5b3ab72a5bc944df499ae31e21ae",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-v23.png": "a21e8c5164bc4d3624942a6812ee02897873eb1dc9b1a35eafbd070fc38f66af",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-v25.png": "615ef4b1f84291b1a5b252a5fe56af69f4aaa9f94c5900e615f2078da0ff5e3c",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-compat-v31.png": "50b00d3e2ff2f75dff7421515ec03a0933a86a1facef13ee77c96e692d6284fe",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-v23.png": "b413432ea74d0e00b4ffb784e23b804d98ee2a38c781b5f75df9062c5766ea62",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-v25.png": "baeff8bacdba23f0849207486a2689ab7b1934c719b8effce0dac63122336f27",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-compat-v31.png": "1faddca686f922b1ccccb4053b7c74acf575d54a0cf8ceb728f330b2060c59c5",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-v23.png": "513e16686661854ff8410355c990ae7d33a1298277d6f018d2719b8dcd4fc41e",
+    "PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-v25.png": "85f25903086d8a88e632e3adae3a6ac6ea9714b61307dbfe53449b69cc845a30",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_carved_brown.png": "5121218b468d1dfb9ae0324f5f46d8ded28ea23c78e72f6e0381457d4aed17b8",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_compass_dial_frame.png": "b06ab8b4ae171629969253addf297ad29267b1cba4d0562f979233282af5889d",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_continue_idle_approved.png": "9ac35da2a13e5c3df3caf77db55bb00177b68acc6e6b6aca742c22edfd23d8f7",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_continue_pressed_approved.png": "4eeb2fd21b032554382c557f8fd3729588d6ee46e39dedbe8536d5cb7d5ab215",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_equipment_knot_dial.png": "478ba6cc5ee3e462a872d821e4fe360a496c756b54ee3686bc16fca4d4248b8f",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_equipment_rune_brown.png": "5121218b468d1dfb9ae0324f5f46d8ded28ea23c78e72f6e0381457d4aed17b8",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_frame_main_ice.png": "26c02580b933d56a1b75c99d10400ac2148603a796c45a40b9cfe7a87b5e93e0",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_frame_small_ice.png": "881dfd0bc4e7b92ea9015949016757ef0715e7be22a05a379be66e7329c1b90e",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_centre.png": "9790ba3599c3a9769f75f3fe3ebeab076ee4b0e5921e1c6d57956f54ed342798",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_clasp.png": "78ece28c136c0cb8be81499f158b74ba50801c029e7beb1d8ce195ba60264761",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_grid_metal_strip.png": "b3f18dbf1f208eb790903f85ec2607c63ea566fbb797404c5529dc5838503a9f",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_housing_arch.png": "fb1f2c2f82790f11d557d6bde0403d36d0be45ee8ccbbe05217825046d6f632f",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_housing_cap_bottom_v035.png": "04d50ec344b7ddbcdcb3cd0d9ff504fe1e8599c1a800cf1e8e5ced823b782e62",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_housing_cap_top_v035.png": "956e71b7b02296e346f91bd5ccdd0101405317067c0918a6aef22e95c9eb3484",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_housing_finial_v035.png": "9051300b2e5461a77d51a1740fb970c090a2dd679823cc909bf462760e1e80f3",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_housing_frame.png": "2c691a9d7f67d065cb227a97d58c612375f2076ca85f0875cb9797067fd067bd",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_housing_rail_v035.png": "9b987215510288ceb9a8bc08b8f443728c08bd1e0b9f398ad4186dd4b7c27106",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_housing_side_v035.png": "f871aed1fbc76c232d8b6e612c0b46b78062fb965637ae67696fc480617e8abb",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_housing_surface_v035.png": "5121218b468d1dfb9ae0324f5f46d8ded28ea23c78e72f6e0381457d4aed17b8",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_backpack_glow_v035.png": "827539516b54b1bfdbd9dfb9a0b4ad583dce3e81d9806f15e207cd4bc3e8ee1a",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_backpack_hover_v035.png": "a08c6af1ef4496f31f8a96473d9c1ab389b340d5d4d5ea4575c2c70099230e2e",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_backpack_v035.png": "319ac640861fa46545312718b4bf4263e57704bc65757ce11a96bab567b8010f",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_continue_glow_v035.png": "af3e97d956d85b7809d89bbe1c63dd98aa99f0d8c74a8ecd6bb1fbbabc2fc28c",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_continue_hover_v035.png": "5ba84c10987402eba97da7b3908963454f03dad84ecbcd0d697d5bb8e148a6c9",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_continue_v035.png": "2d1886d217688dc26ae1022585c100a8f6bef2b29c01b2e02be5e8397529b488",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_effects_glow_v035.png": "353bce715202e78666590c266da0ea40926275522a8ecebabe32e120b99d89ae",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_effects_hover_v035.png": "b792955b6495efddf718e14ebee590455a36674713da40f9a7a941c05aea78d0",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_effects_v035.png": "362663773249dcb008ca3bb636c74de1419f6214c95bab96a6c3a83bfddfc9e4",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_general_stats_glow_v035.png": "1dfec6175d2e25664db5f5558b2dea069ddf89ab782334b1739eb987bd41c28e",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_general_stats_hover_v035.png": "d162e9f855e99e7553339f72146ed68c6c0bee488668a81f6281bf46fa8deca0",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_general_stats_v035.png": "7b0b7ba54cf4ad9365f2b39494a8a28d378253db83c2ed271fa21639cbcb1b45",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_journal_glow_v035.png": "dac4d70b206c3769cebb8acd6638d2ad9f9f1ea46ae07c27be26d260f90484fb",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_journal_hover_v035.png": "a40aab3e20a84454aebf714a1bd8b3e25c0bf203c03fcabf2a6ef6f36f024e4b",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_journal_v035.png": "af694563ccbd2d4e46753e11c3c4ee9182556c8580bd2ada781cf87316473684",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_load_glow_v035.png": "cf1c2ae8583b96942ed80a63631dd2e5a4d48f6eb22a27cad1d85d3229b4899c",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_load_hover_v035.png": "cf1bdcd9dc290eadff13e08480ccdf79737f0e5f360a2bf58793d0e5b6ae2c6b",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_load_v035.png": "caa4941e78d5f81780a83261945f6cde5775ce086e43a3b1bf2d1b0c99011051",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_new_game_glow_v035.png": "40d9a45b86dc763bee930429a46a678f1d715c98ba698a2dfe6f3f5b10b4427c",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_new_game_hover_v035.png": "af3b278b9ae93a82868d01ea377cafead475f36794dba964a0f678664e89d835",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_new_game_v035.png": "f1ed3cae1520ded416e1b259b3a1b581dd26c27b13271c737d8e00e6fa78fe36",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_quit_glow_v035.png": "fdd3d0b1c5eee26f376b1a008b62d9ddfd0eea09438cc5f82fee02afb4f0f329",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_quit_hover_v035.png": "fda7b8bb7dda0b98d194ce66b94ed7da2e65f8ef492d77cb118b4e7c8bc8c1b9",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_quit_v035.png": "fa3716ba394aa3d0b6ddc00e4da30531a159747932ae6f3375d2e84cc36b7276",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_skills_glow_v035.png": "7ef0d9b5a50067e9571955c057b43fa325244c931ef0de2f9565871373501009",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_skills_hover_v035.png": "3cdfe5a4fa7eb744e753cdbe17041865f1c6334700f09011ea312de5d614f11a",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_skills_v035.png": "f12f5dba2302721483022595327bf4a6f612b7aae83b455cd975126c84da0752",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_spells_glow_v035.png": "22c79a64f35963d617647297165dd322cc1b777f0af3906716293a755eb31695",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_spells_hover_v035.png": "3539f4bfbf83b581ea27b3a516659787718d68fa8ea149be6ea0946299167fbb",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_spells_v035.png": "da9084457de93ba451bd046c80c8627ddc7ab81ba5b04314684a37308ca2c1de",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_system_glow_v035.png": "a54659a39eafc67c0491c496ed3187591db41348c9f65a21f8177cff4423d71c",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_system_hover_v035.png": "384da88333abbd38f891971d27fb61872a3b89608f3df724da69151430359424",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_label_system_v035.png": "257e78ec5ed61b89e171c1481d255cf2a11d9ec3f55a5da26e992b287ef08a1a",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_lock_x_v035.png": "e1b9f4bcb7bb1f0995c89b79565225a74223ad7869a2c271ed7bd859f6909535",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_lore_frame_v024.png": "2b57ab734df1b281cbc7e149b6e9808b54e933cf77448d089b89c37ac5e1a51b",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_main_button_continue_pc.png": "2d1886d217688dc26ae1022585c100a8f6bef2b29c01b2e02be5e8397529b488",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_main_button_load_pc.png": "caa4941e78d5f81780a83261945f6cde5775ce086e43a3b1bf2d1b0c99011051",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_main_button_new_game_pc.png": "f1ed3cae1520ded416e1b259b3a1b581dd26c27b13271c737d8e00e6fa78fe36",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_main_button_quit_pc.png": "fa3716ba394aa3d0b6ddc00e4da30531a159747932ae6f3375d2e84cc36b7276",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_menu_carved_v030.png": "5121218b468d1dfb9ae0324f5f46d8ded28ea23c78e72f6e0381457d4aed17b8",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_menu_logo_approved.png": "c024eb204f10dd6d33f9554a78e388f334ac2103c5210c73aee6bab281f71eb9",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_menu_logo_pc_reflow.png": "c024eb204f10dd6d33f9554a78e388f334ac2103c5210c73aee6bab281f71eb9",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_norse_journal_approved.png": "ee488d19747049d862ae712dc758a27ee8750a40f167709e2fa57b361f3a964c",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_norse_stats_approved.png": "462406606ffac7cb1424c4221bc7ff28f4f3332c229975d110382ba93968b92d",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_panel_joint_bracket.png": "ad039e9f0e8d2b1b21eb7620fa8c8bcf56ad804139e7d602bdc534ed6e21eeb3",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_progress_frame_v033.png": "7bf013ac55b514d1629f9a7d67876832b58a49521586dfbec3ee227f6b0ee5d6",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_quest_metal_v035.png": "d73d4a2a80fa6ebceb1d5630ec0e396e1b46f8ffabb8d9dcb4f29b7e4910ce6e",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_raster_bar_source.png": "ae26b22d237b92c6bbbde91be131baebdf5c3f77bffe1bf52f2784457f78de97",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_raster_equipment_source.png": "8ddb340d140ccc2e27cce8eddb55fc99fe5eca0c3fb8e44b8e75b60a8be48d57",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_raster_main_source.png": "0661c03467e5f1b78c330caa46bc779aa1d3965b88066a21b8a7e0ee8b8dc978",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_raster_portrait_source.png": "dcf7683c215f5727898fd49679b04bd57a7af52eda4cc0c4e95f2014a8802ece",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_raster_slot_source.png": "3ab1c18bbb2a4aec1de8760c49ab1053bfdaf0f7a88fa3d3187fda1a5e60a8c6",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_stats_equipment_joint.png": "aef68e7e3fd2aa3b4694a2f31bf3c435aca486b5570fc165cd214f3451954902",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_tab_bolt_v024.png": "4964775347ec2f5aaceea2a30ce05770fcb7fd4c531ab060c7e98c4c3500f6ae",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_tab_face_v023.png": "376a9e083f990e46b39ede9a0cf6442b5d33ddf1a4658422e2a18b45cd6b6f75",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_tab_mount_v025.png": "b6df76dab19373b92f5270e9a96c0a5ae3927984c7e740fa91a4500bc66ee991",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_tab_plate_v024.png": "00827d6eb5da4c0274da4d06da9ef4efc82621be4503efe3d939dbecd8a63db7",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_tab_rim.png": "39581eff89fab4f77d2e1b30727615562829e6da388c57704809659be2773210",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_title_medallion_v030.png": "dcd09dac4a68cf904a0a77763572ee131afa807b6864bc6b04e8fdaa75937016",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_vine_rail.png": "9b987215510288ceb9a8bc08b8f443728c08bd1e0b9f398ad4186dd4b7c27106",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_face.png": "d73d4a2a80fa6ebceb1d5630ec0e396e1b46f8ffabb8d9dcb4f29b7e4910ce6e",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_strip.png": "7a4da0db6e90fdb63e9e91efc04beccf01f1cf5f598f4c1cdc099e98d7386c7f",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_xp_frame_source.png": "ae26b22d237b92c6bbbde91be131baebdf5c3f77bffe1bf52f2784457f78de97",
+    "Interface/Ouroboros/scroll_track.swf": "41687287885509881d7a0c366297f3043442a8d8b2b736e6cc77615280472acd",
+    "Interface/Ouroboros/scroll_up.swf": "a7e3925e5d61411e61eda1dc4ad90bcfa40e22000f26b8c9c7e9f40f2ba53cd0",
+    "Interface/Ouroboros/scroll_down.swf": "6ff7efc92ab3d927d2731def231345172723164aa1995b20b59bd1be2e9be5d4",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_track_v036.png": "4af00b7a76d9674b4092df36434a7f3532fbdb68e1513aadb39754c98891dc21",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_up_v036.png": "60b7367d5298be57f5310cbe32e6e751d7bfc7a166cdf50ee15f35ad818a4668",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_thumb_v036.png": "4fabfabd23979e6726e0f2ae3615e9d530a2fe07b0e677fda3c8cb8cedd95756",
+    "PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_down_v036.png": "6476060e18aad25e5816abd6b4ce53b11bdac842a3ad4c0f57e2ce6da20f92c1",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_scroll_track_v036.png": "4af00b7a76d9674b4092df36434a7f3532fbdb68e1513aadb39754c98891dc21",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_scroll_up_v036.png": "60b7367d5298be57f5310cbe32e6e751d7bfc7a166cdf50ee15f35ad818a4668",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_scroll_thumb_v036.png": "4fabfabd23979e6726e0f2ae3615e9d530a2fe07b0e677fda3c8cb8cedd95756",
+    "SKSE/Plugins/GridInventory_ink/ouroboros_scroll_down_v036.png": "6476060e18aad25e5816abd6b4ce53b11bdac842a3ad4c0f57e2ce6da20f92c1",
+    "Interface/Ouroboros/quest_tracked_knot.swf": "56bcceea9f20a183e99d5cf1dfc15aeecdbd59d042dd6a802d9b2e707220160e",
+    "Interface/Ouroboros/quest_tracker_heading.swf": "9f1bb7046d65c695c326e5f6a8bc22cf412bb9c5f7cd5511e029cd0bcec20da3",
+    "Interface/InfinityUI/HUDMenu/HUDMovieBaseInstance/QuestItemList.swf": "3794170b9515e0f723b4cfd60a1406501b7376ac4398079f355da44fdba151a8"
+  }
+}

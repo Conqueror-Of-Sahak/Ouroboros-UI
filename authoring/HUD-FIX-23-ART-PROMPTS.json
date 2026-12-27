@@ -1,0 +1,436 @@
+{
+  "version": "UI Fix 23",
+  "source_pngs_preserved_byte_for_byte": true,
+  "assets": [
+    {
+      "filename": "hud-statue-orb-dragon-v23.png",
+      "role": "Integral layout-specific marble statue and crimson HUD frame",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "transparent_background": true,
+      "bytes": 2269629,
+      "sha256": "ea749ebfa752fd8bc2bb9044060025c0f102ca3fb4e5a80f7402979174b775be",
+      "source_bytes_preserved": true,
+      "tool": "Built-in image generation",
+      "prompt": "Use case: precise-object-edit.\nImage 1 is the edit target: an integrated dark marble dragon and crimson metal HUD frame. Image 2 is the EXACT REQUIRED silhouette/layout guide on the SAME 1024\u00d71536 canvas.\nImage 3 is the PRIMARY accepted Ouroboros Crimson potion-housing material and ornament reference. Keep the carved dragon marble and integrated sculptural construction of Image 1; bring the crimson metal rib/inset engraving into Image 3's exact carved arabesque family, dark recessed red surfaces and restrained worn bevels. The user likes Image3 and wants this extension to belong to that very same HUD housing. Engraving must be small and confined within the solid moldings, not separate loose vines. Correct its composition and attachment geometry to match Image 2 precisely, together with that bounded trim-family match. Image 1 ignored the guide and placed the whole curved frame too low. This must be corrected for it to fit an existing circular health orb.\n\nCritical changes on a 1024\u00d71536 output canvas:\n1. The entire creature must remain inside Image 2's gray working envelope, approximately x140..650, y175..1250. Shorten/sweep down the huge upper horn: leave 170pixels of real transparent margin above the sculpture, as Image 2 does. The dragon's head should sit around x400,y290 and its snout should stay left of the concave outline.\n2. The INNER RIGHT EDGE of the crimson curved frame must follow Image 2's exact circle segment. At y279 its edge is x806; at y465 it is x644; at y698 it is x580 (the leftmost point); at y931 it is x644; at y1117 it is x806; at y1168 it is x908. This is a semicircular contour with its leftmost point at y698, NOT y820. The full area to the right of that contour must be genuinely transparent, no material, glow, or shadow patch. Use a narrow 40\u201355pixel wide solid rim immediately left of this curve. Do not stretch the curve vertically.\n3. Put the upper socket cap at y265..340 and lower socket cap at y1100..1210, as in Image2; leave no floating pieces. The dragon's claws and torso directly merge into these supports, and its lower body/coil is one solid carving with the lower molding.\n4. Move the straight lower foot up to y1294..1373, x442..978. Keep 150pixels of transparent bottom margin. The carving between the lower socket and foot must be a short integral support, not a long loose tendril. No decorative vine wires.\n\nThis is an asset-fitting edit, not a new concept. Use Image2 coordinates and margins literally; do not center or zoom the subject to fill the canvas. Keep front-facing projection, 1024\u00d71536 exact 2:3, truly transparent PNG background. All dragon anatomy stays entirely weathered charcoal marble with modest gray edge highlights. Frame stays dark blood-crimson inset metal matching target. No brighter/gold/pink colors, no flat backplate, no text, no liquid, no HUD bar, no round orb, no backdrop, no bloom. Keep crisp material detail.\n",
+      "source_generated_filename": "exec-1298b86d-a225-4d29-80ea-54ca19d03fc2.png",
+      "references": [
+        {
+          "role": "edit target",
+          "filename": "hud-statue-orb-dragon-v23-candidate-1.png"
+        },
+        {
+          "role": "exact attachment geometry guide",
+          "filename": "orb_geometry_guide.png"
+        },
+        {
+          "role": "primary approved material and engraving reference",
+          "filename": "hud-potion-shrine-v22.png"
+        }
+      ],
+      "postprocessing": "None; placement and masks are presentation code. Native source PNG bytes retained."
+    },
+    {
+      "filename": "hud-statue-bars-dragon-v23.png",
+      "role": "Integral layout-specific marble statue and crimson HUD frame",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "transparent_background": true,
+      "bytes": 2123274,
+      "sha256": "f279dfb434a6745bf5b4006842ea76eb3b8b22fb1d9671c77e0bb37287d3d161",
+      "source_bytes_preserved": true,
+      "tool": "Built-in image generation",
+      "prompt": "Use case: sketch-to-render.\nAsset type: exact-fit transparent Ouroboros Crimson HUD architectural Dragon relief for the THREE BARS layout.\nImage1 is the EXACT layout/silhouette guide on a1024\u00d71536 canvas. Image2 is the approved Orb Dragon identity, dark stone and red molding material master. Image3 is the accepted potion housing and PRIMARY crimson arabesque metal styling reference.\n\nRender Image1's structure as an elegant compact charcoal-marble dragon, physically carved into one narrow architectural jamb with THREE short integral right-hand bar shoulders and a shared shallow lower foot. Keep the rendering quality, recognizable horned Skyrim dragon identity, faded weathered marble, carved scales and claws of Image2, but replace its circular crescent frame completely with the three straight receiving sockets in Image1. Image2 is a material/identity reference, NOT the layout. Image1 takes absolute priority for all geometry, scale, spacing and margins.\n\nEXACT1024\u00d71536 transparent canvas, no zooming or recentering to fill it. Artwork is only in source x120..805,y185..1238. Leave about180pixels transparent above, at least280pixels transparent below, and at least200pixels to the right. The dragon relief must stay mainly within Image1's gray envelope x140..620,y185..1200, with its folded lower coil ending DIRECTLY inside the shallow foot. No lower dangling tail or extra tall pedestal.\n\nCritical structural geometry in source pixels:\n- A narrow continuous solid dark-crimson carved jamb runs around x590..660 from y300 to1160. It is visually fused into the right side of the dragon's stone body, not a thin wire alongside it.\n- EXACTLY THREE short right-projecting solid shoulders. Top shoulder ends at(x684,y363), middle at(x740,y598), bottom at(x773,y817). Their clean receiving ends must align with these positions, with 28\u201335pixel thick minimum structural necks. Three pointed/chamfered ends matching the guide. No long horizontal bars; the live bars will be added outside this asset in code.\n- The lower foot is one narrow carved molding x442..800,y1126..1238. It merges with the dragon's coiled lower body and the right-hand jamb. Its right end is square/clean for joining the existing potion housing. Keep the foot height restrained. No structure beneath y1238.\n\nThe dragon is not a separate statue. Its chest/neck/coil are the architecture itself, continuous dark stone carved from the jamb. Its claws rest into and physically become the top and lower receiving shoulders, with real occlusion and contact depth. Strong compact head looking right, swept-back shortened horns staying inside the top margin. Reduce loose spines/tips; nothing detached. Every connection is solid all the way through, without floating narrow vine stems or leaf stickers.\n\nMaterials: all dragon anatomy and carved structural stone are weathered soot-charcoal marble, fine gray veins, small chips, subdued gray relief, blackened crevices. All framing uses Image3's exact worn blackened red metal: dark blood-crimson thin bevels and recessed crisp arabesque engravings, tiny rubbed edges, dense craftsmanship inside the molding. No broad flat plaque. No separate foliage in empty space. Directional upper-left light, darker return faces, restrained gloss; stone stays stone, not shiny tin or ivory. This must look like one matching extension of the accepted potion housing, refined and slim.\n\nOutput actual transparent PNG alpha including ALL negative spaces; no background haze or shadow patch. No orb/circle, no potion bottles, no liquids, no live bar textures or values, no text, letters, numerals, logos or watermark. No pink, gold, bronze wash, white marble, neon glow, blur or flat vector treatment. Keep Image1's exact composition and margins.\n",
+      "source_generated_filename": "exec-1fab27a4-256b-4046-8e13-9903ac268f12.png",
+      "references": [
+        {
+          "role": "exact attachment guide",
+          "filename": "bars_geometry_guide.png"
+        },
+        {
+          "role": "approved stone carving identity and material master",
+          "filename": "hud-statue-orb-dragon-v23.png"
+        },
+        {
+          "role": "primary approved crimson molding reference",
+          "filename": "hud-potion-shrine-v22.png"
+        }
+      ],
+      "postprocessing": "None; placement and masks are presentation code. Native source PNG bytes retained."
+    },
+    {
+      "filename": "hud-statue-orb-paladin-v23.png",
+      "role": "Integral layout-specific marble statue and crimson HUD frame",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "transparent_background": true,
+      "bytes": 2309193,
+      "sha256": "d8f9c9f2e25c812bf501023cd82affdda34653b9811bf439fac962c77581b593",
+      "source_bytes_preserved": true,
+      "tool": "Built-in image generation",
+      "prompt": "Use case: precise-object-edit.\nAsset type: transparent Ouroboros Crimson HUD architectural relief.\nImage 1 is the exact FRAME edit target and approved material master. Image 2 is the identity reference for the replacement figure.\nReplace ONLY the dragon relief anatomy at the left of the red frame. Keep Image1's entire crimson curved frame, inner-circle opening, upper/lower caps, straight foot, crimson arabesque engraving, camera, lighting, canvas margins, scale, and pixel placement unchanged. Do not adjust or recenter the frame to fit the figure. It must fit the same existing HUD.\n\nThe new figure is a compact torso relief carved directly out of the same weathered charcoal-marble architectural jamb. The figure's cloak/armor folds must grow continuously into the frame's stone shoulder and lower foot: one sculpted casting with full contact, not a separate person standing in front of the UI. No boots, no freestanding figure, no independent pedestal, no floating cloth tips, no ornamental wire vines, no disconnected leaf appliqu\u00e9s. Leave the whole curved right-hand opening transparent and empty.\n\nAll anatomy, hair, face, armor, cloak, weapon and sculptural symbols are entirely dark weathered marble. Fine gray mineral veins, soot in crevices, restrained worn warm-gray highlights; no skin tones, no white marble, no gold coating. Keep the same sharp high-fidelity stone relief and narrow dark-crimson inset metal molding as Image1. Metal belongs only to the surrounding molding; the figure is stone. No diffuse bloom or blur.\nKeep EXACT1024\u00d71536 portrait canvas (2:3), actual transparent PNG alpha. No background, vignette or cast-shadow patch, no liquid/orb/bar/text/logos/numbers. Preserve every red frame part and the complete circle geometry from Image1.\nReplacement identity: the SAME masculine Paladin from Image2: adult man with short swept hair, short beard, stern face, carved layered shoulder armor, cloak clasp, and hands folded around a downward sword hilt. Present only the compact upper body with a sculpted robe taper growing directly into the lower stone molding. The upper head/hair begins no higher than source y210, centered around source x385. The broad head and shoulders stay on the LEFT of the frame, leaving the circular aperture unobstructed. Hands and sword root join physically into the side molding; the lower cape is architectural carved stone with no loose hanging ends. Strong readable relief, not a flat portrait tile.\n",
+      "source_generated_filename": "exec-cf10ea36-b7e1-4875-b488-db962de1e89d.png",
+      "references": [
+        {
+          "role": "exact selected frame and material master",
+          "filename": "hud-statue-orb-dragon-v23.png"
+        },
+        {
+          "role": "identity reference only",
+          "filename": "hud-character-paladin-v21.png"
+        }
+      ],
+      "postprocessing": "None; placement and masks are presentation code. Native source PNG bytes retained."
+    },
+    {
+      "filename": "hud-statue-orb-kawa-v23.png",
+      "role": "Integral layout-specific marble statue and crimson HUD frame",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "transparent_background": true,
+      "bytes": 2549498,
+      "sha256": "3dba118b86f38f1f5687ed64e6b3eb6664e2fa436480ba6f14ea0c985bc0ec1e",
+      "source_bytes_preserved": true,
+      "tool": "Built-in image generation",
+      "prompt": "Use case: precise-object-edit.\nAsset type: transparent Ouroboros Crimson HUD architectural relief.\nImage 1 is the exact FRAME edit target and approved material master. Image 2 is the identity reference for the replacement figure.\nReplace ONLY the dragon relief anatomy at the left of the red frame. Keep Image1's entire crimson curved frame, inner-circle opening, upper/lower caps, straight foot, crimson arabesque engraving, camera, lighting, canvas margins, scale, and pixel placement unchanged. Do not adjust or recenter the frame to fit the figure. It must fit the same existing HUD.\n\nThe new figure is a compact torso relief carved directly out of the same weathered charcoal-marble architectural jamb. The figure's cloak/armor folds must grow continuously into the frame's stone shoulder and lower foot: one sculpted casting with full contact, not a separate person standing in front of the UI. No boots, no freestanding figure, no independent pedestal, no floating cloth tips, no ornamental wire vines, no disconnected leaf appliqu\u00e9s. Leave the whole curved right-hand opening transparent and empty.\n\nAll anatomy, hair, face, armor, cloak, weapon and sculptural symbols are entirely dark weathered marble. Fine gray mineral veins, soot in crevices, restrained worn warm-gray highlights; no skin tones, no white marble, no gold coating. Keep the same sharp high-fidelity stone relief and narrow dark-crimson inset metal molding as Image1. Metal belongs only to the surrounding molding; the figure is stone. No diffuse bloom or blur.\nKeep EXACT1024\u00d71536 portrait canvas (2:3), actual transparent PNG alpha. No background, vignette or cast-shadow patch, no liquid/orb/bar/text/logos/numbers. Preserve every red frame part and the complete circle geometry from Image1.\nReplacement identity: the SAME masculine Kawa from Image2: defiant adult man with windswept wavy hair, defined nose and jaw, the familiar facial scar, layered warrior armor, cloak and woven sash; retain the carved sun disk with pointed rays behind his head. The sun is dark marble too. Form a compact half-body carving with the armor and draped cloak merging directly into the base and side jamb. Sun rays begin no higher than source y175, head centered around source x390,y375, wholly LEFT of the circular aperture. Keep the sun readable but restrained enough to fit the narrow relief, with no floating halo separated from the stone jamb. Strong masculine face and recognizably Kawa, not a female figure or generic saint. Let the cloak's lower folds terminate directly inside the shared foot, no flying fabric or independent portrait outline.\n",
+      "source_generated_filename": "exec-9c17ebb2-d8dd-459e-81b6-34855fa00892.png",
+      "references": [
+        {
+          "role": "exact selected frame and material master",
+          "filename": "hud-statue-orb-dragon-v23.png"
+        },
+        {
+          "role": "identity reference only",
+          "filename": "hud-character-kawa-v21.png"
+        }
+      ],
+      "postprocessing": "None; placement and masks are presentation code. Native source PNG bytes retained."
+    },
+    {
+      "filename": "hud-statue-bars-paladin-v23.png",
+      "role": "Integral layout-specific marble statue and crimson HUD frame",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "transparent_background": true,
+      "bytes": 2128499,
+      "sha256": "e25d232101a664bc8310b5d602f342c1a865c22b4b2ff086ff5f5d4f43953ff4",
+      "source_bytes_preserved": true,
+      "tool": "Built-in image generation",
+      "prompt": "Use case: precise-object-edit.\nAsset type: transparent Ouroboros Crimson HUD architectural relief with THREE bar sockets.\nImage1 is the EXACT approved Bars Dragon edit target, frame geometry AND material master. Image2 supplies only the recognizable identity of the replacement stone figure.\n\nChange ONLY the dragon's stone anatomy in Image1 into the figure described below. Preserve Image1's entire narrow straight red-metal jamb, ALL THREE projecting bar sockets, their pointed tip coordinates, spacing, geometry, red inlaid arabesque engraving, straight lower foot, black recesses, lighting, framing, canvas margins, scale and placement unchanged. Do not move/reshape/resize any socket or foot. Do not add or draw a circular frame. There must still be EXACTLY THREE short right-pointing receiving sockets. This sprite will connect to separately rendered live bars at their exact current coordinates.\n\nCRITICAL COLOR LOCK: the existing red frame in Image1 is already approved. Leave its color, brightness, saturation, contrast, lighting and material unchanged. DO NOT relight or brighten it. Keep the same deep recessed blood-crimson/blackened metal with only the original restrained small worn highlights. No bright cherry-red rim, no red glow, no brighter shiny raised patterns. The replacement figure must be made from Image1's same faded dark charcoal-marble material, with subdued gray mineral veins and soot-packed recesses, not the exposure/colors of Image2. Image2 is identity ONLY.\n\nThe replacement is a compact torso relief carved out of the same narrow architectural stone jamb, with torso and mantle continuously fused into the same red-framed supporting architecture. Lower cloth folds become the structural foot itself; no boots, no freestanding person, no standalone pedestal, no gaps between figure and frame, no separate curtain dangling in front. Shoulder/upper mantle grows directly into the top receiving socket, middle and lower mantle contact the continuous jamb and remaining sockets, and the bottom flows directly into the foot. Every connection substantial and continuous. No decorative wire vines, no loose branches or free leaf stickers, no broad slab behind the figure.\n\nAll sculptural face, skin, hair, clothing, armor, sword, symbols and halo are entirely dark weathered marble. Deep sculpted relief, clear hard material, fine stone grain, tiny chipped edges, sparse medium-gray rubbed highlights. Preserve front-facing orthographic HUD view. Entire negative space around the figure and to the right of the jamb remains genuine transparent alpha.\nEXACT1024\u00d71536 portrait canvas(2:3), real transparent PNG. Do not zoom, recenter or fill blank margins. No background, gradient haze, cast-shadow patch, bloom, text, liquid, potion bottles, bar textures/values, numerals, logos or watermark.\nReplacement identity: the same masculine male Paladin from Image2: short swept hair, short beard, stern face, engraved shoulder armor, cloak clasp, and both stone hands folded around a downward sword hilt. Compact upper body, with a continuous tapered stone robe below fused into the current foot. The sword blade is carved into the robe and becomes part of the lower jamb, never a separate object hanging beyond the base. Head and hair begin no higher than sourcey180, centered aroundx380, with body entirely to the LEFT of the three receiving socket tips. Strong readable masculine facial carving. Keep every red frame pixel in Image1 fixed in place and equally dark.\n",
+      "source_generated_filename": "exec-46d432c7-e09d-4bb5-96f0-46044c0cf635.png",
+      "references": [
+        {
+          "role": "exact selected frame and material master",
+          "filename": "hud-statue-bars-dragon-v23.png"
+        },
+        {
+          "role": "identity reference only",
+          "filename": "hud-character-paladin-v21.png"
+        }
+      ],
+      "postprocessing": "None; placement and masks are presentation code. Native source PNG bytes retained."
+    },
+    {
+      "filename": "hud-statue-bars-kawa-v23.png",
+      "role": "Integral layout-specific marble statue and crimson HUD frame",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "transparent_background": true,
+      "bytes": 2269292,
+      "sha256": "eec14d4a7cd0fdc6b7c8521dcf6bfc92ee22fbb5330a963896893ba3eb227a1d",
+      "source_bytes_preserved": true,
+      "tool": "Built-in image generation",
+      "prompt": "Use case: precise-object-edit.\nAsset type: transparent Ouroboros Crimson HUD architectural relief with THREE bar sockets.\nImage1 is the EXACT approved Bars Dragon edit target, frame geometry AND material master. Image2 supplies only the recognizable identity of the replacement stone figure.\n\nChange ONLY the dragon's stone anatomy in Image1 into the figure described below. Preserve Image1's entire narrow straight red-metal jamb, ALL THREE projecting bar sockets, their pointed tip coordinates, spacing, geometry, red inlaid arabesque engraving, straight lower foot, black recesses, lighting, framing, canvas margins, scale and placement unchanged. Do not move/reshape/resize any socket or foot. Do not add or draw a circular frame. There must still be EXACTLY THREE short right-pointing receiving sockets. This sprite will connect to separately rendered live bars at their exact current coordinates.\n\nCRITICAL COLOR LOCK: the existing red frame in Image1 is already approved. Leave its color, brightness, saturation, contrast, lighting and material unchanged. DO NOT relight or brighten it. Keep the same deep recessed blood-crimson/blackened metal with only the original restrained small worn highlights. No bright cherry-red rim, no red glow, no brighter shiny raised patterns. The replacement figure must be made from Image1's same faded dark charcoal-marble material, with subdued gray mineral veins and soot-packed recesses, not the exposure/colors of Image2. Image2 is identity ONLY.\n\nThe replacement is a compact torso relief carved out of the same narrow architectural stone jamb, with torso and mantle continuously fused into the same red-framed supporting architecture. Lower cloth folds become the structural foot itself; no boots, no freestanding person, no standalone pedestal, no gaps between figure and frame, no separate curtain dangling in front. Shoulder/upper mantle grows directly into the top receiving socket, middle and lower mantle contact the continuous jamb and remaining sockets, and the bottom flows directly into the foot. Every connection substantial and continuous. No decorative wire vines, no loose branches or free leaf stickers, no broad slab behind the figure.\n\nAll sculptural face, skin, hair, clothing, armor, sword, symbols and halo are entirely dark weathered marble. Deep sculpted relief, clear hard material, fine stone grain, tiny chipped edges, sparse medium-gray rubbed highlights. Preserve front-facing orthographic HUD view. Entire negative space around the figure and to the right of the jamb remains genuine transparent alpha.\nEXACT1024\u00d71536 portrait canvas(2:3), real transparent PNG. Do not zoom, recenter or fill blank margins. No background, gradient haze, cast-shadow patch, bloom, text, liquid, potion bottles, bar textures/values, numerals, logos or watermark.\nReplacement identity: the same masculine Kawa man from Image2: defiant adult face, defined jaw and nose, recognizable cheek scar, swept wavy hair, warrior armor, cloak, woven sash, and a restrained carved sun disk with pointed rays behind the head. The sun is dark marble, physically part of the stone back of the jamb, no detached halo. Keep its rays wholly to the LEFT of the receiving sockets and inside the current canvas, beginning no higher than sourcey150. Compact upper body with folded lower mantle flowing solidly into the same foot; no loose hair or cloth strips extending into transparent space. Strong masculine warrior, not a female figure. Preserve the distinctive sun/face/sash while making the whole silhouette one integrated stone column. Keep every red frame pixel in Image1 fixed in place and equally dark.\n",
+      "source_generated_filename": "exec-33a12cba-7eea-4f53-b31a-28c8a5fdf7d2.png",
+      "references": [
+        {
+          "role": "exact selected frame and material master",
+          "filename": "hud-statue-bars-dragon-v23.png"
+        },
+        {
+          "role": "identity reference only",
+          "filename": "hud-character-kawa-v21.png"
+        }
+      ],
+      "postprocessing": "None; placement and masks are presentation code. Native source PNG bytes retained."
+    }
+  ],
+  "statue_display_fits": {
+    "orb-dragon": {
+      "scale": 1.134740786754183,
+      "translate_x": -5.68535177814357,
+      "translate_y": -37.51935022709577,
+      "source_circle": {
+        "cx": 210.3435027314741,
+        "cy": 165.25302731338041,
+        "r": 93.41340439802363,
+        "rms_error": 0.19882592876871455
+      },
+      "target_circle": [
+        233,
+        150,
+        106.0
+      ],
+      "source_filename": "hud-statue-orb-dragon-v23-candidate-2.png",
+      "purpose": "Inner carved crescent overlaps visible health rim by approximately 0.4 logical pixel; source RGBA unchanged."
+    },
+    "bars-dragon": {
+      "scale": 0.9034832379394931,
+      "translate_x": 17.54080982556556,
+      "translate_y": 7.504163259743777,
+      "source_socket_tips": [
+        [
+          154.90234375,
+          77.34375
+        ],
+        [
+          161.34765625,
+          134.4921875
+        ],
+        [
+          169.51171875,
+          186.0546875
+        ]
+      ],
+      "target_socket_tips": [
+        [
+          147,
+          78
+        ],
+        [
+          159,
+          128.5
+        ],
+        [
+          166,
+          175.5
+        ]
+      ],
+      "displayed_socket_tips": [
+        [
+          157.49248092123196,
+          77.38294494412645
+        ],
+        [
+          163.31571272826386,
+          129.0156002998092
+        ],
+        [
+          170.69180635050427,
+          175.6014547560643
+        ]
+      ],
+      "source_filename": "hud-statue-bars-dragon-v23-candidate-1.png",
+      "purpose": "Uniform least-squares vertical shoulder fit, with 6.5 logicalpx right overlap so each carved cap enters its existing gauge outline as a solid joint. Original fill widths and values retained."
+    },
+    "orb-paladin": {
+      "scale": 1.1151490181842574,
+      "translate_x": -1.5103693446101545,
+      "translate_y": -33.12781233899062,
+      "source_circle": {
+        "cx": 210.2950955617142,
+        "cy": 164.21824290099693,
+        "radius": 95.0545606654388,
+        "rms_error": 0.11691910254541826
+      },
+      "target_circle": [
+        233,
+        150,
+        106.0
+      ],
+      "source_filename": "hud-statue-orb-paladin-v23.png",
+      "purpose": "Uniform fit of the individual sculpted collar to the visible original health rim; source RGBA unchanged."
+    },
+    "orb-kawa": {
+      "scale": 1.033809494701863,
+      "translate_x": 6.782782456618008,
+      "translate_y": -14.140358675042421,
+      "source_circle": {
+        "cx": 218.81905583447949,
+        "cy": 158.7723458879417,
+        "radius": 102.53339763586618,
+        "rms_error": 0.0954699945461091
+      },
+      "target_circle": [
+        233,
+        150,
+        106.0
+      ],
+      "source_filename": "hud-statue-orb-kawa-v23.png",
+      "purpose": "Uniform fit of the individual sculpted collar to the visible original health rim; source RGBA unchanged."
+    },
+    "bars-paladin": {
+      "scale": 0.9042788219482824,
+      "translate_x": 17.023431100753157,
+      "translate_y": 7.39864478691139,
+      "source_socket_tips": [
+        [
+          155.546875,
+          77.34375
+        ],
+        [
+          161.5625,
+          134.599609375
+        ],
+        [
+          169.94140625,
+          185.947265625
+        ]
+      ],
+      "target_socket_tips": [
+        [
+          147,
+          78
+        ],
+        [
+          159,
+          128.5
+        ],
+        [
+          166,
+          175.5
+        ]
+      ],
+      "displayed_socket_tips": [
+        [
+          157.68117598348988,
+          77.33895992197385
+        ],
+        [
+          163.12097827177251,
+          129.11422098723537
+        ],
+        [
+          170.69784574473763,
+          175.54681909079073
+        ]
+      ],
+      "source_filename": "hud-statue-bars-paladin-v23.png",
+      "purpose": "Uniform least-squares shoulder fit, with 6.5 logicalpx right overlap so all carved caps enter the original gauge outline as solid joints. Fill lengths and resource values retained."
+    },
+    "bars-kawa": {
+      "scale": 0.8527899550736794,
+      "translate_x": 24.934062943479717,
+      "translate_y": 15.265851281495983,
+      "source_socket_tips": [
+        [
+          157.265625,
+          72.40234375
+        ],
+        [
+          166.93359375,
+          134.169921875
+        ],
+        [
+          170.5859375,
+          187.666015625
+        ]
+      ],
+      "target_socket_tips": [
+        [
+          147,
+          78
+        ],
+        [
+          159,
+          128.5
+        ],
+        [
+          166,
+          175.5
+        ]
+      ],
+      "displayed_socket_tips": [
+        [
+          159.04860822186382,
+          77.00984275528756
+        ],
+        [
+          167.29335485783005,
+          129.6846129295163
+        ],
+        [
+          170.4080369203062,
+          175.30554431519613
+        ]
+      ],
+      "source_filename": "hud-statue-bars-kawa-v23.png",
+      "purpose": "Uniform least-squares shoulder fit, with 8.25 logicalpx right overlap so all carved caps enter the original gauge outline as solid joints. Fill lengths and resource values retained."
+    }
+  },
+  "statue_render_brightness": {
+    "dragon": 1,
+    "paladin": 0.9,
+    "kawa": 0.9
+  },
+  "render_tone_note": "A display-only brightness multiplier matches the human reliefs to the approved Dragon/potion carving. Source PNG bytes and native resolution are retained; no blur is added.",
+  "primary_material_reference": {
+    "filename": "hud-potion-shrine-v22.png",
+    "sha256": "7620897c0cba250e2f8c94c8ea605f93156fd01240bca796cadec2a61353c690",
+    "bytes": 2995245,
+    "existing_potion_housing_source_unchanged": true,
+    "reused_lower_rail_source_rectangle": [
+      170,
+      883,
+      1282,
+      53
+    ],
+    "rendering": "SVG source viewport at the original aspect ratio; no bitmap alteration."
+  },
+  "runtime_fitting": {
+    "logical_source_canvas": [
+      220,
+      330
+    ],
+    "expanded_statue_viewport": [
+      -32,
+      -32,
+      332,
+      392
+    ],
+    "orb_center": [
+      233,
+      150
+    ],
+    "health_liquid_radius": 98,
+    "carved_collar_inner_radius_target": 106.0,
+    "magicka_radius_and_width": [
+      116,
+      14
+    ],
+    "stamina_radius_and_width": [
+      132,
+      11
+    ],
+    "bar_fill_heights": [
+      16,
+      12,
+      12
+    ],
+    "bar_centerlines": [
+      78,
+      128.5,
+      175.5
+    ],
+    "bar_fills": "Smooth single-axis color gradient; no bitmap, grain, facets or repeating texture."
+  },
+  "selection": "Only the six selected relief PNGs are added. Prior artwork remains in the cumulative kit; rejected candidates, QA captures and user reference images are excluded."
+}

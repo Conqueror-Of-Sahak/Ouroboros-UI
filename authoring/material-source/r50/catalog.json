@@ -1,0 +1,776 @@
+[
+  {
+    "key": "health.icon",
+    "group": "Primary stats",
+    "label": "Health icon",
+    "kind": "icon",
+    "art": "health",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-health.png",
+      "relic": "r50/relic-health.png",
+      "nordic": "r50/nordic-health.png",
+      "reference": "r52/ref-health-icon.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "health.frame",
+    "group": "Primary stats",
+    "label": "Health meter frame",
+    "kind": "rim",
+    "art": "arch",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png",
+      "reference": "r52/ref-health-frame.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "magicka.icon",
+    "group": "Primary stats",
+    "label": "Magicka icon",
+    "kind": "icon",
+    "art": "magicka",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-magicka.png",
+      "relic": "r50/relic-magicka.png",
+      "nordic": "r50/nordic-magicka.png",
+      "reference": "r52/ref-magicka-icon.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "magicka.frame",
+    "group": "Primary stats",
+    "label": "Magicka meter frame",
+    "kind": "rim",
+    "art": "arch",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png",
+      "reference": "r52/ref-magicka-frame.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "stamina.icon",
+    "group": "Primary stats",
+    "label": "Stamina icon",
+    "kind": "icon",
+    "art": "stamina",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-stamina.png",
+      "relic": "r50/relic-stamina.png",
+      "nordic": "r50/nordic-stamina.png",
+      "reference": "r52/ref-stamina-icon.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "stamina.frame",
+    "group": "Primary stats",
+    "label": "Stamina meter frame",
+    "kind": "rim",
+    "art": "arch",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png",
+      "reference": "r52/ref-stamina-frame.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "armor.icon",
+    "group": "Primary stats",
+    "label": "Armor icon",
+    "kind": "icon",
+    "art": "armor",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-armor.png",
+      "relic": "r50/relic-armor.png",
+      "nordic": "r50/nordic-armor.png",
+      "reference": "r52/ref-armor-icon.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "armor.frame",
+    "group": "Primary stats",
+    "label": "Armor arch",
+    "kind": "arch",
+    "art": "arch",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-arch.png",
+      "relic": "r50/relic-arch.png",
+      "nordic": "r50/nordic-arch.png",
+      "reference": "r52/ref-armor-frame.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "damage.icon",
+    "group": "Primary stats",
+    "label": "Damage icon",
+    "kind": "icon",
+    "art": "damage",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-damage.png",
+      "relic": "r50/relic-damage.png",
+      "nordic": "r50/nordic-damage.png",
+      "reference": "r52/ref-damage-icon.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "damage.frame",
+    "group": "Primary stats",
+    "label": "Damage arch",
+    "kind": "arch",
+    "art": "arch",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-arch.png",
+      "relic": "r50/relic-arch.png",
+      "nordic": "r50/nordic-arch.png",
+      "reference": "r52/ref-damage-frame.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "carry.icon",
+    "group": "Primary stats",
+    "label": "Carry weight icon",
+    "kind": "icon",
+    "art": "carry",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-carry.png",
+      "relic": "r50/relic-carry.png",
+      "nordic": "r50/nordic-carry.png",
+      "reference": "r52/ref-carry-icon.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "carry.frame",
+    "group": "Primary stats",
+    "label": "Carry weight arch",
+    "kind": "arch",
+    "art": "arch",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-arch.png",
+      "relic": "r50/relic-arch.png",
+      "nordic": "r50/nordic-arch.png",
+      "reference": "r52/ref-carry-frame.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "resistance.heading",
+    "group": "Resistances",
+    "label": "Heading dividers",
+    "kind": "rule",
+    "art": "rule",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-rule.png",
+      "relic": "r50/relic-rule.png",
+      "nordic": "r50/nordic-rule.png",
+      "reference": "r52/ref-resistance-heading.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "fire.icon",
+    "group": "Resistances",
+    "label": "Fire icon",
+    "kind": "icon",
+    "art": "fire",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-fire.png",
+      "relic": "r50/relic-fire.png",
+      "nordic": "r50/nordic-fire.png",
+      "reference": "r52/ref-fire-icon.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "fire.socket",
+    "group": "Resistances",
+    "label": "Fire socket",
+    "kind": "socket",
+    "art": "socket",
+    "default": "reference",
+    "files": {
+      "original": null,
+      "relic": "r50/relic-socket.png",
+      "nordic": "r50/nordic-socket.png",
+      "reference": "r52/ref-fire-socket.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "fire.frame",
+    "group": "Resistances",
+    "label": "Fire panel",
+    "kind": "arch",
+    "art": "rim",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-arch.png",
+      "relic": "r50/relic-arch.png",
+      "nordic": "r50/nordic-arch.png",
+      "reference": "r52/ref-fire-frame.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "frost.icon",
+    "group": "Resistances",
+    "label": "Frost icon",
+    "kind": "icon",
+    "art": "frost",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-frost.png",
+      "relic": "r50/relic-frost.png",
+      "nordic": "r50/nordic-frost.png",
+      "reference": "r52/ref-frost-icon.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "frost.socket",
+    "group": "Resistances",
+    "label": "Frost socket",
+    "kind": "socket",
+    "art": "socket",
+    "default": "reference",
+    "files": {
+      "original": null,
+      "relic": "r50/relic-socket.png",
+      "nordic": "r50/nordic-socket.png",
+      "reference": "r52/ref-frost-socket.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "frost.frame",
+    "group": "Resistances",
+    "label": "Frost panel",
+    "kind": "arch",
+    "art": "rim",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-arch.png",
+      "relic": "r50/relic-arch.png",
+      "nordic": "r50/nordic-arch.png",
+      "reference": "r52/ref-frost-frame.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "shock.icon",
+    "group": "Resistances",
+    "label": "Shock icon",
+    "kind": "icon",
+    "art": "shock",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-shock.png",
+      "relic": "r50/relic-shock.png",
+      "nordic": "r50/nordic-shock.png",
+      "reference": "r52/ref-shock-icon.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "shock.socket",
+    "group": "Resistances",
+    "label": "Shock socket",
+    "kind": "socket",
+    "art": "socket",
+    "default": "reference",
+    "files": {
+      "original": null,
+      "relic": "r50/relic-socket.png",
+      "nordic": "r50/nordic-socket.png",
+      "reference": "r52/ref-shock-socket.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "shock.frame",
+    "group": "Resistances",
+    "label": "Shock panel",
+    "kind": "arch",
+    "art": "rim",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-arch.png",
+      "relic": "r50/relic-arch.png",
+      "nordic": "r50/nordic-arch.png",
+      "reference": "r52/ref-shock-frame.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "poison.icon",
+    "group": "Resistances",
+    "label": "Poison icon",
+    "kind": "icon",
+    "art": "poison",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-poison.png",
+      "relic": "r50/relic-poison.png",
+      "nordic": "r50/nordic-poison.png",
+      "reference": "r52/ref-poison-icon.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "poison.socket",
+    "group": "Resistances",
+    "label": "Poison socket",
+    "kind": "socket",
+    "art": "socket",
+    "default": "reference",
+    "files": {
+      "original": null,
+      "relic": "r50/relic-socket.png",
+      "nordic": "r50/nordic-socket.png",
+      "reference": "r52/ref-poison-socket.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "poison.frame",
+    "group": "Resistances",
+    "label": "Poison panel",
+    "kind": "arch",
+    "art": "rim",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-arch.png",
+      "relic": "r50/relic-arch.png",
+      "nordic": "r50/nordic-arch.png",
+      "reference": "r52/ref-poison-frame.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "regen_health.icon",
+    "group": "Regeneration",
+    "label": "Health regeneration icon",
+    "kind": "icon",
+    "art": "regen_health",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-regen_health.png",
+      "relic": "r50/relic-regen_health.png",
+      "nordic": "r50/nordic-regen_health.png",
+      "reference": "r52/ref-regen_health-icon.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "regen_magicka.icon",
+    "group": "Regeneration",
+    "label": "Magicka regeneration icon",
+    "kind": "icon",
+    "art": "regen_magicka",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-regen_magicka.png",
+      "relic": "r50/relic-regen_magicka.png",
+      "nordic": "r50/nordic-regen_magicka.png",
+      "reference": "r52/ref-regen_magicka-icon.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "regen_stamina.icon",
+    "group": "Regeneration",
+    "label": "Stamina regeneration icon",
+    "kind": "icon",
+    "art": "regen_stamina",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-regen_stamina.png",
+      "relic": "r50/relic-regen_stamina.png",
+      "nordic": "r50/nordic-regen_stamina.png",
+      "reference": "r52/ref-regen_stamina-icon.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "regen.frame",
+    "group": "Regeneration",
+    "label": "Regeneration panel",
+    "kind": "rim",
+    "art": "rim",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png",
+      "reference": "r52/ref-regen-frame.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "gold.icon",
+    "group": "Gold",
+    "label": "Gold icon",
+    "kind": "icon",
+    "art": "gold",
+    "default": "relic",
+    "files": {
+      "original": "r50/original-gold.png",
+      "relic": "r50/relic-gold.png",
+      "nordic": "r50/nordic-gold.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "gold.frame",
+    "group": "Gold",
+    "label": "Gold panel",
+    "kind": "rim",
+    "art": "rim",
+    "default": "relic",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "grid.frame",
+    "group": "Inventory panels",
+    "label": "Inventory grid",
+    "kind": "rim",
+    "art": "rim",
+    "default": "relic",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "character.frame",
+    "group": "Inventory panels",
+    "label": "Character surround",
+    "kind": "rim",
+    "art": "rim",
+    "default": "original",
+    "files": {
+      "original": "r50/original-character.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "stats.frame",
+    "group": "Inventory panels",
+    "label": "Statistics panel",
+    "kind": "rim",
+    "art": "rim",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png",
+      "reference": "r52/ref-stats-frame.png"
+    },
+    "previousDefault": "relic"
+  },
+  {
+    "key": "identity.frame",
+    "group": "Inventory panels",
+    "label": "Name and experience",
+    "kind": "rim",
+    "art": "rim",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r52/nordic-nameplate.png",
+      "reference": "r52/ref-identity-frame.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "portrait.frame",
+    "group": "Inventory panels",
+    "label": "Actor portrait",
+    "kind": "rim",
+    "art": "rim",
+    "default": "reference",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png",
+      "reference": "r52/ref-portrait-frame.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "party.1",
+    "group": "Party strip",
+    "label": "Party position 1",
+    "kind": "rim",
+    "art": "rim",
+    "default": "original",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "party.2",
+    "group": "Party strip",
+    "label": "Party position 2",
+    "kind": "rim",
+    "art": "rim",
+    "default": "original",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "party.3",
+    "group": "Party strip",
+    "label": "Party position 3",
+    "kind": "rim",
+    "art": "rim",
+    "default": "original",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "party.4",
+    "group": "Party strip",
+    "label": "Party position 4",
+    "kind": "rim",
+    "art": "rim",
+    "default": "original",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "party.5",
+    "group": "Party strip",
+    "label": "Party position 5",
+    "kind": "rim",
+    "art": "rim",
+    "default": "original",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "equip.head",
+    "group": "Equipment slots",
+    "label": "Helmet frame",
+    "kind": "rim",
+    "art": "rim",
+    "default": "original",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "equip.body",
+    "group": "Equipment slots",
+    "label": "Cuirass frame",
+    "kind": "rim",
+    "art": "rim",
+    "default": "original",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "equip.gaunt",
+    "group": "Equipment slots",
+    "label": "Gauntlets frame",
+    "kind": "rim",
+    "art": "rim",
+    "default": "original",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "equip.boots",
+    "group": "Equipment slots",
+    "label": "Boots frame",
+    "kind": "rim",
+    "art": "rim",
+    "default": "original",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "equip.pauldron",
+    "group": "Equipment slots",
+    "label": "Shoulder frame",
+    "kind": "rim",
+    "art": "rim",
+    "default": "original",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "equip.weapon",
+    "group": "Equipment slots",
+    "label": "Weapon frame",
+    "kind": "rim",
+    "art": "rim",
+    "default": "original",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "equip.shieldL",
+    "group": "Equipment slots",
+    "label": "Shield frame",
+    "kind": "rim",
+    "art": "rim",
+    "default": "original",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "equip.cape",
+    "group": "Equipment slots",
+    "label": "Cloak frame",
+    "kind": "rim",
+    "art": "rim",
+    "default": "original",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "equip.necklace",
+    "group": "Equipment slots",
+    "label": "Necklace frame",
+    "kind": "rim",
+    "art": "rim",
+    "default": "original",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "equip.ringR",
+    "group": "Equipment slots",
+    "label": "Ring frame",
+    "kind": "rim",
+    "art": "rim",
+    "default": "original",
+    "files": {
+      "original": "r50/original-rim.png",
+      "relic": "r50/relic-rim.png",
+      "nordic": "r50/nordic-rim.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "empty.necklace",
+    "group": "Equipment slots",
+    "label": "Empty necklace symbol",
+    "kind": "icon",
+    "art": "necklace",
+    "default": "original",
+    "files": {
+      "original": null,
+      "relic": "r50/relic-necklace.png",
+      "nordic": "r50/nordic-necklace.png"
+    },
+    "previousDefault": "original"
+  },
+  {
+    "key": "empty.ringR",
+    "group": "Equipment slots",
+    "label": "Empty ring symbol",
+    "kind": "icon",
+    "art": "ring",
+    "default": "original",
+    "files": {
+      "original": null,
+      "relic": "r50/relic-ring.png",
+      "nordic": "r50/nordic-ring.png"
+    },
+    "previousDefault": "original"
+  }
+]

@@ -1,0 +1,297 @@
+{
+  "revision": 75,
+  "asset": "r73/weathered-silver-frame.png",
+  "width": 2048,
+  "height": 2048,
+  "colorSpace": "sRGB",
+  "alpha": "straight",
+  "source": "Code-native open triquetra PATHS from nordic_frame_r71.py; deterministic silver heightfield bake",
+  "sourcePathsSha256": "4a3af0b5ffb33f491344238798febfd9b77864652b34015dfe2eedc577100b8a",
+  "pngSha256": "23677aaa35489a1b872db6da3629bf540ccd6b9391c3359c5d7458ef5a23b43a",
+  "pngBytes": 290185,
+  "lighting": "All six parts re-shaded in screen space under one upper-left silver reflection; do not mirror rendered tiles",
+  "material": {
+    "flattenedBandWidth": 9.0,
+    "cornerLogicalSize": 100,
+    "bevelWidth": 1.25,
+    "sourcePathTransform": {
+      "scale": 0.93,
+      "offset": [
+        5.7,
+        3.0
+      ]
+    },
+    "cornerRailCenterlineLogical": 8,
+    "railLogicalSize": [
+      2048,
+      8
+    ],
+    "railMetalThickness": 6,
+    "weathering": "Fine shallow hammer marks, scratches and micro-pits; mild recess patina",
+    "pbrRuntimeRequired": false,
+    "seed": 730912
+  },
+  "sampling": {
+    "filter": "linear",
+    "address": "clamp",
+    "premultipliedOnGpu": false,
+    "cornerPlacement": "Tile is the complete 100\u00d7100 logical corner. Place TL at (left,top), TR at (right-c,top), BL at (left,bottom-c), BR at (right-c,bottom-c). Never mirror tiles.",
+    "railPlacement": "Draw H at target length\u00d78; V at 8\u00d7target length. Metal occupies the central 6 px.",
+    "railTiling": "Forbidden: use one continuous source crop, uniformly scaled.",
+    "tint": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "regions": {
+    "TL": {
+      "sourceRect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "uv": [
+        0.0,
+        0.0,
+        0.125,
+        0.125
+      ],
+      "logicalSize": [
+        100,
+        100
+      ],
+      "metrics": {
+        "alphaBounds": [
+          8,
+          8,
+          241,
+          225
+        ],
+        "transparentFraction": 0.658829,
+        "opaqueFraction": 0.282074,
+        "metalLuminancePercentiles": [
+          61.28,
+          104.86,
+          149.65,
+          168.86,
+          204.79
+        ],
+        "metalLuminanceStd": 43.0,
+        "clippedWhiteMetalFraction": 0.0,
+        "sha256Rgba": "e1abcd7fd5fc811fb979420ac915055734ea5fa35a570a03feb97c1d84261b68"
+      }
+    },
+    "TR": {
+      "sourceRect": [
+        272,
+        0,
+        256,
+        256
+      ],
+      "uv": [
+        0.1328125,
+        0.0,
+        0.2578125,
+        0.125
+      ],
+      "logicalSize": [
+        100,
+        100
+      ],
+      "metrics": {
+        "alphaBounds": [
+          15,
+          8,
+          248,
+          225
+        ],
+        "transparentFraction": 0.658829,
+        "opaqueFraction": 0.282074,
+        "metalLuminancePercentiles": [
+          62.07,
+          101.02,
+          148.07,
+          167.86,
+          196.86
+        ],
+        "metalLuminanceStd": 41.903,
+        "clippedWhiteMetalFraction": 0.0,
+        "sha256Rgba": "26643ed521c499ec2e16b30105a2d819724d7f41b58d5b1b55a5c978251f91ce"
+      }
+    },
+    "BL": {
+      "sourceRect": [
+        544,
+        0,
+        256,
+        256
+      ],
+      "uv": [
+        0.265625,
+        0.0,
+        0.390625,
+        0.125
+      ],
+      "logicalSize": [
+        100,
+        100
+      ],
+      "metrics": {
+        "alphaBounds": [
+          8,
+          31,
+          241,
+          248
+        ],
+        "transparentFraction": 0.658829,
+        "opaqueFraction": 0.282074,
+        "metalLuminancePercentiles": [
+          61.35,
+          102.86,
+          150.86,
+          169.13,
+          197.63
+        ],
+        "metalLuminanceStd": 42.223,
+        "clippedWhiteMetalFraction": 0.0,
+        "sha256Rgba": "fa295864a71da84e1ee021d3c51c54b3d07da598f43d18e91f3ee87fa8fb90ca"
+      }
+    },
+    "BR": {
+      "sourceRect": [
+        816,
+        0,
+        256,
+        256
+      ],
+      "uv": [
+        0.3984375,
+        0.0,
+        0.5234375,
+        0.125
+      ],
+      "logicalSize": [
+        100,
+        100
+      ],
+      "metrics": {
+        "alphaBounds": [
+          15,
+          31,
+          248,
+          248
+        ],
+        "transparentFraction": 0.658829,
+        "opaqueFraction": 0.282074,
+        "metalLuminancePercentiles": [
+          61.14,
+          106.86,
+          151.86,
+          168.86,
+          206.07
+        ],
+        "metalLuminanceStd": 43.345,
+        "clippedWhiteMetalFraction": 0.0,
+        "sha256Rgba": "787cdf15b98c88d7b49549c28ab0736c0495c0e30e3197e9adf8485417151515"
+      }
+    },
+    "H": {
+      "sourceRect": [
+        0,
+        2040,
+        2048,
+        8
+      ],
+      "uv": [
+        0.0,
+        0.99609375,
+        1.0,
+        1.0
+      ],
+      "logicalSize": [
+        256,
+        8
+      ],
+      "metrics": {
+        "alphaBounds": [
+          0,
+          0,
+          2048,
+          8
+        ],
+        "transparentFraction": 0.0,
+        "opaqueFraction": 0.5,
+        "metalLuminancePercentiles": [
+          76.86,
+          104.36,
+          142.25,
+          175.7,
+          186.86
+        ],
+        "metalLuminanceStd": 42.083,
+        "clippedWhiteMetalFraction": 0.0,
+        "sha256Rgba": "c0481f019cc1be625acf99485ec21533c0cdae93c7490fb504df689b2dcca01c"
+      }
+    },
+    "V": {
+      "sourceRect": [
+        1140,
+        0,
+        8,
+        2024
+      ],
+      "uv": [
+        0.556640625,
+        0.0,
+        0.560546875,
+        0.98828125
+      ],
+      "logicalSize": [
+        8,
+        256
+      ],
+      "metrics": {
+        "alphaBounds": [
+          0,
+          0,
+          8,
+          2024
+        ],
+        "transparentFraction": 0.0,
+        "opaqueFraction": 0.5,
+        "metalLuminancePercentiles": [
+          156.65,
+          157.86,
+          160.86,
+          166.86,
+          173.86
+        ],
+        "metalLuminanceStd": 5.947,
+        "clippedWhiteMetalFraction": 0.0,
+        "sha256Rgba": "5a50bea2652da530ed4da0e843af28146dab3aa0d6cd300121ac1f41b60ea759"
+      }
+    }
+  },
+  "swf": {
+    "asset": "r73/weathered-silver-frame.swf",
+    "stage": [
+      2048,
+      2048
+    ],
+    "embeddedBitmapCount": 1,
+    "passive": true,
+    "rootPlacement": false,
+    "exports": [
+      "FrameCorner_TL",
+      "FrameCorner_TR",
+      "FrameCorner_BL",
+      "FrameCorner_BR",
+      "FrameRail_H",
+      "FrameRail_V"
+    ],
+    "sha256": "6cef4c6652930d733f0195c9e5f5883990edb240337868f85bcaa3613d4872b7"
+  }
+}

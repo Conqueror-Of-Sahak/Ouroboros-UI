@@ -1,0 +1,64 @@
+{
+  "revision": 85,
+  "reference": "grid-style-reference.jpg",
+  "assets": [
+    {
+      "key": "grid-cell",
+      "source": "authoring/generated-assets-r85/grid-cell.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "alpha128Bounds": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "sha256": "cfaa18417fbb2c277e0e066c88b61b0e2a00d8217c5a8157d9c33732efd14e67",
+      "generator": "built-in image_gen",
+      "creativePixelEditingAfterGeneration": false,
+      "native2KSource": false
+    },
+    {
+      "key": "equipment-slot",
+      "source": "authoring/generated-assets-r85/equipment-slot.png",
+      "size": [
+        1128,
+        1394
+      ],
+      "mode": "RGBA",
+      "alpha128Bounds": [
+        13,
+        11,
+        1116,
+        1383
+      ],
+      "sha256": "3a32c12c4a42fb73db0dfcc5525bd22c339762aa28cb3bfd5b97033a4d5c72e6",
+      "generator": "built-in image_gen",
+      "creativePixelEditingAfterGeneration": false,
+      "native2KSource": false
+    },
+    {
+      "key": "sculpted-divider",
+      "source": "authoring/generated-assets-r85/sculpted-divider.png",
+      "size": [
+        2172,
+        724
+      ],
+      "mode": "RGBA",
+      "alpha128Bounds": [
+        44,
+        344,
+        2128,
+        397
+      ],
+      "sha256": "caf0cd2643d489b577c36ce8723ec2e23fb6f9b30583528ac106e64f465d956a",
+      "generator": "built-in image_gen",
+      "creativePixelEditingAfterGeneration": false,
+      "native2KSource": true
+    }
+  ],
+  "frame": "The already-darkened R84 menu-frame is preserved, not regenerated."
+}

@@ -1,0 +1,132 @@
+/* The concept typography is the broad classical Roman serif measured in the references. This bundled
+   face avoids platform fallback and remains identical in the native build. */
+@font-face{font-family:OuroborosConceptRoman;src:url('../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/ConceptRoman-Regular.ttf') format('truetype');font-display:block}
+@font-face{font-family:OuroborosConceptRoman;src:url('../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/ConceptRoman-Italic.ttf') format('truetype');font-style:italic;font-display:block}
+@font-face{font-family:OuroborosConceptRoman;src:url('../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/ConceptRoman-Bold.ttf') format('truetype');font-weight:700;font-display:block}
+html[data-concept62]{--concept62-type:OuroborosConceptRoman,'Times New Roman',serif;--concept62-ink:#e6e1d5;--concept62-muted:#b7afa0;--concept62-leather:url('../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-leather.png')}
+html[data-concept62] [data-concept62]>.modern-metal{display:none!important}
+html[data-concept62] .concept62-art{user-select:none;touch-action:none;filter:none!important;opacity:1;isolation:isolate}
+html[data-concept62] [data-concept62] .concept62-art{box-sizing:border-box}
+html[data-concept62] [data-concept62] :is(button,h1,h2,h3,p,span,b,strong,small,label,td,th){font-family:var(--concept62-type)!important}
+html[data-concept62] [data-concept62] :is(kbd,.key,.key34){font-family:Arial,sans-serif!important}
+html[data-concept62] [data-concept62] button:focus-visible{outline:none}
+@layer ouroborosPlayerFont{
+ html[data-concept62] #unifiedNav44[data-concept62] :is(.menu-title45,.shoulder-caption,.shoulder-caption>span){font-family:var(--concept62-type)!important}
+ html[data-concept62] #unifiedNav44[data-concept62] kbd{font-family:Arial,sans-serif!important}
+}
+html[data-concept62-system-active] #menuWindow48{background:none!important;border:0!important;border-image:none!important;box-shadow:none!important}
+html[data-concept62-system-active] #menuWindow48 #menuFrame48,
+html[data-concept62-system-active] #menuWindow48 #menuCover49{display:none!important}
+html[data-concept62-system-active] #menuWindow48:before,
+html[data-concept62-system-active] #menuWindow48:after{content:none!important;display:none!important}
+html[data-concept62-system-active] #menuWindow48>:is(canvas,.modern-metal,.book-frame-canvas,.book-material-canvas,.perimeter46,.frame34,.reference-frame37,.component-book64,.surface47,.fit52-layer){display:none!important}
+html[data-concept62] #unifiedNav44:not([data-concept62="system-nav"])>.concept62-system-nav-ground{display:none!important}
+html[data-concept62] #unifiedNav44[data-concept62="system-nav"]>.concept62-system-nav-ground{display:block!important}
+html[data-concept62] #unifiedNav44[data-concept62="system-nav"]:before,
+html[data-concept62] #unifiedNav44[data-concept62="system-nav"]:after,
+html[data-concept62] #unifiedNav44[data-concept62="system-nav"] :is(.menu-title45,.shoulder44):before,
+html[data-concept62] #unifiedNav44[data-concept62="system-nav"] :is(.menu-title45,.shoulder44):after{content:none!important;display:none!important}
+
+html[data-concept62] #unifiedNav44[data-concept62="system-nav"]>.concept62-nav-backings{display:none!important}
+
+html[data-concept62] #unifiedNav44[data-concept62="system-nav"]>:is(canvas,.modern-metal,.book-frame-canvas,.book-cover-canvas,.book-material-canvas,.component-book64){display:none!important}
+
+/* R63: complete source navigation artwork. Transparent controls keep the
+   existing mouse, keyboard and gamepad actions without redrawing its labels. */
+html[data-concept62] #viewport>#unifiedNav44[data-concept63-reference-nav]>svg.concept62-art[data-key="reference-nav-r63"]{display:block!important;visibility:visible!important;opacity:1!important}
+html[data-concept62] #viewport>#unifiedNav44[data-concept63-reference-nav]>.concept62-system-nav-ground,
+html[data-concept62] #viewport>#unifiedNav44[data-concept63-reference-nav]>.concept62-nav-backings{display:none!important}
+html[data-concept62] #viewport>#unifiedNav44[data-concept63-reference-nav]::before,
+html[data-concept62] #viewport>#unifiedNav44[data-concept63-reference-nav]::after,
+html[data-concept62] #viewport>#unifiedNav44[data-concept63-reference-nav] :is(.shoulder44,.menu-title45)::before,
+html[data-concept62] #viewport>#unifiedNav44[data-concept63-reference-nav] :is(.shoulder44,.menu-title45)::after{content:none!important;display:none!important}
+html[data-concept62] #viewport>#unifiedNav44[data-concept63-reference-nav] .shoulder44:focus-visible{outline:1px solid #d2e4e8aa!important;outline-offset:1px!important}
+html[data-concept62] #viewport>#unifiedNav44[data-reference63-modal="true"]{opacity:var(--reference63-veil-opacity,1)!important;pointer-events:none!important}
+html[data-concept62] #viewport>#unifiedNav44[data-reference63-modal="true"] *{pointer-events:none!important}
+
+/* R64 uses the complete Inventory assembly for every tabbed route. The host
+   includes the outer rim extents so modal masks cannot clip its shoulders. */
+html[data-concept62] #viewport>#unifiedNav44[data-concept64-source-scene]{overflow:visible!important;clip-path:none!important;contain:none!important}
+html[data-concept62] #viewport>#unifiedNav44[data-concept64-source-scene]>.concept64-nav-caption-ground{pointer-events:none!important}
+html[data-concept62] #viewport>#unifiedNav44[data-concept64-source-scene] .shoulder44{overflow:visible!important;clip-path:none!important}
+html[data-concept62] #viewport>#unifiedNav44[data-concept64-source-scene] .shoulder-caption{overflow:visible!important;text-overflow:clip!important}
+
+/* R79/R90/R92: unified extracted tab PNG bar across all menu routes + smooth modern-game animations & subtle pulses. */
+@keyframes r92TabSelectIn{
+ 0%{opacity:0.32;transform:translateY(-3.5px) scaleY(0.95);filter:brightness(1.18) contrast(1.04)}
+ 100%{opacity:1;transform:translateY(0) scaleY(1);filter:brightness(1) contrast(1)}
+}
+@keyframes r92TabIconSelectIn{
+ 0%{opacity:0.55;transform:translateY(-2px) scale(0.96)}
+ 100%{opacity:1;transform:translateY(0) scale(1)}
+}
+@keyframes r92SelectedTabPulse{
+ 0%,100%{filter:brightness(1) contrast(1)}
+ 50%{filter:brightness(1.065) contrast(1.025)}
+}
+@keyframes r92HoverTabPulse{
+ 0%,100%{opacity:0.84;filter:brightness(1)}
+ 50%{opacity:0.98;filter:brightness(1.08)}
+}
+@keyframes r92EntrySelectIn{
+ 0%{filter:brightness(1.18) contrast(1.05)}
+ 100%{filter:brightness(1) contrast(1)}
+}
+@keyframes r92EntryHoverIn{
+ 0%{opacity:0.74;filter:brightness(0.95)}
+ 100%{opacity:1;filter:brightness(1)}
+}
+@keyframes r92SelectedPulse{
+ 0%,100%{filter:brightness(1) contrast(1)}
+ 50%{filter:brightness(1.065) contrast(1.028)}
+}
+@keyframes r92HoverPulse{
+ 0%,100%{filter:brightness(1)}
+ 50%{filter:brightness(1.075)}
+}
+@keyframes r92JournalCrimsonPulse{
+ 0%,100%{filter:brightness(0.98) saturate(1)}
+ 50%{filter:brightness(1.075) saturate(1.08)}
+}
+@keyframes r92SlotFocusPulse{
+ 0%,100%{opacity:0.88;filter:drop-shadow(0 0 2px rgba(226,220,206,0.18))}
+ 50%{opacity:1;filter:drop-shadow(0 0 6px rgba(236,230,216,0.44))}
+}
+#unifiedNav44[data-shared-icons79] .unified-tabs44{display:block!important;visibility:visible!important;opacity:1!important;transform:none!important;pointer-events:auto!important}
+#unifiedNav44[data-shared-icons79] .unified-tabs44 button{position:absolute!important;transform:none!important;box-shadow:none!important;cursor:pointer}
+#unifiedNav44[data-shared-icons79] .unified-tabs44 button::before,
+#unifiedNav44[data-shared-icons79] .unified-tabs44 button::after{display:none!important;content:none!important}
+#unifiedNav44[data-shared-icons79] .unified-tabs44 button>img.tab-art86{
+ position:relative!important;z-index:3!important;display:block!important;
+ width:100%!important;height:96%!important;margin-top:2%!important;
+ object-fit:contain!important;object-position:center!important;pointer-events:none!important;
+ opacity:0.86!important;filter:none!important;
+ transition:opacity 0.2s cubic-bezier(0.22,1,0.36,1),filter 0.2s cubic-bezier(0.22,1,0.36,1),transform 0.2s cubic-bezier(0.22,1,0.36,1)!important;
+}
+#unifiedNav44[data-shared-icons79] .unified-tabs44 button[aria-selected="false"]:is(:hover,:focus-visible)>img.tab-art86{
+ opacity:1!important;transform:translateY(-1.5px)!important;filter:drop-shadow(0 0 6px rgba(255,255,255,0.26))!important;
+}
+#unifiedNav44[data-shared-icons79] .unified-tabs44 button[aria-selected="true"]>img.tab-art86{
+ opacity:1!important;filter:drop-shadow(0 1px 0 rgba(255,255,255,0.35))!important;
+ animation:r92TabIconSelectIn 0.26s cubic-bezier(0.22,1,0.36,1) both!important;
+}
+#unifiedNav44[data-shared-icons79] .unified-tabs44 button[aria-selected="true"]>svg.inventory-tab79{
+ opacity:1!important;transform-origin:50% 0%;
+ animation:r92TabSelectIn 0.26s cubic-bezier(0.22,1,0.36,1) both,r92SelectedTabPulse 3.6s ease-in-out 0.26s infinite!important;
+}
+#unifiedNav44[data-shared-icons79] .unified-tabs44 button[aria-selected="false"]>svg.inventory-tab79{
+ opacity:0!important;transition:opacity 0.22s cubic-bezier(0.22,1,0.36,1),filter 0.22s ease!important;
+}
+#unifiedNav44[data-shared-icons79] .unified-tabs44 button[aria-selected="false"]:is(:hover,:focus-visible)>svg.inventory-tab79{
+ opacity:0.92!important;animation:r92HoverTabPulse 2.8s ease-in-out infinite!important;
+}
+html[data-weathered-finish="crimson"] #unifiedNav44[data-shared-icons79] .unified-tabs44 button[aria-selected="true"]>img.tab-art86{
+ filter:brightness(1.08) contrast(1.06) drop-shadow(0 1px 2px rgba(0,0,0,0.85))!important;
+}
+#unifiedNav44[data-shared-icons79] button:focus-visible{outline:1px solid rgba(220,214,200,0.68)!important;outline-offset:2px}
+#unifiedNav44[data-shared-icons79] .shoulder44 kbd{margin:0!important;padding:0!important;background:rgba(12,13,16,0.92)!important;color:#e5e0d4!important;box-shadow:none!important;letter-spacing:0!important;transition:border-color 0.18s ease,color 0.18s ease,box-shadow 0.18s ease!important}
+#unifiedNav44[data-shared-icons79] .shoulder44:is(:hover,:focus-visible) kbd{border-color:#dcd8cc!important;color:#ffffff!important;box-shadow:inset 0 1px 0 rgba(255,255,255,0.22),0 0 8px rgba(220,214,200,0.22),0 2px 4px rgba(0,0,0,0.85)!important}
+@media(prefers-reduced-motion:reduce){
+ #unifiedNav44[data-shared-icons79] .unified-tabs44 button>svg.inventory-tab79,
+ #unifiedNav44[data-shared-icons79] .unified-tabs44 button>img.tab-art86{animation:none!important;transition:none!important}
+}

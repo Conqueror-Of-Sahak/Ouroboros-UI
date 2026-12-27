@@ -1,0 +1,231 @@
+/* R62 world owners use a full 1536×864 reference canvas, mapped uniformly. */
+html[data-concept-world-r62="MAGIC"] #menuWindow48,
+html[data-concept-world-r62="PERK TREE"] #menuWindow48,
+html[data-concept-world-r62="MAP"] #menuWindow48,
+html[data-concept-world-r62="JOURNAL"] #menuWindow48{left:0!important;top:0!important;width:1280px!important;height:720px!important;transform:none!important;overflow:visible!important;background:none!important;border:0!important}
+html[data-concept-world-r62="MAGIC"] #invCanvas,
+html[data-concept-world-r62="PERK TREE"] #invCanvas,
+html[data-concept-world-r62="MAP"] #invCanvas{left:0!important;top:0!important;width:1536px!important;height:864px!important;transform:scale(.833333333333)!important;transform-origin:0 0!important;background:none!important}
+html[data-concept-world-r62]:not([data-concept-world-r62=""]) #nativePage{isolation:isolate;overflow:visible!important}
+html[data-concept-world-r62="MAGIC"] #nativePage::before,
+html[data-concept-world-r62="MAGIC"] #nativePage::after,
+html[data-concept-world-r62="MAGIC"] .magic42-panel::before,
+html[data-concept-world-r62="MAGIC"] .magic42-panel::after,
+html[data-concept-world-r62="JOURNAL"] .pause-shell::before,
+html[data-concept-world-r62="JOURNAL"] .pause-shell::after,
+html[data-concept-world-r62="JOURNAL"] .pause-right::before,
+html[data-concept-world-r62="JOURNAL"] .pause-right::after,
+html[data-concept-world-r62="DIALOGUE"] .choices::before,
+html[data-concept-world-r62="DIALOGUE"] .choices::after,
+html[data-concept62] [data-concept-world-modal]::before,
+html[data-concept62] [data-concept-world-modal]::after{display:none!important}
+html[data-concept-world-r62="MAGIC"] .magic28-content{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;padding:0!important;margin:0!important;display:block!important;background:none!important;transform:none!important}
+html[data-concept-world-r62="MAGIC"] .magic42-rows{scrollbar-width:thin!important;scrollbar-color:#837e73 transparent!important;overscroll-behavior:contain}
+html[data-concept-world-r62="MAGIC"] .magic42-row::before,
+html[data-concept-world-r62="MAGIC"] .magic42-row::after,
+html[data-concept-world-r62="MAGIC"] .magic61-category::before,
+html[data-concept-world-r62="MAGIC"] .magic61-category::after,
+html[data-concept-world-r62="MAGIC"] .spell34-facts::before,
+html[data-concept-world-r62="MAGIC"] .spell34-facts::after{display:none!important}
+html[data-concept-world-r62="MAGIC"] .category-icon62>svg{position:absolute;inset:0}
+html[data-concept-world-r62="MAGIC"] .category-mist62{display:none!important}
+html[data-concept-world-r62="MAGIC"] #backpack,
+html[data-concept-world-r62="PERK TREE"] #backpack,
+html[data-concept-world-r62="MAP"] #backpack{display:none!important}
+html[data-concept-world-r62="MAGIC"] #referenceControls34::before,
+html[data-concept-world-r62="MAGIC"] #referenceControls34::after,
+html[data-concept-world-r62="MAGIC"] #referenceControls34>[data-action]::before,
+html[data-concept-world-r62="MAGIC"] #referenceControls34>[data-action]::after{display:none!important}
+html[data-concept-world-r62="MAGIC"] #referenceControls34>[data-action]{border:0!important;transform:none!important}
+html[data-concept-world-r62="JOURNAL"] #pauseRight .quest-heading::before,
+html[data-concept-world-r62="JOURNAL"] #pauseRight .quest-heading::after,
+html[data-concept-world-r62="JOURNAL"] #pauseSide button::before,
+html[data-concept-world-r62="JOURNAL"] #pauseSide button::after{display:none!important}
+html[data-concept-world-r62="JOURNAL"] #scene-pause .pause-content>.fix36-scroll-shell>.fix36-scrollbar{display:none!important}
+html[data-concept-world-r62="DIALOGUE"]{
+ --kcd2-gold:#cfb06f;--kcd2-gold-bright:#ebd08c;--kcd2-gold-dim:rgba(207,176,111,.46);--kcd2-gem:#d8ba76;
+ --kcd2-active-bg:linear-gradient(90deg,rgba(196,152,64,.34) 0%,rgba(140,104,38,.14) 68%,transparent 100%);
+ --kcd2-active-edge:#ebd08c;
+}
+html[data-review-edition=crimson][data-concept-world-r62="DIALOGUE"]{
+ --kcd2-gold:#d4ad5b;--kcd2-gold-bright:#f0ce82;--kcd2-gold-dim:rgba(212,173,91,.50);--kcd2-gem:#b82534;
+ --kcd2-active-bg:linear-gradient(90deg,rgba(164,24,36,.46) 0%,rgba(96,12,18,.18) 68%,transparent 100%);
+ --kcd2-active-edge:#d83644;
+}
+html[data-concept-world-r62="DIALOGUE"] #choiceList{scrollbar-width:thin!important;scrollbar-color:rgba(196,192,184,.52) transparent!important}
+html[data-concept-world-r62="DIALOGUE"] #choiceList .dialogue-reply{position:relative!important;border:0!important;border-bottom:1px solid rgba(196,192,184,.14)!important;color:#e4dfd4!important;text-shadow:0 1px 3px #000!important;background:none!important;transition:color .2s cubic-bezier(.22,1,.36,1),filter .2s ease,padding-left .2s cubic-bezier(.22,1,.36,1)!important}
+html[data-concept-world-r62="DIALOGUE"] #choiceList .dialogue-reply[data-fixture-reply62="3"]{border-bottom:0!important;color:#c2bcb0!important}
+html[data-concept-world-r62="DIALOGUE"] #choiceList .dialogue-reply::before{display:none!important;content:none!important}
+html[data-concept-world-r62="DIALOGUE"] #choiceList .dialogue-reply:not(.active):is(:focus,:hover){background:url("../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/dialogue_choice_entry_hovered.png") center / 100% 100% no-repeat!important;color:#f5f0e6!important;animation:r92EntryHoverIn .18s cubic-bezier(.22,1,.36,1) both,r92HoverPulse 2.8s ease-in-out .18s infinite!important}
+html[data-concept62] [data-concept-world-modal] button:focus-visible{color:white!important;text-shadow:0 0 7px #94d7ff80!important;background:linear-gradient(90deg,#45657530,#96bce625,#45657530)!important}
+html[data-concept62] [data-concept-world-modal] button>svg{z-index:-1!important}
+.concept62-perk-links>svg{width:100%;height:100%;filter:drop-shadow(0 0 6px #4cb8ff)}
+.concept62-world-fixture h2,.concept62-world-fixture h3,.concept62-world-fixture p{margin:0}
+.concept62-world-fixture button:focus-visible{outline:1px solid #a3dfff!important;outline-offset:2px}
+.concept62-world-fixture button[aria-pressed=true]{color:#f7f0da!important}
+.concept62-world-footer{isolation:isolate}
+html[data-concept-world-r62="PERK TREE"] #referenceControls34,
+html[data-concept-world-r62="MAP"] #referenceControls34{display:none!important}
+html[data-concept-world-r62="MAP"] #nativePage{overflow:hidden!important}
+html:is([data-concept-world-r62="MAGIC"],[data-concept-world-r62="PERK TREE"],[data-concept-world-r62="MAP"],[data-concept-world-r62="JOURNAL"]) #menuFrame48,
+html:is([data-concept-world-r62="MAGIC"],[data-concept-world-r62="PERK TREE"],[data-concept-world-r62="MAP"],[data-concept-world-r62="JOURNAL"]) #menuCover49,
+html:is([data-concept-world-r62="MAGIC"],[data-concept-world-r62="PERK TREE"],[data-concept-world-r62="MAP"],[data-concept-world-r62="JOURNAL"]) #inventoryProgress,
+html:is([data-concept-world-r62="MAGIC"],[data-concept-world-r62="PERK TREE"],[data-concept-world-r62="MAP"],[data-concept-world-r62="JOURNAL"]) #inventoryTabs,
+html:is([data-concept-world-r62="MAGIC"],[data-concept-world-r62="PERK TREE"],[data-concept-world-r62="MAP"],[data-concept-world-r62="JOURNAL"]) .inventory-topbar{display:none!important}
+html[data-concept-world-r62="MAGIC"] .magic42-rows{max-height:none!important;min-height:0!important}
+@layer ouroborosPlayerFont{
+ html[data-concept-world-r62]:not([data-concept-world-r62=""]) #screen :is(#nativePage,#pauseRight,#pauseSide,.pause-foot,.pause-head,#scene-dialogue,#referenceControls34,#questNotice46) :where(button,span,small,strong,em,b,div,p,h1,h2,h3,h4,li,label,input,select,textarea,option,figcaption,td,th,section,.t,legend,summary,fog-text-r26),
+ html[data-concept62] #screen [data-concept-world-modal] :where(button,span,small,strong,em,b,div,p,h1,h2,h3,h4,li,label){font-family:var(--concept62-type)!important}
+ html[data-concept-world-r62]:not([data-concept-world-r62=""]) #screen :is(kbd,.key,.key34,.key34 svg text){font-family:Arial,sans-serif!important}
+}
+
+html[data-concept-world-r62="MAGIC"] #nativePage>.magic61-school-label,
+html[data-concept-world-r62="MAGIC"] #nativePage>.magic61-school-title{display:none!important}
+html[data-concept-world-r62="JOURNAL"] .folio59{display:none!important}
+
+html[data-concept-world-r62="MAGIC"] #magicSchoolsFrame34{display:none!important}
+
+html:is([data-concept-world-r62="PERK TREE"],[data-concept-world-r62="MAP"]) #menuWindow48{visibility:visible!important;pointer-events:auto!important}
+html:is([data-concept-world-r62="PERK TREE"],[data-concept-world-r62="MAP"]) #worldStage65{display:none!important}
+html[data-concept-world-r62="JOURNAL"] .pause-content:before,html[data-concept-world-r62="JOURNAL"] .pause-content:after{display:none!important}
+html[data-concept-world-r62="JOURNAL"] #screen #menuWindow48 #scene-pause .pause-foot::before,
+html[data-concept-world-r62="JOURNAL"] #screen #menuWindow48 #scene-pause .pause-foot::after,
+html[data-concept-world-r62="JOURNAL"] #screen #menuWindow48 #scene-pause .pause-head::after{display:none!important;content:none!important}
+/* KCD2 Atmospheric Bannered Mare dialogue stage, cinema letterbox & smoked vellum codex card. */
+html[data-concept-world-r62="DIALOGUE"] #scene-dialogue{background:#0b0e12!important}
+html[data-concept-world-r62="DIALOGUE"] #scene-dialogue>.world{display:block!important;position:absolute!important;inset:0!important;filter:brightness(.90) contrast(1.04)!important}
+html[data-concept-world-r62="DIALOGUE"] #scene-dialogue>.world::before{display:none!important;content:none!important}
+html[data-concept-world-r62="DIALOGUE"] #scene-dialogue>.world::after{display:block!important;content:''!important;position:absolute!important;inset:0!important;pointer-events:none!important;background:radial-gradient(ellipse at 30% 42%,transparent 26%,rgba(5,4,3,.52) 78%,rgba(3,3,2,.84) 100%),linear-gradient(180deg,rgba(5,4,3,.08) 0%,rgba(5,4,3,.22) 52%,rgba(5,4,3,.78) 76%,rgba(4,4,3,.94) 100%)!important}
+html[data-concept-world-r62="DIALOGUE"] #scene-dialogue>.world>*{display:none!important}
+html[data-concept-world-r62="DIALOGUE"] #kcd2LetterboxTop{background:linear-gradient(180deg,rgba(4,5,6,.96) 72%,rgba(4,5,6,.72) 100%)!important;border-bottom:1px solid rgba(196,192,184,.28)!important}
+html[data-concept-world-r62="DIALOGUE"] #kcd2LetterboxBottom{background:linear-gradient(0deg,rgba(4,5,6,.97) 78%,rgba(4,5,6,.78) 100%)!important;border-top:1px solid rgba(196,192,184,.34)!important}
+html[data-concept-world-r62="DIALOGUE"] #scene-dialogue .choices{box-shadow:none!important}
+html[data-concept-world-r62="DIALOGUE"] #scene-dialogue .choices::after{display:none!important;content:none!important}
+html[data-concept-world-r62="DIALOGUE"] #scene-dialogue .choices>.book-frame-canvas,
+html[data-concept-world-r62="DIALOGUE"] #scene-dialogue .choices>.book-material-canvas,
+html[data-concept-world-r62="DIALOGUE"] #scene-dialogue .choices>.dialogue-choice-material70,
+html[data-concept-world-r62="DIALOGUE"] #scene-dialogue .choices>svg.concept62-art,
+html[data-concept-world-r62="DIALOGUE"] #scene-dialogue .choices>.menu-skin{display:none!important}
+html[data-concept-world-r62="DIALOGUE"] #kcd2ChoicesVellum86{background:linear-gradient(180deg,rgba(14,15,18,.94) 0%,rgba(9,10,12,.97) 58%,rgba(6,7,9,.98) 100%)!important;border-radius:2px!important;box-shadow:0 10px 28px rgba(0,0,0,.88),inset 0 0 28px rgba(0,0,0,.72)!important}
+html[data-review-edition=crimson][data-concept-world-r62="DIALOGUE"] #kcd2ChoicesVellum86{background:linear-gradient(180deg,rgba(26,14,15,.93) 0%,rgba(14,8,8,.96) 58%,rgba(10,6,6,.97) 100%)!important}
+html[data-edge-review-r64="grey"] :is(#kcd2LetterboxTop,#kcd2LetterboxBottom){display:none!important}
+html[data-concept62] #screen #popup.model-inspection62::before,
+html[data-concept62] #screen #popup.model-inspection62::after,
+html[data-concept62] #screen #popup.model-inspection62>svg:not(.concept62-art),
+html[data-concept62] #screen #popup.model-inspection62>canvas,
+html[data-concept62] #screen #popup.model-inspection62>.component-book64,
+html[data-concept62] #screen #popup.model-inspection62 .concept62-inspect-footer button::before,
+html[data-concept62] #screen #popup.model-inspection62 .concept62-inspect-footer button::after{display:none!important}
+html[data-concept62] #popup.model-inspection62 .inspect-model-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#c4c0b2;font:26px/1.4 var(--concept62-type);text-align:center;background:none;border:0;box-shadow:none}
+html[data-concept62] #popup.model-inspection62 .inspect-model-placeholder small{font:20px/1.4 var(--concept62-type);color:#92948e}
+@layer ouroborosPlayerFont{html[data-concept62] #screen #popup.model-inspection62 :where(h2,p,div,span,small,button){font-family:var(--concept62-type)!important}}
+
+/* Active reply row in R92 2K Silver or Crimson + smooth selection & subtle pulse. */
+html[data-concept-world-r62="DIALOGUE"] #screen #choiceList .dialogue-reply.active{color:#151412!important;text-shadow:0 1px 0 rgba(255,255,255,.32)!important;background:url("../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/dialogue_choice_entry_selected.png") center / 100% 100% no-repeat!important;box-shadow:none!important;border-bottom-color:transparent!important;animation:r92EntrySelectIn .24s cubic-bezier(.22,1,.36,1) both,r92SelectedPulse 3.2s ease-in-out .24s infinite!important}
+html[data-review-edition=crimson][data-concept-world-r62="DIALOGUE"] #screen #choiceList .dialogue-reply.active{color:#fff8e6!important;background:var(--kcd2-active-bg)!important}
+html[data-concept-world-r62="DIALOGUE"] #screen #scene-dialogue .exitbox button{color:#e8e2d6!important;text-shadow:0 1px 2px #000!important}
+html[data-concept-world-r62="DIALOGUE"] #screen #scene-dialogue .exitbox button:hover{color:#ffffff!important}
+html[data-concept-world-r62="DIALOGUE"] #screen #scene-dialogue .exitbox .key::before,
+html[data-concept-world-r62="DIALOGUE"] #screen #scene-dialogue .exitbox .key::after{content:none!important;display:none!important}
+html[data-concept-world-r62="DIALOGUE"] #screen #scene-dialogue .exitbox .key{font-family:Arial,sans-serif!important;font-weight:700!important;line-height:1!important;flex:none!important}
+
+/* R69: one live footer and plain quest/objective labels. */
+html[data-concept-world-r62="JOURNAL"] #referenceControls34{display:none!important}
+html[data-concept-world-r62="JOURNAL"] #pauseSide :is(.quest-knot42,.quest-marker42,.tracking-knot42,.quest-tracking-icon,.objective-knot42),
+html[data-concept-world-r62="JOURNAL"] #pauseRight .objective-knot42{display:none!important}
+html[data-concept-world-r62="JOURNAL"] #pauseSide{overflow-x:hidden!important}
+html[data-concept-world-r62="JOURNAL"] #scene-pause .pause-foot .keyline:before,
+html[data-concept-world-r62="JOURNAL"] #scene-pause .pause-foot .keyline:after{display:none!important;content:none!important}
+
+/* R71: source contours own cropping, never an inherited shell viewport. */
+html[data-concept-world-r62="JOURNAL"] #screen #scene-pause,
+html[data-concept-world-r62="JOURNAL"] #screen #scene-pause .pause-shell{max-height:none!important;overflow:visible!important;clip-path:none!important;mask:none!important}
+html[data-concept-world-r62="MAGIC"] #screen .magic42-rows{background:none!important;background-image:none!important}
+html[data-concept-world-r62="JOURNAL"] #pauseSide button{padding-right:40px!important}
+
+/* R73: the Journal footer is a single live row inside its metal rail. */
+html[data-concept-world-r62="JOURNAL"] #screen #scene-pause .pause-foot{min-height:0!important;overflow:visible!important;border:0!important;box-shadow:none!important}
+html[data-concept-world-r62="JOURNAL"] #screen #scene-pause .pause-foot .keyline{display:flex!important;flex-flow:row nowrap!important;align-items:center!important;justify-content:center!important;border:0!important;box-shadow:none!important;max-width:none!important}
+html[data-concept-world-r62="JOURNAL"] #screen #scene-pause .pause-foot button{border-radius:0!important;min-height:0!important;text-transform:none!important;letter-spacing:0!important;white-space:nowrap!important;overflow:visible!important}
+html[data-concept-world-r62="JOURNAL"] #screen #scene-pause .pause-foot button:before,
+html[data-concept-world-r62="JOURNAL"] #screen #scene-pause .pause-foot button:after{display:none!important;content:none!important}
+html[data-concept-world-r62="JOURNAL"] #screen #scene-pause .pause-foot .key{position:relative!important;inset:auto!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;width:auto!important;min-width:22px!important;height:22px!important;margin:0!important;padding:0 4px!important;box-sizing:border-box!important;background:none!important;background-image:none!important;box-shadow:none!important;border:1px solid currentColor!important;border-radius:50%!important;font:15px/1 Arial,sans-serif!important;transform:none!important}
+html[data-concept-world-r62="JOURNAL"] #screen #scene-pause .pause-foot .key:before,
+html[data-concept-world-r62="JOURNAL"] #screen #scene-pause .pause-foot .key:after{display:none!important;content:none!important}
+
+/* R86: Clean dark obsidian Journal stage (ugly hall/city backdrop images removed). */
+html[data-concept62] #screen:has(>#menuWindow48:not([hidden])){background:#101820 url("../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/inventory-world-r75.png") center/cover no-repeat!important}
+html[data-concept-world-r62="JOURNAL"] #scene-pause>.world{background:radial-gradient(ellipse at 50% 35%,#101318 0%,#07080a 58%,#040406 100%)!important}
+html[data-review-edition=crimson][data-concept-world-r62="JOURNAL"] #scene-pause>.world{background:radial-gradient(ellipse at 50% 35%,#180609 0%,#080406 58%,#040304 100%)!important}
+html[data-concept-world-r62="JOURNAL"] #scene-pause>.world::before,html[data-concept-world-r62="JOURNAL"] #scene-pause>.world::after,html[data-concept-world-r62="JOURNAL"] #scene-pause>.world>*{display:none!important;content:none!important}
+
+/* R77: a single menu ground and live text. No bitmap label-patching surfaces. */
+#scene-pause [data-concept63-source-caption],#scene-pause [data-concept63-source-caption] .control-label-r30{color:var(--concept62-ink,#e7e3dc)!important;opacity:1!important;text-shadow:none!important}
+#scene-pause .concept-live-wells63,#nativePage [data-reference-well],#backpack .concept63-footer-ground,#backpack .concept63-party-name,#backpack .concept63-stat-well,#backpack .concept64-stat-material{display:none!important}
+#nativePage .magic42-info,#nativePage .magic42-names,#nativePage .magic61-categories,#backpack .eqslot{background:none!important;background-image:none!important}
+#nativePage .magic42-info::before,#nativePage .magic42-info::after,#backpack .eqslot::before,#backpack .eqslot::after{background:none!important;border:0!important}
+#nativePage .magic61-category>span,#nativePage .magic61-filter span,#nativePage .magic42-pager button{opacity:1!important}
+#unifiedNav44 [data-tab-ghost],#unifiedNav44 .tab-caption-ghost{display:none!important}
+#unifiedNav44 .menu-title45,#unifiedNav44 .shoulder-caption{transition:none!important;animation:none!important;filter:none!important}
+.main50-mist,.main49-mist,.lake57-mist,.tab-mist62,.category-mist62,.mist62,#titleRealFog35,[data-fog-replay]{display:none!important}
+
+/* Fixed open-book chrome; only the native content above it participates in fog. */
+.book79-chrome{pointer-events:none;box-sizing:border-box;background:#171815;border:2px solid #77796f;box-shadow:0 4px 9px #0008,inset 0 0 0 5px #292d28;border-radius:3px;z-index:0}
+.book79-page{position:absolute;top:2%;bottom:3%;width:48%;box-sizing:border-box;border:1px solid #7a7b70;background:linear-gradient(90deg,#a5a494,#d4d1c3 10%,#ccc8b7 88%,#929284);box-shadow:inset 0 0 22px #66664c55;border-radius:9% 3% 3% 2%/2% 1% 1% 2%}
+.book79-page.left{left:1.4%;border-right:0}.book79-page.right{right:1.4%;transform:scaleX(-1)}
+.book79-spine{position:absolute;left:49.3%;top:2%;bottom:3%;width:1.4%;background:linear-gradient(90deg,#5a5d51,#202520,#555a4e)}
+.book79-ribbon{position:absolute;top:-3%;width:2.5%;height:7%;background:#4b3030;border:1px solid #818478;clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%)}
+.book79-ribbon.r1{left:7%}.book79-ribbon.r2{left:10.7%;background:#363e41}.book79-ribbon.r3{left:14.4%;background:#363e41}
+#questBookTitle79{pointer-events:none;z-index:2}
+
+/* R86 Ornate Journal Dossier & clean obsidian accordion rows. */
+html[data-concept-world-r62="JOURNAL"] #questAccordion80{overscroll-behavior:contain;scrollbar-color:#787e82 transparent;scrollbar-gutter:auto}
+html[data-review-edition=crimson][data-concept-world-r62="JOURNAL"] #questAccordion80{scrollbar-color:#851822 transparent}
+html[data-concept-world-r62="JOURNAL"] .quest82-family{position:relative!important;display:flex!important;align-items:center!important;gap:calc(10 * var(--journal82-unit))!important;width:100%!important;min-width:0!important;min-height:0!important;height:calc(52 * var(--journal82-unit))!important;margin:0!important;padding:0 calc(10 * var(--journal82-unit)) 0 calc(4 * var(--journal82-unit))!important;box-sizing:border-box!important;border:0!important;border-bottom:1px solid rgba(182,176,158,0.22)!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;color:#dfd9cc!important;text-align:left!important;font-family:var(--concept62-type)!important;font-size:calc(21 * var(--journal82-unit))!important;line-height:1.15!important;font-weight:400!important;letter-spacing:1.2px!important;text-transform:uppercase!important;isolation:isolate;cursor:pointer;transition:color .2s cubic-bezier(.22,1,.36,1),filter .2s ease!important}
+html[data-review-edition=crimson][data-concept-world-r62="JOURNAL"] .quest82-family{background:transparent!important;border-bottom:1px solid rgba(154,32,44,0.34)!important;box-shadow:none!important}
+html[data-concept-world-r62="JOURNAL"] .quest82-family:hover{background:url("../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_category_header_hovered_9slice.png") center / 100% 100% no-repeat!important;animation:r92EntryHoverIn .18s cubic-bezier(.22,1,.36,1) both,r92HoverPulse 2.8s ease-in-out .18s infinite!important}
+html[data-review-edition=crimson][data-concept-world-r62="JOURNAL"] .quest82-family:hover{background:linear-gradient(90deg,rgba(120,18,28,0.26),transparent)!important}
+html[data-concept-world-r62="JOURNAL"] .quest82-family .world82-original{display:none!important}
+html[data-concept-world-r62="JOURNAL"] .quest82-family-ornament{flex:0 0 calc(94 * var(--journal82-unit));width:calc(94 * var(--journal82-unit));height:calc(32 * var(--journal82-unit));display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.85))}
+html[data-concept-world-r62="JOURNAL"] .quest82-family-label{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 2px #000}
+html[data-concept-world-r62="JOURNAL"] .quest82-family-count{flex:0 0 auto;font-size:calc(19 * var(--journal82-unit));color:rgba(214,206,192,0.72)}
+html[data-concept-world-r62="JOURNAL"] .quest82-family-mark{flex:0 0 auto;width:calc(16 * var(--journal82-unit));height:calc(12 * var(--journal82-unit));transition:transform .22s cubic-bezier(.22,1,.36,1)!important}
+html[data-concept-world-r62="JOURNAL"] .quest82-entry{position:relative!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:calc(10 * var(--journal82-unit))!important;width:100%!important;min-width:0!important;min-height:0!important;height:calc(48 * var(--journal82-unit))!important;margin:0!important;padding:0 calc(14 * var(--journal82-unit)) 0 calc(56 * var(--journal82-unit))!important;box-sizing:border-box!important;border:0!important;border-bottom:1px solid rgba(180,173,150,0.18)!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;color:#c2bbb0!important;text-align:left!important;font-family:var(--concept62-type)!important;font-size:calc(23.5 * var(--journal82-unit))!important;line-height:1.15!important;font-weight:400!important;text-transform:none!important;isolation:isolate;cursor:pointer;transition:color .2s cubic-bezier(.22,1,.36,1),filter .2s ease!important}
+html[data-concept-world-r62="JOURNAL"] .quest82-entry[data-tracked="true"]{color:#f3ecdc!important}
+html[data-concept-world-r62="JOURNAL"] .quest82-entry:not([aria-current="true"]):hover{background:url("../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_quest_entry_hovered_9slice.png") center / 100% 100% no-repeat!important;color:#f0eae0!important;animation:r92EntryHoverIn .18s cubic-bezier(.22,1,.36,1) both,r92HoverPulse 2.8s ease-in-out .18s infinite!important}
+html[data-concept-world-r62="JOURNAL"] .quest82-entry-label{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-concept-world-r62="JOURNAL"] .quest82-entry[aria-current="true"]{background:url("../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_quest_entry_selected_9slice.png") center / 100% 100% no-repeat!important;box-shadow:none!important;border-bottom-color:transparent!important;color:#fff7ef!important;animation:r92EntrySelectIn .24s cubic-bezier(.22,1,.36,1) both,r92JournalCrimsonPulse 3.4s ease-in-out .24s infinite!important}
+html[data-concept-world-r62="JOURNAL"] .quest82-entry[aria-current="true"]::before{display:none!important;content:none!important}
+html[data-concept-world-r62="JOURNAL"] .quest82-track{display:none!important}
+html[data-concept-world-r62="JOURNAL"] .questline86-wing{filter:drop-shadow(0 1px 3px rgba(0,0,0,0.9))}
+html[data-concept-world-r62="JOURNAL"] #pauseRight[data-tracked="true"] h2::after{display:none!important;content:none!important}
+html[data-concept-world-r62="JOURNAL"] #pauseRight>h3{box-sizing:border-box!important;position:relative!important}
+html[data-concept-world-r62="JOURNAL"] #pauseRight[data-tracked="true"]>h3,
+html[data-concept-world-r62="JOURNAL"] #pauseRight[data-tracked="false"]>h3{padding-left:calc(38 * var(--journal82-unit))!important}
+html[data-concept-world-r62="JOURNAL"] #pauseRight>h3::before{content:''!important;display:block!important;position:absolute!important;left:0!important;top:calc(5 * var(--journal82-unit))!important;width:calc(25 * var(--journal82-unit))!important;height:calc(25 * var(--journal82-unit))!important;background:url("../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/journal_objective_bullet_selected.png") center / contain no-repeat!important}
+html[data-concept-world-r62="JOURNAL"] #pauseRight h2::before,
+html[data-concept-world-r62="JOURNAL"] #pauseRight[data-tracked="false"] h2::after,
+html[data-concept-world-r62="JOURNAL"] .quest82-family:before,
+html[data-concept-world-r62="JOURNAL"] .quest82-family:after,
+html[data-concept-world-r62="JOURNAL"] .quest82-entry:after{display:none!important;content:none!important}
+html[data-review-edition=crimson][data-concept-world-r62="MAGIC"] .magic61-filter input{accent-color:#b81624!important}
+html[data-concept-world-r62="MAGIC"] .magic42-rows{scrollbar-width:none!important}
+html[data-concept-world-r62="MAGIC"] .category-icon62,
+html[data-concept-world-r62="MAGIC"] .category-icon62>svg,
+html[data-concept-world-r62="MAGIC"] .world82-original{filter:none!important}
+html[data-concept-world-r62="MAGIC"] #nativePage .magic61-category,
+html[data-concept-world-r62="MAGIC"] #nativePage .magic42-row{transition:color .2s cubic-bezier(.22,1,.36,1),filter .2s ease!important}
+html[data-concept-world-r62="MAGIC"] #nativePage .magic61-category.active,
+html[data-concept-world-r62="MAGIC"] #nativePage .magic61-category[aria-selected="true"],
+html[data-concept-world-r62="MAGIC"] #nativePage .magic42-row.active,
+html[data-concept-world-r62="MAGIC"] #nativePage .magic42-row[aria-selected="true"]{animation:r92EntrySelectIn .24s cubic-bezier(.22,1,.36,1) both,r92SelectedPulse 3.4s ease-in-out .24s infinite!important}
+html[data-concept-world-r62="MAGIC"] #nativePage .magic61-category:not(.active):is(:hover,:focus-visible){background:url("../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_school_entry_hovered_9slice.png") center / 100% 100% no-repeat!important;animation:r92EntryHoverIn .18s cubic-bezier(.22,1,.36,1) both,r92HoverPulse 2.8s ease-in-out .18s infinite!important}
+html[data-concept-world-r62="MAGIC"] #nativePage .magic42-row:not([aria-selected="true"]):is(:hover,:focus-visible){background:url("../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_spell_entry_hovered_9slice.png") center / 100% 100% no-repeat!important;animation:r92EntryHoverIn .18s cubic-bezier(.22,1,.36,1) both,r92HoverPulse 2.8s ease-in-out .18s infinite!important}
+html[data-concept-world-r62="MAGIC"] #nativePage .magic61-filter input{transition:filter .18s ease!important}
+html[data-concept-world-r62="MAGIC"] #nativePage .magic61-filter input:hover{background-image:url("../runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r92/magic_checkbox_hovered.png")!important}
+
+/* R84: the approved Magic reference has no rule between the school and spell columns. */
+html[data-concept-world-r62="MAGIC"] #nativePage .magic42-names::before{display:none!important;content:none!important}
+@media(prefers-reduced-motion:reduce){
+ html[data-concept-world-r62] :is(.dialogue-reply,.quest82-family,.quest82-entry,.magic61-category,.magic42-row){animation:none!important;transition:none!important}
+}

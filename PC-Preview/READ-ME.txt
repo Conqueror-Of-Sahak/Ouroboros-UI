@@ -1,0 +1,1 @@
+Open START.html and choose a material and page. Keep PC-Preview, runtime and installer together. The included data is for desktop demonstration. RUN-ME.bat in the full source builds for Skyrim 1.6.1170 on Windows.

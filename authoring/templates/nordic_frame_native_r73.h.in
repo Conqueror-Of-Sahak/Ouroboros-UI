@@ -1,0 +1,69 @@
+#pragma once
+#include <algorithm>
+#include <cmath>
+#include "ui/OuroborosLayout.h"
+#include <imgui.h>
+
+// Forward declaration avoids pulling Theme's renderer/UI dependencies into the
+// shared frame geometry. RasterAssetInfo owns the decoded texture cache.
+namespace FUI::Theme { bool RasterAssetInfo(const char*,ImTextureID&,int&,int&); }
+namespace FUI::OuroborosNordicFrame71 {
+inline constexpr const char* Asset="r73/weathered-silver-frame.png";
+inline constexpr int AtlasWidth=2048,AtlasHeight=2048;
+
+inline void Image(ImDrawList* d,ImTextureID texture,OuroborosLayout::Rect dst,
+                  OuroborosLayout::Rect src) {
+    if(dst.w<=0||dst.h<=0)return;
+    d->AddImage(texture,{dst.x,dst.y},{dst.Right(),dst.Bottom()},
+        {src.x/AtlasWidth,src.y/AtlasHeight},{src.Right()/AtlasWidth,src.Bottom()/AtlasHeight});
+}
+
+inline void Rail(ImDrawList* d,ImTextureID texture,OuroborosLayout::Rect dst,bool vertical) {
+    const float thick=vertical?dst.w:dst.h,length=vertical?dst.h:dst.w;
+    if(thick<=0||length<=0)return;
+    // One full-length silver image, uniformly cropped. Never restart the grain.
+    const OuroborosLayout::Rect source=vertical?
+        OuroborosLayout::Rect{1140,0,8,2024}:OuroborosLayout::Rect{0,2040,2048,8};
+    const float scale=(std::max)(thick/8.f,length/(vertical?2024.f:2048.f));
+    const float sw=dst.w/scale,sh=dst.h/scale;
+    Image(d,texture,dst,{source.x+(source.w-sw)*.5f,source.y+(source.h-sh)*.5f,sw,sh});
+
+}
+
+inline void Fallback(ImDrawList* d,OuroborosLayout::Rect r,float thickness) {
+    // This emergency bevel is only used when the material file cannot load.
+    // It is not the success path and never restores the retired wire ornament.
+    const float inset=thickness*.5f;
+    const ImVec2 p[4]={{r.x+inset,r.y+inset},{r.Right()-inset,r.y+inset},
+                      {r.Right()-inset,r.Bottom()-inset},{r.x+inset,r.Bottom()-inset}};
+    for(int i=0;i<4;++i) {
+        const auto a=p[i],b=p[(i+1)%4];
+        d->AddLine(a,b,IM_COL32(35,39,43,255),thickness);
+        d->AddLine(a,b,IM_COL32(121,126,131,255),thickness*.64f);
+        d->AddLine({a.x-thickness*.14f,a.y-thickness*.14f},
+                   {b.x-thickness*.14f,b.y-thickness*.14f},
+                   IM_COL32(180,184,187,230),thickness*.18f);
+    }
+}
+
+inline void Paint(ImDrawList* d,OuroborosLayout::Rect r,float corner=48.f,float unit=1.f) {
+    if(!d||!(r.w>0&&r.h>0&&corner>0&&unit>0)||
+       !std::isfinite(r.x)||!std::isfinite(r.y)||!std::isfinite(r.w)||!std::isfinite(r.h)||
+       !std::isfinite(corner)||!std::isfinite(unit))return;
+    const float c=(std::min)({corner,r.w*.22f,r.h*.48f});
+    const float t=(std::min)(8.f*unit,c*.16f),join=c*.82f;
+    ImTextureID texture{};int width=0,height=0;
+    if(!Theme::RasterAssetInfo(Asset,texture,width,height)||width!=AtlasWidth||height!=AtlasHeight) {
+        Fallback(d,r,t);return;
+    }
+    Rail(d,texture,{r.x+join,r.y,r.w-2*join,t},false);
+    Rail(d,texture,{r.x+join,r.Bottom()-t,r.w-2*join,t},false);
+    Rail(d,texture,{r.x,r.y+join,t,r.h-2*join},true);
+    Rail(d,texture,{r.Right()-t,r.y+join,t,r.h-2*join},true);
+    // Each orientation was shaded separately. Never mirror the atlas lighting.
+    Image(d,texture,{r.x,r.y,c,c},{0,0,256,256});
+    Image(d,texture,{r.Right()-c,r.y,c,c},{272,0,256,256});
+    Image(d,texture,{r.x,r.Bottom()-c,c,c},{544,0,256,256});
+    Image(d,texture,{r.Right()-c,r.Bottom()-c,c,c},{816,0,256,256});
+}
+}

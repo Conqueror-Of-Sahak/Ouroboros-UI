@@ -1,0 +1,7 @@
+/* Material-only preview counterparts of the native Ultra Silver colour tokens. */
+:root{--red:#a9bacb;--wine:#19212b;--line:#4d5d6e}
+.bag-cell.selected{border-color:#c2d4e5}
+.tooltip,.tip{border-color:#92a1b3}
+.scroll-track,.fix36-scroll-thumb{background-color:#73869a}
+
+:root{--review-arch-metal-r7:#535d68;--review-arch-edge-r7:#cddae6}

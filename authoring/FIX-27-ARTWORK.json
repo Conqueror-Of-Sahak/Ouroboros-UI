@@ -1,0 +1,1251 @@
+{
+  "version": "UI Fix 27",
+  "purpose": "Original replacement artwork within the existing Ouroboros Crimson UI design and functionality.",
+  "creation_method": "New imagegen masters created from text descriptions without providing the supplied prior artwork as visual references; deterministic placement of new components into unchanged texture and UV contracts.",
+  "old_pixels_or_old_alpha_silhouettes_used_for_new_art": false,
+  "theme": "Weathered dark iron, warm pewter bevels, narrow lance-shaped metal leaves and intertwined fine tendrils; existing runtime crimson tint remains authoritative.",
+  "source_archive": "Ouroboros_Fix_27_Original_Artwork.zip",
+  "master_count": 35,
+  "masters": [
+    {
+      "source_in_artwork_archive": "authoring/generated/button_disc_master.png",
+      "sha256": "6ddcb7bc669a42469b4d0b74e525008400d36ee677c01dd6db8ad35576d415f5",
+      "bytes": 2380031
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/corner_clasp_master.png",
+      "sha256": "dc7e591cdad9bb57c582067fb67b710a313932780c4b4453599617dc52d27bf4",
+      "bytes": 519321
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/enchantment_glyph_master.png",
+      "sha256": "a2ef69be65cfa544cf7155e068a29a7bc847330045189f0fb24e58a0363dda3e",
+      "bytes": 2328247
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/engraved_brown_master.png",
+      "sha256": "4ab6ed7f8a9f77c04393de27108bec1779953cbdee825fb3d04a584a39a5d60e",
+      "bytes": 3983256
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/leaf_clasp_master.png",
+      "sha256": "d1687d615db439b5d46973767018ba8c73292421ee4a7b29def8c6e1326d0d5d",
+      "bytes": 1238053
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/leather_master.png",
+      "sha256": "6cc12660a7ff18f2cd5462ef0dd9143d68578cdcdb7d7672e1c9079d253fac51",
+      "bytes": 4194186
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/legacy/avatar.png",
+      "sha256": "93bd99c4943d698a8d3ebbbd6fa5a4cc1a623606e33eec9e7da198f93e0f6b2a",
+      "bytes": 2754123
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/legacy/clock-day.png",
+      "sha256": "64fac40874276cd3c65976879b0ab0c90dec9079b38da068763e575770a3a5f3",
+      "bytes": 2645865
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/legacy/clock-night.png",
+      "sha256": "3499166866877932dadc2c51bc4d42e9c2aa14ef302d23146f3ffc35ee41bf9b",
+      "bytes": 2492435
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/legacy/compass-ring.png",
+      "sha256": "439982f8539c2b9cc7cb3a098dff6d74dcc476419517adf5d0f1fc1a7202f044",
+      "bytes": 1256419
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/legacy/potion-health.png",
+      "sha256": "c36782f2983899cb551d3a451bee75bda6a73de98a561ed1260a8fa388645153",
+      "bytes": 1574667
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/legacy/potion-magicka.png",
+      "sha256": "32c72c381479bce7822a0feed9251b2aa1244b0a8c7eca641761b7b7b243f209",
+      "bytes": 1602544
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/legacy/potion-socket.png",
+      "sha256": "c69788a4d8ea189acbd149d5fb688fae905a48fee9175ebd74823149009d6ec3",
+      "bytes": 2202448
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/legacy/potion-stamina.png",
+      "sha256": "92c9075078b236fd9c3cee4988e8c580f5a0ce98b14d436486497128fcb24825",
+      "bytes": 1726951
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/magic_panel_0.png",
+      "sha256": "296e0fdca8e16a1232de881404d64e865a87cc451247e940174c426ef7265db8",
+      "bytes": 2918234
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/magic_panel_1.png",
+      "sha256": "59dab6652d2444f0276af3e538c37021893216aab43196915e9300089910d340",
+      "bytes": 2599521
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/magic_panel_2.png",
+      "sha256": "22fee086ef2d7483452f24dfe7b24950e46259c0484e7825c99a47e7b488d1c6",
+      "bytes": 2737664
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/magic_panel_3.png",
+      "sha256": "66f9fdefc71a90eb834b536371ef03c425cbbcfeec9d670e1702dfaa3f89ae19",
+      "bytes": 2815581
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/skill_sheet_master.png",
+      "sha256": "c01b72fe67b0fe8eabb041849747be583b92dc87403126bfe543b6dba04846f9",
+      "bytes": 3490052
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/slot_icons/ouroboros_empty_accessory_master.png",
+      "sha256": "b684c8e8d749a1f134d555c9cd598f4515f635ea3d5d52ffe8a492a8037644a1",
+      "bytes": 1252627
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/slot_icons/ouroboros_empty_ammo_master.png",
+      "sha256": "2685ebb473d2e29bbf3242b372bd6d9de6d50c1ed3df531d90bb7326bcb56ada",
+      "bytes": 1757554
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/slot_icons/ouroboros_empty_amulet_master.png",
+      "sha256": "e04478f89a8b79cb666d562402a3d0f2a854638afe3d151d0ac36699ccc8e6f0",
+      "bytes": 749153
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/slot_icons/ouroboros_empty_belt_master.png",
+      "sha256": "0944ca8e6c50f12d927e3f89aa2229aa14f4fe612d7f5755d161a1fa988abdc9",
+      "bytes": 1808074
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/slot_icons/ouroboros_empty_body_master.png",
+      "sha256": "da803ea90be3626c7ee62c3611188a004081471686868d85dedc9a664dd682f9",
+      "bytes": 2363504
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/slot_icons/ouroboros_empty_boots_master.png",
+      "sha256": "410ceb5736f35e4ee4eb22195d6adb44a335bd771d63ae8dff30af3bad00d5f9",
+      "bytes": 1647829
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/slot_icons/ouroboros_empty_circlet_master.png",
+      "sha256": "cb92ac29958fbef17a9c2d1bbf31b95f5a4c1772ec287acbf298b4b62436c7b6",
+      "bytes": 858039
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/slot_icons/ouroboros_empty_gaunt_master.png",
+      "sha256": "c77400acd36f41568c36f375d0a6bdf4feb2e1eb9aa9691d155b1bfebc36c23e",
+      "bytes": 2514411
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/slot_icons/ouroboros_empty_head_master.png",
+      "sha256": "ce155e7458759a85ee7f7933313909fc08e64d08742d27b771368a58111b5f4f",
+      "bytes": 2154872
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/slot_icons/ouroboros_empty_ring_master.png",
+      "sha256": "f48c448d8260dc27942ed13ec7d0440f695abe25e4618d918b62700d4e73c2cc",
+      "bytes": 1637785
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/slot_icons/ouroboros_empty_shield_master.png",
+      "sha256": "f6a795c897edfa3faaffebe3129f937bddc41b3b348b3a1c9c2f036ba7ca3552",
+      "bytes": 2252484
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/slot_icons/ouroboros_empty_weapon_master.png",
+      "sha256": "968ebf1f22681e1482edba1c090812bc507b1d4673b9ae06a2fed9ff887075b6",
+      "bytes": 1153781
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/tab_plate_master.png",
+      "sha256": "f3ac478f865910f2bc73914bc376afce8a7c9f9869c36680c1944293267c9b70",
+      "bytes": 2392714
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/vine_medallion_master.png",
+      "sha256": "187130d9d95f9cd9ac4f48ce5b2282eaed2e2753270f00ca1ab0ff2cc4c0a3fe",
+      "bytes": 2884580
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/vine_rail_master.png",
+      "sha256": "b049401d3b78d1ae24ade7de0901a16c243d27ecc099187b62b3ca80206e481b",
+      "bytes": 1097643
+    },
+    {
+      "source_in_artwork_archive": "authoring/generated/worn_metal_master.png",
+      "sha256": "89136229b0de9e1be4f48e6b3879e6143c416850cea7fc6b9fb3fa743ce80b0e",
+      "bytes": 3747989
+    }
+  ],
+  "asset_count": 67,
+  "runtime_png_path_count": 88,
+  "assets": [
+    {
+      "filename": "avatar.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "sha256": "93bd99c4943d698a8d3ebbbd6fa5a4cc1a623606e33eec9e7da198f93e0f6b2a",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_paths": [
+        "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/avatar.png",
+        "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/avatar.png"
+      ]
+    },
+    {
+      "filename": "clock-day.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "64fac40874276cd3c65976879b0ab0c90dec9079b38da068763e575770a3a5f3",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_paths": [
+        "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/clock-day.png",
+        "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/clock-day.png"
+      ]
+    },
+    {
+      "filename": "clock-night.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "3499166866877932dadc2c51bc4d42e9c2aa14ef302d23146f3ffc35ee41bf9b",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_paths": [
+        "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/clock-night.png",
+        "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/clock-night.png"
+      ]
+    },
+    {
+      "filename": "compass-ring.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "439982f8539c2b9cc7cb3a098dff6d74dcc476419517adf5d0f1fc1a7202f044",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/compass-ring.png",
+        "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/compass-ring.png"
+      ]
+    },
+    {
+      "filename": "hud-aged-metal-v20.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "5f94bc4d691d51da4377df2d2f47fd09055542a8b09bc28bfcf46df17e9fb98c",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_paths": [
+        "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-aged-metal-v20.png",
+        "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-aged-metal-v20.png"
+      ]
+    },
+    {
+      "filename": "hud-frame.png",
+      "size": [
+        1774,
+        887
+      ],
+      "sha256": "69bb2058ae60e094870f33b855187c122cbde2978d13676533f4c5e0383b3247",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-frame.png",
+        "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-frame.png"
+      ]
+    },
+    {
+      "filename": "hud-ouroboros-leaf-v22.png",
+      "size": [
+        745,
+        400
+      ],
+      "sha256": "a85d853c7a61f1917030d2863800260bd2ec9bc10f85acc16a778022b0dc9822",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "runtime_paths": [
+        "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-leaf-v22.png",
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_centre.png",
+        "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-leaf-v22.png",
+        "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_grape_leaf_centre.png"
+      ]
+    },
+    {
+      "filename": "hud-ouroboros-vine-rail-v22.png",
+      "size": [
+        580,
+        109
+      ],
+      "sha256": "6ad88dcc4304c78d349e9ac9a5299a533f75347be9774d331f63cdcbb6c4fc95",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-vine-rail-v22.png",
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_vine_rail.png",
+        "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-vine-rail-v22.png",
+        "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_vine_rail.png"
+      ]
+    },
+    {
+      "filename": "potion-health.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "c36782f2983899cb551d3a451bee75bda6a73de98a561ed1260a8fa388645153",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "runtime_paths": [
+        "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/potion-health.png",
+        "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/potion-health.png"
+      ]
+    },
+    {
+      "filename": "potion-magicka.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "32c72c381479bce7822a0feed9251b2aa1244b0a8c7eca641761b7b7b243f209",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "runtime_paths": [
+        "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/potion-magicka.png",
+        "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/potion-magicka.png"
+      ]
+    },
+    {
+      "filename": "potion-socket.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "c69788a4d8ea189acbd149d5fb688fae905a48fee9175ebd74823149009d6ec3",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/potion-socket.png",
+        "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/potion-socket.png"
+      ]
+    },
+    {
+      "filename": "potion-stamina.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "92c9075078b236fd9c3cee4988e8c580f5a0ce98b14d436486497128fcb24825",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "runtime_paths": [
+        "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/potion-stamina.png",
+        "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/potion-stamina.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_carved_brown.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "0200ddd8e6994a66646e04dbe8dd95d587b7f3f19aad98d07dbc7dcf732f90e6",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_carved_brown.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_compass_dial_frame.png",
+      "size": [
+        300,
+        294
+      ],
+      "sha256": "06800a679380411c25f3aa0ade9ad526f2c665cf4228564b65782e3eae9338ef",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_compass_dial_frame.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_constellation_iron_v033.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "sha256": "ca2d07bdaf49871a644c02e997e0be9d3faa1395e9154fc8f3ecb65db46a0268",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_constellation_iron_v033.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_empty_accessory.png",
+      "size": [
+        237,
+        207
+      ],
+      "sha256": "00f4bc5d3c2a9948d2d52f2bc76f1a721dd70df6f2dd1a95a679b7991ed08d80",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_accessory.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_empty_ammo.png",
+      "size": [
+        107,
+        264
+      ],
+      "sha256": "e5622b7d195991b84fec2e2512f2f0f9c9c956107afda04703c1bd1b6f533af2",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_ammo.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_empty_amulet.png",
+      "size": [
+        205,
+        264
+      ],
+      "sha256": "0fd729bd5f73f4a3ca7e079a760b02ff5887432dc47cb70db4e26fb3018fbefd",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_amulet.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_empty_belt.png",
+      "size": [
+        264,
+        119
+      ],
+      "sha256": "a48edd8546ae5bd39a7f9f997cd7eea0d025929c35c2ab132f4c4e81e9e0f460",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_belt.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_empty_body.png",
+      "size": [
+        245,
+        264
+      ],
+      "sha256": "216958aba9b228a97e433f2a36b859214c82b8cf255e745f9735bfe947221c90",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_body.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_empty_boots.png",
+      "size": [
+        238,
+        264
+      ],
+      "sha256": "21b2a330e29fa80ba27b8f92bbfe719d4fa7230e16a1d46c444b08f668a31d42",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_boots.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_empty_circlet.png",
+      "size": [
+        264,
+        121
+      ],
+      "sha256": "2b20e01cdab9c343400d2449fc066a162a5530f557fa209997defc7cda9b0b8d",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_circlet.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_empty_gaunt.png",
+      "size": [
+        257,
+        263
+      ],
+      "sha256": "76efdf0bc9ee4bbbe3dfbb6695da0bed5fa7c83a4b313f349f8f66b543d407b2",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_gaunt.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_empty_head.png",
+      "size": [
+        264,
+        173
+      ],
+      "sha256": "3ef9f6fbdea22e394a3cbc2134241ac5b23981784a97a5cf6a03dcdfa2dce773",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_head.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_empty_ring.png",
+      "size": [
+        203,
+        159
+      ],
+      "sha256": "823abd610f3f15021b296d8877e13f8af3152861840e83af9f2e35d821ccc169",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_ring.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_empty_shield.png",
+      "size": [
+        183,
+        264
+      ],
+      "sha256": "5b6bfa459561fba7fb7afec0cb248ac177f41364b18a2a3da1d0d32e0817379e",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_shield.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_empty_weapon.png",
+      "size": [
+        120,
+        264
+      ],
+      "sha256": "7538108ec69a505b0d35c6d946d18e76ad9893dc29c222c300589c6000ad896d",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_empty_weapon.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_enchantment_runes.png",
+      "size": [
+        384,
+        256
+      ],
+      "sha256": "779f7f0c60d852c3279718d6bcf4a4fa913497d35ebb26c769b179e83d6f56f5",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_enchantment_runes.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_enchantment_runes_v024.png",
+      "size": [
+        384,
+        256
+      ],
+      "sha256": "80398e744cefe7c3e290be060eee6554bf7f9a98eac557edd0fb28360d9a880b",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_enchantment_runes_v024.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_equipment_knot_dial.png",
+      "size": [
+        512,
+        512
+      ],
+      "sha256": "a7230cfb3e351781f118da7de2a5797d5d7b1aba21dcd148e395b1a6b0e330d2",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_equipment_knot_dial.png",
+        "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_equipment_knot_dial.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_equipment_rune_brown.png",
+      "size": [
+        512,
+        1152
+      ],
+      "sha256": "4b8184631cccbed8c0cbd21e9711a81b681737ab518d882f5111724bda1a4551",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_equipment_rune_brown.png",
+        "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_equipment_rune_brown.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_folio_leather_v033.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "af85db967980b10e9df1b0ed4c2ab37dca4dc505b4813a60cb5986df7c5078e3",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_folio_leather_v033.png",
+        "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_folio_leather_v033.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_frame_main_ice.png",
+      "size": [
+        1200,
+        460
+      ],
+      "sha256": "5f65a1bba5f7b44e6d6ce0dda3a37591dc1cdc39a3417ee2b5615ec984815532",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_frame_main_ice.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_frame_small_ice.png",
+      "size": [
+        300,
+        660
+      ],
+      "sha256": "8c0695491eab91ea56103527f355ec1649b28171411f1444eefed9f6f0585761",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_frame_small_ice.png",
+        "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_frame_small_ice.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_gauge_fill.png",
+      "size": [
+        385,
+        42
+      ],
+      "sha256": "0581bcff5fe744781af47a487c6bff887640535c7ab4f6304d0a147bdf26db54",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_gauge_fill.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_grape_leaf_centre.png",
+      "size": [
+        745,
+        400
+      ],
+      "sha256": "a85d853c7a61f1917030d2863800260bd2ec9bc10f85acc16a778022b0dc9822",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "runtime_paths": [
+        "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-leaf-v22.png",
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_centre.png",
+        "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-leaf-v22.png",
+        "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_grape_leaf_centre.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_grape_leaf_clasp.png",
+      "size": [
+        1990,
+        400
+      ],
+      "sha256": "2d71a605dbcbf27376a991d6bdd8f9918e0fcc696b251fc465cd6820e4ce8fb6",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_clasp.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_grid_metal_strip.png",
+      "size": [
+        320,
+        5
+      ],
+      "sha256": "a0275f5df59568c7696ca1e6599ec6214d167de4a354615496949196188eca69",
+      "alpha_extrema": [
+        250,
+        250
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_grid_metal_strip.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_journal_centered.png",
+      "size": [
+        2408,
+        1272
+      ],
+      "sha256": "dfce832e5724f94d409c06a7f315e54373f9d62376d112bc4b56ca7568991ebc",
+      "alpha_extrema": [
+        179,
+        179
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_journal_centered.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_levelup_plus_v027.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "9c854b830d679e6da3503586ddc17e7cfd363f5ca8e680fcd685de77893a6a97",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_levelup_plus_v027.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_lore_frame_v024.png",
+      "size": [
+        724,
+        543
+      ],
+      "sha256": "ae71a68e27a74e18dd2826a0274e607794b2209279374cd5e2e1c10679a9a023",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_lore_frame_v024.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_nordic_brown_translucent.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "e2e70b96fe2a58d4e7aa59c89ab61b2499cb9409bdaaf43a23413ceddd226b2c",
+      "alpha_extrema": [
+        153,
+        153
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_nordic_brown_translucent.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_panel_grit.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "059a66518e8ee9d4cf973a91843d799fa1cd2cfb4b0b3e2e1f2605e6e18dae53",
+      "alpha_extrema": [
+        18,
+        252
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_panel_grit.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_panel_joint_bracket.png",
+      "size": [
+        128,
+        320
+      ],
+      "sha256": "79bea6cf3a723a689b646e07cc497b785d4f7645de390f1c844a9a81ebc1f16a",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_panel_joint_bracket.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_perk_magic_norse.png",
+      "size": [
+        512,
+        512
+      ],
+      "sha256": "d43762345aaf909830cfe7c22e3a117e730cfab6d0690b21e99d76fd0392d19f",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_perk_magic_norse.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_perk_magic_v031.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "48791ec00c0f746b4a70941ac86e3947e13262ebfc205380734f428517fa47cd",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_perk_magic_v031.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_perk_nodes_norse.png",
+      "size": [
+        512,
+        512
+      ],
+      "sha256": "20d5bb25a574ba5ca86379087db7292fcb6eb1608028b74792318ded29da5341",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_perk_nodes_norse.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_progress_frame_v033.png",
+      "size": [
+        2172,
+        724
+      ],
+      "sha256": "ebcc72e136e6359057813d1efb4ec4b9c9526e71f81c9b6c57c5bc592ce62b05",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_progress_frame_v033.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_raster_bar_source.png",
+      "size": [
+        2008,
+        124
+      ],
+      "sha256": "50e78627c3b372d464a95d77a9d5ed68d8d008be082e7db98af0533b1b588a65",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_raster_bar_source.png",
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_xp_frame_source.png",
+        "runtime/40-Slim-HUD/PrismaUI/views/OuroborosHUD/assets/ouroboros_raster_bar_source.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_raster_equipment_source.png",
+      "size": [
+        2047,
+        482
+      ],
+      "sha256": "d0561e656ee29226ca016d59862e15ce25c8531b01574a8d7f109a759e3dcdb1",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_raster_equipment_source.png",
+        "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_raster_equipment_source.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_raster_main_source.png",
+      "size": [
+        1420,
+        921
+      ],
+      "sha256": "522099656e4fdbde2b43571df8a4ec5f7b887556b8fe1cb7c22bf8e0f9a1570e",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_raster_main_source.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_raster_portrait_source.png",
+      "size": [
+        937,
+        1283
+      ],
+      "sha256": "3b993d5bfe8523071c702e2d2fc84009bd0d1b6691064fe906deff33ee5b6e41",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_raster_portrait_source.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_raster_slot_source.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "ea0d43c98f098256b7ee541563c0a8b8dea899efa85360d8bf2e4916f5bcc636",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_raster_slot_source.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_skill_glyphs_v031.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "8871d69688259c525a856b14e19669ae62ae98c5eca7266a301b247edc67fd29",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_skill_glyphs_v031.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_socket_vignette.png",
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "1900d1966b136fcfecee7c0a48763f4054a92a31c23e07f8a6a6562f2f3c4610",
+      "alpha_extrema": [
+        32,
+        237
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_socket_vignette.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_sort_button_v025.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "db4ddf3d59c1e934849d7c2f8334d4bd9108ea6d2aad773bd2d4eed6a1d71d08",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_sort_button_v025.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_sort_restore_v024.png",
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "0524e9a6f323a6dd030a03d78f28e5dd3cc9dcd2b496eef1d02ebd549bd3e078",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_sort_restore_v024.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_stats_equipment_joint.png",
+      "size": [
+        326,
+        36
+      ],
+      "sha256": "eb8f341ad06de5a082d81fd6e3592372e67f23199b64c714807c61f890a82fcb",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_stats_equipment_joint.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_tab_bolt_v024.png",
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "2b0f79f78ac3bf305e32e16ff841b1732d2f9e256b0442109561d23d8aa75527",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_bolt_v024.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_tab_face_v023.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "bc7bb1a896be31f9c6c32f9d5ad44e2367d6cf6c613131abc222974b5b57eed0",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_face_v023.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_tab_mount_v025.png",
+      "size": [
+        510,
+        102
+      ],
+      "sha256": "3c184439978e7beaf5705db9703b84556743409e0017bc96c5e23fca77154873",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_mount_v025.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_tab_plate_v024.png",
+      "size": [
+        800,
+        200
+      ],
+      "sha256": "a9e1c3a0aaaf6e0c67eb99b401413f311d59b66df90351502bd38719cfe699c5",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_plate_v024.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_tab_rim.png",
+      "size": [
+        440,
+        64
+      ],
+      "sha256": "40269816481db46efbd7027998f0ac8132bec073738c1ffcda09618bad30afc2",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_rim.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_vine_rail.png",
+      "size": [
+        580,
+        109
+      ],
+      "sha256": "6ad88dcc4304c78d349e9ac9a5299a533f75347be9774d331f63cdcbb6c4fc95",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-vine-rail-v22.png",
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_vine_rail.png",
+        "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-vine-rail-v22.png",
+        "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_vine_rail.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_worn_metal_face.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "edb5a0dea568345417892f12a73ce1e6ae1863dfd0b21c60ec9f4aa3cf09a988",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_face.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_worn_metal_strip.png",
+      "size": [
+        320,
+        20
+      ],
+      "sha256": "035fe5e74e12465ba0d2125036715f7a28ac5d8316d34a4075a1220af10e7913",
+      "alpha_extrema": [
+        233,
+        245
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_strip.png",
+        "runtime/40-Slim-HUD/PrismaUI/views/OuroborosHUD/assets/ouroboros_worn_metal_strip.png"
+      ]
+    },
+    {
+      "filename": "ouroboros_xp_frame_source.png",
+      "size": [
+        2008,
+        124
+      ],
+      "sha256": "50e78627c3b372d464a95d77a9d5ed68d8d008be082e7db98af0533b1b588a65",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_paths": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_raster_bar_source.png",
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_xp_frame_source.png",
+        "runtime/40-Slim-HUD/PrismaUI/views/OuroborosHUD/assets/ouroboros_raster_bar_source.png"
+      ]
+    }
+  ],
+  "aliases": [
+    [
+      "hud-ouroboros-leaf-v22.png",
+      "ouroboros_grape_leaf_centre.png"
+    ],
+    [
+      "hud-ouroboros-vine-rail-v22.png",
+      "ouroboros_vine_rail.png"
+    ],
+    [
+      "ouroboros_raster_bar_source.png",
+      "ouroboros_xp_frame_source.png"
+    ]
+  ],
+  "preserved_contracts": [
+    "Canonical canvas dimensions",
+    "Native atlas UV cell positions and meanings",
+    "Frame slice locations and attachment axes",
+    "Renderer colors and alpha controls",
+    "HUD composition, figures, liquids, potions and animations",
+    "Font and control bindings",
+    "All six FOMOD configurations"
+  ],
+  "legacy_icon_note": "The inactive legacy martial atlas uses appropriate general skill symbols for some individual perk variants. Native selectors and existing missing-martial-atlas fallback are unchanged."
+}

@@ -1,0 +1,43 @@
+{
+  "name": "GlyphArmor",
+  "bounds": [
+    1121,
+    482,
+    33,
+    32
+  ],
+  "keep": [
+    [
+      [
+        1121,
+        482
+      ],
+      [
+        1154,
+        482
+      ],
+      [
+        1154,
+        514
+      ],
+      [
+        1121,
+        514
+      ]
+    ]
+  ],
+  "holes": [],
+  "target": [
+    1149.0,
+    360.3181818181818,
+    21.0,
+    20.363636363636363
+  ],
+  "notes": "Original monochrome armor symbol. Separate draw owner; no baked caption/value included. Resistance medallion rim remains in Stats component.",
+  "sourceImage": "authoring/reference-approved/20_inventory_tooltip.png",
+  "sourceSize": [
+    1585,
+    992
+  ],
+  "sourcePixelsChanged": false
+}

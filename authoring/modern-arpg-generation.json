@@ -1,0 +1,123 @@
+{
+  "generationTool": "built-in imagegen",
+  "nativeDarkMaterial": true,
+  "assets": [
+    {
+      "name": "tooltip-common-frame",
+      "path": "/workspace/scratch/78c73c6205a7/generated_images/exec-5aeb542e-dddb-48ce-9b77-4ae650f1a2fc.png"
+    },
+    {
+      "name": "tooltip-uncommon-frame",
+      "path": "/workspace/scratch/78c73c6205a7/generated_images/exec-cbaf18d7-9b38-4cfa-9866-05d972d93c15.png"
+    },
+    {
+      "name": "tooltip-rare-frame",
+      "path": "/workspace/scratch/78c73c6205a7/generated_images/exec-2e44cd57-dfef-4b1a-a927-0ab8c7b9aa62.png"
+    },
+    {
+      "name": "tooltip-exquisite-frame",
+      "path": "/workspace/scratch/78c73c6205a7/generated_images/exec-c1382740-1e06-4699-80d9-c70cda9d2d99.png"
+    },
+    {
+      "name": "tooltip-gold-frame",
+      "path": "/workspace/scratch/78c73c6205a7/generated_images/exec-895cdf6c-6411-4f83-b681-ed7b8ead5cfd.png"
+    },
+    {
+      "name": "leather-dark",
+      "path": "/workspace/scratch/78c73c6205a7/generated_images/exec-57b32c7c-5bee-40ce-9bf1-efb74aa0cf8f.png",
+      "supersededPaths": [
+        "/workspace/scratch/78c73c6205a7/generated_images/exec-06920243-fc96-45e7-a7f1-fc48f086bd7c.png",
+        "/workspace/scratch/78c73c6205a7/generated_images/exec-a048c292-62a9-4311-b7d1-d9ef7dee408d.png"
+      ]
+    },
+    {
+      "name": "arch-equipment",
+      "path": "/workspace/scratch/78c73c6205a7/generated_images/exec-a5e3ff6b-1564-4542-9bf7-8f272620199d.png",
+      "supersededPath": "/workspace/scratch/78c73c6205a7/generated_images/exec-42b68aa5-df03-4c73-a944-6bab4d5e3788.png"
+    },
+    {
+      "name": "dragon-terminal",
+      "path": "/workspace/scratch/78c73c6205a7/generated_images/exec-0a734835-7680-435a-b692-2af95ae94ae4.png"
+    },
+    {
+      "name": "stat-icons",
+      "path": "/workspace/scratch/78c73c6205a7/generated_images/exec-352a2b18-51ed-44fa-b114-4e5f3800d0f5.png"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "tooltip-common-frame",
+      "reference": "/workspace/scratch/78c73c6205a7/generated_images/exec-fec43058-5c1e-46a3-a206-521d77219635.png",
+      "transparent": true,
+      "prompt": "Use case: background-extraction. Production UI asset from the supplied common tooltip design. Render ONLY its external weathered silver rectangular frame as a crisp front-facing 1024 x 1024 SQUARE hollow frame sprite. Preserve this reference's distinctive corner knotwork, metal colour, wear and tier insets. The complete frame and all corner tips must fit inside the image with a small 24-pixel transparent margin. Straight rails are extremely slender double silver lines, corners confined to a 150-pixel square at each corner. Center and exterior completely transparent alpha. Remove ALL text, ring, leather, dividers, diamonds along middle rails, shadows cast onto a background, and every content element. There are no mid-edge ornaments. Keep four complete corners connected by straight thin rails so this is suitable for proportional corner slicing. Real scratched dimensional metal, fine crisp edges, no blur, no white dots, no glow, no black matte. No text of any kind. Do not invent another design."
+    },
+    {
+      "id": "tooltip-uncommon-frame",
+      "reference": "/workspace/scratch/78c73c6205a7/generated_images/exec-ec214b0b-e378-486c-9933-9a3cc420b8ba.png",
+      "transparent": true,
+      "prompt": "Use case: background-extraction. Production UI asset from the supplied uncommon tooltip design. Render ONLY its external weathered silver rectangular frame as a crisp front-facing 1024 x 1024 SQUARE hollow frame sprite. Preserve this reference's distinctive corner knotwork, metal colour, wear and tier insets. The complete frame and all corner tips must fit inside the image with a small 24-pixel transparent margin. Straight rails are extremely slender double silver lines, corners confined to a 150-pixel square at each corner. Center and exterior completely transparent alpha. Remove ALL text, ring, leather, dividers, diamonds along middle rails, shadows cast onto a background, and every content element. There are no mid-edge ornaments. Keep four complete corners connected by straight thin rails so this is suitable for proportional corner slicing. Real scratched dimensional metal, fine crisp edges, no blur, no white dots, no glow, no black matte. No text of any kind. Do not invent another design."
+    },
+    {
+      "id": "tooltip-rare-frame",
+      "reference": "/workspace/scratch/78c73c6205a7/generated_images/exec-1385ba34-b7fb-47f0-9dda-2833fdcb6b9c.png",
+      "transparent": true,
+      "prompt": "Use case: background-extraction. Production UI asset from the supplied rare tooltip design. Render ONLY its external weathered silver rectangular frame as a crisp front-facing 1024 x 1024 SQUARE hollow frame sprite. Preserve this reference's distinctive corner knotwork, metal colour, wear and tier insets. The complete frame and all corner tips must fit inside the image with a small 24-pixel transparent margin. Straight rails are extremely slender double silver lines, corners confined to a 150-pixel square at each corner. Center and exterior completely transparent alpha. Remove ALL text, ring, leather, dividers, diamonds along middle rails, shadows cast onto a background, and every content element. There are no mid-edge ornaments. Keep four complete corners connected by straight thin rails so this is suitable for proportional corner slicing. Real scratched dimensional metal, fine crisp edges, no blur, no white dots, no glow, no black matte. No text of any kind. Do not invent another design."
+    },
+    {
+      "id": "tooltip-exquisite-frame",
+      "reference": "/workspace/scratch/78c73c6205a7/generated_images/exec-d505b2fa-9aa8-451f-a021-d895f81abf02.png",
+      "transparent": true,
+      "prompt": "Use case: background-extraction. Production UI asset from the supplied exquisite tooltip design. Render ONLY its external weathered silver rectangular frame as a crisp front-facing 1024 x 1024 SQUARE hollow frame sprite. Preserve this reference's distinctive corner knotwork, metal colour, wear and tier insets. The complete frame and all corner tips must fit inside the image with a small 24-pixel transparent margin. Straight rails are extremely slender double silver lines, corners confined to a 150-pixel square at each corner. Center and exterior completely transparent alpha. Remove ALL text, ring, leather, dividers, diamonds along middle rails, shadows cast onto a background, and every content element. There are no mid-edge ornaments. Keep four complete corners connected by straight thin rails so this is suitable for proportional corner slicing. Real scratched dimensional metal, fine crisp edges, no blur, no white dots, no glow, no black matte. No text of any kind. Do not invent another design."
+    },
+    {
+      "id": "tooltip-gold-frame",
+      "reference": "/workspace/scratch/78c73c6205a7/generated_images/exec-ae73fddf-1a00-4762-8f5b-6c0631034576.png",
+      "transparent": true,
+      "prompt": "Use case: background-extraction. Production UI asset from the supplied gold tooltip design. Render ONLY its external weathered silver rectangular frame as a crisp front-facing 1024 x 1024 SQUARE hollow frame sprite. Preserve this reference's distinctive corner knotwork, metal colour, wear and tier insets. The complete frame and all corner tips must fit inside the image with a small 24-pixel transparent margin. Straight rails are extremely slender double silver lines, corners confined to a 150-pixel square at each corner. Center and exterior completely transparent alpha. Remove ALL text, ring, leather, dividers, diamonds along middle rails, shadows cast onto a background, and every content element. There are no mid-edge ornaments. Keep four complete corners connected by straight thin rails so this is suitable for proportional corner slicing. Real scratched dimensional metal, fine crisp edges, no blur, no white dots, no glow, no black matte. No text of any kind. Do not invent another design."
+    },
+    {
+      "id": "leather-dark",
+      "reference": "/mnt/data/Ouroboros_Modern_ARPG_Gamepad_V2/02_Inventory.png",
+      "transparent": false,
+      "prompt": "Use case: photorealistic-natural. Production texture asset for the approved inventory UI in the reference. Create a large 2048 x 2048 square image completely filled with one continuous naturally black graphite leather surface matching the reference inventory background. Absolutely no frames, items, writing, patterns, emblems, vines or objects. Inherently dark worn black leather, gently warm charcoal undertone, natural fine cracks, uneven scuffs and tiny scratches, sharp physically realistic fine grain, quiet low contrast appropriate behind ivory text. Very flat even low-angle lighting across entire canvas, no vignette and no bright central spotlight. No tiled repetition. It must read as real weathered black leather rather than stone, glossy plastic, cloth or grainy noise. Preserve fine material detail without bright distracting marks. This is a fresh naturally dark material, not a black overlay applied to the reference."
+    },
+    {
+      "id": "arch-equipment",
+      "reference": "/mnt/data/Ouroboros_Modern_ARPG_Gamepad_V2/02_Inventory.png",
+      "transparent": true,
+      "prompt": "Use case: background-extraction. Production UI art asset from the character arch on the RIGHT of this approved inventory design. Isolate and faithfully rebuild ONLY that silver pointed arch and its two integrated narrow equipment side supports as one front-facing PORTRAIT 1024 x 1536 transparent PNG. Keep the delicate dimensional weathered-silver Norse interlace around the arch, its small top knot crest and slim architectural side supports. Each side support contains exactly FIVE empty vertically stacked equipment socket openings integrated into one continuous structure. All ten socket interiors, the large character opening, the exterior and space under it must be transparent alpha. No leather background. No characters, no items, no mountains, no inventory grids, no text, no ravens, no serpents or dragons, no plants. Upper arch reaches the two column capitals cleanly; all architectural pieces have a purpose, no random lines between loose boxes. Thin sophisticated modern ARPG metalwork with sharp material depth, no bulky stone columns. At bottom only a shallow low metal footing with a modest knot medallion, no large rocky landscape. Complete shape inside canvas with transparent safety margin; no clipped tips. Match the approved arch's proportions and ornament language, slim polished worn edges, no glow, no blurred textures."
+    },
+    {
+      "id": "arch-equipment-final",
+      "reference": "/mnt/data/Ouroboros_Modern_ARPG_Gamepad_V2/02_Inventory.png",
+      "transparent": true,
+      "prompt": "Precise production UI artwork edit. Image1 is the existing clean arch asset to refine; image2 is the approved inventory for design/proportions. Rebuild the arch asset with a WIDER, LESS TALL structural silhouette that exactly suits the inventory: the OUTERMOST METAL BOUNDING BOX must have width:height ratio 0.70 (for example 980px wide by1400px tall). Uniform equal empty margins on left/right; extra empty canvas top/bottom is fine. The central opening between the columns must occupy55% of total metal width; each integrated equipment column occupies about20%. Exactly five empty vertical rounded socket openings in each side column. Their rows evenly fill the lower70% of the arch assembly. Keep the arch's swept delicate weathered silver knotwork, small top knotcrest, very shallow bottom rail with modest knot. No thick stone, no serpents, ravens, plants, dragons, characters, items, text, scenic backgrounds. All openings and exterior truly transparent alpha=0, with only the solid silver metal visible; no shadow cloud, no grey glow. The arches must be designed at the new wider proportions rather than appearing squashed. Keep all corners complete and the metal crisp and realistically worn. This is a production frame to surround a real live character and10actual equipment slots, all rendered later. Front-on, no perspective, high resolution transparent PNG."
+    },
+    {
+      "id": "dragon-terminal-final",
+      "reference": "/mnt/data/Ouroboros_Modern_ARPG_Gamepad_V2/02_Inventory.png",
+      "transparent": true,
+      "prompt": "Use case: background-extraction. Production isolated UI ornament. From the supplied approved inventory image, faithfully recreate ONLY the compact Nordic carved dragon sculpture that caps the LEFT end of the TOP navigation bar. One standalone left terminal, turned toward the right. This is the Skyrim ancient Nordic architectural dragon shape: an angular swept triangular crown/spine, a heavy chiseled brow, and an open C-shaped jaw profile with a curling lower jaw. Sculpted weathered silver with dark incised Norse ridges and crisp worn pale edges, same restrained dimensional metal as the reference. Approximately square silhouette, complete pointed tips with comfortable margins. No serpent body, no vines, no leaves, no birds, no round Celtic medallion, no text, no nav bar, no leather or scene. The whole image contains only this single compact sculptural terminal. True transparent alpha outside the metal. No cast shadow cloud or glow. Front-on UI sprite with no camera perspective. This is an ancient Nordic architectural carving, not a modern fantasy flying dragon head."
+    },
+    {
+      "id": "stat-icons-final",
+      "reference": "/mnt/data/Ouroboros_Modern_ARPG_Gamepad_V2/02_Inventory.png",
+      "transparent": true,
+      "prompt": "Production sprite atlas for the stats symbols in the supplied approved modern Skyrim ARPG inventory concept. Generate a 4 COLUMN by 3 ROW atlas of EXACTLY TWELVE isolated small UI icons, on genuinely transparent alpha. Landscape canvas 2048 x 1536. Each icon centered in its own equally spaced cell with at least 25% empty cell margin, no contact between sprites. Crisp detailed dimensional enamel and weathered silver rendering matching the reference, readable silhouette, no blur, no fog, no glow, no particle haze, no painted background, no labels or letters, no square tile, no circular badge, no frame behind any icon. All icons face the viewer with restrained dimensional shading. EXACT row order: ROW ONE left to right: (1) red ruby HEART with silver edge for health, clearly heart shaped, (2) blue faceted elongated diamond CRYSTAL for magicka, (3) slim ivory-gold FEATHER angled diagonally for stamina, (4) simple pointed silver SHIELD for armour. ROW TWO: (5) single iron SWORD angled diagonally for damage, (6) small weathered brown tied leather POUCH for carry slots, (7) vivid amber-orange FLAME for fire resistance, (8) icy cyan six-armed SNOWFLAKE for frost resistance. ROW THREE: (9) clear bright blue LIGHTNING BOLT for shock resistance, (10) luminous olive-green POISON DROPLET, one teardrop shape without skull or bottle, (11) small stack of antique gold COINS for gold, (12) small pale silver HOURGLASS for duration. Keep colours controlled and silhouettes distinct, tactile realistic high resolution icon artwork, not flat emojis, not abstract gems except the magicka crystal. The atlas must only contain these twelve separate icons on transparency; do not recreate the inventory screenshot."
+    },
+    {
+      "id": "leather-dark-final-fine",
+      "reference": "/mnt/data/Ouroboros_Modern_ARPG_Gamepad_V2/02_Inventory.png",
+      "transparent": false,
+      "prompt": "Production background MATERIAL ONLY for a modern Norse ARPG inventory. Create a VERY WIDE LANDSCAPE panorama about 5:2 aspect ratio, a maximum-resolution 3072 x 1229 texture master, completely filled edge to edge with one continuous piece of naturally almost-black warm graphite CALFSKIN BOOK LEATHER. Seen straight down from far enough away to show a wide panel surface, NOT macro photographed. Match the extremely fine leather grain in the supplied inventory concept. The tiny pores and fine short scratches should be small, dense, sharp, shallow and quiet; avoid big wrinkles, alligator cracking, snakeskin, large cellular patterns or deep crevices. The surface is intrinsically dark black-brown, physically weathered and subtly dirty with scattered fine wear and worn smooth patches, not flat black, no postproduction darkening wash. Very even diffuse lighting. No bright light patch, no vignette. NO frames, borders, carvings, repeated or tiled pattern, symbols, large stains, text, items or objects. Fine tactile real leather that stays quiet behind ivory menu text. Maintain crisp fine-grained material detail across the entire wide image."
+    },
+    {
+      "id": "leather-dark-final-micro",
+      "reference": "/workspace/scratch/78c73c6205a7/generated_images/exec-a048c292-62a9-4311-b7d1-d9ef7dee408d.png",
+      "transparent": false,
+      "prompt": "Use case: precise-object-edit. Production texture density correction. Edit the supplied leather texture into a freshly authored naturally dark leather surface whose physical grain is THREE TIMES SMALLER and much shallower. Keep the almost-black warm graphite colour and irregular weathered character. This will fill an entire 2K inventory, so the surface must look like a large whole book cover viewed at arm's length, NOT a macro photograph. Very tiny fine pores, very shallow hairline scratches, occasional quiet rubbed smooth patches and subtle dirt. The largest grain cells should occupy only 1\u20132 pixels at source resolution. Avoid the current large raised maze-like crack network, crocodile skin, thick wrinkles and pebbled bumps. Retain sharp real microdetail without blur or smoothing. One continuous organically varied surface, no repeated tiles, no identical patches. Front-on even lighting, no vignette, no central hotspot, no overlay darkening. No frame, ornaments, symbols, text, objects or edge of the book. Landscape 2:1 canvas, maximum available native resolution. The grain frequency is the main change; preserve the restrained charcoal palette."
+    }
+  ],
+  "sourcePixelsUnmodified": true,
+  "runtimeDarkening": false
+}

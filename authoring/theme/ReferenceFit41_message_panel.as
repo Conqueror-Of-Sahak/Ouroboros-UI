@@ -1,0 +1,1 @@
+class ReferenceFit41_message_panel { static function main(mc:MovieClip):Void { mc.__fit41=new OuroborosReferenceFitR41(mc,{corner:330,edge:170,rw:594,rh:594,scale:0.13695652173913042,fill:true,frame:true,iw:1254,ih:1254}); }}

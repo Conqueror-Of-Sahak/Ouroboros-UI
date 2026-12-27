@@ -1,0 +1,138 @@
+{
+  "revision": 75,
+  "assets": [
+    {
+      "key": "r75-main-world",
+      "source": "exec-ce47574b-560d-4e87-b4f4-43588463cfae.png",
+      "target": "main-world-r62.png",
+      "prompt": "Use case: stylized-concept. Asset type: production background image for a Nordic dark-fantasy RPG main menu. The supplied image is a style and subject reference, not a layout to trace. Create an entirely NEW richly detailed, believable winter mountain valley inspired by this image: massive old Nordic stone arch and stone steps in the left-middle distance, dark spruce forest, snowy jagged mountains, a coherent timber-and-stone Nordic settlement on a rocky rise toward the right, a river reflecting a few warm fires, blue-hour cloud light with a subdued warm horizon. All structural elements must be complete and physically plausible: solid joined arch stones, a continuous railing where present, correctly supported roofs, distinct roof ridges, proper stone stairs with level treads, natural branches and rock strata. No molten, folded, duplicated, disconnected or smeared architecture. Keep the ENTIRE arch crown and both arch supports inside the composition with breathing room, avoid cutting prominent structures off. The leftmost fifth must be quiet dark rocks and forest to sit behind a separate menu panel. Atmospheric AAA fantasy environment art, realistic weathered stone, matte bark, soft natural snow, no excessive HDR. Wide 16:9 composition at 2048x1152 (2K, not 4K). Background ONLY: no UI, no lettering, no frames, no symbols, no labels, no watermarks. Build a fresh scene rather than retouching the reference.",
+      "method": "image_gen; full replacement; no tiled imagery; preserve original generated pixels",
+      "width": 1672,
+      "height": 941,
+      "sha256": "312a25702e0bfd20b73b08b017afa92384c471cfe72ce29ee14d8b67fb784de7",
+      "installed": [
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/main-world-r62.png",
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2/main-world-r62.png"
+      ]
+    },
+    {
+      "key": "r75-black-material",
+      "source": "exec-ad31095f-f97b-4ba8-94ef-188975270a94.png",
+      "target": "black-leather-r62.png",
+      "prompt": "Use case: stylized-concept. Asset type: production full-bleed dark background material for a Skyrim Nordic RPG interface. The supplied image is the OLD material reference. Generate an entirely NEW high-fidelity material plate based on it: almost-black aged leather, very subtle charcoal and cold neutral undertones, finely resolved natural pores, restrained wear, and an understated continuous low-relief Nordic interlace woven into the leather. Quiet and dark enough for white small menu text; gently visible pattern at normal viewing distance. The material must feel tactile and grounded, with broad soft grazing illumination, not shiny plastic, wrinkled foil, repetitive noise, smoke or blurry paint. Uniform readable luminance throughout with only subtle natural variation; no central crest or large emblem. Full-bleed rectangular texture plate, edge-to-edge material, 2048x1152 wide 16:9. NO border, NO metal corners, NO frame, NO letters, NO runes resembling text, NO menu UI, NO vignette bands, NO holes, NO transparency. The silver frames will be composed separately. New authored material, not an upscale of the old image.",
+      "method": "image_gen; full replacement; no tiled imagery; preserve original generated pixels",
+      "width": 1672,
+      "height": 941,
+      "sha256": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+      "installed": [
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/black-leather-r62.png",
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2/black-leather-r62.png",
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/ash-silver-material.png"
+      ]
+    },
+    {
+      "key": "r75-inventory-world",
+      "source": "exec-03a6f5d7-cb51-4a15-a6b8-adeccf81b39a.png",
+      "target": "inventory-world-r75.png",
+      "prompt": "Generate an entirely NEW complete environmental background based only on the winter mountain scenery surrounding the UI in the reference. This is a background asset, NOT a menu screenshot. Wide 16:9, 2K maximum resolution. A majestic Skyrim-like Nordic snowy mountain valley seen from a rocky overlook, dark pine trees near both edges, rugged coherent snow-capped mountains on the left and center, one distant stone-and-timber Nordic fortress on the upper right, atmospheric blue winter dusk and a restrained warm sunset. Detailed physically plausible masonry and roofs, natural trees and snow. Keep the complete fortress, tallest mountain peaks, and all important structures inside the image with generous breathing room. Strong natural depth, premium grounded dark fantasy game art. The lower foreground is dark natural stone and snow, fully formed. This must be ONE original continuous composition, no tiles, no repeated patches, no panels, no symmetry or mirrored landscape. Remove absolutely ALL UI, frames, letters, icons, characters, inventory items, headings, lines, statistics, and borders. No floating disconnected structures, no melted forms, no blank voids, no clipped buildings. Produce a complete fresh replacement landscape, not an upscale or partial repair.",
+      "method": "image_gen; full replacement; no tiled imagery; preserve original generated pixels",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ab0f36ce1a3cf140caa9927850fc9dbdf33822f1189003859dcc4c0a2ff85972",
+      "installed": [
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/inventory-world-r75.png"
+      ]
+    },
+    {
+      "key": "r75-hall-world",
+      "source": "exec-49bdb667-ebb4-4c8a-af69-3468457f8808.png",
+      "target": "hall-world-r75.png",
+      "prompt": "Create a completely NEW full environmental background inspired ONLY by the timber hall glimpsed around this reference menu. Remove all UI and create the entire room properly. A grand believable Nordic timber-and-stone longhall in a Skyrim-like dark fantasy world, rich aged oak beams and coherent diagonal roof supports, hand-carved restrained Nordic wood interlace, tall narrow blue daylight windows, warm iron braziers on each side, a continuous natural stone floor leading to a distant raised seat, side benches with a few fur covers. Spacious calm composition, central aisle and uninterrupted architecture with precise perspective. All joined structural members must make physical sense; no floating beams, no distorted furniture, no cut-off important objects, no melted details. Realistic material detail, premium AAA fantasy environment art. One complete original composition, no tiles, no repeated image sections, no mirrored halves. Wide 16:9, 2K maximum. Background ONLY: no UI, no text, no frames, no border, no characters, no icons, no symbols, no watermark.",
+      "method": "image_gen; full replacement; no tiled imagery; preserve original generated pixels",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ed8aadb2a489504ebb9a35fdd75aff63639cfde7a2947a4dea459739e483abd1",
+      "installed": [
+        "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/hall-world-r75.png"
+      ]
+    },
+    {
+      "key": "r75-moss-emerald",
+      "source": "exec-4acaad47-fecd-4da5-aff7-7e64135e6f42.png",
+      "target": "moss-emerald-material.png",
+      "prompt": "Create an entirely NEW full-bleed menu background material plate, based on the old dark green leather reference. One continuous surface of very dark moss green almost black aged leather, tactile fine pores and restrained embossed Nordic interlace at a broad scale, gently worn raised edges and subtle organic creases. Low contrast to support white small interface text. Premium Nordic dark fantasy book material, grounded and sophisticated, not plastic, not foil, no overly shiny streaks. Fresh naturally varied material over the entire image, NO tiled pattern, no duplicated patches, no mirrored quadrants, no repeat blocks. No frame, no border, no text, no symbols, no crest, no central emblem, no UI, no transparency, no holes. Edge to edge uninterrupted material. Wide 16:9, 2K maximum resolution. One image for proportional cover, never a tile.",
+      "method": "image_gen; full replacement; no tiled imagery; preserve original generated pixels",
+      "width": 1672,
+      "height": 941,
+      "sha256": "a8a0d8332d11e48372acb096fbcfca914688e22cc468d35bb92cef722ebc13ed",
+      "installed": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/moss-emerald-material.png"
+      ]
+    },
+    {
+      "key": "r75-broken-umber",
+      "source": "exec-2dfebf02-3e27-4baf-a963-ca3fdf394314.png",
+      "target": "broken-umber-material.png",
+      "prompt": "Create a fully NEW background material based on the supplied old material reference: almost-black umber leather with soft natural wear, restrained warm-brown grain and barely visible, coherent tooled Nordic interlace. Full-bleed rectangular continuous material with tactile realistic fine pores and gentle nonuniform wear, quiet low contrast for white UI text. Sophisticated grounded Nordic dark fantasy. No plastic, no wrinkled foil, no random melted motifs. ONE complete original composition. No tiles, no repeating patterns, no mirrored sections, no patchwork, no collage. No frame, no border, no text, no crest, no central emblem, no UI, no holes, no transparency. Wide 16:9, 2K maximum. Whole image will be used once with proportional cover.",
+      "method": "image_gen; full replacement; no tiled imagery; preserve original generated pixels",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f13c612f178e0ec663066ca7635b234943902ec70377ba05c950ce2cc8d8af24",
+      "installed": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/broken-umber-material.png"
+      ]
+    },
+    {
+      "key": "r75-carved-walnut",
+      "source": "exec-e49ec175-0b62-432d-a40c-75a6b3f5f08f.png",
+      "target": "carved-walnut-material.png",
+      "prompt": "Create a fully NEW background material based on the supplied old material reference: very dark walnut-brown leather with richer chestnut undertones, finely tooled subtle Nordic flowing interlace, restrained soft grazing light on the raised grain. Full-bleed rectangular continuous material with tactile realistic fine pores and gentle nonuniform wear, quiet low contrast for white UI text. Sophisticated grounded Nordic dark fantasy. No plastic, no wrinkled foil, no random melted motifs. ONE complete original composition. No tiles, no repeating patterns, no mirrored sections, no patchwork, no collage. No frame, no border, no text, no crest, no central emblem, no UI, no holes, no transparency. Wide 16:9, 2K maximum. Whole image will be used once with proportional cover.",
+      "method": "image_gen; full replacement; no tiled imagery; preserve original generated pixels",
+      "width": 1672,
+      "height": 941,
+      "sha256": "41e66726f53dd2af34ad3b4fa70fee8c715ba97dbf9e86605f26151771c4b36c",
+      "installed": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/carved-walnut-material.png"
+      ]
+    },
+    {
+      "key": "r75-storm-slate",
+      "source": "exec-70397ff1-0e88-45c1-8b2e-6f1eef5a3934.png",
+      "target": "storm-slate-material.png",
+      "prompt": "Generate an entirely NEW full-bleed material background based on the reference: almost black desaturated blue-grey leather, subtle cool slate undertones, extremely subdued embossed Nordic interlace and natural fine grain. Tactile high fidelity realistic leather, low contrast natural wear, broad soft grazing light. A quiet sophisticated Nordic dark-fantasy UI surface for small white text. One uninterrupted original surface, no tiles, no duplicated or mirrored sections, no repeating pattern, no collage, no strips. NO frame, NO border, NO text, NO runes, NO central emblem, NO UI, NO transparency, NO holes. Not plastic, not crinkled foil, no bright specular streaks. Whole 16:9 composition at 2K maximum for a single proportional cover image.",
+      "method": "image_gen; full replacement; no tiled imagery; preserve original generated pixels",
+      "width": 1672,
+      "height": 941,
+      "sha256": "7e009d97591feb846e6fe99c1e64fae33b19024c4141489effa25407fd9580fc",
+      "installed": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/storm-slate-material.png"
+      ]
+    },
+    {
+      "key": "r75-ember-codex",
+      "source": "exec-88423093-b42d-42ef-9644-20e12806e171.png",
+      "target": "ember-codex-material.png",
+      "prompt": "Generate an entirely NEW full-bleed material background based on the reference: almost black rich brown codex leather with muted reddish-brown undertones, soft fine pores and very subtle coherent embossed Nordic flowing interlace. Tactile high fidelity realistic leather, low contrast natural wear, broad soft grazing light. A quiet sophisticated Nordic dark-fantasy UI surface for small white text. One uninterrupted original surface, no tiles, no duplicated or mirrored sections, no repeating pattern, no collage, no strips. NO frame, NO border, NO text, NO runes, NO central emblem, NO UI, NO transparency, NO holes. Not plastic, not crinkled foil, no bright specular streaks. Whole 16:9 composition at 2K maximum for a single proportional cover image.",
+      "method": "image_gen; full replacement; no tiled imagery; preserve original generated pixels",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ec768da325d327eb397187dbba1cfc0fe7ecba4c4f756f591d10c918b6c241bb",
+      "installed": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/ember-codex-material.png"
+      ]
+    },
+    {
+      "key": "r75-dusk-parchment",
+      "source": "exec-485305f5-c7e5-4f5c-8090-1eed8f2ec65f.png",
+      "target": "dusk-parchment-material.png",
+      "prompt": "Create an entirely NEW complete menu material based on this worn brown reference. Deep dusk-brown aged hide, subdued toasted parchment undertones, dark enough for white UI text, fine tactile grain and barely visible softly tooled Nordic flowing interlace. Elegant authentic dark fantasy codex material, natural wear and organic variation. One continuous full-bleed surface, NO tiles, NO repeat pattern, no duplicated patches, no mirrored sections, no stripes or patchwork. NO frame, no border, no text, no runes, no UI, no central emblem, no holes, no transparency. Whole 16:9 composition at 2K maximum. It will be displayed once with proportional cover.",
+      "method": "image_gen; full replacement; no tiled imagery; preserve original generated pixels",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f6464fe73b7c5a4c3e53d06879d332753cbfcf660b829e25d3090a762d2ebff4",
+      "installed": [
+        "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/dusk-parchment-material.png"
+      ]
+    }
+  ]
+}

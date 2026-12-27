@@ -1,0 +1,23 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "post_generation_processing": "none; selected images copied byte-for-byte",
+  "requested_resolution": "3840x2160 if supported",
+  "actual_resolution": [
+    1672,
+    941
+  ],
+  "assets": [
+    {
+      "file": "ouroboros_loading_main_nologo_r7.png",
+      "prompt": "Use case: precise-object-edit.\nAsset type: existing Skyrim-style game menu background, logo removal only.\nEdit target: the supplied wide main-menu background image.\nRemove ONLY the large silver-and-red dragon emblem on the upper-left leather field. Fill its old footprint seamlessly with the same very dark worn black leather texture already surrounding it. The final leather centre must be empty.\nPreserve the entire original image composition and aspect ratio, the narrow perimeter frame, all faded original dragon-letter relief marks along the perimeter, all four stepped Greek-key corner patterns, original inner pinlines, original wear and texture. Do not redesign or move any frame elements. Keep exactly the same darkness and contrast as this reference, with no brighter lighting or sharpened look. No new inscriptions or marks anywhere. No logo, emblem, title, interface, glow, fog, or objects.\nOutput the same 16:9 composition at 3840 x 2160 if supported. Do not crop or stretch the reference. This is a minimal removal edit, not a recreation or new frame design."
+    },
+    {
+      "file": "ouroboros_loading_main_crimson_r7.png",
+      "prompt": "Use case: precise-object-edit.\nAsset type: Crimson material variant of the supplied no-logo game menu background.\nEdit only the metal material of the existing very thin perimeter frame: make it dark weathered crimson metal with restrained rubbed silver highlights on the same original raised lettering and small stepped corner patterns. It should feel like old red-oxidized steel with worn edges, not illuminated red paint.\nPreserve the original perimeter glyph shapes, density, placement, thinness, corner construction and tiny inner lines. Preserve the empty black leather centre with exactly its current texture, very low brightness, scratches and wear; do not recolor or brighten the leather. No new text anywhere; the only existing writing is already built into the frame. No logo, central emblem, title, objects or mist. Do not add thickness, new ornament or reflections across the centre.\nSame exact 16:9 composition. Output 3840x2160 if supported, without cropping or stretching. This is a material edit of the reference, not a frame redesign."
+    },
+    {
+      "file": "ouroboros_loading_main_ultra-silver_r7.png",
+      "prompt": "Use case: precise-object-edit.\nAsset type: ULTRA SILVER material edition of the supplied no-logo game menu background.\nEdit ONLY the material of the original thin perimeter frame, retaining its original design exactly. Make that frame old solid SILVER PLATE: bright metallic specular glints selectively on rubbed high spots, finely abraded brushed metal, microscopic pits, irregular tarnish in engraved recesses, smooth worn silver faces, clear small relief depth. It must look like physical shiny weathered silver metal, not a sharpness/brightness filter.\nKeep the perimeter exactly as narrow and faded as the reference. Preserve the existing original weathered dragon-letter shapes and partial unreadability, all four stepped Greek-key corner patterns, their orientation, the original rails and fine inner border. Do not invent new ornament or calligraphy.\nKeep the black leather centre the same extremely dark leather, same texture and wear, empty, with no overall lighting or brightness change. ONLY perimeter metal changes material. No logo, central emblem, new writing, title, objects, clouds or mist. No inscriptions outside the existing perimeter. No thickened frame, no glow, no giant highlights.\nSame exact 16:9 framing, no stretching or crop. Output3840x2160 if supported. Minimal faithful material edit, no redesign."
+    }
+  ]
+}

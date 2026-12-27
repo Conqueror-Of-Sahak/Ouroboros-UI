@@ -1,0 +1,35 @@
+{
+  "tool": "built-in image_gen",
+  "finalRequest": "Remove all internal divider rails and diamonds; keep slimmer outer frame and edge/corner ornaments.",
+  "finalOutputs": {
+    "common": {
+      "sourceGeneratedFile": "exec-14c1d6d9-80e4-424b-85d7-39b806225cc5.png",
+      "sha256": "3cf3b38c8c71f6422b6bbf89a06965d0fd8008714751c26d77a9ed65f0f7ce4b",
+      "asset": "authoring/approved-silver-r79/tooltips-slim/common.png"
+    },
+    "uncommon": {
+      "sourceGeneratedFile": "exec-9965f306-0119-4212-a836-69ec0134eecf.png",
+      "sha256": "6d06c37c82e6473bcfae8427ca8030e04883c3aac15b66922e1540a53ef39c80",
+      "asset": "authoring/approved-silver-r79/tooltips-slim/uncommon.png"
+    },
+    "rare": {
+      "sourceGeneratedFile": "exec-88b4d4bf-d2fe-4407-abd8-1943a685faad.png",
+      "sha256": "f031e2155db6f3b26efaf2845bccc7a2a1d9ec1263db5ba2fb5bfdf9f9a9c5e3",
+      "asset": "authoring/approved-silver-r79/tooltips-slim/rare.png"
+    },
+    "exquisite": {
+      "sourceGeneratedFile": "exec-ba0828b4-3bad-4b76-abf2-8e103554cb37.png",
+      "sha256": "bc6ce6914ccdb74e54c7fa426ec1b2783555508257f93ef0c4bd425b836287a9",
+      "asset": "authoring/approved-silver-r79/tooltips-slim/exquisite.png"
+    },
+    "gold": {
+      "sourceGeneratedFile": "exec-a7b3e2ec-5265-4fa1-97ac-ecfddf07e2ce.png",
+      "sha256": "3bc0254b1f8ae880eac5d37db6497d4b466e277c823a53bf5261c519a947dffe",
+      "asset": "authoring/approved-silver-r79/tooltips-slim/gold.png"
+    }
+  },
+  "inputCandidates": "intermediates/*-with-dividers.png",
+  "earlierPromptSet": "intermediates/generation-provenance.json",
+  "pixelProcessingAfterImagegen": "None. Byte-for-byte copies only.",
+  "finalPromptTemplate": "Use case: precise-object-edit. Edit this exact {tier} RPG tooltip frame PNG. Remove ALL THREE internal horizontal divider rails, including their center diamond/knot ornaments and their end caps, completely. Erase every stroke, mark, line, diamond and residual shadow belonging to those three dividers. The entire large interior opening must be completely EMPTY and genuinely TRANSPARENT. Preserve the existing slimmer OUTER frame exactly: same canvas, scale, coordinates, corner silhouette, all corner knot crossings, weathered silver thickness, black patina, rarity gem count/shape/colour, and colored outer inlay. If the OUTER top or bottom rail has a centered edge knot, retain it in place because it belongs to the outer border. The ONLY objects left in the image are the outer perimeter frame and its corner/edge ornaments. Absolutely no internal decorations or divider of any kind. Do not add a fill, gradient, background, glow, text or items. Transparency must be real alpha, with no black or gray rectangle and no checkerboard baked in. Do not move, crop, resize, restyle, or thicken any remaining part of the frame. One separate transparent PNG."
+}

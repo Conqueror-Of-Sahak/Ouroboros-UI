@@ -1,0 +1,17 @@
+{
+  "revision": "R22",
+  "mode": "built-in image_gen",
+  "purpose": "Fresh production control carving; original large housing artwork is retained.",
+  "final_prompts": {
+    "Silver": "Recolour this exact production UI frame for the darker SILVER edition. Keep the canvas size, placement, every silhouette, carving, ornament, transparent pixel area and proportions unchanged. ONLY change the metal finish: darker warm-neutral aged silver, gunmetal body with a very subtle brown/violet patina in the dark areas, controlled nickel-silver bevel highlights. Preserve the smooth solid cast-metal relief and deep black cavities. Slightly less bright than this source. No chalky grain, no white speckling, no chalk or stone, no extra wear or particles, no blue. No new geometry, no text, no background fill, transparent interior and exterior retained.",
+    "Crimson": "Use case: precise-object-edit. Asset: production game UI control frame, Crimson material edition. Input is the exact frame to recolour. Change ONLY the metal finish to dark crimson steel: rich blackened burgundy in the main raised cast metal, deeper wine-red cavities, restrained pale silver bevel highlights. Keep polished solid relief readable; no chalk, stone, grain, speckles or glow. Preserve the exact canvas, object placement, silhouette, ornament shapes, size and all transparent areas. Do not add any element or text. No background fill; interior and exterior fully transparent as in source. This is a material variant of the identical control frame, no geometry redesign."
+  },
+  "masters": [
+    "Ultra_Silver-master.png",
+    "Silver-master.png",
+    "Crimson-master.png"
+  ],
+  "compilation": "render_controls_r22.cjs crops modules and downsamples uniformly; no colour transformation or alpha gain.",
+  "ultra_silver_brief_summary": "Smooth dark neutral silver control frame with cast acanthus side ornaments, thin twining vine rails, sharp restrained bevel highlights, deep recesses; transparent outside and inside; no chalky grain, white flecks or stone texture. Preserve the refined master geometry.",
+  "ultra_silver_exact_prompt_retained": false
+}

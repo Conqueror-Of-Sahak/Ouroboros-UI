@@ -1,0 +1,411 @@
+{
+  "revision": 82,
+  "files": [
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/banner.png",
+      "sha256": "792259f5595c1a74600fd848be9bbb45c38011286233c5f1efedc14ffa62ae20",
+      "bytes": 1935246,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/equipment-slot.png",
+      "sha256": "d2e397df22fa8f37ef0860ad5ebcb7a65b388ae77cf5172c3cacee97fbba99d6",
+      "bytes": 2042053,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/lock.png",
+      "sha256": "df4b282be0acd750712e9a95ddc75d8e5012cd4e59fe807618f50015cb624263",
+      "bytes": 2180713,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/menu-frame.png",
+      "sha256": "66aa847db3f296494af6a9dcadd4c5ec559defab559dc4550b393707b2bc3996",
+      "bytes": 579260,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/menu-leather.png",
+      "sha256": "f665ed84eb1ea682e673799ffd0b3aadb9f205a9943a0cadf78bd24c602e04a0",
+      "bytes": 2744171,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/nordic-divider.png",
+      "sha256": "f47112182a9abab34959808f8921fe03a70cdd27e9f18979f9c14aac1e145d66",
+      "bytes": 233227,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/pedestal.png",
+      "sha256": "d9a056554ed2b48762540b8218f91439651f5643c14cba8e9898384a08bf767d",
+      "bytes": 1342937,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/portrait-frame.png",
+      "sha256": "e4288761d81340599b12f2092a9ec7f7c356bf95543bd4ff23a82b3adfceff39",
+      "bytes": 383501,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-book.png",
+      "sha256": "e6b3d07845f9cc324541b7c0a516aa51990d96fcab52c74f2f1734b36294d849",
+      "bytes": 1796543,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-brotherhood.png",
+      "sha256": "7a9750dc9f69e1c13dece883e7c0e6edef2ecfded811aed59b306b33f138c0d7",
+      "bytes": 3270449,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-civilwar.png",
+      "sha256": "303fe03571e08c44ec63c613851b9709656d1b39a773d2d372469949b7f4e781",
+      "bytes": 2949426,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-college.png",
+      "sha256": "8e05e5c5d393c1a764114fa7078a8c0e0cf3871d88956b39ed8a11389409ad13",
+      "bytes": 2892388,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-companions.png",
+      "sha256": "ac558bd4acab21508fc08ee703f03a913d712ac0ac4bb90b20488131c96d5d29",
+      "bytes": 3409363,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-daedric.png",
+      "sha256": "3e14b345cb5cd2f80944f258d2d894f788e56ca0c4d3bc98952d3418c9217037",
+      "bytes": 2637229,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-dawnguard.png",
+      "sha256": "03b1c0f7195a1a1dd56d7491fb5bab6bca8000c45d0ea32c0ee577cf8629491f",
+      "bytes": 3276624,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-dragonborn.png",
+      "sha256": "75ac71b77135c76aa0cd8295bbb1c05441c02aaafefb05f39b08db5157c8bee3",
+      "bytes": 2897894,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-main.png",
+      "sha256": "63378291f558a74b6e2a110ddc21f12c56452ce6c1a9bbfe9064230e67c13fc8",
+      "bytes": 3129323,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-side.png",
+      "sha256": "3078ba8a06f79f9f5caee9a4fe0e369de453a4343b688dce10ca6565baa942ee",
+      "bytes": 3403896,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-thieves.png",
+      "sha256": "2da645bb30d9b5deda5f0ffa4a1b0d3c06e3b4d623fdd35d99c85eec2855ad07",
+      "bytes": 2918754,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/resist-frame.png",
+      "sha256": "adb19d6a52eae998ffe8b667224c86f5780a9a8c6ea5fcd23ba85adee301c197",
+      "bytes": 509898,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/stat-frame.png",
+      "sha256": "921dc38ef64e6229e0f9c3487e8772a63d739cc8f42307da738b9f1e9cfcc7d2",
+      "bytes": 801964,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-inventory.png",
+      "sha256": "54cd5176ab0eb009dc49b1f56f8fd0170a373aa8d0c62ebd8b887a0366ccbd42",
+      "bytes": 1987055,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-journal.png",
+      "sha256": "bdd6753d33a4d56285b6fa3f83fcc47fafcf66ecc73cdf5407ec1156fc94c31d",
+      "bytes": 2122458,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-magic.png",
+      "sha256": "265ca79d5f036eb811c17f6a82dafaf2f01fb7b7faee8a47f7c04723dcf1590f",
+      "bytes": 1874737,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-map.png",
+      "sha256": "25d691aaf40b5a2c8efc2f3a9107797e13437b6e3d430fbc17d54499b3166ad8",
+      "bytes": 2236022,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-perks.png",
+      "sha256": "ef46abfc8f7cf23db2b99cb13948c7b38e4c938c93c66ea61affcafb8e1ef8ee",
+      "bytes": 1953094,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-system.png",
+      "sha256": "3527245e61ffe2a61ebd0c338d30aa6a31b6c7bfb06f26207b00894b63c49b22",
+      "bytes": 2131927,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tooltip-ink.png",
+      "sha256": "cf47a9f0bffff1369c3387d8657c7adce7f6633385ca3d321b70003cf54fbd84",
+      "bytes": 1037231,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/xp-frame.png",
+      "sha256": "9cc6097d67d152d4a5a8827f709f652b8a8ad7a4fecb1b0a36460d9edf4db24b",
+      "bytes": 586936,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/banner.png",
+      "sha256": "792259f5595c1a74600fd848be9bbb45c38011286233c5f1efedc14ffa62ae20",
+      "bytes": 1935246,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/equipment-slot.png",
+      "sha256": "d2e397df22fa8f37ef0860ad5ebcb7a65b388ae77cf5172c3cacee97fbba99d6",
+      "bytes": 2042053,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/lock.png",
+      "sha256": "df4b282be0acd750712e9a95ddc75d8e5012cd4e59fe807618f50015cb624263",
+      "bytes": 2180713,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/menu-frame.png",
+      "sha256": "66aa847db3f296494af6a9dcadd4c5ec559defab559dc4550b393707b2bc3996",
+      "bytes": 579260,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/menu-leather.png",
+      "sha256": "f665ed84eb1ea682e673799ffd0b3aadb9f205a9943a0cadf78bd24c602e04a0",
+      "bytes": 2744171,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/nordic-divider.png",
+      "sha256": "f47112182a9abab34959808f8921fe03a70cdd27e9f18979f9c14aac1e145d66",
+      "bytes": 233227,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/pedestal.png",
+      "sha256": "d9a056554ed2b48762540b8218f91439651f5643c14cba8e9898384a08bf767d",
+      "bytes": 1342937,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/portrait-frame.png",
+      "sha256": "e4288761d81340599b12f2092a9ec7f7c356bf95543bd4ff23a82b3adfceff39",
+      "bytes": 383501,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-book.png",
+      "sha256": "e6b3d07845f9cc324541b7c0a516aa51990d96fcab52c74f2f1734b36294d849",
+      "bytes": 1796543,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-brotherhood.png",
+      "sha256": "7a9750dc9f69e1c13dece883e7c0e6edef2ecfded811aed59b306b33f138c0d7",
+      "bytes": 3270449,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-civilwar.png",
+      "sha256": "303fe03571e08c44ec63c613851b9709656d1b39a773d2d372469949b7f4e781",
+      "bytes": 2949426,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-college.png",
+      "sha256": "8e05e5c5d393c1a764114fa7078a8c0e0cf3871d88956b39ed8a11389409ad13",
+      "bytes": 2892388,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-companions.png",
+      "sha256": "ac558bd4acab21508fc08ee703f03a913d712ac0ac4bb90b20488131c96d5d29",
+      "bytes": 3409363,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-daedric.png",
+      "sha256": "3e14b345cb5cd2f80944f258d2d894f788e56ca0c4d3bc98952d3418c9217037",
+      "bytes": 2637229,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-dawnguard.png",
+      "sha256": "03b1c0f7195a1a1dd56d7491fb5bab6bca8000c45d0ea32c0ee577cf8629491f",
+      "bytes": 3276624,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-dragonborn.png",
+      "sha256": "75ac71b77135c76aa0cd8295bbb1c05441c02aaafefb05f39b08db5157c8bee3",
+      "bytes": 2897894,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-main.png",
+      "sha256": "63378291f558a74b6e2a110ddc21f12c56452ce6c1a9bbfe9064230e67c13fc8",
+      "bytes": 3129323,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-side.png",
+      "sha256": "3078ba8a06f79f9f5caee9a4fe0e369de453a4343b688dce10ca6565baa942ee",
+      "bytes": 3403896,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-thieves.png",
+      "sha256": "2da645bb30d9b5deda5f0ffa4a1b0d3c06e3b4d623fdd35d99c85eec2855ad07",
+      "bytes": 2918754,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/resist-frame.png",
+      "sha256": "adb19d6a52eae998ffe8b667224c86f5780a9a8c6ea5fcd23ba85adee301c197",
+      "bytes": 509898,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/stat-frame.png",
+      "sha256": "921dc38ef64e6229e0f9c3487e8772a63d739cc8f42307da738b9f1e9cfcc7d2",
+      "bytes": 801964,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-inventory.png",
+      "sha256": "54cd5176ab0eb009dc49b1f56f8fd0170a373aa8d0c62ebd8b887a0366ccbd42",
+      "bytes": 1987055,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-journal.png",
+      "sha256": "bdd6753d33a4d56285b6fa3f83fcc47fafcf66ecc73cdf5407ec1156fc94c31d",
+      "bytes": 2122458,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-magic.png",
+      "sha256": "265ca79d5f036eb811c17f6a82dafaf2f01fb7b7faee8a47f7c04723dcf1590f",
+      "bytes": 1874737,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-map.png",
+      "sha256": "25d691aaf40b5a2c8efc2f3a9107797e13437b6e3d430fbc17d54499b3166ad8",
+      "bytes": 2236022,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-perks.png",
+      "sha256": "ef46abfc8f7cf23db2b99cb13948c7b38e4c938c93c66ea61affcafb8e1ef8ee",
+      "bytes": 1953094,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-system.png",
+      "sha256": "3527245e61ffe2a61ebd0c338d30aa6a31b6c7bfb06f26207b00894b63c49b22",
+      "bytes": 2131927,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tooltip-ink.png",
+      "sha256": "cf47a9f0bffff1369c3387d8657c7adce7f6633385ca3d321b70003cf54fbd84",
+      "bytes": 1037231,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/xp-frame.png",
+      "sha256": "9cc6097d67d152d4a5a8827f709f652b8a8ad7a4fecb1b0a36460d9edf4db24b",
+      "bytes": 586936,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    }
+  ]
+}

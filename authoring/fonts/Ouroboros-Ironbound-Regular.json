@@ -1,0 +1,20 @@
+{
+  "family": "Ouroboros Ironbound",
+  "version": "1.000",
+  "glyphs": 246,
+  "encoded_characters": 245,
+  "reference_sha256": "9ae58a7d74f791c6ad358fd0389cb1e13830ce65f3d6537ab133103fafe285fd",
+  "sha256": "a05fba43804d6ec41faf0303da0f8898fcf5d5843e802e6211655a47eebad518",
+  "unique_design_changes": [
+    "angular simplified contours",
+    "condensed proportions and custom spacing",
+    "peaked capital A",
+    "sword-tail Q",
+    "slashed zero",
+    "diamond i/j dots",
+    "new lowercase z",
+    "corrected specimen k/l order",
+    "new punctuation and composed accents"
+  ],
+  "printable_ascii_complete": true
+}

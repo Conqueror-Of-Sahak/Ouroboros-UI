@@ -1,0 +1,5 @@
+{
+  "asset": "nordic-cartouche.png",
+  "placement": "Nordic alternative for the nameplate",
+  "prompt": "Use case: ui-mockup, a single production component for a real Skyrim inventory. Input image is a style and architecture reference. Generate a flat, front-facing single extremely wide, low ornamental top title cartouche in the same dark weathered silver as the DOVAHKIIN header in the supplied screenshot. Short ornate battered silver interlace wings on the left and right, pointed lozenge studs where the wings meet a long empty central blackened name tablet, very thin silver upper and lower lips. Width-to-height of the object should be about 9:1. Strict bilateral mirror symmetry. Render it large horizontally with transparent air all around and no furniture besides the one isolated title strip. No lettering, icons, numbers, extra objects, gameplay UI, frames around the canvas, human faces or baked highlight glow. Exact text-free game sprite, restrained grazing light from upper-left, sharp silver rim and dark-recess micro carving. Keep the center of the plaque quiet for live lettering."
+}

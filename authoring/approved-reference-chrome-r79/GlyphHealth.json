@@ -1,0 +1,43 @@
+{
+  "name": "GlyphHealth",
+  "bounds": [
+    1121,
+    354,
+    33,
+    31
+  ],
+  "keep": [
+    [
+      [
+        1121,
+        354
+      ],
+      [
+        1154,
+        354
+      ],
+      [
+        1154,
+        385
+      ],
+      [
+        1121,
+        385
+      ]
+    ]
+  ],
+  "holes": [],
+  "target": [
+    1149.0,
+    282.6363636363636,
+    21.0,
+    19.727272727272727
+  ],
+  "notes": "Original monochrome health symbol. Separate draw owner; no baked caption/value included. Resistance medallion rim remains in Stats component.",
+  "sourceImage": "authoring/reference-approved/20_inventory_tooltip.png",
+  "sourceSize": [
+    1585,
+    992
+  ],
+  "sourcePixelsChanged": false
+}

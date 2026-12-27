@@ -1,0 +1,935 @@
+{
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_arch_master_r43.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_carved_brown.png": "binding",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_column_foot_r45.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_column_shaft_r45.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_column_top_r45.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_compass_dial_frame.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_control_ends_r27.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_dialogue_frame_detail_r41.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_endcap_v042.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_equipment_rune_brown.png": "binding",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_folio_leather_v033.png": "binding",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_frame_main_ice.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_frame_master_r43.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_frame_small_ice.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_centre.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_clasp.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_grid_metal_strip.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_hero_bottom_r45.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_hero_left_r45.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_hero_right_r45.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_hero_top_r45.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_hooked_frame_r25.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_housing_arch.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_housing_bottom_joined_r22.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_housing_cap_bottom_v035.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_housing_cap_top_v035.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_housing_finial_v035.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_housing_footer_return_r22.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_housing_frame.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_housing_rail_v035.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_housing_side_v035.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_housing_surface_v035.png": "binding",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_housing_top_joined_r22.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_journal_centered.png": "binding",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_lore_frame_v024.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_menu_carved_v030.png": "binding",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_nordic_brown_translucent.png": "binding",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_panel_grit.png": "binding",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_panel_joint_bracket.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_portal_intro_r49.png": "portal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_portal_r49.png": "portal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_progress_frame_v033.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_quest_metal_v035.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_scroll_thumb_v036.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_scroll_track_v036.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_selection_book_v048.png": "binding",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_selection_master_r43.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_stats_equipment_joint.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_bolt_v024.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_mount_v025.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_vine_rail.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_face.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_strip.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-arch.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-rim.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/original-arch.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/original-rim.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-arch.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-rim.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-arch.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-rim.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/original-arch.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/original-rim.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-arch.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-rim.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-arch.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-rim.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/original-arch.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/original-rim.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-arch.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-rim.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-armor-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-carry-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-damage-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-fire-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-fire-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-frost-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-frost-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-health-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-identity-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-magicka-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-poison-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-poison-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-portrait-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-regen-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-shock-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-shock-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-stamina-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-stats-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-armor-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-carry-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-damage-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-fire-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-fire-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-frost-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-frost-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-health-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-identity-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-magicka-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-poison-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-poison-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-portrait-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-regen-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-shock-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-shock-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-stamina-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-stats-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-armor-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-carry-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-damage-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-fire-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-fire-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-frost-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-frost-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-health-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-identity-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-magicka-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-poison-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-poison-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-portrait-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-regen-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-shock-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-shock-socket.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-stamina-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-stats-frame.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r58/hero-hd.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r58/hero.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r58/sill.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r58/stats-deep.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r58/stats-soft.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r58/stats.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r58/window-hd.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r58/window.png": "relief",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r59/arch.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/housing.png": "housing",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/panel.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/socket.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/track.png": "metal",
+  "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/window.png": "metal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/compass-ring.png": "metal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-aged-metal-v20.png": "metal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-bars-frame-v31.png": "metal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-endcap-v042.png": "metal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-frame.png": "metal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-journal-bars-v31.png": "journal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-journal-orb-v31.png": "journal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-orb-cage-v20.png": "metal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-orb-fittings-v31.png": "metal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-orb-metal-v31.png": "metal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-orb-rim-v22.png": "metal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-leaf-v22.png": "metal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-vine-rail-v22.png": "metal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-potion-rack-v20.png": "metal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-potion-shrine-v22.png": "metal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-dragon-v23.png": "mount",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-dragon-v25.png": "mount",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-kawa-v23.png": "mount",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-kawa-v25.png": "mount",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-paladin-v23.png": "mount",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-paladin-v25.png": "mount",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-corbel-v22.png": "metal",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-compat-v31.png": "mount",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-v23.png": "mount",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-v25.png": "mount",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-compat-v31.png": "mount",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-v23.png": "mount",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-v25.png": "mount",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-compat-v31.png": "mount",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-v23.png": "mount",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-v25.png": "mount",
+  "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/potion-socket.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_arch_master_r43.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_carved_brown.png": "binding",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_dialogue_frame_detail_r41.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_equipment_rune_brown.png": "binding",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_folio_leather_v033.png": "binding",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_frame_master_r43.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_frame_small_ice.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_grape_leaf_centre.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_arch.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_cap_bottom_v035.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_cap_top_v035.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_finial_v035.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_frame.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_rail_v035.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_side_v035.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_surface_v035.png": "binding",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_menu_carved_v030.png": "binding",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_quest_metal_v035.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_thumb_v036.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_track_v036.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_selection_master_r43.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_vine_rail.png": "metal",
+  "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/ouroboros_worn_metal_face.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_arch_master_r43.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_carved_brown.png": "binding",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_dialogue_frame_detail_r41.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_equipment_rune_brown.png": "binding",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_frame_master_r43.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_frame_small_ice.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_grape_leaf_centre.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_arch.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_cap_bottom_v035.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_cap_top_v035.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_finial_v035.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_frame.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_rail_v035.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_side_v035.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_surface_v035.png": "binding",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_menu_carved_v030.png": "binding",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_quest_metal_v035.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_thumb_v036.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_track_v036.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_selection_master_r43.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_vine_rail.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_worn_metal_face.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-aged-metal-v20.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-bars-frame-v31.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-endcap-v042.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-journal-bars-v31.png": "journal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-journal-orb-v31.png": "journal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-orb-cage-v20.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-orb-fittings-v31.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-orb-metal-v31.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-orb-rim-v22.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-leaf-v22.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-vine-rail-v22.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-potion-rack-v20.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-potion-shrine-v22.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-dragon-v23.png": "mount",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-dragon-v25.png": "mount",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-kawa-v23.png": "mount",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-kawa-v25.png": "mount",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-paladin-v23.png": "mount",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-paladin-v25.png": "mount",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-corbel-v22.png": "metal",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-compat-v31.png": "mount",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-v23.png": "mount",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-v25.png": "mount",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-compat-v31.png": "mount",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-v23.png": "mount",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-v25.png": "mount",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-compat-v31.png": "mount",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-v23.png": "mount",
+  "installer/options/material-ultra-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-v25.png": "mount",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_carved_brown.png": "binding",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_compass_dial_frame.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_control_ends_r27.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_dialogue_frame_detail_r41.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_endcap_v042.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_equipment_rune_brown.png": "binding",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_folio_leather_v033.png": "binding",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_frame_main_ice.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_frame_small_ice.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_centre.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_clasp.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_grid_metal_strip.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_hooked_frame_r25.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_arch.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_bottom_joined_r22.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_cap_bottom_v035.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_cap_top_v035.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_finial_v035.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_footer_return_r22.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_frame.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_rail_v035.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_side_v035.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_surface_v035.png": "binding",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_top_joined_r22.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_lore_frame_v024.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_menu_carved_v030.png": "binding",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_nordic_brown_translucent.png": "binding",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_panel_grit.png": "binding",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_panel_joint_bracket.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_progress_frame_v033.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_quest_metal_v035.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_scroll_thumb_v036.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_scroll_track_v036.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_selection_book_v048.png": "binding",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_stats_equipment_joint.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_tab_bolt_v024.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_tab_mount_v025.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_vine_rail.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_face.png": "metal",
+  "installer/options/material-ultra-silver/SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_strip.png": "metal",
+  "runtime/15-Ouroboros-Menu-Theme/Interface/InfinityUI/HUDMenu/HUDMovieBaseInstance/QuestItemList.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/compass_crest_r30.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/compass_left_r30.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/compass_rail_r30.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/compass_right_r30.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/dialogue_choices.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/dialogue_choices_r43.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/dialogue_selection_r43.swf": [],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_backpack.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_backpack_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_continue.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_continue_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_effects.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_effects_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_general_stats.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_general_stats_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_inventory.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_inventory_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_journal.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_journal_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_load.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_load_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_magic.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_magic_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_map.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_map_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_new_game.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_new_game_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_powers.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_powers_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_quit.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_quit_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_shouts.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_shouts_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_skill_tree.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_skill_tree_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_skills.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_skills_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_spells.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_spells_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_system.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/engraved_system_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/journal_frame_r43.swf": [
+    1
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/message_panel_r43.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/meter.swf": [
+    30018,
+    30021
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_centre.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_h.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_h_r43.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_tile.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_tile_r43.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_v.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_v_r43.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/portal_intro_r49.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/portal_plate_r49.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/prompt_plate.swf": [
+    30001,
+    30006,
+    30011
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/quest_emblems.swf": [
+    30001,
+    30007,
+    30015
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/quest_tracked_knot.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/quest_tracker_heading.swf": [
+    30001,
+    30014
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/reference_tab_r37_r43.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/scroll_thumb.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/scroll_thumb_r43.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/scroll_track.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/scroll_track_r43.swf": [
+    30001
+  ],
+  "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/selection_plate_r43.swf": [
+    30001
+  ],
+  "runtime/20-Main-Menu/Interface/startmenu.swf": [
+    30001,
+    30008,
+    30010,
+    30012,
+    30021,
+    30231,
+    30234,
+    30727
+  ],
+  "runtime/30-Loading-Menu/Interface/Ouroboros/loading_backdrop_r7.swf": [
+    30079
+  ],
+  "runtime/30-Loading-Menu/Interface/loadingmenu.swf": [
+    30001,
+    30008,
+    30010,
+    30012,
+    30019,
+    30183,
+    30190,
+    30258,
+    30265,
+    30267,
+    30269,
+    30276,
+    30296,
+    30303,
+    30721,
+    30727,
+    30807,
+    30921,
+    31122,
+    30202,
+    30209,
+    30211,
+    30213,
+    30220,
+    30240,
+    30247
+  ],
+  "runtime/41-Ouroboros-HUD/Interface/OuroborosHUD/compass-backdrop.swf": [
+    1
+  ],
+  "installer/options/material-ultra-silver/Interface/InfinityUI/HUDMenu/HUDMovieBaseInstance/QuestItemList.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/compass_crest_r30.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/compass_left_r30.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/compass_rail_r30.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/compass_right_r30.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/dialogue_choices.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/dialogue_choices_r43.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/dialogue_selection_r43.swf": [],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_backpack.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_backpack_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_continue.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_continue_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_effects.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_effects_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_general_stats.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_general_stats_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_inventory.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_inventory_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_journal.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_journal_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_load.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_load_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_magic.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_magic_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_map.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_map_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_new_game.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_new_game_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_powers.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_powers_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_quit.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_quit_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_shouts.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_shouts_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_skill_tree.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_skill_tree_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_skills.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_skills_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_spells.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_spells_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_system.swf": [
+    30001,
+    30017,
+    30020
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/engraved_system_r43.swf": [
+    30001,
+    30017,
+    30020,
+    30025
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/journal_frame_r43.swf": [
+    1
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/loading_backdrop_r7.swf": [
+    30079,
+    62012
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/message_panel_r43.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/meter.swf": [
+    30018,
+    30021
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/ornate_rail_centre.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/ornate_rail_h.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/ornate_rail_h_r43.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/ornate_rail_tile.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/ornate_rail_tile_r43.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/ornate_rail_v.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/ornate_rail_v_r43.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/prompt_plate.swf": [
+    30001,
+    30006,
+    30011
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/quest_emblems.swf": [
+    30001,
+    30007,
+    30015
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/quest_tracked_knot.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/quest_tracker_heading.swf": [
+    30001,
+    30014
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/reference_tab_r37_r43.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/scroll_thumb.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/scroll_thumb_r43.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/scroll_track.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/scroll_track_r43.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/Ouroboros/selection_plate_r43.swf": [
+    30001
+  ],
+  "installer/options/material-ultra-silver/Interface/loadingmenu.swf": [
+    30001,
+    30008,
+    30010,
+    30012,
+    30019,
+    30183,
+    30190,
+    30258,
+    30265,
+    30267,
+    30269,
+    30276,
+    30296,
+    30303,
+    30721,
+    30727,
+    30807,
+    30921,
+    31122,
+    30202,
+    30209,
+    30211,
+    30213,
+    30220,
+    30240,
+    30247
+  ],
+  "installer/options/material-ultra-silver/Interface/startmenu.swf": [
+    30001,
+    30008,
+    30010,
+    30012,
+    30021,
+    30230,
+    30233,
+    30724
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "revision": 82,
+  "scope": "Raw generated strip masters and separate production PNG exports; not a claim that resized exports retain the raw PNG bytes.",
+  "images": [
+    {
+      "key": "journal-strip-main",
+      "generatedMaster": {
+        "path": "authoring/generated-assets-r82/journal-strip-main.png",
+        "size": [
+          2172,
+          724
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          15,
+          243,
+          2148,
+          238
+        ],
+        "opticalAspectRatio": 9.0252,
+        "sha256": "38207541b57d6164ef64ff658d90ee97285f6b0e5d8e7b72183acb9b1ac2163d"
+      },
+      "masterCopiedWithoutPixelEdits": true,
+      "productionExport": {
+        "path": "authoring/original-assets-r82/journal-strip-main.png",
+        "size": [
+          2048,
+          683
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          14,
+          229,
+          2026,
+          223
+        ],
+        "opticalAspectRatio": 9.0852,
+        "sha256": "6345584ef22d92ea826bdd6a1c904e5ba71f4ad904dd52e3996261861651420d"
+      },
+      "productionExportResampled": true,
+      "resizePolicy": "Whole image; target width 2048; height rounded from the same scale; no cropping."
+    },
+    {
+      "key": "journal-strip-college",
+      "generatedMaster": {
+        "path": "authoring/generated-assets-r82/journal-strip-college.png",
+        "size": [
+          2172,
+          724
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          17,
+          234,
+          2138,
+          255
+        ],
+        "opticalAspectRatio": 8.3843,
+        "sha256": "55f00f6defad1b7e1cd393c5d0da6c6ed7687c4c54ae9c68d2b01f79652ed053"
+      },
+      "masterCopiedWithoutPixelEdits": true,
+      "productionExport": {
+        "path": "authoring/original-assets-r82/journal-strip-college.png",
+        "size": [
+          2048,
+          683
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          16,
+          222,
+          2016,
+          238
+        ],
+        "opticalAspectRatio": 8.4706,
+        "sha256": "c25d78122fd2e48d0085bce713b67b43354dfbd7093dc4395e17ecd8d18c4441"
+      },
+      "productionExportResampled": true,
+      "resizePolicy": "Whole image; target width 2048; height rounded from the same scale; no cropping."
+    },
+    {
+      "key": "journal-strip-companions",
+      "generatedMaster": {
+        "path": "authoring/generated-assets-r82/journal-strip-companions.png",
+        "size": [
+          1827,
+          861
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          26,
+          317,
+          1777,
+          241
+        ],
+        "opticalAspectRatio": 7.3734,
+        "sha256": "1791ea817eeda0dd81a76ab81b3b362ea5d817f3209c0d2b20bf60feb57e2196"
+      },
+      "masterCopiedWithoutPixelEdits": true,
+      "productionExport": {
+        "path": "authoring/original-assets-r82/journal-strip-companions.png",
+        "size": [
+          2048,
+          965
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          29,
+          356,
+          1992,
+          269
+        ],
+        "opticalAspectRatio": 7.4052,
+        "sha256": "8a19cc74d9f07c17aa5f1d9aaacb083e80ab50c8f3b422a1b0bf7542558ee5dd"
+      },
+      "productionExportResampled": true,
+      "resizePolicy": "Whole image; target width 2048; height rounded from the same scale; no cropping."
+    },
+    {
+      "key": "journal-strip-thieves",
+      "generatedMaster": {
+        "path": "authoring/generated-assets-r82/journal-strip-thieves.png",
+        "size": [
+          2172,
+          724
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          26,
+          245,
+          2121,
+          244
+        ],
+        "opticalAspectRatio": 8.6926,
+        "sha256": "25f8ae884f2bf7aaa82ad69d2a49a01732f9a5705dd297cdd66f2f9d5e009a27"
+      },
+      "masterCopiedWithoutPixelEdits": true,
+      "productionExport": {
+        "path": "authoring/original-assets-r82/journal-strip-thieves.png",
+        "size": [
+          2048,
+          683
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          24,
+          231,
+          2000,
+          229
+        ],
+        "opticalAspectRatio": 8.7336,
+        "sha256": "ef8debf9e324e5eabcfcaee130ef33b36efac6d19df0d05c342463c56ccb044c"
+      },
+      "productionExportResampled": true,
+      "resizePolicy": "Whole image; target width 2048; height rounded from the same scale; no cropping."
+    },
+    {
+      "key": "journal-strip-brotherhood",
+      "generatedMaster": {
+        "path": "authoring/generated-assets-r82/journal-strip-brotherhood.png",
+        "size": [
+          2172,
+          724
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          28,
+          248,
+          2115,
+          228
+        ],
+        "opticalAspectRatio": 9.2763,
+        "sha256": "9e3713a6967ab1c0b76146d39f4652f716eef13c98f4cb92d085d39109192749"
+      },
+      "masterCopiedWithoutPixelEdits": true,
+      "productionExport": {
+        "path": "authoring/original-assets-r82/journal-strip-brotherhood.png",
+        "size": [
+          2048,
+          683
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          25,
+          234,
+          1998,
+          215
+        ],
+        "opticalAspectRatio": 9.293,
+        "sha256": "c75ced1607c18eff9f9a208fc7476ceb3ffd1146979f51c818821b995b64aba0"
+      },
+      "productionExportResampled": true,
+      "resizePolicy": "Whole image; target width 2048; height rounded from the same scale; no cropping."
+    },
+    {
+      "key": "journal-strip-daedric",
+      "generatedMaster": {
+        "path": "authoring/generated-assets-r82/journal-strip-daedric.png",
+        "size": [
+          1827,
+          861
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          33,
+          330,
+          1762,
+          213
+        ],
+        "opticalAspectRatio": 8.2723,
+        "sha256": "ff14a5f168d6f9bc223c78a54ba185c71e1c7446ebe2481013729872e75b9289"
+      },
+      "masterCopiedWithoutPixelEdits": true,
+      "productionExport": {
+        "path": "authoring/original-assets-r82/journal-strip-daedric.png",
+        "size": [
+          2048,
+          965
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          37,
+          370,
+          1975,
+          239
+        ],
+        "opticalAspectRatio": 8.2636,
+        "sha256": "b8e6314fb6dc71e31330dadfe13655c22156f00449131349909bb51ea4e09759"
+      },
+      "productionExportResampled": true,
+      "resizePolicy": "Whole image; target width 2048; height rounded from the same scale; no cropping."
+    },
+    {
+      "key": "journal-strip-civilwar",
+      "generatedMaster": {
+        "path": "authoring/generated-assets-r82/journal-strip-civilwar.png",
+        "size": [
+          2172,
+          724
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          26,
+          256,
+          2121,
+          264
+        ],
+        "opticalAspectRatio": 8.0341,
+        "sha256": "47136d75152917b5002515b73dc813fe3a97d026cb53e6edb8700c3b1bd9919d"
+      },
+      "masterCopiedWithoutPixelEdits": true,
+      "productionExport": {
+        "path": "authoring/original-assets-r82/journal-strip-civilwar.png",
+        "size": [
+          2048,
+          683
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          24,
+          242,
+          2001,
+          249
+        ],
+        "opticalAspectRatio": 8.0361,
+        "sha256": "27b52ea7fb8bb4a526c87b96258e4a299a7de9aa500b8dc8f8aae3a5f10da082"
+      },
+      "productionExportResampled": true,
+      "resizePolicy": "Whole image; target width 2048; height rounded from the same scale; no cropping."
+    },
+    {
+      "key": "journal-strip-dawnguard",
+      "generatedMaster": {
+        "path": "authoring/generated-assets-r82/journal-strip-dawnguard.png",
+        "size": [
+          1827,
+          861
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          23,
+          333,
+          1783,
+          233
+        ],
+        "opticalAspectRatio": 7.6524,
+        "sha256": "23a8c29e6cc27b493f06d507412509ce1748cca98a2f326e9173edb404f435f8"
+      },
+      "masterCopiedWithoutPixelEdits": true,
+      "productionExport": {
+        "path": "authoring/original-assets-r82/journal-strip-dawnguard.png",
+        "size": [
+          2048,
+          965
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          26,
+          373,
+          1999,
+          260
+        ],
+        "opticalAspectRatio": 7.6885,
+        "sha256": "7c02cb08bebac50f2d58737135185b4c9392615a0c64eaddc3595382bc0e4d41"
+      },
+      "productionExportResampled": true,
+      "resizePolicy": "Whole image; target width 2048; height rounded from the same scale; no cropping."
+    },
+    {
+      "key": "journal-strip-dragonborn",
+      "generatedMaster": {
+        "path": "authoring/generated-assets-r82/journal-strip-dragonborn.png",
+        "size": [
+          2172,
+          724
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          29,
+          243,
+          2114,
+          238
+        ],
+        "opticalAspectRatio": 8.8824,
+        "sha256": "72a58eb43f5a643f2f3ff1747d165d4680e541ef9bcce69ff400ba7b6655a93d"
+      },
+      "masterCopiedWithoutPixelEdits": true,
+      "productionExport": {
+        "path": "authoring/original-assets-r82/journal-strip-dragonborn.png",
+        "size": [
+          2048,
+          683
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          27,
+          228,
+          1994,
+          226
+        ],
+        "opticalAspectRatio": 8.823,
+        "sha256": "aed7cbcd2d2a17dc015d4e2c6840d890d04f697d4d8e1862ca44b1cbdd604bb6"
+      },
+      "productionExportResampled": true,
+      "resizePolicy": "Whole image; target width 2048; height rounded from the same scale; no cropping."
+    },
+    {
+      "key": "journal-strip-side",
+      "generatedMaster": {
+        "path": "authoring/generated-assets-r82/journal-strip-side.png",
+        "size": [
+          1827,
+          861
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          23,
+          308,
+          1782,
+          255
+        ],
+        "opticalAspectRatio": 6.9882,
+        "sha256": "a2675a817ffc9cc60262bfd7193eda9cadb333cf472621c78885d34bd89c2846"
+      },
+      "masterCopiedWithoutPixelEdits": true,
+      "productionExport": {
+        "path": "authoring/original-assets-r82/journal-strip-side.png",
+        "size": [
+          2048,
+          965
+        ],
+        "mode": "RGBA",
+        "opticalBoundsAlphaAbove8": [
+          26,
+          345,
+          1999,
+          286
+        ],
+        "opticalAspectRatio": 6.9895,
+        "sha256": "44eefa8d0c4adef458a941d1c4d41f58b205ad4cfe8a76c3114869b9c97c0a8b"
+      },
+      "productionExportResampled": true,
+      "resizePolicy": "Whole image; target width 2048; height rounded from the same scale; no cropping."
+    }
+  ]
+}

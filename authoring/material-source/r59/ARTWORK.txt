@@ -1,0 +1,12 @@
+Ouroboros R59 art masters
+
+spell-studies/
+Nine individual 1254 × 1254 PNG masters. Each preserves the original pixels of its own complete plate. Edit these files and run build_compact_r59.py --studies-only to export them to the game.
+
+folios.png
+Three horizontal panorama engravings. A mountain road and watchtower identify the quest journal. A silver armillary and stars identify character records. An archive doorway, chest and torch identify the system pages.
+
+valley.png
+An evening mountain valley, riverside pines and a distant fortress. This world stand-in belongs to the offline preview.
+
+The images were created for this release with image generation. build_compact_r59.py exports the cells, folios and valley. It also fits the existing R58 silver HUD carving to the narrower character arch.

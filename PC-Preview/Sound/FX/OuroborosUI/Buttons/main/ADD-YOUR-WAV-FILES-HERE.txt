@@ -1,0 +1,12 @@
+Put individual WAV files here:
+
+continue.wav
+new_game.wav
+load.wav
+quit.wav
+load_save.wav
+back.wav
+confirm.wav
+cancel.wav
+
+See ../README.txt for naming rules and playback requirements.

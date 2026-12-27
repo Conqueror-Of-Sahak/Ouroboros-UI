@@ -1,0 +1,19 @@
+{
+  "revision": 84,
+  "asset": "grid-cell.png",
+  "size": [
+    256,
+    256
+  ],
+  "sha256": "89b4576b1b63e29935031803cc75528ba92c6a50b3685c6ff392f53abb45cfae",
+  "origin": "procedural (authoring/build_grid_cell_r84.py, seed 84); not image-generated, not a crop",
+  "styleReference": "user-supplied grid texture reference 6831.jpg (style only; cell size and layout unchanged)",
+  "installed": [
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r84/grid-cell.png",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r84/grid-cell.png"
+  ],
+  "usedBy": [
+    "PC-Preview/concept-inventory-r62.js gridLines75()"
+  ],
+  "nativeStatus": "not yet consumed by native C++/AS2 grid painters"
+}

@@ -1,0 +1,41 @@
+{
+  "version": "UI Fix 22",
+  "materials": [
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_tile.swf",
+      "bytes": 125916,
+      "sha256": "2aaf829e9dd58c664ea7e1e6ff3818bf73ef1d37a5a60c1d0e4572fa452409c1",
+      "already_shipped_journal_material_unchanged": true
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/ornate_rail_centre.swf",
+      "bytes": 507297,
+      "sha256": "a1692304c8b5b31143c7fb59938db1227b40aab7e7206e7de293fb9e9e8f90a3",
+      "already_shipped_journal_material_unchanged": true
+    }
+  ],
+  "geometry_source": "native/OuroborosHUD/src/NativeCompassRules.h",
+  "geometry_source_sha256": "8680f79394701ee92eb567999b2d39892cf75223c159a02b3deffc76347ed2cf",
+  "native_implementation": {
+    "materials": "Already shipped ornate_rail_tile.swf and ornate_rail_centre.swf, with the same Ouroboros journal bitmap tint; no new compass raster or old SWF changes.",
+    "source_ownership": "Current native Compass reacquired every UI update; decorative child __OuroborosCompassFrame22 only.",
+    "geometry": "Bound to visible static CompassFrame/CompassFrameAlt, or stable CompassMask_mc only if no static frame exists.",
+    "material_count_at_vanilla_bounds": 11,
+    "materials_after_load": "Each private clip requested once, reacquired after loadMovie, native bounds verified before display; completed material settling stops per-frame child work.",
+    "failed_load_bound_checks": 600,
+    "resizing": "Native frame bounds invalidate only own geometry/material placement; prior loaded art is reused and unused top tiles hidden.",
+    "visibility": "Existing source/holder/DirectionRect visibility and alpha still govern decoration; no forced native alpha except releasing the existing owned Fix21 legacy hold.",
+    "interaction": "Own art wrappers and layer have enabled=false,tabEnabled=false; no input or focus handlers."
+  },
+  "preview_level_up_placement": {
+    "verified_overlapping_element": "Fix21 preview .levelup-note at top42px, containing LEVEL UP, XP track and Level24",
+    "preview_owner": "fix22_preview",
+    "suggested_new_top_px": 66,
+    "vanilla_sample_compass_bottom_px": 60.75,
+    "native_position_edits": false,
+    "reason": "The custom native OuroborosLevelUp indicator is a separate top-right medallion; no verified vanilla GFx notice path is provided by local sources.",
+    "actual_new_preview_top_px": 66
+  },
+  "external_mod_assets_redistributed": false,
+  "prior_compatibility_source_notes": "authoring/HUD-FIX-21-COMPASS-SOURCES.json"
+}

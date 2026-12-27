@@ -1,0 +1,6 @@
+{
+  "id": "leather-dark-final-micro",
+  "reference": "/workspace/scratch/78c73c6205a7/generated_images/exec-a048c292-62a9-4311-b7d1-d9ef7dee408d.png",
+  "transparent": false,
+  "prompt": "Use case: precise-object-edit. Production texture density correction. Edit the supplied leather texture into a freshly authored naturally dark leather surface whose physical grain is THREE TIMES SMALLER and much shallower. Keep the almost-black warm graphite colour and irregular weathered character. This will fill an entire 2K inventory, so the surface must look like a large whole book cover viewed at arm's length, NOT a macro photograph. Very tiny fine pores, very shallow hairline scratches, occasional quiet rubbed smooth patches and subtle dirt. The largest grain cells should occupy only 1–2 pixels at source resolution. Avoid the current large raised maze-like crack network, crocodile skin, thick wrinkles and pebbled bumps. Retain sharp real microdetail without blur or smoothing. One continuous organically varied surface, no repeated tiles, no identical patches. Front-on even lighting, no vignette, no central hotspot, no overlay darkening. No frame, ornaments, symbols, text, objects or edge of the book. Landscape 2:1 canvas, maximum available native resolution. The grain frequency is the main change; preserve the restrained charcoal palette."
+}

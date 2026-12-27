@@ -1,0 +1,3614 @@
+{
+  "revision": "R80 working source preview",
+  "materials": [
+    "Silver",
+    "Crimson"
+  ],
+  "ultra_silver_scope": "Complete UI",
+  "entry": "START.html",
+  "parts": 1,
+  "extract_both_into_same_folder": false,
+  "sample_game_state": true,
+  "native_skyrim_execution": false,
+  "generated_background_dimensions": [
+    1672,
+    941
+  ],
+  "native_4k_generated_assets": false,
+  "post_generation_image_processing": true,
+  "files": [
+    "FOMOD-Previews.html",
+    "INVENTORY-ART.html",
+    "Ouroboros_Crimson_Fix42_PC_Preview.html",
+    "Ouroboros_Crimson_Fix60_R1_PC_Preview.html",
+    "Ouroboros_Crimson_Fix61_PC_Preview.html",
+    "Ouroboros_Crimson_Fix62_PC_Preview.html",
+    "Ouroboros_Silver_Fix42_PC_Preview.html",
+    "Ouroboros_Silver_Fix60_R1_PC_Preview.html",
+    "Ouroboros_Silver_Fix61_PC_Preview.html",
+    "Ouroboros_Silver_Fix62_PC_Preview.html",
+    "Ouroboros_Ultra_Silver_Fix62_PC_Preview.html",
+    "READ-ME.txt",
+    "README-LOADING-LIGHT-R11.txt",
+    "README-MAIN-BUTTONS-R14.txt",
+    "README-MAIN-SUNLIGHT-R13.txt",
+    "README-ULTRA-SILVER-R12.txt",
+    "SKSE/Plugins/OuroborosButtonSounds.ini",
+    "START.html",
+    "Sound/FX/OuroborosUI/Buttons/BUTTON-SOUND-MAP.csv",
+    "Sound/FX/OuroborosUI/Buttons/README.txt",
+    "Sound/FX/OuroborosUI/Buttons/inventory/ADD-YOUR-WAV-FILES-HERE.txt",
+    "Sound/FX/OuroborosUI/Buttons/journal/ADD-YOUR-WAV-FILES-HERE.txt",
+    "Sound/FX/OuroborosUI/Buttons/main/ADD-YOUR-WAV-FILES-HERE.txt",
+    "art-r59/valley.jpg",
+    "art-r60/knot-loading-crimson.png",
+    "art-r60/knot-loading-silver.png",
+    "art-r60/valley.jpg",
+    "art-r60/warrior.png",
+    "assets/hud-energy-liquid-v20.png",
+    "assets/hud-liquid-body-health-v042.png",
+    "assets/hud-liquid-body-magicka-v042.png",
+    "assets/hud-liquid-body-stamina-v042.png",
+    "assets/hud-liquid-glow-magicka-v042.png",
+    "assets/hud-liquid-glow-stamina-v042.png",
+    "audio/load_save.wav",
+    "book-cover-backgrounds.js",
+    "caustics-r37.js",
+    "character-stats-overlay.css",
+    "character-stats-overlay.js",
+    "compact-r59.css",
+    "compact-r59.js",
+    "compass-r30.js",
+    "concept-art-r62.css",
+    "concept-art-r62.js",
+    "concept-inventory-r62.css",
+    "concept-inventory-r62.js",
+    "concept-r43.js",
+    "concept-system-r62.css",
+    "concept-system-r62.js",
+    "concept-tooltip-r63.css",
+    "concept-tooltip-r63.js",
+    "concept-world-r62.css",
+    "concept-world-r62.js",
+    "control-focus-r27.js",
+    "control-motion-r30.js",
+    "coordinate-sources-2k.js",
+    "dynamic-sunlight-r10.js",
+    "dynamic-sunlight-renderer-r10.js",
+    "dynamic-sunlight-spec-r10.js",
+    "edge-review-r64.css",
+    "edge-review-r64.js",
+    "equipment-art-r31.js",
+    "fitted-art52.js",
+    "fix42-audio.js",
+    "fix42-magic.js",
+    "fix42-preview.js",
+    "fix42-quests.js",
+    "fix42-repair.js",
+    "fix43-party.js",
+    "fix45-character.js",
+    "fix46-controls.js",
+    "fix47-surfaces.js",
+    "fix48-loading-selection.js",
+    "fix49-main-menu.js",
+    "fix50-main-menu.js",
+    "fix50-typography.js",
+    "fix51-quests.js",
+    "fix52-layout.js",
+    "fix59-layout.js",
+    "fix60-main-menu.js",
+    "fix60-preview-launch.js",
+    "fix61-magic.js",
+    "fix61-preview-launch.js",
+    "fix61-tabs.js",
+    "fix62-component-fit.js",
+    "fix62-crystal.js",
+    "fix62-fog-morph.js",
+    "fix62-tab-water.js",
+    "forged-r60.css",
+    "forged-r60.js",
+    "frame-light-r9.js",
+    "frame-light-spec-r9.js",
+    "header-panels-r52.js",
+    "installer-previews/fomod40-camera-current.png",
+    "installer-previews/fomod40-camera-player.png",
+    "installer-previews/fomod40-character-dragon.png",
+    "installer-previews/fomod40-character-kawa.png",
+    "installer-previews/fomod40-character-paladin.png",
+    "installer-previews/fomod40-layout-bars.png",
+    "installer-previews/fomod40-layout-orb.png",
+    "installer-previews/fomod40-material-crimson-silver.png",
+    "installer-previews/fomod40-material-crimson.png",
+    "installer-previews/fomod40-pose-off.png",
+    "installer-previews/fomod40-pose-star.png",
+    "installer-previews/fomod40-time-live.png",
+    "installer-previews/fomod40-time-paused.png",
+    "inventory-art-catalog-r50.js",
+    "inventory-art-model-r50.js",
+    "inventory-fittings-r57.js",
+    "inventory-frames-r31.js",
+    "inventory-inspect-r57.js",
+    "inventory-layout-r45.js",
+    "inventory-navigation-r57.js",
+    "inventory-restoration-r50.js",
+    "inventory-tooltip-art.js",
+    "item-details-r61.js",
+    "item-model-bridge.js",
+    "light-revision-r39.js",
+    "load-portal-r51.js",
+    "loading-reveal-r42.js",
+    "loading-sunlight-r11.js",
+    "loading-sunlight-renderer-r11.js",
+    "loading-sunlight-spec-r11.js",
+    "loot-frames.js",
+    "main-buttons-config-r14.js",
+    "main-buttons-renderer-r14.js",
+    "main-portal-r49.js",
+    "main-sunlight-config-r13.js",
+    "main-sunlight-r13.js",
+    "main-sunlight-r14.js",
+    "main-sunlight-renderer-r13.js",
+    "materials-r55.js",
+    "menu-interiors-r46.js",
+    "menu-readability-r49.js",
+    "message-choices.js",
+    "modern-arpg.css",
+    "modern-arpg.js",
+    "nordic-frame-r71.js",
+    "party-model.js",
+    "prepare-2k.py",
+    "preview-assets/0074ced079f1623267ed6c69.svg",
+    "preview-assets/00ee4732c40e380b362e80dc.svg",
+    "preview-assets/011e8d4ca2cece13a6c1f648.svg",
+    "preview-assets/0152c526e2b8067527da5bf2.png",
+    "preview-assets/029b97f158eff0525f6eb9a3.svg",
+    "preview-assets/034ec4211c0a98737e8f346b.png",
+    "preview-assets/04168edfd475df9df0798970.svg",
+    "preview-assets/0462e51159160c60a04f41b8.png",
+    "preview-assets/0494043ad4dfeadd713c82f8.svg",
+    "preview-assets/04d2a37d6e6c4deac63fdda2.svg",
+    "preview-assets/04db8e7ec67e45069e87f0b8.svg",
+    "preview-assets/04eca1f180797d6b4c22c079.svg",
+    "preview-assets/0710ca94e31978d9741244ae.svg",
+    "preview-assets/0b38d5ce1cb77589ae6b8e44.png",
+    "preview-assets/0b4de7563a9f09b27e8c9356.svg",
+    "preview-assets/0ba9846ab4e32aab4f75370d.svg",
+    "preview-assets/0c514a2b66348252cc6865c6.png",
+    "preview-assets/0c6e3cdf40bbab192faeb187.png",
+    "preview-assets/0cc6701353ce2da9e2fab297.svg",
+    "preview-assets/0d5f1d6a305d1d9d3a719e46.svg",
+    "preview-assets/0dacc90186a6910f054d7948.png",
+    "preview-assets/0df4310d45ad4920c395bfba.png",
+    "preview-assets/0e3cad1133641b24c4c21821.svg",
+    "preview-assets/0ec1c0473ff32f6534c5c131.svg",
+    "preview-assets/112d8d1e12cab233ddeda2b6.png",
+    "preview-assets/11d410eef6a631a2e2c6d2a6.png",
+    "preview-assets/128abdbd098c10c3cd5e68ab.svg",
+    "preview-assets/13d0e87c6005991a97658c66.svg",
+    "preview-assets/16b0f5233c8d849c22cc1d2e.png",
+    "preview-assets/16c73dc45e3d22515570a944.svg",
+    "preview-assets/1871f91b31040ad0e45f24d6.svg",
+    "preview-assets/19680e215ba9bbbf7da763cf.png",
+    "preview-assets/19a0d099ccb48e7ac4870791.svg",
+    "preview-assets/1a15b53832c6008a076dbf4c.png",
+    "preview-assets/1a1cf1e6362ce8ed8615f38d.svg",
+    "preview-assets/1a61dbf08fd4155945d3bc28.svg",
+    "preview-assets/1aaec64f815e7b6b360895f1.svg",
+    "preview-assets/1b1451114cc6dd30998cec6d.svg",
+    "preview-assets/1b292ecfbc4edae8b201f6f6.png",
+    "preview-assets/1b911e8761dfbf626205ed00.svg",
+    "preview-assets/1c8a8540d11a62a1f2a15dcd.svg",
+    "preview-assets/1c96aa4d6f608464c995e587.svg",
+    "preview-assets/1d602cb21bc6306aeab693d1.svg",
+    "preview-assets/1f018e98043e82da419466a6.png",
+    "preview-assets/1fcb5057c8c3953dc0bfea3b.svg",
+    "preview-assets/20ef603324231abb58a68ea1.svg",
+    "preview-assets/21306a0d873e21a78fef167d.svg",
+    "preview-assets/2163dcce6fe34641e900e7b2.png",
+    "preview-assets/221ecd60dba417ad252c95d5.png",
+    "preview-assets/2270354cf3f5046b6c19ccb9.png",
+    "preview-assets/235d411b2a06003d0103a73a.png",
+    "preview-assets/2370a4f46c79f3445f209983.png",
+    "preview-assets/241d7800910ce9c384772355.svg",
+    "preview-assets/2648c957f81ea379783e12ce.svg",
+    "preview-assets/26742e193e96f6eb92a9240a.png",
+    "preview-assets/2684943e67cdedc09d02f4f9.svg",
+    "preview-assets/270b9cf6ed5288cb891e3efb.svg",
+    "preview-assets/2872429fee48d7f27398f169.png",
+    "preview-assets/2961d985aa5134666765cd19.png",
+    "preview-assets/29d24b185975a572d31c00d7.svg",
+    "preview-assets/2ac1d60cdf122f5dd45b51e4.svg",
+    "preview-assets/2b13e09e9929533ed68e1efd.png",
+    "preview-assets/2c4ea9be7128583ad9a6fc84.png",
+    "preview-assets/2d2c7443ac8e3bc44e92f1ae.svg",
+    "preview-assets/2daaa57a08251181135ad679.png",
+    "preview-assets/2e531fd4414b42ee7fdc5d87.png",
+    "preview-assets/2e7109c421f8e679f412c6e9.png",
+    "preview-assets/2f2943fd1813aba607a0517a.svg",
+    "preview-assets/2f8fae8b9b4c5892f4a0e7d1.svg",
+    "preview-assets/2fbf056c10aff6a213fa2527.svg",
+    "preview-assets/3159c6ad3d1472123a4f3575.png",
+    "preview-assets/317c2914a8168132f6167337.png",
+    "preview-assets/325f04a8d2772e92fca8dd46.png",
+    "preview-assets/3287f93867ba81ef83645ee4.png",
+    "preview-assets/32a2c523ed9087a1781b7b62.svg",
+    "preview-assets/3418c59fc50af3e176560070.png",
+    "preview-assets/3499166866877932dadc2c51.png",
+    "preview-assets/35e95d98e979143040c6ad3d.png",
+    "preview-assets/375652f3fdeaeb893e08a949.svg",
+    "preview-assets/37ab41e7b0b4a5ece641ad2b.svg",
+    "preview-assets/383c37d16a72ea50b89c2205.svg",
+    "preview-assets/38b30750350364f9e062b174.svg",
+    "preview-assets/38da643fe3b222d31382b133.svg",
+    "preview-assets/38f7f107379dd8a7e93c9b29.svg",
+    "preview-assets/395da4dbb5a10d1dee2d0ba8.svg",
+    "preview-assets/3a6bcf45b4ba79bddb8fd628.png",
+    "preview-assets/3a8c95dccc66df425fc4cf85.svg",
+    "preview-assets/3af62bd61a1e850e916515db.svg",
+    "preview-assets/3b256090e6cca099de962464.svg",
+    "preview-assets/3b2c2aff776005706ff45d4a.png",
+    "preview-assets/3e8a3475548c9c94cefcc819.svg",
+    "preview-assets/3edf3942a4cfcbe3f29fd4e2.svg",
+    "preview-assets/3f0f9ff485386b897649780a.png",
+    "preview-assets/3f3f73b7e216e58262f8b739.svg",
+    "preview-assets/402d44244043fa66957daf7e.png",
+    "preview-assets/41396fa919b0a97e962d3768.png",
+    "preview-assets/42c643ea16816d910acbd561.png",
+    "preview-assets/42f544632867849ddb6736b5.png",
+    "preview-assets/45f500e43226e3826d3c5712.png",
+    "preview-assets/475195e41ffc854e044b6532.svg",
+    "preview-assets/47e6f5a25d347329ed165821.svg",
+    "preview-assets/48834d67f879572bc03d2fe5.svg",
+    "preview-assets/493cc17d771c242b9563fea3.png",
+    "preview-assets/4a72596bf4d4943c3e29d047.png",
+    "preview-assets/4bb4cdde69756910103e50a4.svg",
+    "preview-assets/4bd29c846c891c9178e957fd.svg",
+    "preview-assets/4bd670fa9392f8e0100fad3d.png",
+    "preview-assets/4be69f1c4b06f12644fce9a1.svg",
+    "preview-assets/4ce1bf94eb4c0084788d88b3.svg",
+    "preview-assets/4ce29bf19391278ac640a360.svg",
+    "preview-assets/4d138b9aac69c9248252a0e7.svg",
+    "preview-assets/50b08205208650938e0f8ba7.svg",
+    "preview-assets/517304892b51d7a5786526eb.svg",
+    "preview-assets/51f7b3591f28b7978809aa06.png",
+    "preview-assets/52e423e6970b41467a1e9d8d.png",
+    "preview-assets/537d7b8b33a7892bad92e35e.svg",
+    "preview-assets/540db8b002a31d9f5e69cc64.svg",
+    "preview-assets/573efb0a878268375996e354.svg",
+    "preview-assets/5880efa21757360a1bdbb0dc.svg",
+    "preview-assets/58930fdd34375887cdcd4d8c.svg",
+    "preview-assets/593cd63c890f36bc2fd1ae5c.svg",
+    "preview-assets/5a0e68b2e8c2b78e70468e08.svg",
+    "preview-assets/5a704b4f0c5ff0d518f585ee.svg",
+    "preview-assets/5a918037d8147af47db1e952.svg",
+    "preview-assets/5a9491da34b605ea53ad3a28.svg",
+    "preview-assets/5ab97b89d2701133be5a8a33.png",
+    "preview-assets/5d057c3aff0742760c3d7849.png",
+    "preview-assets/5d32f2399763e1a362b429b5.png",
+    "preview-assets/5dd20c403c92abb2226ef73a.svg",
+    "preview-assets/5f505b4835310f47652d8637.png",
+    "preview-assets/5f7a0f0c1dcf5328cd2c5157.svg",
+    "preview-assets/5ffef4d59a89550c7d76ba96.svg",
+    "preview-assets/60032d6eba685925f59ddede.png",
+    "preview-assets/6040b28d289e3629d39f5276.ttf",
+    "preview-assets/60fc03b23c0be534bb674166.svg",
+    "preview-assets/63c546531b19652fbd7c2ad8.svg",
+    "preview-assets/64fac40874276cd3c6597687.png",
+    "preview-assets/6633f7f286f9258d2b020f59.png",
+    "preview-assets/67107bdf07f10d0cf10789b0.svg",
+    "preview-assets/6833abde93cbaa6922fddafa.png",
+    "preview-assets/6a2a842d6351708218d6dd58.ttf",
+    "preview-assets/6b28d2ab733cc8dd0a3c55a6.png",
+    "preview-assets/6b8ddd86fa56fcc96f11f368.svg",
+    "preview-assets/6c2a3b00e789eb8dcea97fc3.png",
+    "preview-assets/6d394b1e7d9ff68e6a40e0e5.svg",
+    "preview-assets/6f2aca1242c748c793e526eb.svg",
+    "preview-assets/6f3bdca023107c05a9fdca2c.svg",
+    "preview-assets/7088e294ba20fad2ba340bf4.svg",
+    "preview-assets/713b298b43ba8c34aa61aea5.svg",
+    "preview-assets/72229bd6b4cb9203131e1523.png",
+    "preview-assets/7326b03f489551a243a27b2c.svg",
+    "preview-assets/74b753d6cab5b8544adb5b5e.png",
+    "preview-assets/76106532dbdee9b360cad3c2.svg",
+    "preview-assets/766522a406adcad53a0da523.png",
+    "preview-assets/76c022eab02cd13ae5ad6e06.svg",
+    "preview-assets/776d6be23fc65cbe1e083231.svg",
+    "preview-assets/77706203f09175a1238b51f7.png",
+    "preview-assets/77f20a82dc2bed76fc93108a.png",
+    "preview-assets/784f10c81328ced9ab5e0de9.svg",
+    "preview-assets/78754c59ef881d533b3aa2c4.svg",
+    "preview-assets/78cf7dea0da0e4872260c869.svg",
+    "preview-assets/7a15d95f9dc95005bb4f75c9.svg",
+    "preview-assets/7b4829cbea70a5aefc3b3b03.svg",
+    "preview-assets/7b77800119506766231ee654.png",
+    "preview-assets/7bcbd22e6f170f3849f4a488.svg",
+    "preview-assets/7c2e1d99269e3ceddb14d5e5.svg",
+    "preview-assets/7c4438f0c20c5593b9e763bb.svg",
+    "preview-assets/7c50f85a9617764d9c698220.svg",
+    "preview-assets/7ce35fdecb72945dd36a5fde.svg",
+    "preview-assets/7ce8c8d41772fd06ae6ee4c6.svg",
+    "preview-assets/7ceeda3b1d573de234a2b0b4.svg",
+    "preview-assets/7cf9356753944983d99120e9.svg",
+    "preview-assets/801b949f340e1a172a4e66e1.svg",
+    "preview-assets/806bc66d6e007aa1e653d6a8.svg",
+    "preview-assets/807880d7b9693e184997b305.png",
+    "preview-assets/81db3bc7ed9078df2446e7e9.png",
+    "preview-assets/828b6fb4bace381c6308f913.svg",
+    "preview-assets/82e7c385fa0142df8efda37e.svg",
+    "preview-assets/82fdde789f7e3334e2e399f5.png",
+    "preview-assets/849c6f3c01867ac842eb4108.svg",
+    "preview-assets/85ecb5594ffc56665a158868.svg",
+    "preview-assets/865e2ef29a0193b728c93048.svg",
+    "preview-assets/8692c1bb12e6fad8940210d1.svg",
+    "preview-assets/86cd0621df8f285f30bb2c2e.svg",
+    "preview-assets/87c2bdfda8d8c1426336e0aa.svg",
+    "preview-assets/88bd91b96148532c519a3316.svg",
+    "preview-assets/88d9b738d5596fae8d53b43e.svg",
+    "preview-assets/8904ced59274a6e9e3d1e7ad.svg",
+    "preview-assets/8910145b190c755ef82903dc.svg",
+    "preview-assets/896a31fa94af442539d9b248.svg",
+    "preview-assets/899ef0ceaa7c6aa588788b73.svg",
+    "preview-assets/89e652d7ef765adb409b300a.svg",
+    "preview-assets/8a68c2fca86cb1baab23350b.png",
+    "preview-assets/8bee1b29a24a066be0b9c821.svg",
+    "preview-assets/8bf5121d715e78ff6cbb81fb.png",
+    "preview-assets/8c26f8e39258d299d2da8aa5.svg",
+    "preview-assets/8c6a60daa16d95262eaeda10.svg",
+    "preview-assets/8c740ad492f923293d56f208.svg",
+    "preview-assets/8d566f8aac2c1193765352c4.svg",
+    "preview-assets/8fa8efba90c85160412b3215.svg",
+    "preview-assets/90f3f89783de80ef51b5fd16.svg",
+    "preview-assets/91df13b82386b2fd6a0c253a.svg",
+    "preview-assets/92503dce0a06c7d34c744195.svg",
+    "preview-assets/935855fdfc218a15157c03a1.svg",
+    "preview-assets/93772c396924edd86887c2c4.png",
+    "preview-assets/93bd99c4943d698a8d3ebbbd.png",
+    "preview-assets/9480978691d80f44fe0f61e0.svg",
+    "preview-assets/94d0b563f5130dd0dcee8579.svg",
+    "preview-assets/979bce4c0db7b260f33e9a41.svg",
+    "preview-assets/98416653aa3877bfbb2ec076.svg",
+    "preview-assets/98c226444bd11a2d90817780.svg",
+    "preview-assets/9942b3113593af8261d6f625.png",
+    "preview-assets/9b63500c8abccba1a9bf3382.svg",
+    "preview-assets/9bee439fc51189e46ab9c7c8.svg",
+    "preview-assets/9d162563d4abd0095884d1ec.png",
+    "preview-assets/9d1edd2afc7e7695cc20e853.png",
+    "preview-assets/9dfaaa2afbab2355daf3987a.svg",
+    "preview-assets/9e08e85265941a35fed432cb.png",
+    "preview-assets/9e8f3b9bbdedc5f2931df717.png",
+    "preview-assets/9f818630405720e038cd300e.svg",
+    "preview-assets/9f86bd298d466080c6a9c4be.svg",
+    "preview-assets/a049ab33483d2b98399a1dca.svg",
+    "preview-assets/a058c94b65c4c30221ef9ca9.png",
+    "preview-assets/a15304e2366bf08574e21274.svg",
+    "preview-assets/a208022dbafaa0eef5106995.svg",
+    "preview-assets/a2474462acb0cad691ae76bb.svg",
+    "preview-assets/a2a27ca740610dabc10a3a1f.svg",
+    "preview-assets/a2a92eb3e0926112baaa99dc.svg",
+    "preview-assets/a4010339f03d0cf31be4fccc.png",
+    "preview-assets/a40528be162ac199d9f2f155.svg",
+    "preview-assets/a471a9f3bb71a904966e2a75.png",
+    "preview-assets/a57ab746d4326cd6aff274a2.svg",
+    "preview-assets/a641a8872c8a79e32f5e84d9.svg",
+    "preview-assets/a7d547bcccdc3d20c7be01ce.png",
+    "preview-assets/a83f7af17b04823cb8d1368e.svg",
+    "preview-assets/a868648a260d10815b2a45d7.svg",
+    "preview-assets/a8971c64b3c4c32365fad50b.png",
+    "preview-assets/a8a2fb55ac2983dbbc36f03b.svg",
+    "preview-assets/a8b18fae2146c3ec67e333c9.svg",
+    "preview-assets/a8d4979a73a1d430afded0d0.svg",
+    "preview-assets/a91f421ae8eda903aa9d7a3c.svg",
+    "preview-assets/a932f112d24f4308c09c4c96.png",
+    "preview-assets/a994dfba017cbb4036be61e6.svg",
+    "preview-assets/aa26aa1c65dec8bf4bf0d8f6.svg",
+    "preview-assets/aa70b032b481a5282e3e5dc5.png",
+    "preview-assets/ab187f2f81ee3df08f399f09.svg",
+    "preview-assets/ac12a9bdf354f65e2c1a3e55.png",
+    "preview-assets/acc2cc659d03b8110ebf0933.png",
+    "preview-assets/adadfa2a79f545604a8a31c8.svg",
+    "preview-assets/adefe85bf2201196bdf57778.svg",
+    "preview-assets/aefc03014d54f9ea4f3e61a9.svg",
+    "preview-assets/af2aef122cb21cc2c8ea0483.svg",
+    "preview-assets/af77d85276014ce9d068ba02.svg",
+    "preview-assets/art-029e68792e5399d7726036ba.png",
+    "preview-assets/art-036ceec17dbd33a9b029df57.png",
+    "preview-assets/art-048bda87aed8829e48d6dfdc.png",
+    "preview-assets/art-0b41a2e7dcc79a86d7477e9c.png",
+    "preview-assets/art-11e1407f7e5cac6b2216c267.png",
+    "preview-assets/art-11e6696b6b2e4c52b47fdd35.png",
+    "preview-assets/art-1705b1cea5aa49368a33a9bb.png",
+    "preview-assets/art-17e80ea7d612c0a1eaf4a1f4.png",
+    "preview-assets/art-1dc208684840c8f7d57ba84f.png",
+    "preview-assets/art-2385d821570f0467486da67e.png",
+    "preview-assets/art-25b9c671f06d6f450f3eca60.png",
+    "preview-assets/art-27166fadcbba6e4f85161eb0.png",
+    "preview-assets/art-272ded62e84996d709402ee4.png",
+    "preview-assets/art-277ece79617abd7cfbae4148.png",
+    "preview-assets/art-2c7ba90cafc60c8d9025ad7f.png",
+    "preview-assets/art-2fffdb8dbe68a3837e12cf37.png",
+    "preview-assets/art-30bf8c1d27058703eef211e6.png",
+    "preview-assets/art-3341b27430f152199d93f5fb.png",
+    "preview-assets/art-437e50f9a8b632fcfefd7ad9.png",
+    "preview-assets/art-4b8daacbfcb6d5b3d12e49cd.png",
+    "preview-assets/art-4de68c404cb99e01dd949ed9.png",
+    "preview-assets/art-4ea98b63bafaeaf780a50987.png",
+    "preview-assets/art-52114f7b7a52746ae3f9b6bb.png",
+    "preview-assets/art-53f616e7290403c15a188947.png",
+    "preview-assets/art-55bcc3c2bca8ad90687bc0e4.png",
+    "preview-assets/art-5b05eec9e7847c089861419e.png",
+    "preview-assets/art-5b7633275e523ab955c6b440.png",
+    "preview-assets/art-5f9aa54b1a03cc8bb7c57bea.png",
+    "preview-assets/art-6a28ad3b239e15821f302725.png",
+    "preview-assets/art-6ab8fc2e38f1cfac8e6c8d49.png",
+    "preview-assets/art-6d9ba0a988a3e152298f5f19.png",
+    "preview-assets/art-6f98ceb2121603402a3c8a26.png",
+    "preview-assets/art-715864bf2ed7c4f709af513b.png",
+    "preview-assets/art-772edb4e8c50ed16beba817e.png",
+    "preview-assets/art-788ec4c1a17fbd56f082d380.png",
+    "preview-assets/art-78a9a3a94e8ad2e0f144fb89.png",
+    "preview-assets/art-7c6d945804b510ffb54cd1d5.png",
+    "preview-assets/art-7ce81c24433c8b5d02a273e6.png",
+    "preview-assets/art-8037e323eb22d0d400e51cc3.png",
+    "preview-assets/art-831cfd455e4014dcaeaceb0b.png",
+    "preview-assets/art-8c54eb2fb46ecd239a4b74c1.png",
+    "preview-assets/art-8d256fb179151194f67b6a9d.png",
+    "preview-assets/art-8f7b2edfa70f2ee5ef54a1e8.png",
+    "preview-assets/art-922d8f7d2efd6528923efb9e.png",
+    "preview-assets/art-928ca10b66b5149b0a75b68e.png",
+    "preview-assets/art-94190093bd45a57bcf19ca35.png",
+    "preview-assets/art-9d951f71e5b5fd3fa4e46d8c.png",
+    "preview-assets/art-9ed41c4902446a017aa3fa3f.png",
+    "preview-assets/art-9ee7c6ffe59675e378fb797c.png",
+    "preview-assets/art-a0c5cfc381067cd2b0fc6e37.png",
+    "preview-assets/art-a5034bf637a464e5d54f8120.png",
+    "preview-assets/art-a88a85a1979fe1906df29acf.png",
+    "preview-assets/art-ab651ff603f1719cf2b8245a.png",
+    "preview-assets/art-ae29e4534ff681df86b33b22.png",
+    "preview-assets/art-aedccf7d9ba4074f2d0c05e0.png",
+    "preview-assets/art-afd16948eaa7444639852329.png",
+    "preview-assets/art-b588cce94e808620d402cec0.png",
+    "preview-assets/art-bc122df799cd769a7596eb04.png",
+    "preview-assets/art-c17975b5f5e71e7dee92d670.png",
+    "preview-assets/art-c19e105bdbd4d86a7a2b1715.png",
+    "preview-assets/art-c38c46ef49e1f89f0903e065.png",
+    "preview-assets/art-cc60c861863337c960e07e63.png",
+    "preview-assets/art-ccd9f76940826798903445aa.png",
+    "preview-assets/art-ce6e9913f41c339a1abfbde4.png",
+    "preview-assets/art-d074dcc374ce541df89c5b74.png",
+    "preview-assets/art-d23f7d36837d0f7b71910d67.png",
+    "preview-assets/art-d418866477954bd0def0d852.png",
+    "preview-assets/art-d4394f0bc67ec6464e5d281e.png",
+    "preview-assets/art-d8e9ca4a8bba1d9de3ec0d1d.png",
+    "preview-assets/art-e146f00928440dd0adfd4220.png",
+    "preview-assets/art-e6b1a26354b78ec3d857c391.png",
+    "preview-assets/art-e91193b47792b8d131a12364.png",
+    "preview-assets/art-ec88a666231154b89be66210.png",
+    "preview-assets/art-ec9cd580ad4a8a221ddfe33d.png",
+    "preview-assets/art-efd559ddd276136fc8e84c71.png",
+    "preview-assets/art-f35fa9d0ea0040713d5d75cd.png",
+    "preview-assets/art-f667076ecfd16fafbffe2ace.png",
+    "preview-assets/art-f7b4ced8b286ca5c0ad17856.png",
+    "preview-assets/art-fbc031d17de42e0bd29a917f.png",
+    "preview-assets/b0ac2ccd4f58c63ffe4b3f7d.svg",
+    "preview-assets/b0e1537b89efa0d8b32a45fb.png",
+    "preview-assets/b0f6f3a8ef44d2a4a6e29a12.svg",
+    "preview-assets/b10ba63207bd63f6049d7f7c.png",
+    "preview-assets/b110d72d1363c48583ce893e.svg",
+    "preview-assets/b365c9d6376e2c6bbd1dba80.svg",
+    "preview-assets/b44202d3803ad2f197aca8a4.svg",
+    "preview-assets/b4848694767d2d1c46d72c80.svg",
+    "preview-assets/b4cae65ff463a578951b2468.png",
+    "preview-assets/b549f776f608e8ee96021757.svg",
+    "preview-assets/b5f1c22c4e8c67e0d8d22914.svg",
+    "preview-assets/b63a2d2807f9e9d45bafef0a.png",
+    "preview-assets/b6fc5235324a0a8ba1f44371.svg",
+    "preview-assets/b701df4b5bcc1ec65ecbffcc.svg",
+    "preview-assets/b725cac54d23e81bfbb5fd2a.png",
+    "preview-assets/b774d81514ac591510d038af.png",
+    "preview-assets/b9864cd029ee68c61e707464.ttf",
+    "preview-assets/b9fe5ea0b9b1737bfb8d6eeb.png",
+    "preview-assets/ba56ade59a9ce82e020ceff6.png",
+    "preview-assets/ba854ae042087c62f786e56f.svg",
+    "preview-assets/baab372035bd17239d059f4a.png",
+    "preview-assets/bb162780e81ff75acffabcd9.svg",
+    "preview-assets/bbc77e9aa96eb1e800ef921a.svg",
+    "preview-assets/bc1a8807f7466637adc1f1d8.png",
+    "preview-assets/bc68a7fdb0fd6cf031768500.svg",
+    "preview-assets/bd0adb384009e0e9c7c49d8a.png",
+    "preview-assets/bdc860968ef890727e594032.svg",
+    "preview-assets/bdc9ff9efc6e1e4437d3dca5.ttf",
+    "preview-assets/bdccb4f58eecc22429a17ae6.png",
+    "preview-assets/bdd547c644474f7f888b07b6.png",
+    "preview-assets/bddeb35e3210c098797d7424.png",
+    "preview-assets/be93b7d3555cc3ac987d8859.svg",
+    "preview-assets/bead9d1c40bbade26d980e68.png",
+    "preview-assets/bf4201263a57da0ad41d2c08.png",
+    "preview-assets/book-covers/ash-silver-material.png",
+    "preview-assets/book-covers/frame-silver-bindings.png",
+    "preview-assets/book-covers/frame-silver-wide.png",
+    "preview-assets/c097a2455d07e40a96c2c48b.png",
+    "preview-assets/c1b54c681946dc76c57866a6.svg",
+    "preview-assets/c4565e390c5fbe561d98cb20.svg",
+    "preview-assets/c466589baf664e49c201997e.png",
+    "preview-assets/c4d73e0d11afa788c1919a03.svg",
+    "preview-assets/c54c3725444a20ebd67e03d4.png",
+    "preview-assets/c5b2f2d32741bea3595b5f5b.svg",
+    "preview-assets/c5e620428500c1c053402e26.svg",
+    "preview-assets/c8c148848da142e9b19cc989.png",
+    "preview-assets/c8c520c4694cc922efcd9efb.svg",
+    "preview-assets/c973aa65296d4ad583eb4220.png",
+    "preview-assets/c9899ad53b845349358aed85.svg",
+    "preview-assets/ca6cfe5cd951894c73ba885c.png",
+    "preview-assets/cacfbaa607f2f9b229624442.png",
+    "preview-assets/cde8f7ef4b4ab27c6ded6058.png",
+    "preview-assets/cecf2b51a46f82b9fa9ba9f3.svg",
+    "preview-assets/cf620f98af8e66c26f3d45d0.svg",
+    "preview-assets/cfcc748d4b8d3a22a25b3310.png",
+    "preview-assets/cfe8adf55a8be50eca3213e6.svg",
+    "preview-assets/concepts-r63/tooltips/common.png",
+    "preview-assets/concepts-r63/tooltips/exquisite.png",
+    "preview-assets/concepts-r63/tooltips/gold.png",
+    "preview-assets/concepts-r63/tooltips/rare.png",
+    "preview-assets/concepts-r63/tooltips/uncommon.png",
+    "preview-assets/crystal62-11fd980703e29c37.png",
+    "preview-assets/crystal62-2aaf956e1ba2addc.png",
+    "preview-assets/d01f304462abd552ad83c9a6.png",
+    "preview-assets/d09494d713e26885e9ac661c.png",
+    "preview-assets/d123e922241894ed5a6501b4.png",
+    "preview-assets/d355228c33566700c73f863e.svg",
+    "preview-assets/d36ed4b08d2ea6b4ccfecf49.png",
+    "preview-assets/d3b0704182311d288b28aec8.svg",
+    "preview-assets/d4b09ba10e16b3410db5c8d6.svg",
+    "preview-assets/d52179670efda49711a7367a.svg",
+    "preview-assets/d55aa3f1527172827ce1652b.png",
+    "preview-assets/d90b869a298bc18e67f4a6ff.svg",
+    "preview-assets/d92e3c702e64a924ae843136.svg",
+    "preview-assets/da0e2f4d4a833d862b40c91d.svg",
+    "preview-assets/daf8de9beaeeca23e1987230.svg",
+    "preview-assets/db3822d89854e0fc00649dc0.svg",
+    "preview-assets/db43aaf1938566a3405135b8.png",
+    "preview-assets/de2d6a43b9019dbac2386009.svg",
+    "preview-assets/de506257f68c778a46eb6ae4.svg",
+    "preview-assets/dfa0be18e70dc883f10d065a.svg",
+    "preview-assets/dff9c5ea1577e1850db71b23.png",
+    "preview-assets/e0877791cea5c17242dbfef7.png",
+    "preview-assets/e1804f21834d1595ebe43c6b.svg",
+    "preview-assets/e21d8820266b46c9016a99d1.svg",
+    "preview-assets/e2c6e9ca9a2295639f82a5ad.png",
+    "preview-assets/e2d569671ed6c2b01d0824ff.svg",
+    "preview-assets/e2ee8c09e1aae2bbb996e849.svg",
+    "preview-assets/e30de9640f8c45bf31a72719.png",
+    "preview-assets/e325b4dbd5638995c9a985c4.png",
+    "preview-assets/e43f283d4f6f5d5a349bea7a.png",
+    "preview-assets/e479e542a2f099044f8829c7.svg",
+    "preview-assets/e61e4a9949f903a4c7355d24.svg",
+    "preview-assets/e64ce8fc62fb0e827ca0f56e.png",
+    "preview-assets/e66915f6e46b0dc05a88db2c.svg",
+    "preview-assets/e7cb4240029626c3a0263ef8.svg",
+    "preview-assets/e92500d9a44031f776b848c9.svg",
+    "preview-assets/e9276bd32f55a089383f9e82.png",
+    "preview-assets/ea658c98cc0cef508b4b2ae2.svg",
+    "preview-assets/ea825e1f12bcc8b18df018ee.svg",
+    "preview-assets/eb32229229974855dde2632a.svg",
+    "preview-assets/eb3baae4a568ad6dc2147dc8.svg",
+    "preview-assets/eb526738f01925d6f32ce4eb.png",
+    "preview-assets/eb81a4fef013bedb6f97b734.svg",
+    "preview-assets/ec28ab2b8d9ebd487bb9d0e6.png",
+    "preview-assets/ecd69d7a5486d1cb3128f81f.svg",
+    "preview-assets/ecefb0b20abade5bf70fda6b.svg",
+    "preview-assets/ed1eb1740e1ddb46fce922a2.png",
+    "preview-assets/ed88fac68c72f8b177f61dfc.svg",
+    "preview-assets/ee58dca80c3617839629c12a.svg",
+    "preview-assets/ee653782974669b0e64f7bdb.png",
+    "preview-assets/ef176d7af783a2242ffcfb2a.svg",
+    "preview-assets/f0d64398e031aa2a2de97e7f.svg",
+    "preview-assets/f0ea68f50f8839c544ed7e47.svg",
+    "preview-assets/f1915c37c01f5624ee39a2b8.svg",
+    "preview-assets/f41ea367d849f45c4e2c746d.svg",
+    "preview-assets/f606021039777ba10f8572d0.svg",
+    "preview-assets/f72596675b0c9dd18dcb11fb.svg",
+    "preview-assets/f81b00474ac8ee29f66dd486.svg",
+    "preview-assets/fa56e09402a05b360dc8c047.svg",
+    "preview-assets/fd2c8f2e5a47a2b833b8ec49.png",
+    "preview-assets/fd6ddc7af9453ab5b7f9c30a.png",
+    "preview-assets/fda951a5c733653bd9a5b20d.svg",
+    "preview-assets/fe20dc6b1633882c9f8593ae.svg",
+    "preview-assets/fe8f344c5c1294a6d34a128f.png",
+    "preview-assets/ff57397975ab422d38c32bee.svg",
+    "preview-assets/fff92d8a3ae9de2537f127e7.png",
+    "preview-assets/modern-arpg/arch-equipment.png",
+    "preview-assets/modern-arpg/dragon-terminal.png",
+    "preview-assets/modern-arpg/leather-dark.png",
+    "preview-assets/modern-arpg/shared-frame.png",
+    "preview-assets/modern-arpg/stat-icons.png",
+    "preview-assets/modern-arpg/tooltip-common-frame.png",
+    "preview-assets/modern-arpg/tooltip-exquisite-frame.png",
+    "preview-assets/modern-arpg/tooltip-gold-frame.png",
+    "preview-assets/modern-arpg/tooltip-rare-frame.png",
+    "preview-assets/modern-arpg/tooltip-uncommon-frame.png",
+    "preview-assets/r66/perks/hud-bars-frame-v31.png",
+    "preview-assets/r67/tooltips/common.png",
+    "preview-assets/r67/tooltips/exquisite.png",
+    "preview-assets/r67/tooltips/gold.png",
+    "preview-assets/r67/tooltips/rare.png",
+    "preview-assets/r67/tooltips/uncommon.png",
+    "preview-assets/r79/approved-inventory-reference.png",
+    "preview-assets/r79/approved-outer-frame.png",
+    "preview-assets/r79/tooltips-gem/common.png",
+    "preview-assets/r79/tooltips-gem/gold.png",
+    "preview-assets/r79/tooltips-gem/rare.png",
+    "preview-assets/r79/tooltips-gem/uncommon.png",
+    "preview-assets/r79/tooltips-slim/common.png",
+    "preview-assets/r79/tooltips-slim/exquisite.png",
+    "preview-assets/r79/tooltips-slim/gold.png",
+    "preview-assets/r79/tooltips-slim/rare.png",
+    "preview-assets/r79/tooltips-slim/uncommon.png",
+    "preview-assets/reference-r34/inventory.png",
+    "preview-assets/reference-r34/magic.png",
+    "preview-assets/reference-r41/portrait_auri_r41.png",
+    "preview-assets/reference-r41/portrait_inigo_r41.png",
+    "preview-assets/reference-r41/portrait_lucien_r41.png",
+    "preview-assets/reference-r41/portrait_player_r41.png",
+    "preview-assets/reference-r41/portrait_serana_r41.png",
+    "preview-assets/ultra-r12/011e8d4ca2cece13a6c1f648.svg",
+    "preview-assets/ultra-r12/029b97f158eff0525f6eb9a3.svg",
+    "preview-assets/ultra-r12/04d2a37d6e6c4deac63fdda2.svg",
+    "preview-assets/ultra-r12/04db8e7ec67e45069e87f0b8.svg",
+    "preview-assets/ultra-r12/0710ca94e31978d9741244ae.svg",
+    "preview-assets/ultra-r12/0b4de7563a9f09b27e8c9356.svg",
+    "preview-assets/ultra-r12/0cc6701353ce2da9e2fab297.svg",
+    "preview-assets/ultra-r12/0e3cad1133641b24c4c21821.svg",
+    "preview-assets/ultra-r12/13d0e87c6005991a97658c66.svg",
+    "preview-assets/ultra-r12/16c73dc45e3d22515570a944.svg",
+    "preview-assets/ultra-r12/1871f91b31040ad0e45f24d6.svg",
+    "preview-assets/ultra-r12/1a61dbf08fd4155945d3bc28.svg",
+    "preview-assets/ultra-r12/1aaec64f815e7b6b360895f1.svg",
+    "preview-assets/ultra-r12/241d7800910ce9c384772355.svg",
+    "preview-assets/ultra-r12/2648c957f81ea379783e12ce.svg",
+    "preview-assets/ultra-r12/2684943e67cdedc09d02f4f9.svg",
+    "preview-assets/ultra-r12/270b9cf6ed5288cb891e3efb.svg",
+    "preview-assets/ultra-r12/2f8fae8b9b4c5892f4a0e7d1.svg",
+    "preview-assets/ultra-r12/37ab41e7b0b4a5ece641ad2b.svg",
+    "preview-assets/ultra-r12/38b30750350364f9e062b174.svg",
+    "preview-assets/ultra-r12/38da643fe3b222d31382b133.svg",
+    "preview-assets/ultra-r12/3b256090e6cca099de962464.svg",
+    "preview-assets/ultra-r12/3e8a3475548c9c94cefcc819.svg",
+    "preview-assets/ultra-r12/3edf3942a4cfcbe3f29fd4e2.svg",
+    "preview-assets/ultra-r12/3f3f73b7e216e58262f8b739.svg",
+    "preview-assets/ultra-r12/475195e41ffc854e044b6532.svg",
+    "preview-assets/ultra-r12/48834d67f879572bc03d2fe5.svg",
+    "preview-assets/ultra-r12/4bb4cdde69756910103e50a4.svg",
+    "preview-assets/ultra-r12/4ce1bf94eb4c0084788d88b3.svg",
+    "preview-assets/ultra-r12/537d7b8b33a7892bad92e35e.svg",
+    "preview-assets/ultra-r12/540db8b002a31d9f5e69cc64.svg",
+    "preview-assets/ultra-r12/573efb0a878268375996e354.svg",
+    "preview-assets/ultra-r12/58930fdd34375887cdcd4d8c.svg",
+    "preview-assets/ultra-r12/593cd63c890f36bc2fd1ae5c.svg",
+    "preview-assets/ultra-r12/5a918037d8147af47db1e952.svg",
+    "preview-assets/ultra-r12/63c546531b19652fbd7c2ad8.svg",
+    "preview-assets/ultra-r12/67107bdf07f10d0cf10789b0.svg",
+    "preview-assets/ultra-r12/76c022eab02cd13ae5ad6e06.svg",
+    "preview-assets/ultra-r12/776d6be23fc65cbe1e083231.svg",
+    "preview-assets/ultra-r12/7a15d95f9dc95005bb4f75c9.svg",
+    "preview-assets/ultra-r12/7b4829cbea70a5aefc3b3b03.svg",
+    "preview-assets/ultra-r12/7c2e1d99269e3ceddb14d5e5.svg",
+    "preview-assets/ultra-r12/7c4438f0c20c5593b9e763bb.svg",
+    "preview-assets/ultra-r12/7ce8c8d41772fd06ae6ee4c6.svg",
+    "preview-assets/ultra-r12/7ceeda3b1d573de234a2b0b4.svg",
+    "preview-assets/ultra-r12/801b949f340e1a172a4e66e1.svg",
+    "preview-assets/ultra-r12/82e7c385fa0142df8efda37e.svg",
+    "preview-assets/ultra-r12/849c6f3c01867ac842eb4108.svg",
+    "preview-assets/ultra-r12/85ecb5594ffc56665a158868.svg",
+    "preview-assets/ultra-r12/865e2ef29a0193b728c93048.svg",
+    "preview-assets/ultra-r12/87c2bdfda8d8c1426336e0aa.svg",
+    "preview-assets/ultra-r12/88d9b738d5596fae8d53b43e.svg",
+    "preview-assets/ultra-r12/8904ced59274a6e9e3d1e7ad.svg",
+    "preview-assets/ultra-r12/896a31fa94af442539d9b248.svg",
+    "preview-assets/ultra-r12/899ef0ceaa7c6aa588788b73.svg",
+    "preview-assets/ultra-r12/89e652d7ef765adb409b300a.svg",
+    "preview-assets/ultra-r12/8c26f8e39258d299d2da8aa5.svg",
+    "preview-assets/ultra-r12/8c740ad492f923293d56f208.svg",
+    "preview-assets/ultra-r12/8fa8efba90c85160412b3215.svg",
+    "preview-assets/ultra-r12/91df13b82386b2fd6a0c253a.svg",
+    "preview-assets/ultra-r12/94d0b563f5130dd0dcee8579.svg",
+    "preview-assets/ultra-r12/979bce4c0db7b260f33e9a41.svg",
+    "preview-assets/ultra-r12/98416653aa3877bfbb2ec076.svg",
+    "preview-assets/ultra-r12/9bee439fc51189e46ab9c7c8.svg",
+    "preview-assets/ultra-r12/9dfaaa2afbab2355daf3987a.svg",
+    "preview-assets/ultra-r12/9f818630405720e038cd300e.svg",
+    "preview-assets/ultra-r12/a208022dbafaa0eef5106995.svg",
+    "preview-assets/ultra-r12/a2a92eb3e0926112baaa99dc.svg",
+    "preview-assets/ultra-r12/a40528be162ac199d9f2f155.svg",
+    "preview-assets/ultra-r12/a57ab746d4326cd6aff274a2.svg",
+    "preview-assets/ultra-r12/a641a8872c8a79e32f5e84d9.svg",
+    "preview-assets/ultra-r12/a83f7af17b04823cb8d1368e.svg",
+    "preview-assets/ultra-r12/a8b18fae2146c3ec67e333c9.svg",
+    "preview-assets/ultra-r12/a8d4979a73a1d430afded0d0.svg",
+    "preview-assets/ultra-r12/a91f421ae8eda903aa9d7a3c.svg",
+    "preview-assets/ultra-r12/aa26aa1c65dec8bf4bf0d8f6.svg",
+    "preview-assets/ultra-r12/adadfa2a79f545604a8a31c8.svg",
+    "preview-assets/ultra-r12/aefc03014d54f9ea4f3e61a9.svg",
+    "preview-assets/ultra-r12/af77d85276014ce9d068ba02.svg",
+    "preview-assets/ultra-r12/b110d72d1363c48583ce893e.svg",
+    "preview-assets/ultra-r12/b44202d3803ad2f197aca8a4.svg",
+    "preview-assets/ultra-r12/b4848694767d2d1c46d72c80.svg",
+    "preview-assets/ultra-r12/b5f1c22c4e8c67e0d8d22914.svg",
+    "preview-assets/ultra-r12/b6fc5235324a0a8ba1f44371.svg",
+    "preview-assets/ultra-r12/b701df4b5bcc1ec65ecbffcc.svg",
+    "preview-assets/ultra-r12/bbc77e9aa96eb1e800ef921a.svg",
+    "preview-assets/ultra-r12/bdc860968ef890727e594032.svg",
+    "preview-assets/ultra-r12/c1b54c681946dc76c57866a6.svg",
+    "preview-assets/ultra-r12/c4565e390c5fbe561d98cb20.svg",
+    "preview-assets/ultra-r12/cf620f98af8e66c26f3d45d0.svg",
+    "preview-assets/ultra-r12/d3b0704182311d288b28aec8.svg",
+    "preview-assets/ultra-r12/d92e3c702e64a924ae843136.svg",
+    "preview-assets/ultra-r12/da0e2f4d4a833d862b40c91d.svg",
+    "preview-assets/ultra-r12/db3822d89854e0fc00649dc0.svg",
+    "preview-assets/ultra-r12/de506257f68c778a46eb6ae4.svg",
+    "preview-assets/ultra-r12/dfa0be18e70dc883f10d065a.svg",
+    "preview-assets/ultra-r12/e2d569671ed6c2b01d0824ff.svg",
+    "preview-assets/ultra-r12/e479e542a2f099044f8829c7.svg",
+    "preview-assets/ultra-r12/e61e4a9949f903a4c7355d24.svg",
+    "preview-assets/ultra-r12/e66915f6e46b0dc05a88db2c.svg",
+    "preview-assets/ultra-r12/e92500d9a44031f776b848c9.svg",
+    "preview-assets/ultra-r12/ecd69d7a5486d1cb3128f81f.svg",
+    "preview-assets/ultra-r12/ecefb0b20abade5bf70fda6b.svg",
+    "preview-assets/ultra-r12/ed88fac68c72f8b177f61dfc.svg",
+    "preview-assets/ultra-r12/ef176d7af783a2242ffcfb2a.svg",
+    "preview-assets/ultra-r12/f0ea68f50f8839c544ed7e47.svg",
+    "preview-assets/ultra-r12/f41ea367d849f45c4e2c746d.svg",
+    "preview-assets/ultra-r12/f606021039777ba10f8572d0.svg",
+    "preview-assets/ultra-r12/fa56e09402a05b360dc8c047.svg",
+    "preview-assets/ultra-r12/fda951a5c733653bd9a5b20d.svg",
+    "preview-core-r45.js",
+    "reference-art-r37.js",
+    "reference-layout-r34.js",
+    "reference-screens-r37.js",
+    "reference-stats-r52.js",
+    "review-art/loading-main-ultra-silver-r7.png",
+    "review-assets-r7.js",
+    "review-r7.js",
+    "shared-window-r48.js",
+    "stats-inventory-r52.js",
+    "stats-layout-r52.js",
+    "still-focus-r20.js",
+    "surface-light-config-r28.js",
+    "surface-light-r28.js",
+    "sync-modern-preview.py",
+    "tab-profiles62.js",
+    "title-cues-r18.js",
+    "title-fx-r19.js",
+    "title-metal-r19.js",
+    "title-screen-r17.js",
+    "typography-r38.js",
+    "ultra-silver-r58.css",
+    "unified-menu-r44.js"
+  ],
+  "controls_hotfix": {
+    "inventory_prompt_families_visible_at_once": 1,
+    "selection": "Existing manual Prompts selector: Keyboard or Xbox controller",
+    "automatic_input_switching": false,
+    "gamepad_button_colours_retained": true
+  },
+  "background_hotfix": {
+    "silver_crimson": "Loading inherits the established dark main presentation",
+    "ultra_silver": "Same new dark dappled-sunlight image in main and loading at authored brightness, with slow frame-only light motion and restrained glints",
+    "new_ultra_image_dimensions": [
+      1672,
+      941
+    ],
+    "new_ultra_native_4k": false,
+    "new_ultra_image_sha256": "c5398e4136970f122e2d46ea033bd6347c86d4e34fa487cdd7ee07e8d74136cb",
+    "post_generation_image_processing": false
+  },
+  "previous_complete_preview_required": true,
+  "update_parts": 0,
+  "lighting": {
+    "irregular_canopy_projection_layers": 2,
+    "moving_leaf_occlusion": true,
+    "straight_shaft_gradients": false,
+    "cycle_seconds": 12,
+    "old_loading_cycle_seconds": 40,
+    "frame_glints": 60,
+    "dark_ambient_retained": true
+  },
+  "source_resolution_limit": "Frame1672x941, sigil atlas1774x887; not a completed native2K raster pass.",
+  "loading_indicator_light": {
+    "light_receivers": [
+      "sword/hand",
+      "water",
+      "ripples",
+      "trails",
+      "left mist",
+      "right mist"
+    ],
+    "mist_scattering": true,
+    "native_shared_clock": true,
+    "original_motion_alpha_and_masks_retained": true
+  },
+  "main_menu_lighting": "R10 retained",
+  "material_editions": [
+    "Silver",
+    "Crimson"
+  ],
+  "source_preview_dependencies": "Complete R79 source plus this checkpoint; shared runtime art remains required.",
+  "validation": "docs/qa-r80/preview-validation.json",
+  "default_material": "Silver",
+  "preview_startup_repair": "V13.1 direct-disk canvas export correction",
+  "loadout": "R60 inventory stat columns",
+  "shared_runtime_art": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink",
+  "current_features": {
+    "physical_cells": 255,
+    "columns": 17,
+    "rows": 15,
+    "equipment_fittings": 10,
+    "emblems": 0,
+    "magic_categories": 9,
+    "pause_pages": [
+      "Journal",
+      "General Stats",
+      "System"
+    ],
+    "menu_paintings": 0,
+    "active_menu_emblems": 0,
+    "navigation_dots": 7,
+    "persistent_menu_window": true,
+    "content_scoped_fog": true,
+    "portal_main_menu": true,
+    "inventory_art_picker": true,
+    "ironbound_transitions": true,
+    "themed_load_selection": true,
+    "persistent_portal_gems": true,
+    "full_width_cover_caustics": true,
+    "reference_stats": true,
+    "registered_stat_shadows": true,
+    "lightweight_inventory_magic_switches": true,
+    "portal_materials_r53": true,
+    "offline_inventory_magic_fog": true,
+    "inventory_magic_journal_motion": true,
+    "carved_stats_base": true,
+    "slim_inventory": true,
+    "ultra_fullscreen": [
+      3840,
+      2160
+    ],
+    "live_carry_slots": true,
+    "menu_fraction": 0.78,
+    "detached_equipment_slots": 10,
+    "illustrated_spell_studies": 9,
+    "illustrated_pause_pages": 3,
+    "forged_inventory": true,
+    "inventory_clarity_revision": 2,
+    "backpack_columns": 17,
+    "backpack_rows": 15,
+    "backpack_pages": 1,
+    "stamina_slots_per_investment": 4,
+    "backpack_lock_symbol": "X",
+    "player_side_storage": [
+      "quest",
+      "keys"
+    ],
+    "fullscreen_destinations": [
+      "map",
+      "perks"
+    ],
+    "global_top_tabs": true,
+    "neutral_ui_ink": true,
+    "text_only_top_tabs": true,
+    "larger_party_portraits": true,
+    "navigation_background_opacity": 0.8,
+    "navigation_background_feathered": true,
+    "inventory_panel_border_enabled": false,
+    "inventory_background_brightness": 1,
+    "inventory_background_opacity": 1,
+    "selectable_book_backgrounds": true,
+    "book_background_theme_count": 7,
+    "book_background_default": "carved-walnut",
+    "themed_inventory_controls_footer": true,
+    "upper_tab_background_opacity": 0.8,
+    "distinct_rarity_tooltip_art": true,
+    "rarity_tooltip_tiers": 5,
+    "tooltip_material_brightness": 1,
+    "authored_dark_book_materials": true,
+    "book_frame_brightness": 1,
+    "runtime_book_material_darkening": false,
+    "shared_silver_book_frame": true,
+    "old_active_main_perimeter_replaced": true
+  },
+  "tab_navigation": {
+    "active_icon_units": 0,
+    "neighbour_icon_units": 0,
+    "icons_above_labels": false,
+    "text_only": true,
+    "title_y": 8,
+    "title_height": 34,
+    "neighbour_hit_y": 4,
+    "neighbour_hit_height": 40,
+    "indicator_y": 44,
+    "navigation_dots": 7,
+    "motion_default": "smooth text fade",
+    "fade_ms": 180,
+    "fog_choice": "black",
+    "instant_routes": [
+      "map",
+      "perks"
+    ],
+    "black_fog_default_ms": 360,
+    "legacy_white_fog": false,
+    "keyboard_mouse": "click either neighbor or a navigation dot",
+    "gamepad": "LB / RB"
+  },
+  "inventory_stats_panel": {
+    "always_visible": true,
+    "card_rect": [
+      802,
+      253,
+      210,
+      501
+    ],
+    "portrait_rect": [
+      812,
+      263,
+      42,
+      42
+    ],
+    "resource_rows": 3,
+    "primary_rows": 3,
+    "resistance_rows": 4,
+    "xp_height_design_units": 5,
+    "companion_xp": false,
+    "visible_regeneration": [
+      "Health",
+      "Magicka",
+      "Stamina"
+    ],
+    "gold_visible": true
+  },
+  "equipment": {
+    "rings": 1,
+    "cape": true,
+    "sizing": "worn item footprint, centered inside the category envelope"
+  },
+  "metal_finishes": {
+    "Silver": "weathered silver",
+    "Crimson": "metallic crimson"
+  },
+  "outer_knotwork": {
+    "outer_menu": "outlined interlaced knot",
+    "loading": "open-cut knot",
+    "finishes": [
+      "weathered silver",
+      "metallic crimson"
+    ],
+    "scope": [
+      "inventory",
+      "magic",
+      "pause/journal",
+      "loading"
+    ]
+  },
+  "container_frames": {
+    "finishes": [
+      "weathered silver",
+      "metallic crimson"
+    ],
+    "scope": [
+      "inventory and equipment container frames",
+      "chest and bag windows",
+      "barter and container grids",
+      "journal and magic wells"
+    ],
+    "frame_geometry": "existing contours and line widths"
+  },
+  "equipment_preview_and_menu_fog_fix": "Equipment slots have continuous silver and metallic crimson edges. The HTML preview opens directly into the current R60 layout. Optional black menu fog moves about seven percent more slowly.",
+  "wide_frame_and_high_resolution_art": "Seven generated-dark borderless materials are displayed without runtime darkening. One shared silver family replaces active main/book, upper, party, footer and dynamic frame owners. Complete corner ornaments use uniform scale and continuous nonrepeating metal connections. Unchanged foreground, spell studies, main-menu title, focus gem and input behavior remain included.",
+  "menu_outer_frame": {
+    "inventory_shell_design_rect": [
+      -76.9333333333,
+      -40,
+      1642.9333333333,
+      865
+    ],
+    "book_panel_reference_size": [
+      1516,
+      800
+    ],
+    "inventory_content_sizes_and_v12_positions_preserved": true,
+    "quest_stats_equipment_arch_positions_preserved": true,
+    "old_outer_perimeter_visual_owner_replaced": true,
+    "old_original_rim_binaries_preserved": true,
+    "shared_frame": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/frame-silver-wide.png",
+    "cover_fitting": "intact fixed strips; proportional complete corners and nonrepeating connectors for wide/dynamic frames"
+  },
+  "party_portrait_pillars": "The four joints between inventory party portraits have dedicated 4\u00d7 artwork in weathered Silver and Metallic Crimson. The dividers follow visible portraits and keep party hitboxes clear.",
+  "inventory_and_dialogue_layout": "Accepted V12 grid and party offsets remain. Text, cells and portraits are not reduced. The shared frame replaces old perimeter ownership; generated-dark material fills the live interior. Dialogue corners stay complete and straight rails fit variable text.",
+  "release_display_resolution": [
+    2560,
+    1440
+  ],
+  "pause_layout_2k": "Shared silver frames and authored-dark selected material; exact V3 geometry and clips are in authoring/book-cover-variants.json.",
+  "inventory_footprints": "Inventory pack sizes follow item type, per-unit weight and bulk. A heavy greatsword occupies 10 cells, arrows 4 and a 38-weight plate cuirass 25.",
+  "loot_rarity": "Standalone native enchantment score; DiabloRim is optional.",
+  "readability_update": "46.93px square main cells, 17x15 grid with 153 starting cells; 6x3 Quest/Keys tray with 35px cells; all character statistics below the tray; category box and Stats button removed; worn gear excluded; right ornaments retained; D-pad navigation and right-stick rotation.",
+  "quantity_footprints": "Pelts at least 2x2; horns 1x2; ingots, ores and venison 2x1 through ten, 2x2 above ten. Selected outlines follow grid lines.",
+  "tab_backdrop": {
+    "layout_width": 1049.6,
+    "layout_height": 64,
+    "theme": "carved-walnut",
+    "material_asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/carved-walnut-material.png",
+    "frame_asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/frame-silver-bindings.png",
+    "frame_source_rect": [
+      12,
+      7,
+      2095,
+      149
+    ],
+    "frame_reference_size": [
+      1049.6,
+      64
+    ],
+    "frame_method": "Complete alpha-only upper binding, uniformly fitted",
+    "material_authored_dark": true,
+    "material_brightness_multiplier": 1,
+    "frame_brightness_multiplier": 1,
+    "material_opacity": 0.8,
+    "frame_opacity": 1,
+    "maximum_material_alpha": 204,
+    "edge_feather": {
+      "horizontal": 72,
+      "vertical": 12,
+      "applies_to": "material only",
+      "all_edges_and_corners_reach_zero": true
+    },
+    "foreground_opacity_unchanged": true
+  },
+  "party_header_update": {
+    "previous_scale": 0.8,
+    "scale": 1.5,
+    "relative_size": 1.875,
+    "reserved_rect": [
+      155,
+      -28,
+      570,
+      115.5
+    ],
+    "portrait_cell": [
+      88.5,
+      115.5
+    ],
+    "name_font": 17,
+    "name_band_height": 24,
+    "page_size": 5,
+    "gamepad": "LT / RT",
+    "roster_wrap_preserved": true,
+    "x_offset_from_v11": 60,
+    "portrait_text_sizes_preserved": true
+  },
+  "party_upper_tabs_validation": "docs/Party-Upper-Tabs-QA.json",
+  "inventory_panel_border": {
+    "scope": "Retired enclosing inner inventory-grid frame",
+    "enabled": false,
+    "baked_housing_frame_removed": true,
+    "grid_frame_override_rendered": false,
+    "saved_grid_frame_style_ignored_for_forged_inventory": true,
+    "shared_frame_fitted_to_actual_surface": true
+  },
+  "inventory_background": {
+    "theme": "carved-walnut",
+    "material_asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/carved-walnut-material.png",
+    "frame_asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/frame-silver-wide.png",
+    "material_authored_dark": true,
+    "material_brightness_multiplier": 1,
+    "frame_brightness_multiplier": 1,
+    "runtime_material_darkening": false,
+    "frame_method": "intact fixed strips; proportional complete corners and nonrepeating connectors for wide/dynamic frames",
+    "frame_surface": {
+      "image": "wide",
+      "sourceRect": [
+        21,
+        15,
+        1686,
+        875
+      ],
+      "referenceSize": [
+        1642.9333333333,
+        865
+      ],
+      "fit": "assembled",
+      "materialClip": {
+        "type": "inset",
+        "referenceInsets": [
+          7,
+          8,
+          7,
+          8
+        ]
+      },
+      "assembly": {
+        "sourceReferenceScale": 0.9744563068406287,
+        "corners": {
+          "topLeft": {
+            "sourceRect": [
+              21,
+              15,
+              290,
+              215
+            ],
+            "anchor": "topLeft",
+            "uniformFactor": 0.9,
+            "referenceScale": 0.8770106761565658
+          },
+          "topRight": {
+            "sourceRect": [
+              1417,
+              15,
+              290,
+              215
+            ],
+            "anchor": "topRight",
+            "uniformFactor": 0.9,
+            "referenceScale": 0.8770106761565658
+          },
+          "bottomLeft": {
+            "sourceRect": [
+              21,
+              770,
+              200,
+              120
+            ],
+            "anchor": "bottomLeft",
+            "uniformFactor": 0.6,
+            "referenceScale": 0.5846737841043772
+          },
+          "bottomRight": {
+            "sourceRect": [
+              1507,
+              770,
+              200,
+              120
+            ],
+            "anchor": "bottomRight",
+            "uniformFactor": 0.6,
+            "referenceScale": 0.5846737841043772
+          }
+        },
+        "rails": {
+          "top": {
+            "sourceRect": [
+              340,
+              15,
+              1040,
+              16
+            ],
+            "referenceThickness": 9,
+            "referenceInset": 2,
+            "referenceOverlap": 4,
+            "method": "continuousProfile",
+            "referenceJoinLength": 24,
+            "profileRgba": [
+              [
+                112.095881,
+                99.854296,
+                88.180248,
+                4.342308
+              ],
+              [
+                134.446993,
+                122.659535,
+                111.460754,
+                31.8625
+              ],
+              [
+                109.820467,
+                94.813183,
+                81.874762,
+                147.573077
+              ],
+              [
+                152.437415,
+                135.189879,
+                120.678657,
+                235.747115
+              ],
+              [
+                238.912536,
+                233.024632,
+                226.93748,
+                246.827885
+              ],
+              [
+                217.842164,
+                207.410039,
+                197.201661,
+                244.198077
+              ],
+              [
+                129.257876,
+                113.884904,
+                100.188393,
+                246.6
+              ],
+              [
+                79.882258,
+                66.74212,
+                55.72961,
+                246.570192
+              ],
+              [
+                58.577619,
+                47.530532,
+                38.258054,
+                247.331731
+              ],
+              [
+                72.361569,
+                60.002688,
+                49.064836,
+                245.383654
+              ],
+              [
+                123.170145,
+                106.492259,
+                92.708489,
+                246.051923
+              ],
+              [
+                120.165941,
+                104.44239,
+                91.246674,
+                241.0375
+              ],
+              [
+                100.881828,
+                88.177319,
+                77.072891,
+                143.483654
+              ],
+              [
+                113.705666,
+                102.639409,
+                93.001041,
+                29.561538
+              ],
+              [
+                100.349398,
+                83.110442,
+                62.823293,
+                1.436538
+              ],
+              [
+                101.980667,
+                94.094424,
+                84.845615,
+                3.431731
+              ]
+            ],
+            "profileCoordinates": "evenly spaced across source strip thickness, source orientation preserved",
+            "profileDerivation": "mean premultiplied RGB and alpha along the clean source length; RGB unpremultiplied after averaging",
+            "join": "24ref taper from complete corner source-section thickness to central thickness; draw connector first, corners above"
+          },
+          "bottom": {
+            "sourceRect": [
+              250,
+              873,
+              1220,
+              17
+            ],
+            "referenceThickness": 9,
+            "referenceInset": 2,
+            "referenceOverlap": 4,
+            "method": "continuousProfile",
+            "referenceJoinLength": 24,
+            "profileRgba": [
+              [
+                102.075707,
+                86.720679,
+                75.519201,
+                54.470492
+              ],
+              [
+                157.570218,
+                139.535264,
+                124.589575,
+                162.392623
+              ],
+              [
+                233.512293,
+                219.768382,
+                208.112655,
+                236.47623
+              ],
+              [
+                201.027091,
+                190.386425,
+                180.681608,
+                244.044262
+              ],
+              [
+                85.565716,
+                73.391866,
+                62.442573,
+                244.770492
+              ],
+              [
+                60.380796,
+                48.377787,
+                38.172657,
+                247.856557
+              ],
+              [
+                75.481344,
+                63.179733,
+                53.717258,
+                248.013115
+              ],
+              [
+                67.607251,
+                54.686123,
+                44.587426,
+                248.47377
+              ],
+              [
+                96.776793,
+                82.427681,
+                71.29176,
+                248.438525
+              ],
+              [
+                204.071465,
+                193.962444,
+                185.395844,
+                248.37377
+              ],
+              [
+                239.613065,
+                230.222044,
+                220.87975,
+                245.970492
+              ],
+              [
+                149.070978,
+                133.248642,
+                120.304255,
+                248.263115
+              ],
+              [
+                99.725618,
+                85.655976,
+                74.312188,
+                229.146721
+              ],
+              [
+                100.938882,
+                88.385303,
+                76.795069,
+                135.267213
+              ],
+              [
+                115.035297,
+                102.957677,
+                91.903847,
+                38.966393
+              ],
+              [
+                115.027351,
+                103.710709,
+                92.246581,
+                11.687705
+              ],
+              [
+                114.96266,
+                109.647741,
+                97.562489,
+                4.807377
+              ]
+            ],
+            "profileCoordinates": "evenly spaced across source strip thickness, source orientation preserved",
+            "profileDerivation": "mean premultiplied RGB and alpha along the clean source length; RGB unpremultiplied after averaging",
+            "join": "24ref taper from complete corner source-section thickness to central thickness; draw connector first, corners above"
+          },
+          "left": {
+            "sourceRect": [
+              21,
+              280,
+              17,
+              440
+            ],
+            "referenceThickness": 7,
+            "referenceInset": 2,
+            "referenceOverlap": 4,
+            "method": "continuousProfile",
+            "referenceJoinLength": 24,
+            "profileRgba": [
+              [
+                111.627156,
+                97.733648,
+                84.924911,
+                27.936364
+              ],
+              [
+                110.144038,
+                95.844293,
+                82.067124,
+                154.836364
+              ],
+              [
+                131.238771,
+                114.263735,
+                100.349747,
+                234.877273
+              ],
+              [
+                159.340862,
+                141.440969,
+                128.156638,
+                245.920455
+              ],
+              [
+                184.322358,
+                166.978734,
+                153.994476,
+                248.481818
+              ],
+              [
+                137.374095,
+                122.745981,
+                110.917275,
+                248.934091
+              ],
+              [
+                72.130009,
+                59.020142,
+                49.3655,
+                249.247727
+              ],
+              [
+                75.706104,
+                63.476976,
+                54.691047,
+                248.897727
+              ],
+              [
+                70.624076,
+                57.090054,
+                46.93359,
+                248.865909
+              ],
+              [
+                117.503054,
+                101.624011,
+                89.385491,
+                247.063636
+              ],
+              [
+                183.850645,
+                166.592732,
+                152.888345,
+                248.675
+              ],
+              [
+                148.830878,
+                132.92691,
+                118.535918,
+                190.395455
+              ],
+              [
+                111.736164,
+                97.628897,
+                85.320571,
+                42.502273
+              ],
+              [
+                95.665138,
+                86.333945,
+                78.56422,
+                2.477273
+              ],
+              [
+                109.855376,
+                107.4196,
+                106.201713,
+                2.388636
+              ],
+              [
+                29.88491,
+                29.88491,
+                29.88491,
+                0.888636
+              ],
+              [
+                16.739255,
+                16.739255,
+                16.739255,
+                0.793182
+              ]
+            ],
+            "profileCoordinates": "evenly spaced across source strip thickness, source orientation preserved",
+            "profileDerivation": "mean premultiplied RGB and alpha along the clean source length; RGB unpremultiplied after averaging",
+            "join": "24ref taper from complete corner source-section thickness to central thickness; draw connector first, corners above"
+          },
+          "right": {
+            "sourceRect": [
+              1691,
+              280,
+              16,
+              440
+            ],
+            "referenceThickness": 7,
+            "referenceInset": 2,
+            "referenceOverlap": 4,
+            "method": "continuousProfile",
+            "referenceJoinLength": 24,
+            "profileRgba": [
+              [
+                104.14218,
+                96.377251,
+                96.377251,
+                2.397727
+              ],
+              [
+                102.913734,
+                87.625751,
+                84.187554,
+                5.295455
+              ],
+              [
+                104.586699,
+                92.212098,
+                79.77043,
+                12.097727
+              ],
+              [
+                104.998101,
+                91.902907,
+                79.630139,
+                70.597727
+              ],
+              [
+                150.954225,
+                136.004978,
+                121.997534,
+                195.420455
+              ],
+              [
+                166.43148,
+                151.911091,
+                138.317838,
+                241.668182
+              ],
+              [
+                85.885,
+                72.479079,
+                61.836159,
+                244.209091
+              ],
+              [
+                62.520059,
+                50.903238,
+                41.767521,
+                246.2
+              ],
+              [
+                62.468744,
+                50.611563,
+                41.598039,
+                246.863636
+              ],
+              [
+                60.834309,
+                48.23914,
+                38.491087,
+                246.831818
+              ],
+              [
+                140.245812,
+                126.556708,
+                114.308452,
+                247.297727
+              ],
+              [
+                196.519015,
+                181.044476,
+                166.837864,
+                246.454545
+              ],
+              [
+                156.581962,
+                140.733775,
+                125.925121,
+                245.486364
+              ],
+              [
+                118.649499,
+                102.80311,
+                89.174539,
+                233.263636
+              ],
+              [
+                107.489356,
+                92.877484,
+                80.556724,
+                147.865909
+              ],
+              [
+                108.776633,
+                95.766719,
+                83.301322,
+                23.381818
+              ]
+            ],
+            "profileCoordinates": "evenly spaced across source strip thickness, source orientation preserved",
+            "profileDerivation": "mean premultiplied RGB and alpha along the clean source length; RGB unpremultiplied after averaging",
+            "join": "24ref taper from complete corner source-section thickness to central thickness; draw connector first, corners above"
+          }
+        },
+        "order": "rails first, complete corners above; overlap only clean connecting metal",
+        "scaleConvention": "S=min(actualTargetWidth/referenceSize[0], actualTargetHeight/referenceSize[1]); corner pixels multiply referenceScale*S; no additional UI multiplier",
+        "standardMenuScale": 0.9227398149651218,
+        "roleProfiles": {
+          "magic": {
+            "upperCornerMultiplier": 0.7,
+            "protectedRect": [
+              706,
+              110,
+              790,
+              404
+            ],
+            "minimumAlpha16ClearanceReference": 7.294377224199295,
+            "rule": "Multiply only both complete upper corners by0.70 on the Magic page. Preserve lower corners, target bounds, material mapping and all live image/text dimensions; reconnect the existing continuous tapered rail profiles."
+          }
+        }
+      }
+    },
+    "continuous_through_main_and_special_grids": true,
+    "character_arch_preserved": true,
+    "old_active_outer_metal_rim_replaced": true,
+    "original_rim_source_bytes_preserved": true
+  },
+  "book_cover_backgrounds": {
+    "version": 3,
+    "default": "carved-walnut",
+    "variants": [
+      {
+        "id": "ash-silver",
+        "label": "Ash & Silver",
+        "material": {
+          "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/ash-silver-material.png",
+          "width": 1728,
+          "height": 910,
+          "mode": "RGB",
+          "sha256": "40217dffa23bd44cb6ed4e0f91998d6c430ef4197d25d5568bff10cc1936facd",
+          "native_resolution_preserved": true,
+          "generated_source_filename": "exec-13aee1fa-da34-41e1-811d-c9c61874a156.png",
+          "sourceRect": [
+            0,
+            0,
+            1728,
+            910
+          ],
+          "referenceSize": [
+            1642.9333333333,
+            865
+          ],
+          "authored_dark": true,
+          "runtime_brightness": 1.0
+        }
+      },
+      {
+        "id": "broken-umber",
+        "label": "Broken Umber",
+        "material": {
+          "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/broken-umber-material.png",
+          "width": 1729,
+          "height": 910,
+          "mode": "RGB",
+          "sha256": "f807fc1c47edfd2ba8e8ac86c0725decef0db5904b00c97cbd61b56383481e2c",
+          "native_resolution_preserved": true,
+          "generated_source_filename": "exec-25d8fadf-cbdd-49f6-a48a-c6efd7c3b554.png",
+          "sourceRect": [
+            0,
+            0,
+            1729,
+            910
+          ],
+          "referenceSize": [
+            1642.9333333333,
+            865
+          ],
+          "authored_dark": true,
+          "runtime_brightness": 1.0
+        }
+      },
+      {
+        "id": "carved-walnut",
+        "label": "Carved Walnut",
+        "material": {
+          "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/carved-walnut-material.png",
+          "width": 1728,
+          "height": 910,
+          "mode": "RGB",
+          "sha256": "0b610284dadf88869a3dd34d42836307aa43651068af856769856eb88d88f1e0",
+          "native_resolution_preserved": true,
+          "generated_source_filename": "exec-be8cf0f6-9d79-4806-8489-8e9c284826af.png",
+          "sourceRect": [
+            0,
+            0,
+            1728,
+            910
+          ],
+          "referenceSize": [
+            1642.9333333333,
+            865
+          ],
+          "authored_dark": true,
+          "runtime_brightness": 1.0
+        }
+      },
+      {
+        "id": "moss-emerald",
+        "label": "Moss Emerald",
+        "material": {
+          "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/moss-emerald-material.png",
+          "width": 1728,
+          "height": 910,
+          "mode": "RGB",
+          "sha256": "92009eea59bdc66dafe5f6c83d1a455511122e068b295a4d98b00f51edd22bac",
+          "native_resolution_preserved": true,
+          "generated_source_filename": "exec-73c6ee2f-550f-4307-a6e2-5087f353e2da.png",
+          "sourceRect": [
+            0,
+            0,
+            1728,
+            910
+          ],
+          "referenceSize": [
+            1642.9333333333,
+            865
+          ],
+          "authored_dark": true,
+          "runtime_brightness": 1.0
+        }
+      },
+      {
+        "id": "storm-slate",
+        "label": "Storm Slate",
+        "material": {
+          "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/storm-slate-material.png",
+          "width": 1728,
+          "height": 910,
+          "mode": "RGB",
+          "sha256": "eba3fb6534a03ef4d8f448399aaa3e9da28d2a057d40dafbb151d080000c3e37",
+          "native_resolution_preserved": true,
+          "generated_source_filename": "exec-dba222c0-fabc-4e54-afc8-7a9271de3aaf.png",
+          "sourceRect": [
+            0,
+            0,
+            1728,
+            910
+          ],
+          "referenceSize": [
+            1642.9333333333,
+            865
+          ],
+          "authored_dark": true,
+          "runtime_brightness": 1.0
+        },
+        "crest": {
+          "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/storm-slate-bindings.png",
+          "width": 2117,
+          "height": 743,
+          "mode": "RGBA",
+          "sha256": "9355309e7c27f50978571e3e8aef5a1a577b975156f2aa5e056b4a5a6180fd63",
+          "generated_source_filename": "exec-2ad28a49-9409-4507-bc20-b4ab34b003d4.png",
+          "native_resolution_preserved": true,
+          "sourceRect": [
+            548,
+            500,
+            150,
+            157
+          ],
+          "referenceSize": [
+            90,
+            90
+          ],
+          "brightness": 0.4
+        }
+      },
+      {
+        "id": "ember-codex",
+        "label": "Ember Codex",
+        "material": {
+          "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/ember-codex-material.png",
+          "width": 1728,
+          "height": 910,
+          "mode": "RGB",
+          "sha256": "32f64d396ea9c1dba0b35b54d5994cffe717b7161e64ada9316b8827397a0be6",
+          "native_resolution_preserved": true,
+          "generated_source_filename": "exec-beddd41e-6584-4445-8fdb-6bf48894319b.png",
+          "sourceRect": [
+            0,
+            0,
+            1728,
+            910
+          ],
+          "referenceSize": [
+            1642.9333333333,
+            865
+          ],
+          "authored_dark": true,
+          "runtime_brightness": 1.0
+        },
+        "crest": {
+          "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/ember-codex-bindings.png",
+          "width": 2117,
+          "height": 743,
+          "mode": "RGBA",
+          "sha256": "139e234eea36bfc68310f5f8d4b45ead970fb281084dd95b287c6293d65d3385",
+          "generated_source_filename": "exec-5e0580a2-f5ad-4a43-89c9-d7d275c1dd6c.png",
+          "native_resolution_preserved": true,
+          "sourceRect": [
+            540,
+            477,
+            184,
+            187
+          ],
+          "referenceSize": [
+            90,
+            90
+          ],
+          "brightness": 0.4
+        }
+      },
+      {
+        "id": "dusk-parchment",
+        "label": "Dusk Parchment",
+        "material": {
+          "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/dusk-parchment-material.png",
+          "width": 1729,
+          "height": 910,
+          "mode": "RGB",
+          "sha256": "ecd7ce99999cea0146a5d18a3ae4b5b3f60420bb43e5b3ae70a04fd4c50438f7",
+          "native_resolution_preserved": true,
+          "generated_source_filename": "exec-7b513047-5858-432b-b2be-fff0ea5d72a4.png",
+          "sourceRect": [
+            0,
+            0,
+            1729,
+            910
+          ],
+          "referenceSize": [
+            1642.9333333333,
+            865
+          ],
+          "authored_dark": true,
+          "runtime_brightness": 1.0
+        }
+      }
+    ],
+    "frameFamily": {
+      "id": "silver-filigree-v13",
+      "assets": {
+        "wide": {
+          "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/frame-silver-wide.png",
+          "width": 1728,
+          "height": 910,
+          "mode": "RGBA",
+          "sha256": "fd1d136c047d4b7a73fb042dbd7c5735227a90d4c527fbdd0d7ef184c4c26bb6",
+          "native_resolution_preserved": true,
+          "generated_source_filename": "exec-35646949-f88f-4048-8097-8d2575b2f0ba.png"
+        },
+        "bindings": {
+          "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/frame-silver-bindings.png",
+          "width": 2118,
+          "height": 742,
+          "mode": "RGBA",
+          "sha256": "4912374dc1834a52143dae0079fd8d6578752ea7a5bc494f0458789ce75eaf54",
+          "native_resolution_preserved": true,
+          "generated_source_filename": "exec-e652f389-6c4c-4b52-bd67-cbb099428e9c.png"
+        }
+      },
+      "surfaces": {
+        "wide": {
+          "image": "wide",
+          "sourceRect": [
+            21,
+            15,
+            1686,
+            875
+          ],
+          "referenceSize": [
+            1642.9333333333,
+            865
+          ],
+          "fit": "assembled",
+          "materialClip": {
+            "type": "inset",
+            "referenceInsets": [
+              7,
+              8,
+              7,
+              8
+            ]
+          },
+          "assembly": {
+            "sourceReferenceScale": 0.9744563068406287,
+            "corners": {
+              "topLeft": {
+                "sourceRect": [
+                  21,
+                  15,
+                  290,
+                  215
+                ],
+                "anchor": "topLeft",
+                "uniformFactor": 0.9,
+                "referenceScale": 0.8770106761565658
+              },
+              "topRight": {
+                "sourceRect": [
+                  1417,
+                  15,
+                  290,
+                  215
+                ],
+                "anchor": "topRight",
+                "uniformFactor": 0.9,
+                "referenceScale": 0.8770106761565658
+              },
+              "bottomLeft": {
+                "sourceRect": [
+                  21,
+                  770,
+                  200,
+                  120
+                ],
+                "anchor": "bottomLeft",
+                "uniformFactor": 0.6,
+                "referenceScale": 0.5846737841043772
+              },
+              "bottomRight": {
+                "sourceRect": [
+                  1507,
+                  770,
+                  200,
+                  120
+                ],
+                "anchor": "bottomRight",
+                "uniformFactor": 0.6,
+                "referenceScale": 0.5846737841043772
+              }
+            },
+            "rails": {
+              "top": {
+                "sourceRect": [
+                  340,
+                  15,
+                  1040,
+                  16
+                ],
+                "referenceThickness": 9,
+                "referenceInset": 2,
+                "referenceOverlap": 4,
+                "method": "continuousProfile",
+                "referenceJoinLength": 24,
+                "profileRgba": [
+                  [
+                    112.095881,
+                    99.854296,
+                    88.180248,
+                    4.342308
+                  ],
+                  [
+                    134.446993,
+                    122.659535,
+                    111.460754,
+                    31.8625
+                  ],
+                  [
+                    109.820467,
+                    94.813183,
+                    81.874762,
+                    147.573077
+                  ],
+                  [
+                    152.437415,
+                    135.189879,
+                    120.678657,
+                    235.747115
+                  ],
+                  [
+                    238.912536,
+                    233.024632,
+                    226.93748,
+                    246.827885
+                  ],
+                  [
+                    217.842164,
+                    207.410039,
+                    197.201661,
+                    244.198077
+                  ],
+                  [
+                    129.257876,
+                    113.884904,
+                    100.188393,
+                    246.6
+                  ],
+                  [
+                    79.882258,
+                    66.74212,
+                    55.72961,
+                    246.570192
+                  ],
+                  [
+                    58.577619,
+                    47.530532,
+                    38.258054,
+                    247.331731
+                  ],
+                  [
+                    72.361569,
+                    60.002688,
+                    49.064836,
+                    245.383654
+                  ],
+                  [
+                    123.170145,
+                    106.492259,
+                    92.708489,
+                    246.051923
+                  ],
+                  [
+                    120.165941,
+                    104.44239,
+                    91.246674,
+                    241.0375
+                  ],
+                  [
+                    100.881828,
+                    88.177319,
+                    77.072891,
+                    143.483654
+                  ],
+                  [
+                    113.705666,
+                    102.639409,
+                    93.001041,
+                    29.561538
+                  ],
+                  [
+                    100.349398,
+                    83.110442,
+                    62.823293,
+                    1.436538
+                  ],
+                  [
+                    101.980667,
+                    94.094424,
+                    84.845615,
+                    3.431731
+                  ]
+                ],
+                "profileCoordinates": "evenly spaced across source strip thickness, source orientation preserved",
+                "profileDerivation": "mean premultiplied RGB and alpha along the clean source length; RGB unpremultiplied after averaging",
+                "join": "24ref taper from complete corner source-section thickness to central thickness; draw connector first, corners above"
+              },
+              "bottom": {
+                "sourceRect": [
+                  250,
+                  873,
+                  1220,
+                  17
+                ],
+                "referenceThickness": 9,
+                "referenceInset": 2,
+                "referenceOverlap": 4,
+                "method": "continuousProfile",
+                "referenceJoinLength": 24,
+                "profileRgba": [
+                  [
+                    102.075707,
+                    86.720679,
+                    75.519201,
+                    54.470492
+                  ],
+                  [
+                    157.570218,
+                    139.535264,
+                    124.589575,
+                    162.392623
+                  ],
+                  [
+                    233.512293,
+                    219.768382,
+                    208.112655,
+                    236.47623
+                  ],
+                  [
+                    201.027091,
+                    190.386425,
+                    180.681608,
+                    244.044262
+                  ],
+                  [
+                    85.565716,
+                    73.391866,
+                    62.442573,
+                    244.770492
+                  ],
+                  [
+                    60.380796,
+                    48.377787,
+                    38.172657,
+                    247.856557
+                  ],
+                  [
+                    75.481344,
+                    63.179733,
+                    53.717258,
+                    248.013115
+                  ],
+                  [
+                    67.607251,
+                    54.686123,
+                    44.587426,
+                    248.47377
+                  ],
+                  [
+                    96.776793,
+                    82.427681,
+                    71.29176,
+                    248.438525
+                  ],
+                  [
+                    204.071465,
+                    193.962444,
+                    185.395844,
+                    248.37377
+                  ],
+                  [
+                    239.613065,
+                    230.222044,
+                    220.87975,
+                    245.970492
+                  ],
+                  [
+                    149.070978,
+                    133.248642,
+                    120.304255,
+                    248.263115
+                  ],
+                  [
+                    99.725618,
+                    85.655976,
+                    74.312188,
+                    229.146721
+                  ],
+                  [
+                    100.938882,
+                    88.385303,
+                    76.795069,
+                    135.267213
+                  ],
+                  [
+                    115.035297,
+                    102.957677,
+                    91.903847,
+                    38.966393
+                  ],
+                  [
+                    115.027351,
+                    103.710709,
+                    92.246581,
+                    11.687705
+                  ],
+                  [
+                    114.96266,
+                    109.647741,
+                    97.562489,
+                    4.807377
+                  ]
+                ],
+                "profileCoordinates": "evenly spaced across source strip thickness, source orientation preserved",
+                "profileDerivation": "mean premultiplied RGB and alpha along the clean source length; RGB unpremultiplied after averaging",
+                "join": "24ref taper from complete corner source-section thickness to central thickness; draw connector first, corners above"
+              },
+              "left": {
+                "sourceRect": [
+                  21,
+                  280,
+                  17,
+                  440
+                ],
+                "referenceThickness": 7,
+                "referenceInset": 2,
+                "referenceOverlap": 4,
+                "method": "continuousProfile",
+                "referenceJoinLength": 24,
+                "profileRgba": [
+                  [
+                    111.627156,
+                    97.733648,
+                    84.924911,
+                    27.936364
+                  ],
+                  [
+                    110.144038,
+                    95.844293,
+                    82.067124,
+                    154.836364
+                  ],
+                  [
+                    131.238771,
+                    114.263735,
+                    100.349747,
+                    234.877273
+                  ],
+                  [
+                    159.340862,
+                    141.440969,
+                    128.156638,
+                    245.920455
+                  ],
+                  [
+                    184.322358,
+                    166.978734,
+                    153.994476,
+                    248.481818
+                  ],
+                  [
+                    137.374095,
+                    122.745981,
+                    110.917275,
+                    248.934091
+                  ],
+                  [
+                    72.130009,
+                    59.020142,
+                    49.3655,
+                    249.247727
+                  ],
+                  [
+                    75.706104,
+                    63.476976,
+                    54.691047,
+                    248.897727
+                  ],
+                  [
+                    70.624076,
+                    57.090054,
+                    46.93359,
+                    248.865909
+                  ],
+                  [
+                    117.503054,
+                    101.624011,
+                    89.385491,
+                    247.063636
+                  ],
+                  [
+                    183.850645,
+                    166.592732,
+                    152.888345,
+                    248.675
+                  ],
+                  [
+                    148.830878,
+                    132.92691,
+                    118.535918,
+                    190.395455
+                  ],
+                  [
+                    111.736164,
+                    97.628897,
+                    85.320571,
+                    42.502273
+                  ],
+                  [
+                    95.665138,
+                    86.333945,
+                    78.56422,
+                    2.477273
+                  ],
+                  [
+                    109.855376,
+                    107.4196,
+                    106.201713,
+                    2.388636
+                  ],
+                  [
+                    29.88491,
+                    29.88491,
+                    29.88491,
+                    0.888636
+                  ],
+                  [
+                    16.739255,
+                    16.739255,
+                    16.739255,
+                    0.793182
+                  ]
+                ],
+                "profileCoordinates": "evenly spaced across source strip thickness, source orientation preserved",
+                "profileDerivation": "mean premultiplied RGB and alpha along the clean source length; RGB unpremultiplied after averaging",
+                "join": "24ref taper from complete corner source-section thickness to central thickness; draw connector first, corners above"
+              },
+              "right": {
+                "sourceRect": [
+                  1691,
+                  280,
+                  16,
+                  440
+                ],
+                "referenceThickness": 7,
+                "referenceInset": 2,
+                "referenceOverlap": 4,
+                "method": "continuousProfile",
+                "referenceJoinLength": 24,
+                "profileRgba": [
+                  [
+                    104.14218,
+                    96.377251,
+                    96.377251,
+                    2.397727
+                  ],
+                  [
+                    102.913734,
+                    87.625751,
+                    84.187554,
+                    5.295455
+                  ],
+                  [
+                    104.586699,
+                    92.212098,
+                    79.77043,
+                    12.097727
+                  ],
+                  [
+                    104.998101,
+                    91.902907,
+                    79.630139,
+                    70.597727
+                  ],
+                  [
+                    150.954225,
+                    136.004978,
+                    121.997534,
+                    195.420455
+                  ],
+                  [
+                    166.43148,
+                    151.911091,
+                    138.317838,
+                    241.668182
+                  ],
+                  [
+                    85.885,
+                    72.479079,
+                    61.836159,
+                    244.209091
+                  ],
+                  [
+                    62.520059,
+                    50.903238,
+                    41.767521,
+                    246.2
+                  ],
+                  [
+                    62.468744,
+                    50.611563,
+                    41.598039,
+                    246.863636
+                  ],
+                  [
+                    60.834309,
+                    48.23914,
+                    38.491087,
+                    246.831818
+                  ],
+                  [
+                    140.245812,
+                    126.556708,
+                    114.308452,
+                    247.297727
+                  ],
+                  [
+                    196.519015,
+                    181.044476,
+                    166.837864,
+                    246.454545
+                  ],
+                  [
+                    156.581962,
+                    140.733775,
+                    125.925121,
+                    245.486364
+                  ],
+                  [
+                    118.649499,
+                    102.80311,
+                    89.174539,
+                    233.263636
+                  ],
+                  [
+                    107.489356,
+                    92.877484,
+                    80.556724,
+                    147.865909
+                  ],
+                  [
+                    108.776633,
+                    95.766719,
+                    83.301322,
+                    23.381818
+                  ]
+                ],
+                "profileCoordinates": "evenly spaced across source strip thickness, source orientation preserved",
+                "profileDerivation": "mean premultiplied RGB and alpha along the clean source length; RGB unpremultiplied after averaging",
+                "join": "24ref taper from complete corner source-section thickness to central thickness; draw connector first, corners above"
+              }
+            },
+            "order": "rails first, complete corners above; overlap only clean connecting metal",
+            "scaleConvention": "S=min(actualTargetWidth/referenceSize[0], actualTargetHeight/referenceSize[1]); corner pixels multiply referenceScale*S; no additional UI multiplier",
+            "standardMenuScale": 0.9227398149651218,
+            "roleProfiles": {
+              "magic": {
+                "upperCornerMultiplier": 0.7,
+                "protectedRect": [
+                  706,
+                  110,
+                  790,
+                  404
+                ],
+                "minimumAlpha16ClearanceReference": 7.294377224199295,
+                "rule": "Multiply only both complete upper corners by0.70 on the Magic page. Preserve lower corners, target bounds, material mapping and all live image/text dimensions; reconnect the existing continuous tapered rail profiles."
+              }
+            }
+          }
+        },
+        "upper": {
+          "image": "bindings",
+          "sourceRect": [
+            12,
+            7,
+            2095,
+            149
+          ],
+          "referenceSize": [
+            1049.6,
+            64
+          ],
+          "fit": "intact",
+          "materialClip": {
+            "type": "polygon",
+            "points": [
+              [
+                215,
+                34
+              ],
+              [
+                1904,
+                34
+              ],
+              [
+                1999,
+                58
+              ],
+              [
+                2002,
+                109
+              ],
+              [
+                1904,
+                140
+              ],
+              [
+                215,
+                140
+              ],
+              [
+                117,
+                109
+              ],
+              [
+                117,
+                60
+              ]
+            ],
+            "coordinates": "absolute source-image pixels"
+          }
+        },
+        "party": {
+          "image": "bindings",
+          "sourceRect": [
+            13,
+            194,
+            1220,
+            283
+          ],
+          "referenceSize": [
+            570,
+            128
+          ],
+          "fit": "intact",
+          "materialClip": {
+            "type": "polygon",
+            "points": [
+              [
+                106,
+                209
+              ],
+              [
+                1140,
+                209
+              ],
+              [
+                1201,
+                241
+              ],
+              [
+                1201,
+                407
+              ],
+              [
+                1147,
+                461
+              ],
+              [
+                103,
+                461
+              ],
+              [
+                46,
+                407
+              ],
+              [
+                46,
+                241
+              ]
+            ],
+            "coordinates": "absolute source-image pixels"
+          }
+        },
+        "footer": {
+          "image": "bindings",
+          "sourceRect": [
+            14,
+            680,
+            2094,
+            47
+          ],
+          "referenceSize": [
+            1488,
+            34
+          ],
+          "fit": "intact",
+          "materialClip": {
+            "type": "polygon",
+            "points": [
+              [
+                112,
+                691
+              ],
+              [
+                2008,
+                691
+              ],
+              [
+                2019,
+                703
+              ],
+              [
+                2008,
+                718
+              ],
+              [
+                112,
+                718
+              ],
+              [
+                101,
+                703
+              ]
+            ],
+            "coordinates": "absolute source-image pixels"
+          }
+        },
+        "compact": {
+          "image": "bindings",
+          "sourceRect": [
+            1284,
+            163,
+            815,
+            496
+          ],
+          "referenceSize": [
+            480,
+            300
+          ],
+          "fit": "intact",
+          "materialClip": {
+            "type": "polygon",
+            "points": [
+              [
+                1297,
+                176
+              ],
+              [
+                2085,
+                176
+              ],
+              [
+                2085,
+                647
+              ],
+              [
+                1297,
+                647
+              ]
+            ],
+            "coordinates": "absolute source-image pixels"
+          }
+        }
+      },
+      "dynamic": {
+        "image": "bindings",
+        "sourceRect": [
+          1284,
+          163,
+          815,
+          496
+        ],
+        "corners": {
+          "topLeft": [
+            1284,
+            163,
+            220,
+            176
+          ],
+          "topRight": [
+            1879,
+            163,
+            220,
+            176
+          ],
+          "bottomLeft": [
+            1284,
+            483,
+            220,
+            176
+          ],
+          "bottomRight": [
+            1879,
+            483,
+            220,
+            176
+          ]
+        },
+        "cleanRails": {
+          "top": [
+            1530,
+            166,
+            300,
+            18
+          ],
+          "bottom": [
+            1530,
+            638,
+            300,
+            21
+          ],
+          "left": [
+            1287,
+            355,
+            18,
+            100
+          ],
+          "right": [
+            2078,
+            355,
+            18,
+            100
+          ]
+        },
+        "railStyle": {
+          "method": "continuousProfile",
+          "referenceExtent": 40,
+          "referenceInset": 1.0,
+          "referenceThickness": 3.4,
+          "reason": "Dynamic lengths can exceed a clean atlas span; continuous straight metal rules preserve corner pixels without repeating or stretching ornament.",
+          "referenceJoinLength": 0,
+          "profilesRgba": {
+            "top": [
+              [
+                105.179985,
+                95.812484,
+                85.633393,
+                26.113333
+              ],
+              [
+                114.979565,
+                105.632314,
+                94.392959,
+                117.12
+              ],
+              [
+                112.543237,
+                102.551979,
+                92.2203,
+                214.283333
+              ],
+              [
+                115.123528,
+                105.391952,
+                93.998172,
+                244.29
+              ],
+              [
+                114.257067,
+                104.648436,
+                93.69527,
+                245.616667
+              ],
+              [
+                72.288773,
+                63.367147,
+                55.598805,
+                247.103333
+              ],
+              [
+                55.020623,
+                47.853813,
+                41.61362,
+                248.106667
+              ],
+              [
+                174.554767,
+                169.909556,
+                160.864227,
+                248.11
+              ],
+              [
+                249.808836,
+                242.629308,
+                229.895762,
+                248.373333
+              ],
+              [
+                170.242254,
+                153.151942,
+                136.099833,
+                247.88
+              ],
+              [
+                90.260036,
+                71.581078,
+                55.620066,
+                247.683333
+              ],
+              [
+                59.907372,
+                47.697718,
+                36.082552,
+                246.47
+              ],
+              [
+                41.235972,
+                33.93541,
+                26.040175,
+                244.93
+              ],
+              [
+                41.579139,
+                36.212501,
+                29.412632,
+                243.873333
+              ],
+              [
+                30.913772,
+                27.679033,
+                22.271207,
+                243.036667
+              ],
+              [
+                34.883704,
+                31.079225,
+                25.568206,
+                242.6
+              ],
+              [
+                136.223293,
+                126.939333,
+                113.855991,
+                241.536667
+              ],
+              [
+                207.464418,
+                192.37128,
+                172.964495,
+                238.463333
+              ]
+            ],
+            "bottom": [
+              [
+                29.042993,
+                24.598776,
+                19.681182,
+                241.203333
+              ],
+              [
+                65.9234,
+                62.877679,
+                56.510437,
+                239.206667
+              ],
+              [
+                78.681279,
+                72.619658,
+                64.148669,
+                239.906667
+              ],
+              [
+                52.769706,
+                39.297801,
+                27.007043,
+                243.283333
+              ],
+              [
+                172.071075,
+                159.440717,
+                141.73418,
+                245.516667
+              ],
+              [
+                244.806499,
+                237.48126,
+                224.164869,
+                245.993333
+              ],
+              [
+                208.217112,
+                196.731334,
+                181.610886,
+                246.8
+              ],
+              [
+                134.580122,
+                117.445801,
+                99.714943,
+                246.5
+              ],
+              [
+                109.590208,
+                91.113614,
+                73.335697,
+                246.8
+              ],
+              [
+                79.176839,
+                67.093545,
+                54.091148,
+                246.156667
+              ],
+              [
+                30.129763,
+                24.524832,
+                17.637959,
+                245.653333
+              ],
+              [
+                45.333225,
+                39.124267,
+                30.699267,
+                245.09
+              ],
+              [
+                72.212173,
+                63.079631,
+                50.778416,
+                239.773333
+              ],
+              [
+                75.911877,
+                65.869425,
+                52.069068,
+                243.333333
+              ],
+              [
+                87.179144,
+                77.228943,
+                63.960473,
+                183.67
+              ],
+              [
+                100.637306,
+                90.578712,
+                78.263481,
+                52.11
+              ],
+              [
+                114.32362,
+                113.15184,
+                114.722393,
+                2.173333
+              ],
+              [
+                94.841338,
+                75.795883,
+                72.287307,
+                3.886667
+              ],
+              [
+                91.855305,
+                77.345123,
+                75.709539,
+                3.11
+              ],
+              [
+                99.034976,
+                94.558029,
+                94.558029,
+                2.096667
+              ],
+              [
+                102.828622,
+                102.828622,
+                102.828622,
+                1.886667
+              ]
+            ],
+            "left": [
+              [
+                107.536359,
+                96.607007,
+                84.201128,
+                173.82
+              ],
+              [
+                99.169649,
+                88.694698,
+                76.899512,
+                239.73
+              ],
+              [
+                83.979448,
+                74.951961,
+                63.409457,
+                239.39
+              ],
+              [
+                85.296954,
+                76.944944,
+                65.937421,
+                245.93
+              ],
+              [
+                73.1235,
+                64.414212,
+                54.159334,
+                247.53
+              ],
+              [
+                80.933258,
+                70.315342,
+                58.440408,
+                248.27
+              ],
+              [
+                144.483224,
+                129.405201,
+                114.647857,
+                249.16
+              ],
+              [
+                164.701397,
+                146.540552,
+                129.023127,
+                249.06
+              ],
+              [
+                140.163442,
+                120.240226,
+                101.989925,
+                249.14
+              ],
+              [
+                141.017599,
+                121.803302,
+                104.100509,
+                247.74
+              ],
+              [
+                100.687683,
+                87.444002,
+                73.681977,
+                248.85
+              ],
+              [
+                63.071544,
+                53.489785,
+                43.594406,
+                246.7
+              ],
+              [
+                80.290242,
+                70.884023,
+                60.657169,
+                184.26
+              ],
+              [
+                106.399872,
+                95.843361,
+                82.638871,
+                77.95
+              ],
+              [
+                113.336682,
+                102.309377,
+                89.693715,
+                38.82
+              ],
+              [
+                83.745005,
+                73.933315,
+                63.149838,
+                74.08
+              ],
+              [
+                61.637354,
+                51.928774,
+                41.337284,
+                187.29
+              ],
+              [
+                85.752692,
+                74.273581,
+                62.696166,
+                238.65
+              ]
+            ],
+            "right": [
+              [
+                70.229835,
+                60.743487,
+                51.118643,
+                191.92
+              ],
+              [
+                94.424616,
+                83.520764,
+                72.309308,
+                146.65
+              ],
+              [
+                96.906089,
+                85.830436,
+                74.023815,
+                125.97
+              ],
+              [
+                93.950185,
+                83.617973,
+                72.001188,
+                151.56
+              ],
+              [
+                72.172904,
+                62.476528,
+                52.366901,
+                184.9
+              ],
+              [
+                51.303057,
+                41.275339,
+                30.68775,
+                217.55
+              ],
+              [
+                98.459378,
+                85.502387,
+                70.698167,
+                234.6
+              ],
+              [
+                157.444334,
+                139.844242,
+                121.305698,
+                240.63
+              ],
+              [
+                156.064905,
+                137.675063,
+                118.417829,
+                242.97
+              ],
+              [
+                133.725358,
+                116.372597,
+                100.173299,
+                245.01
+              ],
+              [
+                128.051246,
+                114.318373,
+                98.779061,
+                245.09
+              ],
+              [
+                93.746691,
+                84.776013,
+                72.846101,
+                245.55
+              ],
+              [
+                46.76436,
+                39.176893,
+                30.68799,
+                245.12
+              ],
+              [
+                67.043979,
+                58.90403,
+                48.643219,
+                244.66
+              ],
+              [
+                98.274042,
+                87.771707,
+                75.854197,
+                241.97
+              ],
+              [
+                96.837767,
+                85.10098,
+                72.101549,
+                228.56
+              ],
+              [
+                98.335022,
+                86.801033,
+                73.366574,
+                104.59
+              ],
+              [
+                95.285403,
+                79.211329,
+                66.965142,
+                4.59
+              ]
+            ]
+          },
+          "profileDerivation": "mean premultiplied RGB and alpha along each exact source strip; RGB unpremultiplied after averaging",
+          "referenceOverlap": 1.0
+        },
+        "materialClip": {
+          "type": "inset",
+          "referenceInsets": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "profiles": {
+          "dialogue": {
+            "cornerReferenceExtent": 40,
+            "outsetReferencePixels": 16
+          },
+          "roomy": {
+            "cornerReferenceExtent": 48,
+            "outsetReferencePixels": 0
+          }
+        },
+        "cornerScale": "One common uniform scale per target from maximum source corner dimension; clamp only if opposing complete corners would overlap."
+      }
+    },
+    "provenance": "authoring/book-cover-variants.json",
+    "generation_provenance": "authoring/book-covers-generation-v13.json",
+    "user_frame_reference": "authoring/book-cover-v13-reference.png",
+    "materialBrightness": 1.0,
+    "frameBrightness": 1.0,
+    "materialAlpha": 1.0,
+    "upperMaterialAlpha": 0.8,
+    "upperMaterialFeather": [
+      72,
+      12
+    ],
+    "frameAlpha": 1.0,
+    "materialReferenceSize": [
+      1642.9333333333,
+      865
+    ],
+    "materialFit": "fixed reference density, one centered crop; uniform scale; enlarge only when required to cover the target",
+    "frameFit": "intact fixed strips; proportional complete corners and nonrepeating connectors for wide/dynamic frames",
+    "sourcePixelEdits": false,
+    "rasterResize": false,
+    "ornamentTiling": false,
+    "anisotropicArtworkScaling": false,
+    "sharedFrameFinish": "authored silver in both editions; existing Crimson arch/equipment/portraits remain independent",
+    "outerPerimeter": "new shared frame replaces old render ownership; original legacy SWF/PNG assets remain dormant dependencies only",
+    "inventoryFrameReferenceBounds": [
+      -76.9333333333,
+      -40,
+      1642.9333333333,
+      865
+    ],
+    "materialExposure": "Seven final authored-dark masters, generated as dark artwork. Renderer gain1.0 preserves source colours; no colour darkening filter or black wash.",
+    "upperMaterialFadeBounds": "Bounding box of the transformed upper materialClip polygon, not the larger frame canvas; foreground silver remains unmasked.",
+    "authored_dark_materials": true,
+    "runtime_material_darkening": false,
+    "material_rgb_tint": [
+      255,
+      255,
+      255
+    ],
+    "frame_rgb_tint": [
+      255,
+      255,
+      255
+    ],
+    "old_active_perimeter_replaced": true,
+    "original_controller_rim_binaries_preserved": true,
+    "character_arch_preserved": true,
+    "equipment_portraits_hud_rarity_art_preserved": true,
+    "retired_v12_backgrounds": [
+      "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/ash-silver-bindings.png",
+      "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/ash-silver-wide.png",
+      "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/broken-umber-bindings.png",
+      "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/broken-umber-wide.png",
+      "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/carved-walnut-bindings.png",
+      "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/carved-walnut-wide.png",
+      "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/dusk-parchment-bindings.png",
+      "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/dusk-parchment-wide.png",
+      "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/ember-codex-wide.png",
+      "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/moss-emerald-bindings.png",
+      "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/moss-emerald-wide.png",
+      "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/storm-slate-wide.png",
+      "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/ash-silver-wide.png",
+      "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/broken-umber-wide.png",
+      "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/carved-walnut-wide.png",
+      "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/dusk-parchment-wide.png",
+      "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/ember-codex-wide.png",
+      "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/moss-emerald-wide.png",
+      "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/storm-slate-wide.png"
+    ],
+    "prisma_speech_assets": [
+      {
+        "id": "ash-silver",
+        "asset": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/ash-silver-material.png",
+        "sha256": "40217dffa23bd44cb6ed4e0f91998d6c430ef4197d25d5568bff10cc1936facd"
+      },
+      {
+        "id": "broken-umber",
+        "asset": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/broken-umber-material.png",
+        "sha256": "f807fc1c47edfd2ba8e8ac86c0725decef0db5904b00c97cbd61b56383481e2c"
+      },
+      {
+        "id": "carved-walnut",
+        "asset": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/carved-walnut-material.png",
+        "sha256": "0b610284dadf88869a3dd34d42836307aa43651068af856769856eb88d88f1e0"
+      },
+      {
+        "id": "moss-emerald",
+        "asset": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/moss-emerald-material.png",
+        "sha256": "92009eea59bdc66dafe5f6c83d1a455511122e068b295a4d98b00f51edd22bac"
+      },
+      {
+        "id": "storm-slate",
+        "asset": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/storm-slate-material.png",
+        "sha256": "eba3fb6534a03ef4d8f448399aaa3e9da28d2a057d40dafbb151d080000c3e37"
+      },
+      {
+        "id": "ember-codex",
+        "asset": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/ember-codex-material.png",
+        "sha256": "32f64d396ea9c1dba0b35b54d5994cffe717b7161e64ada9316b8827397a0be6"
+      },
+      {
+        "id": "dusk-parchment",
+        "asset": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/dusk-parchment-material.png",
+        "sha256": "ecd7ce99999cea0146a5d18a3ae4b5b3f60420bb43e5b3ae70a04fd4c50438f7"
+      },
+      {
+        "id": "shared-frame",
+        "asset": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/frame-silver-bindings.png",
+        "sha256": "4912374dc1834a52143dae0079fd8d6578752ea7a5bc494f0458789ce75eaf54"
+      }
+    ]
+  },
+  "book_cover_documentation": "docs/Book-Cover-Backgrounds.md",
+  "book_cover_scaleform_validation": "docs/Book-Cover-Scaleform-QA.json",
+  "book_cover_installer_validation": "docs/Book-Cover-Installer-QA.json",
+  "rarity_tooltips": {
+    "provenance": "authoring/rarity-tooltip-variants.json",
+    "rendering": {
+      "referenceWidth": 360,
+      "materialBrightness": 1.0,
+      "frameBrightness": 1.0,
+      "titleFontReferencePixels": 22,
+      "bodyFontReferencePixels": 17,
+      "joinFadeReferencePixels": 12,
+      "joinSideProtectionReferencePixels": 30
+    },
+    "materialAsset": {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/inventory-tooltip-material.png",
+      "width": 724,
+      "height": 2172,
+      "sha256": "4d9ccf707d81724afca6abde49ec6546f3c19d1774a882002992f35347163221",
+      "sourceRect": [
+        0,
+        0,
+        724,
+        2172
+      ]
+    },
+    "tiers": [
+      {
+        "id": "common",
+        "band": [
+          0,
+          0
+        ],
+        "label": "Common",
+        "asset": {
+          "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/inventory-tooltip-common.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "1436ae4f03570a4922d85e6dd2a3f62d2c1b6006d9e32b639703219df8a751a7"
+        },
+        "surfaces": {
+          "header": {
+            "sourceRect": [
+              45,
+              22,
+              1446,
+              296
+            ]
+          },
+          "footer": {
+            "sourceRect": [
+              45,
+              354,
+              1446,
+              162
+            ]
+          },
+          "material": {
+            "sourceRect": [
+              64,
+              592,
+              608,
+              368
+            ]
+          }
+        },
+        "layout": {
+          "titleTop": 34,
+          "sideInset": 30,
+          "railInset": 8.2,
+          "railColor": "#534c43"
+        }
+      },
+      {
+        "id": "uncommon",
+        "band": [
+          1,
+          3
+        ],
+        "label": "Uncommon",
+        "asset": {
+          "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/inventory-tooltip-uncommon.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "7b0aead84a2f382dbb4fde63ddf0a14ee0fd5150403e68c0ffbe95882c869a8b"
+        },
+        "surfaces": {
+          "header": {
+            "sourceRect": [
+              38,
+              14,
+              1461,
+              303
+            ]
+          },
+          "footer": {
+            "sourceRect": [
+              38,
+              351,
+              1461,
+              163
+            ]
+          },
+          "material": {
+            "sourceRect": [
+              61,
+              592,
+              613,
+              369
+            ]
+          }
+        },
+        "layout": {
+          "titleTop": 34,
+          "sideInset": 30,
+          "railInset": 8.7,
+          "railColor": "#5a4839"
+        }
+      },
+      {
+        "id": "rare",
+        "band": [
+          4,
+          6
+        ],
+        "label": "Rare",
+        "asset": {
+          "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/inventory-tooltip-rare.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "14db32de70aca7201e4a1132648845a4e6a7ba2133150f43b3ce149650238cfc"
+        },
+        "surfaces": {
+          "header": {
+            "sourceRect": [
+              45,
+              19,
+              1448,
+              298
+            ]
+          },
+          "footer": {
+            "sourceRect": [
+              45,
+              352,
+              1448,
+              163
+            ]
+          },
+          "material": {
+            "sourceRect": [
+              64,
+              592,
+              613,
+              367
+            ]
+          }
+        },
+        "layout": {
+          "titleTop": 34,
+          "sideInset": 30,
+          "railInset": 7.8,
+          "railColor": "#4f4a47"
+        }
+      },
+      {
+        "id": "exquisite",
+        "band": [
+          7,
+          9
+        ],
+        "label": "Exquisite",
+        "asset": {
+          "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/inventory-tooltip-exquisite.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "2536d0e08c15d2ce3e0b27e42b64e4dccc4233d896e14f10c158173db4178a4e"
+        },
+        "surfaces": {
+          "header": {
+            "sourceRect": [
+              41,
+              14,
+              1455,
+              301
+            ]
+          },
+          "footer": {
+            "sourceRect": [
+              41,
+              353,
+              1455,
+              161
+            ]
+          },
+          "material": {
+            "sourceRect": [
+              61,
+              591,
+              614,
+              369
+            ]
+          }
+        },
+        "layout": {
+          "titleTop": 34,
+          "sideInset": 30,
+          "railInset": 6.15,
+          "headerRailInset": 5.5,
+          "footerRailInset": 6.8,
+          "railColor": "#625658"
+        }
+      },
+      {
+        "id": "gold",
+        "band": [
+          10,
+          12
+        ],
+        "label": "Gold",
+        "asset": {
+          "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/inventory-tooltip-gold.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "f1f0538e67598222c89612f6bac81b577f1d88403c6757f336fa79bb61ec8246"
+        },
+        "surfaces": {
+          "header": {
+            "sourceRect": [
+              39,
+              2,
+              1459,
+              316
+            ]
+          },
+          "footer": {
+            "sourceRect": [
+              39,
+              352,
+              1459,
+              159
+            ]
+          },
+          "material": {
+            "sourceRect": [
+              63,
+              590,
+              610,
+              370
+            ]
+          }
+        },
+        "layout": {
+          "titleTop": 38,
+          "sideInset": 30,
+          "railInset": 8.2,
+          "railColor": "#956b3a"
+        }
+      }
+    ],
+    "whole_header_footer_uniform_width_fit": true,
+    "body_material_fit": "One shared portrait texture at fixed width scale; vertical crop only.",
+    "original_distinct_ornament_per_rarity": true,
+    "book_background_darkening_independent": true
+  },
+  "rarity_tooltip_documentation": "docs/Rarity-Tooltip-Art.md",
+  "rarity_tooltip_validation": "docs/Rarity-Tooltip-QA.json",
+  "rarity_tooltip_preview_validation": "docs/Rarity-Tooltip-Preview-QA.json",
+  "book_cover_visual_acceptance_plan": "docs/Book-Cover-V13-Visual-QA-Plan.md",
+  "book_cover_visual_validation": "docs/Book-Cover-V13-Visual-QA.json",
+  "preview_patch_revision": "13.1",
+  "direct_disk_preview_repair": {
+    "revision": "13.1",
+    "scope": "Direct-disk HTML preview; no native/runtime/installer/art changes",
+    "production_files": [
+      "PC-Preview/Ouroboros_Crimson_Fix62_PC_Preview.html",
+      "PC-Preview/Ouroboros_Silver_Fix62_PC_Preview.html",
+      "PC-Preview/book-cover-backgrounds.js"
+    ],
+    "uses_canvas_export_for_book_material": false,
+    "material_method": "Original local image plus exact materialFit crop in inline SVG",
+    "normal_file_origin_security_verified": true,
+    "local_server_required": false,
+    "file_access_override_required": false,
+    "documentation": "docs/Preview-Direct-Disk-Repair.md",
+    "validation": "docs/Preview-Direct-Disk-QA.json",
+    "native_changed_from_v13": false,
+    "runtime_changed_from_v13": false,
+    "installer_changed_from_v13": false,
+    "artwork_changed_from_v13": false
+  },
+  "direct_disk_validation": "docs/Preview-Direct-Disk-QA.json",
+  "asset_cleanup": "docs/qa-r80/asset-cleanup.json",
+  "unused_image_files_removed": 66,
+  "r80_current_state": "README-R80-WORK-IN-PROGRESS.txt",
+  "historical_metadata_note": "Earlier nested metadata is retained for provenance; R80 README and QA are authoritative."
+}

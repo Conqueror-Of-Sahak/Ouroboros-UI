@@ -1,0 +1,20 @@
+/* R12 Ultra Silver chrome. Resource fills and controller glyph colours retain
+   their authored semantic colours; no filter is applied to the whole HUD. */
+.corner-art,.compass-art,.potion-socket{filter:none}
+#health-orb-rim{fill:#0a0e14;stroke:#111820}
+#vitals-orb>circle[stroke="#6d303d"]{stroke:#687a8c}
+#vitals-orb>circle[stroke="#b05a41"]{stroke:#bacada}
+.selected .selection-rim{border-color:#c4d1df;box-shadow:0 0 8px #788b9d55,inset 0 0 8px #788b9d33}
+.charge-count,.charge-track,.slot-key,.slot-key.ouroboros-controller-key,.ouroboros-controller-key{border-color:#8294a6}
+.ouroboros-controller-key{background:linear-gradient(155deg,#d9e5f024,transparent 36% 64%,#0006),linear-gradient(#222a33,#0c1117);box-shadow:inset 0 1px #d8e4ef55,inset 0 -1px #000b}
+.selected .charge-count{border-color:#d0deeb;color:#fff}
+.pickup-row{border-right-color:#8193a5}
+.pickup-row:before,.pickup-row:after{background:#303c48;border-color:#9fb1c3}
+.pickup-row svg{color:#b8cadb}
+#corner #shout-orb{border-color:#899aaa;box-shadow:0 0 0 1px #080b0f,inset 0 0 0 1px #d4e1ee55}
+#corner #charges{border-color:#899aaa;background:#0a0e14;box-shadow:inset 0 1px #000a,0 1px #cbd9e733}
+#corner #charges[data-hands="both"] #charge-right{border-left-color:#899aaa}
+#clock-readout:after{background:linear-gradient(90deg,#a9bacb,#3b4a59 76%,transparent)}
+#clock-period{color:#cbd6e1}
+#flasks .charge-count{border-color:#899aaa;background:linear-gradient(155deg,#a3b7cc30,transparent 45%),#0a0e14;box-shadow:inset 0 1px #d1e0ef44,inset 0 -1px #000b,0 2px 3px #0009;color:#fff}
+#flasks .selected .charge-count{border-color:#d5e5f3;color:#fff}

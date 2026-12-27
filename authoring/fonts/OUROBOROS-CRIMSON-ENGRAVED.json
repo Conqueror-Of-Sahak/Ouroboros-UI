@@ -1,0 +1,16 @@
+{
+  "font_family": "Ouroboros Engraved",
+  "font_version": "Version 0.200",
+  "source_upload": "OuroborosCrimson-Engraved-v0.2.ttf",
+  "canonical_file": "OuroborosCrimson-Engraved-v0.2.ttf",
+  "sha256": "dfbcc3e828cd1b3aae919a31b1aef01259588792d9020dc3656f760285dc0e96",
+  "bytes": 62936,
+  "encoded_codepoints": 308,
+  "glyphs": 309,
+  "all_printable_ASCII_supported": true,
+  "units_per_em": 1000,
+  "font_bytes_modified": true,
+  "source_attribution": "Supplied by Amanj Yadgar for this mod; original carved letterforms as described in the supplied v0.2 package.",
+  "integration": "Name-table metadata renamed; original glyph outlines and metrics preserved. Existing runtime lookup aliases remain stable.",
+  "global_windows_font_install_required": false
+}

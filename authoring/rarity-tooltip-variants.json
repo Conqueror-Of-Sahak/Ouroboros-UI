@@ -1,0 +1,460 @@
+{
+  "version": 1,
+  "rendering": {
+    "referenceWidth": 360,
+    "materialBrightness": 1.0,
+    "frameBrightness": 1.0,
+    "titleFontReferencePixels": 22,
+    "bodyFontReferencePixels": 17,
+    "joinFadeReferencePixels": 12,
+    "joinSideProtectionReferencePixels": 30
+  },
+  "materialAsset": {
+    "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/inventory-tooltip-material.png",
+    "width": 724,
+    "height": 2172,
+    "sha256": "4d9ccf707d81724afca6abde49ec6546f3c19d1774a882002992f35347163221",
+    "sourceRect": [
+      0,
+      0,
+      724,
+      2172
+    ]
+  },
+  "tiers": [
+    {
+      "id": "common",
+      "band": [
+        0,
+        0
+      ],
+      "label": "Common",
+      "asset": {
+        "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/inventory-tooltip-common.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "1436ae4f03570a4922d85e6dd2a3f62d2c1b6006d9e32b639703219df8a751a7"
+      },
+      "surfaces": {
+        "header": {
+          "sourceRect": [
+            45,
+            22,
+            1446,
+            296
+          ]
+        },
+        "footer": {
+          "sourceRect": [
+            45,
+            354,
+            1446,
+            162
+          ]
+        },
+        "material": {
+          "sourceRect": [
+            64,
+            592,
+            608,
+            368
+          ]
+        }
+      },
+      "layout": {
+        "titleTop": 34,
+        "sideInset": 30,
+        "railInset": 8.2,
+        "railColor": "#534c43"
+      },
+      "provenance": {
+        "generator": "image_gen.imagegen",
+        "generated_source": "/workspace/scratch/78c73c6205a7/generated_images/exec-6285f11c-0fd2-48a2-b6c5-96fc469864f8.png",
+        "prompt": "Use case: style-transfer / UI asset artwork.\nCreate ONE final transparent PNG atlas, 1536 x 1024 pixels, containing exactly THREE separated pieces for an original dark fantasy inventory hover tooltip. This is COMMON rarity: weathered iron craft, fine silver-gray engraving, a small braid-ring crest. Rich early ARPG craftsmanship with flowing Norse interlace; tactile realistic detail, never cartoon blocks.\n\nINPUT ROLES:\nImage 1 is a flat LAYOUT GUIDE only. Keep its canvas and three rectangular placements/proportions exactly; replace the guide fills/lines with finished artwork. The short vertical guide marks indicate side-rail joining positions; they are not extra objects.\nImage 2 provides the loved black leather, fine tarnished-silver filigree, thin parallel rules, tapering corner delicacy, grit and restrained contrast.\nImage 3 provides slender curved metal loops and elegant tapered terminals, not its exact corner design.\nImage 4 provides cast-metal depth and fantasy engraving quality, not its dragons or its panel subdivision.\nImage 5 provides curved over-under corner interlace, not an exact copied knot.\nInvent original motifs and wear; do not copy an ornament arrangement exactly.\n\nLAYOUT, IN SOURCE PIXELS:\nA. Whole header at x48 y28 width1440 height288, a 5:1 strip corresponding to 360 x72 UI units.\nB. Whole footer at x48 y356 width1440 height160, a 9:1 strip corresponding to 360 x40 UI units.\nC. One completely UNFRAMED quiet black leather material sample at x48 y576 width640 height400. No edging, bevel, line, ornament or emblem on C.\nEverything outside those three pieces is genuine transparent alpha, including all gaps. No fourth piece, loose crest, text label, background scene or checkerboard.\n\nHEADER ART:\nMake a slender complete top border and two flowing corner/side terminals that lead smoothly into straight side rails. Use finely chased, tarnished iron and pewter; naturally irregular abrasion and dirt in recessed engraving. Small rounded interlaced loops and tapering wire-like ribbons, with visible over-under crossings and negative space. Avoid square plaques, flat wide brackets, block clamps and heavy uniform straps.\nPlace a SMALL original braid-ring crest centered on the top border, entirely within the top72 source pixels (=18 UI units). It must read as a delicate low-rarity maker's knot, not a massive medallion.\nCRITICAL TEXT SPACE: the middle x120..1320 of the header must be quiet black leather from local y136 to the full bottom y288 (UI x30..330, y34..72). No ornament, crest, bright scratch or horizontal closing rail across that lower middle. Live names will use this area and may continue into the body below. Keep side flourishes confined to local x0..104 and x1336..1440 (UI outer26 units), tapering toward the bottom.\nThe terminal straight rail centerlines at the header's bottom must sit at local x32 and1408 (=UI x8 and352), and remain inside the piece. No ornament extends below its crop.\n\nFOOTER ART:\nUse a distinct but matching pair of slender curved ends and a thin woven lower rim, with restrained iron engraving. The two side rails join the TOP of the footer at local x32 and1408, continuing the header's line positions. Tapered curves lead inward into the bottom border without square blocks. Keep the center mostly quiet black material; no text or large emblem. All four extremities fit completely inside this footer rectangle.\n\nMATERIAL AND FINISH:\nFine-grained charcoal-black weathered leather, subtle natural scratches and irregular rubbed areas, with legible high-frequency detail. The material sample is quiet and evenly exposed so text can sit over it. Corners and rails are fine detailed silver-gray iron, worn and slightly tarnished, not bright chrome or gold.\nAllow at most a tiny supporting leaf-like flourish; the visual identity is flowing craft/interlace, not a covering of vines. No dragon, raven or serpent heads for Common; reserve stronger heraldry for higher rarities.\nNormal natural exposure for the decorative frame; do not apply the final UI darkening. No blur, glow, depth of field, regular stamped texture tiling, fake sharpening halo, writing, letters, numbers, runes, watermark or logo. Do not stretch, crop, cut off, rearrange or resize the three guide shapes.",
+        "inputs": [
+          {
+            "role": "geometry guide",
+            "path": "/workspace/scratch/78c73c6205a7/qa/artisan-tooltip/layout-guide.png",
+            "sha256": "d1a4b535a0ee9a75b4520944406c54eaaf3052d3ad45a44a9d8eed3765ff6fcc"
+          },
+          {
+            "role": "black material and silver filigree reference",
+            "path": "/workspace/scratch/78c73c6205a7/upload/01-6611.png",
+            "sha256": "725c73e6ea3cabb3c3925e9c7fb82ed6aabb87d095497cf207192546886261c5"
+          },
+          {
+            "role": "slender loop and spear vocabulary",
+            "path": "/workspace/scratch/78c73c6205a7/upload/03-6619.jpg",
+            "sha256": "fc869bf0d0f4713a5c4162254e9807afe348a6310a3c7deec9ff507d296e183e"
+          },
+          {
+            "role": "cast fantasy ornament depth",
+            "path": "/workspace/scratch/78c73c6205a7/upload/08-6614.jpg",
+            "sha256": "5085191a003516b8fca9f12afc43e15db1e89d7f7bb9ac241cc8a50ac5e7402b"
+          },
+          {
+            "role": "curved corner interlace",
+            "path": "/workspace/scratch/78c73c6205a7/upload/10-6612.jpg",
+            "sha256": "c1728e6e0bee927365c4824c7bdd4b0696f4f4208a169b8c4856100cdda46773"
+          }
+        ],
+        "style": "Tarnished iron and silver interlace, small braid-ring crest.",
+        "copy_policy": "Runtime asset is byte-identical to original generated PNG; no pixel, alpha, scale or exposure edit.",
+        "crop_method": "Whole visible frame component bounds at alpha>32; common header/footer widths shared so rails remain aligned. Source rectangles only select whole pieces, never slice their ornament.",
+        "material_note": "Per-atlas material swatch is documented but not used for the live body. All tiers use the separate portrait materialAsset, fixed width scale, vertical crop only.",
+        "review_status": "Source artwork inspected; final acceptance requires actual assembled UI review."
+      }
+    },
+    {
+      "id": "uncommon",
+      "band": [
+        1,
+        3
+      ],
+      "label": "Uncommon",
+      "asset": {
+        "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/inventory-tooltip-uncommon.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "7b0aead84a2f382dbb4fde63ddf0a14ee0fd5150403e68c0ffbe95882c869a8b"
+      },
+      "surfaces": {
+        "header": {
+          "sourceRect": [
+            38,
+            14,
+            1461,
+            303
+          ]
+        },
+        "footer": {
+          "sourceRect": [
+            38,
+            351,
+            1461,
+            163
+          ]
+        },
+        "material": {
+          "sourceRect": [
+            61,
+            592,
+            613,
+            369
+          ]
+        }
+      },
+      "layout": {
+        "titleTop": 34,
+        "sideInset": 30,
+        "railInset": 8.7,
+        "railColor": "#5a4839"
+      },
+      "provenance": {
+        "generator": "image_gen.imagegen",
+        "generated_source": "/workspace/scratch/78c73c6205a7/generated_images/exec-e6df28bd-bf54-446f-af41-784188227b6b.png",
+        "prompt": "Use case: style-transfer. Final transparent raster atlas for an original dark fantasy RPG inventory hover tooltip.\n\nImage 1 is the APPROVED COMMON ATLAS used ONLY as the composition, shape, alpha and quiet-area guide. Keep its1536x1024 canvas and exactly THREE separated pieces: a full-width shallow header near[45,22,1446,296], full-width footer near[45,354,1446,162], and unframed black material sample near[48,576,640,400]. Preserve their relative positions, full outer bounds, clear transparent gaps and matching side-rail terminations. Do not move, resize, crop, stretch or add pieces.\nImages2\u20135 are style vocabulary: fine black/silver book filigree; slender looping metal and tapered terminals; rich cast fantasy metalwork; curved over-under corner knots. Invent original designs from these qualities, not exact copies.\n\nREPLACE the Common ornament with a genuinely DIFFERENT flowing design for the named rarity: new corner silhouette, interlace paths, crest identity and footer. This must NOT be a color swap of the Common knot. Keep the same calm black leather and composition so the pieces can form one variable-height tooltip card.\n\nShared fit rules:\n\u2022 Whole header fits uniformly to360 UI units wide at its natural aspect. Top-center crest stays small, within the top~72source pixels (about18UI units), surrounded by fine flowing metalwork. Keep a completely quiet leather text region across local x120..1320 from y136 down to the header bottom (UI x30..330,y34+). No motif, bright scratch or horizontal closing rail across that lower central region. Names may continue into the plain body below.\n\u2022 Keep side flourishes inside the outer~104source pixels (about26UI units) of each end; taper into the two straight terminal rail strokes near local x32 and1408, matching the Common atlas at the header bottom.\n\u2022 Whole footer has matching rail joins at its top, near the same x32 and1408 positions, and an original rich but slender lower border. Every tip and corner stays entirely inside its rectangle. The middle remains mostly quiet leather.\n\u2022 Third piece is ONLY finely weathered black leather: no border, edge line, bevel, symbol or engraving. Preserve the interior sample fully opaque and its external unused area truly transparent.\n\u2022 Exactly three pieces and no detached emblem, floating accessory or fourth object. The crest is part of the header.\n\u2022 Fine tactile metal, shallow chased recesses, convincing scratches and patina. Flowing curves change thickness and taper into points; visible negative space between intertwined strands. No square plaques, flat clamps, heavy straight straps or chunky cut-off corners.\n\u2022 Normal authored exposure throughout. Use similarly dark neutral leather in header, footer and material sample so they can join without an exposure seam. No pre-darkening, glow, blur, smoothing, depth of field, repeated texture stamps or artificial sharpening halos.\n\u2022 Some tiny supporting leaf flourish is acceptable, but the identity is old Norse metal craft and interlace. No writing, letters, numbers, text labels, runes, branding, watermark, checkerboard, scene or opaque surrounding background. Genuine alpha transparency outside the three pieces.\n\nSPECIFIC RARITY DESIGN:\nUNCOMMON: redesign with patinated bronze and worn silver inlay, muted verdigris in recesses, and a small luminous-dark GREENSTONE LOZENGE at the top center. Give the corners long open S-curves and a distinctive looping eye-shaped knot with slender tapered tails, quite different from Common's dense rounded corner knot. The crest should be a narrow green stone held in a two-loop woven metal setting, not a ring. Footer has paired crescent curls and a fine double-strand wave, not the Common braid. Subtle irregular scratches, green patina and weathered black hide. No animal heads for this tier.",
+        "inputs": [
+          {
+            "role": "approved Common composition and alpha guide",
+            "path": "/workspace/scratch/78c73c6205a7/generated_images/exec-6285f11c-0fd2-48a2-b6c5-96fc469864f8.png",
+            "sha256": "1436ae4f03570a4922d85e6dd2a3f62d2c1b6006d9e32b639703219df8a751a7"
+          },
+          {
+            "role": "black leather and fine silver filigree",
+            "path": "/workspace/scratch/78c73c6205a7/upload/01-6611.png",
+            "sha256": "725c73e6ea3cabb3c3925e9c7fb82ed6aabb87d095497cf207192546886261c5"
+          },
+          {
+            "role": "slender flowing loop and spear vocabulary",
+            "path": "/workspace/scratch/78c73c6205a7/upload/03-6619.jpg",
+            "sha256": "fc869bf0d0f4713a5c4162254e9807afe348a6310a3c7deec9ff507d296e183e"
+          },
+          {
+            "role": "cast fantasy metal depth",
+            "path": "/workspace/scratch/78c73c6205a7/upload/08-6614.jpg",
+            "sha256": "5085191a003516b8fca9f12afc43e15db1e89d7f7bb9ac241cc8a50ac5e7402b"
+          },
+          {
+            "role": "flowing over-under corner knots",
+            "path": "/workspace/scratch/78c73c6205a7/upload/10-6612.jpg",
+            "sha256": "c1728e6e0bee927365c4824c7bdd4b0696f4f4208a169b8c4856100cdda46773"
+          }
+        ],
+        "style": "Patinated bronze/silver open loops, greenstone lozenge, double-wave footer.",
+        "copy_policy": "Runtime asset is byte-identical to original generated PNG; no pixel, alpha, scale or exposure edit.",
+        "crop_method": "Whole visible frame component bounds at alpha>32; common header/footer widths shared so rails remain aligned. Source rectangles only select whole pieces, never slice their ornament.",
+        "material_note": "Per-atlas material swatch is documented but not used for the live body. All tiers use the separate portrait materialAsset, fixed width scale, vertical crop only.",
+        "review_status": "Source artwork inspected; final acceptance requires actual assembled UI review."
+      }
+    },
+    {
+      "id": "rare",
+      "band": [
+        4,
+        6
+      ],
+      "label": "Rare",
+      "asset": {
+        "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/inventory-tooltip-rare.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "14db32de70aca7201e4a1132648845a4e6a7ba2133150f43b3ce149650238cfc"
+      },
+      "surfaces": {
+        "header": {
+          "sourceRect": [
+            45,
+            19,
+            1448,
+            298
+          ]
+        },
+        "footer": {
+          "sourceRect": [
+            45,
+            352,
+            1448,
+            163
+          ]
+        },
+        "material": {
+          "sourceRect": [
+            64,
+            592,
+            613,
+            367
+          ]
+        }
+      },
+      "layout": {
+        "titleTop": 34,
+        "sideInset": 30,
+        "railInset": 7.8,
+        "railColor": "#4f4a47"
+      },
+      "provenance": {
+        "generator": "image_gen.imagegen",
+        "generated_source": "/workspace/scratch/78c73c6205a7/generated_images/exec-ff703ed7-1ef6-4cae-995d-fc048f5edfc9.png",
+        "prompt": "Use case: style-transfer. Final transparent raster atlas for an original dark fantasy RPG inventory hover tooltip.\n\nImage 1 is the APPROVED COMMON ATLAS used ONLY as the composition, shape, alpha and quiet-area guide. Keep its1536x1024 canvas and exactly THREE separated pieces: a full-width shallow header near[45,22,1446,296], full-width footer near[45,354,1446,162], and unframed black material sample near[48,576,640,400]. Preserve their relative positions, full outer bounds, clear transparent gaps and matching side-rail terminations. Do not move, resize, crop, stretch or add pieces.\nImages2\u20135 are style vocabulary: fine black/silver book filigree; slender looping metal and tapered terminals; rich cast fantasy metalwork; curved over-under corner knots. Invent original designs from these qualities, not exact copies.\n\nREPLACE the Common ornament with a genuinely DIFFERENT flowing design for the named rarity: new corner silhouette, interlace paths, crest identity and footer. This must NOT be a color swap of the Common knot. Keep the same calm black leather and composition so the pieces can form one variable-height tooltip card.\n\nShared fit rules:\n\u2022 Whole header fits uniformly to360 UI units wide at its natural aspect. Top-center crest stays small, within the top~72source pixels (about18UI units), surrounded by fine flowing metalwork. Keep a completely quiet leather text region across local x120..1320 from y136 down to the header bottom (UI x30..330,y34+). No motif, bright scratch or horizontal closing rail across that lower central region. Names may continue into the plain body below.\n\u2022 Keep side flourishes inside the outer~104source pixels (about26UI units) of each end; taper into the two straight terminal rail strokes near local x32 and1408, matching the Common atlas at the header bottom.\n\u2022 Whole footer has matching rail joins at its top, near the same x32 and1408 positions, and an original rich but slender lower border. Every tip and corner stays entirely inside its rectangle. The middle remains mostly quiet leather.\n\u2022 Third piece is ONLY finely weathered black leather: no border, edge line, bevel, symbol or engraving. Preserve the interior sample fully opaque and its external unused area truly transparent.\n\u2022 Exactly three pieces and no detached emblem, floating accessory or fourth object. The crest is part of the header.\n\u2022 Fine tactile metal, shallow chased recesses, convincing scratches and patina. Flowing curves change thickness and taper into points; visible negative space between intertwined strands. No square plaques, flat clamps, heavy straight straps or chunky cut-off corners.\n\u2022 Normal authored exposure throughout. Use similarly dark neutral leather in header, footer and material sample so they can join without an exposure seam. No pre-darkening, glow, blur, smoothing, depth of field, repeated texture stamps or artificial sharpening halos.\n\u2022 Some tiny supporting leaf flourish is acceptable, but the identity is old Norse metal craft and interlace. No writing, letters, numbers, text labels, runes, branding, watermark, checkerboard, scene or opaque surrounding background. Genuine alpha transparency outside the three pieces.\n\nSPECIFIC RARITY DESIGN:\nRARE: redesign in cold BLUE STEEL and dark tarnished silver with a small SAPPHIRE accent. The original top crest is an elegant winged/raven emblem: a tiny dark raven silhouette or mask with long slender swept wings, kept low and wide inside the top crest band, not a tall bird figure. Corners use feather-like tapered metal arcs and smooth crossed strands, with open negative space and a more elegant sweeping silhouette than Common or Uncommon. Footer uses opposed wing-tip crescents and a fine blue-steel traced rim, with a tiny sapphire glint. No block-shaped feather plates, no dragon heads, no copied heraldic emblem. Crisp scratches and black leather stay visible.",
+        "inputs": [
+          {
+            "role": "approved Common composition and alpha guide",
+            "path": "/workspace/scratch/78c73c6205a7/generated_images/exec-6285f11c-0fd2-48a2-b6c5-96fc469864f8.png",
+            "sha256": "1436ae4f03570a4922d85e6dd2a3f62d2c1b6006d9e32b639703219df8a751a7"
+          },
+          {
+            "role": "black leather and fine silver filigree",
+            "path": "/workspace/scratch/78c73c6205a7/upload/01-6611.png",
+            "sha256": "725c73e6ea3cabb3c3925e9c7fb82ed6aabb87d095497cf207192546886261c5"
+          },
+          {
+            "role": "slender flowing loop and spear vocabulary",
+            "path": "/workspace/scratch/78c73c6205a7/upload/03-6619.jpg",
+            "sha256": "fc869bf0d0f4713a5c4162254e9807afe348a6310a3c7deec9ff507d296e183e"
+          },
+          {
+            "role": "cast fantasy metal depth",
+            "path": "/workspace/scratch/78c73c6205a7/upload/08-6614.jpg",
+            "sha256": "5085191a003516b8fca9f12afc43e15db1e89d7f7bb9ac241cc8a50ac5e7402b"
+          },
+          {
+            "role": "flowing over-under corner knots",
+            "path": "/workspace/scratch/78c73c6205a7/upload/10-6612.jpg",
+            "sha256": "c1728e6e0bee927365c4824c7bdd4b0696f4f4208a169b8c4856100cdda46773"
+          }
+        ],
+        "style": "Blue steel feather curves, winged raven and sapphire, matching feather footer.",
+        "copy_policy": "Runtime asset is byte-identical to original generated PNG; no pixel, alpha, scale or exposure edit.",
+        "crop_method": "Whole visible frame component bounds at alpha>32; common header/footer widths shared so rails remain aligned. Source rectangles only select whole pieces, never slice their ornament.",
+        "material_note": "Per-atlas material swatch is documented but not used for the live body. All tiers use the separate portrait materialAsset, fixed width scale, vertical crop only.",
+        "review_status": "Source artwork inspected; final acceptance requires actual assembled UI review."
+      }
+    },
+    {
+      "id": "exquisite",
+      "band": [
+        7,
+        9
+      ],
+      "label": "Exquisite",
+      "asset": {
+        "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/inventory-tooltip-exquisite.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "2536d0e08c15d2ce3e0b27e42b64e4dccc4233d896e14f10c158173db4178a4e"
+      },
+      "surfaces": {
+        "header": {
+          "sourceRect": [
+            41,
+            14,
+            1455,
+            301
+          ]
+        },
+        "footer": {
+          "sourceRect": [
+            41,
+            353,
+            1455,
+            161
+          ]
+        },
+        "material": {
+          "sourceRect": [
+            61,
+            591,
+            614,
+            369
+          ]
+        }
+      },
+      "layout": {
+        "titleTop": 34,
+        "sideInset": 30,
+        "railInset": 6.15,
+        "headerRailInset": 5.5,
+        "footerRailInset": 6.8,
+        "railColor": "#625658"
+      },
+      "provenance": {
+        "generator": "image_gen.imagegen",
+        "generated_source": "/workspace/scratch/78c73c6205a7/generated_images/exec-1ce25a94-e5ba-4fcf-a12c-dd8833b4cf69.png",
+        "prompt": "Use case: style-transfer. Final transparent raster atlas for an original dark fantasy RPG inventory hover tooltip.\n\nImage 1 is the APPROVED COMMON ATLAS used ONLY as the composition, shape, alpha and quiet-area guide. Keep its1536x1024 canvas and exactly THREE separated pieces: a full-width shallow header near[45,22,1446,296], full-width footer near[45,354,1446,162], and unframed black material sample near[48,576,640,400]. Preserve their relative positions, full outer bounds, clear transparent gaps and matching side-rail terminations. Do not move, resize, crop, stretch or add pieces.\nImages2\u20135 are style vocabulary: fine black/silver book filigree; slender looping metal and tapered terminals; rich cast fantasy metalwork; curved over-under corner knots. Invent original designs from these qualities, not exact copies.\n\nREPLACE the Common ornament with a genuinely DIFFERENT flowing design for the named rarity: new corner silhouette, interlace paths, crest identity and footer. This must NOT be a color swap of the Common knot. Keep the same calm black leather and composition so the pieces can form one variable-height tooltip card.\n\nShared fit rules:\n\u2022 Whole header fits uniformly to360 UI units wide at its natural aspect. Top-center crest stays small, within the top~72source pixels (about18UI units), surrounded by fine flowing metalwork. Keep a completely quiet leather text region across local x120..1320 from y136 down to the header bottom (UI x30..330,y34+). No motif, bright scratch or horizontal closing rail across that lower central region. Names may continue into the plain body below.\n\u2022 Keep side flourishes inside the outer~104source pixels (about26UI units) of each end; taper into the two straight terminal rail strokes near local x32 and1408, matching the Common atlas at the header bottom.\n\u2022 Whole footer has matching rail joins at its top, near the same x32 and1408 positions, and an original rich but slender lower border. Every tip and corner stays entirely inside its rectangle. The middle remains mostly quiet leather.\n\u2022 Third piece is ONLY finely weathered black leather: no border, edge line, bevel, symbol or engraving. Preserve the interior sample fully opaque and its external unused area truly transparent.\n\u2022 Exactly three pieces and no detached emblem, floating accessory or fourth object. The crest is part of the header.\n\u2022 Fine tactile metal, shallow chased recesses, convincing scratches and patina. Flowing curves change thickness and taper into points; visible negative space between intertwined strands. No square plaques, flat clamps, heavy straight straps or chunky cut-off corners.\n\u2022 Normal authored exposure throughout. Use similarly dark neutral leather in header, footer and material sample so they can join without an exposure seam. No pre-darkening, glow, blur, smoothing, depth of field, repeated texture stamps or artificial sharpening halos.\n\u2022 Some tiny supporting leaf flourish is acceptable, but the identity is old Norse metal craft and interlace. No writing, letters, numbers, text labels, runes, branding, watermark, checkerboard, scene or opaque surrounding background. Genuine alpha transparency outside the three pieces.\n\nSPECIFIC RARITY DESIGN:\nEXQUISITE: redesign in VIOLET DARK SILVER with subtle purple patina and a small AMETHYST. The original top crest contains TWO PAIRED SLENDER SERPENTS curling toward a tiny amethyst oval, miniature refined metalwork in the top crest band, not huge creature heads. Let the corner filigree use long elegant serpent-like S-curves and fine intertwined ribbons, with gracefully tapered tails and different knot topology from lower tiers. Keep all such curves out of the central text area. Footer uses counter-curving tail knots and fine double tracing with a restrained violet glint. Rich chased detail, worn high points, dark recesses, quiet black leather; no cartoon snakes or bulky dragon sculptures.",
+        "inputs": [
+          {
+            "role": "approved Common composition and alpha guide",
+            "path": "/workspace/scratch/78c73c6205a7/generated_images/exec-6285f11c-0fd2-48a2-b6c5-96fc469864f8.png",
+            "sha256": "1436ae4f03570a4922d85e6dd2a3f62d2c1b6006d9e32b639703219df8a751a7"
+          },
+          {
+            "role": "black leather and fine silver filigree",
+            "path": "/workspace/scratch/78c73c6205a7/upload/01-6611.png",
+            "sha256": "725c73e6ea3cabb3c3925e9c7fb82ed6aabb87d095497cf207192546886261c5"
+          },
+          {
+            "role": "slender flowing loop and spear vocabulary",
+            "path": "/workspace/scratch/78c73c6205a7/upload/03-6619.jpg",
+            "sha256": "fc869bf0d0f4713a5c4162254e9807afe348a6310a3c7deec9ff507d296e183e"
+          },
+          {
+            "role": "cast fantasy metal depth",
+            "path": "/workspace/scratch/78c73c6205a7/upload/08-6614.jpg",
+            "sha256": "5085191a003516b8fca9f12afc43e15db1e89d7f7bb9ac241cc8a50ac5e7402b"
+          },
+          {
+            "role": "flowing over-under corner knots",
+            "path": "/workspace/scratch/78c73c6205a7/upload/10-6612.jpg",
+            "sha256": "c1728e6e0bee927365c4824c7bdd4b0696f4f4208a169b8c4856100cdda46773"
+          }
+        ],
+        "style": "Violet dark silver, paired slender serpents and amethyst, counter-curving interlace footer.",
+        "copy_policy": "Runtime asset is byte-identical to original generated PNG; no pixel, alpha, scale or exposure edit.",
+        "crop_method": "Whole visible frame component bounds at alpha>32; common header/footer widths shared so rails remain aligned. Source rectangles only select whole pieces, never slice their ornament.",
+        "material_note": "Per-atlas material swatch is documented but not used for the live body. All tiers use the separate portrait materialAsset, fixed width scale, vertical crop only.",
+        "review_status": "Source artwork inspected; final acceptance requires actual assembled UI review."
+      }
+    },
+    {
+      "id": "gold",
+      "band": [
+        10,
+        12
+      ],
+      "label": "Gold",
+      "asset": {
+        "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/inventory-tooltip-gold.png",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "f1f0538e67598222c89612f6bac81b577f1d88403c6757f336fa79bb61ec8246"
+      },
+      "surfaces": {
+        "header": {
+          "sourceRect": [
+            39,
+            2,
+            1459,
+            316
+          ]
+        },
+        "footer": {
+          "sourceRect": [
+            39,
+            352,
+            1459,
+            159
+          ]
+        },
+        "material": {
+          "sourceRect": [
+            63,
+            590,
+            610,
+            370
+          ]
+        }
+      },
+      "layout": {
+        "titleTop": 38,
+        "sideInset": 30,
+        "railInset": 8.2,
+        "railColor": "#956b3a"
+      },
+      "provenance": {
+        "generator": "image_gen.imagegen",
+        "generated_source": "/workspace/scratch/78c73c6205a7/generated_images/exec-7954c22e-3df9-4e3e-a6e2-06ca430f5706.png",
+        "prompt": "Create a corrected GOLD RARITY transparent tooltip asset atlas from these two images. Image1 is the approved Common atlas: preserve its exact1536x1024 canvas, three separate piece positions and proportions, the transparent gaps, and the simple black fine leather. Image2 supplies only the rich gold raven/interlace ornament language. Make an original gold design of that quality, not a recolor of Common.\nEXACT THREE PIECES: header aroundx48,y28,w1440,h288; footer aroundx48,y356,w1440,h160; one unframed material swatch aroundx48,y576,w640,h400. True transparent alpha everywhere else, especially the entire open gap y318..350 between header and footer. No shadows, smoke or opaque filler outside these pieces. Match Common's clean alpha separation.\nHeader: beautifully chased antique gold curved raven corners, graceful tapered interwoven strands, fine double thin top rules, irregular age and tarnish. Never big square clamps. Quiet black fine-grain leather. A SMALL round gold solar medallion with an engraved raven in its center atx768, wholly INSIDEy20..106 including every spike and decorative tip, so no artwork touches any canvas boundary. Keep the central field belowy130 completely quiet for live text. Fine corner flourishes stay at the outer sides below that; byy160 they occupy only outer100pixels. Do not add any lower horizontal closing rail to the header. Side terminal rails reach the header bottom nearx80 and1456.\nFooter: a distinct thin linked gold lower braid, gently flowing curved ends, no big center emblem. It joins the same side rail centers atx80/1456 at its top. All decoration stays within the footer, with complete uncut corners. This is an actual header and footer pair which will be connected by straight rails in code, not a whole frame cut through artwork.\nMaterial: exactly the same quiet charcoal black leather as Common, dense very fine natural pores, irregular minute scratches. Do not turn leather into carved curlicues, giant embossing or regular weave.\nAll artwork sharply focused and high detail, rich classic ARPG craft with flowing Norse interlace, tiny supporting leaf-like flourish allowed. No blur, glow, vignettes, perspective, labels, runes, watermark, background scene, boxy plaques or loose fourth object. Normal authored exposure, no darkness filter. Preserve meaningful full forms and clear quiet central text space.",
+        "inputs": [
+          {
+            "role": "approved Common composition and clean alpha guide",
+            "path": "/workspace/scratch/78c73c6205a7/generated_images/exec-6285f11c-0fd2-48a2-b6c5-96fc469864f8.png",
+            "sha256": "1436ae4f03570a4922d85e6dd2a3f62d2c1b6006d9e32b639703219df8a751a7"
+          },
+          {
+            "role": "first Gold art vocabulary; clipped crest is superseded",
+            "path": "/workspace/scratch/78c73c6205a7/generated_images/exec-3b6de437-4d62-4329-bab1-aab1b1bfcc2d.png",
+            "sha256": "344ba6e9953d79910b079c165bf786a45fbecf2235e8c9f4d34bb1f53f876a92"
+          }
+        ],
+        "style": "Antique gold curved raven corners, solar/raven medallion and layered linked footer braid.",
+        "copy_policy": "Runtime asset is byte-identical to original generated PNG; no pixel, alpha, scale or exposure edit.",
+        "crop_method": "Whole visible frame component bounds at alpha>32; common header/footer widths shared so rails remain aligned. Source rectangles only select whole pieces, never slice their ornament.",
+        "material_note": "Per-atlas material swatch is documented but not used for the live body. All tiers use the separate portrait materialAsset, fixed width scale, vertical crop only.",
+        "review_status": "Source artwork inspected; final acceptance requires actual assembled UI review.",
+        "superseded": [
+          {
+            "path": "/workspace/scratch/78c73c6205a7/generated_images/exec-3b6de437-4d62-4329-bab1-aab1b1bfcc2d.png",
+            "reason": "Solar crest touched the canvas top."
+          },
+          {
+            "path": "/workspace/scratch/78c73c6205a7/generated_images/exec-b4482340-4fcc-462d-8d06-59fd76063622.png",
+            "prompt": "Edit the supplied GOLD RARITY TOOLTIP ATLAS only. Preserve its exact 1536 by1024 canvas, transparent alpha background, the three existing piece placements, and all its original flowing antique gold raven/interlace styling, black leather, detailed crisp weathering, header/footer widths and side-rail joining positions. This is a surgical artwork correction, NOT a new composition. Do not add objects or text.\nThe top central solar/raven medallion currently has a clipped spike at the top of the canvas. Redraw only that central medallion and the very short adjoining fine curves so EVERY outer tip has at least16 fully transparent pixels of top margin. Make the complete medallion slightly smaller and flatter vertically: all of the medallion including rays must fit from absolute y16 to y102, centered at x768. Preserve a recognizable finely engraved raven silhouette in a round antique gold solar center, with restrained delicate tapered rays. Preserve natural proportions; redraw, do not squash.\nThe live tooltip title begins at approximately absolute y140, so the center below y122 must be quiet black leather. Preserve the rest of the top rail at its existing y34 and the graceful side ravens/curved interlacing, and retain the quiet title/body area. Keep the original whole header bottom near y316 and footer aroundy352..514. Footer and separate plain swatch are unchanged. No border cutoff anywhere. No blur, glow, checkerboard, labels, watermark or extra fifth object. Genuine transparent background between all pieces. Keep the header and footer black leather consistently dark with the separate leather swatch. Do not change the natural exposure.",
+            "reason": "Crest corrected, but alpha gap acquired opaque background contamination."
+          }
+        ]
+      }
+    }
+  ],
+  "provenance": {
+    "shared_material": {
+      "asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/inventory-tooltip-material.png",
+      "width": 724,
+      "height": 2172,
+      "mode": "RGB",
+      "sha256": "4d9ccf707d81724afca6abde49ec6546f3c19d1774a882002992f35347163221",
+      "generated_source_filename": "exec-a2c327e3-caef-44f8-ad6e-981dcd649b5f.png",
+      "sourceRect": [
+        0,
+        0,
+        724,
+        2172
+      ],
+      "brightness": 1.0,
+      "fit": "uniform width scale; crop vertical extent needed; never repeat or height-fit",
+      "prompt": "Use case: stylized-concept\nAsset type: high-resolution plain material texture for a tall fantasy RPG item tooltip, NOT a framed panel.\nCreate one tall portrait canvas, aspect1:3, ideally1440pixels wide by4320pixels high if supported; preserve the1:3 aspect. A seamless-looking single uninterrupted field of very dark charcoal-black weathered leather, antique hand-bound book material. Extremely FINE micrograin, tiny natural pores and minute irregular crackle, subtle scattered worn rubs and shallow scratches. Black-grey neutral coloring, average leather value approximatelyRGB25to35, soft variations approximatelyRGB15to45, no bright areas.\nThis material will be fitted ONCE behind small white text at360logicalpixels wide, so the intrinsic grain must be exceptionally small, restrained and crisp. Think near-microscopic fine pebbled grain; not big crumpled wrinkles, not thick veins. Original nonrepeating random wear spread over the entire tall sheet. Matte leather with minimal specular reflection and gentle true microtexture.\nFlat front orthographic texture scan, even lighting from all sides, perfect focus everywhere. Edge-to-edge material with no boundary or framing, no vignette, no lighting gradient and no soft focus. No border, corner, ornament, binding, symbol, text, drawing, panel, watermark or checkered pattern. No tiled repeats, seams, giant gashes, harsh bright scratches, blurred textures, artificial oversharpening halos or large grain. Just the richly aged but QUIET very dark leather surface. No transparency.\n"
+    },
+    "brightness_rationale": "Root approved authored1.0 exposure for tooltips to avoid seams; book backgrounds remain independently darkened60%.",
+    "status": "Complete source-art measurements for native-owned authoring/rarity-tooltip-variants.json; assembled acceptance pending."
+  }
+}

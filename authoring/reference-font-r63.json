@@ -1,0 +1,23 @@
+{
+  "revision": 63,
+  "fontFamily": "DejaVu Serif",
+  "unchangedFontBytes": true,
+  "owners": 4,
+  "faces": [
+    {
+      "alias": "ConceptRoman-Regular.ttf",
+      "font": "DejaVuSerif.ttf",
+      "sha256": "107244956e9962b9e96faccdc551825e0ae0898ae13737133e1b921a2fd35ffa"
+    },
+    {
+      "alias": "ConceptRoman-Italic.ttf",
+      "font": "DejaVuSerif-Italic.ttf",
+      "sha256": "3e7994fbc54fa10ce3352a42d548fadd7d9cadb69cb1109bc9d960f6dac57f04"
+    },
+    {
+      "alias": "ConceptRoman-Bold.ttf",
+      "font": "DejaVuSerif-Bold.ttf",
+      "sha256": "c3753f2ed6bc673f15846dc45addbeb3b9c872f32fb18fd53a21f1bef1ed7676"
+    }
+  ]
+}

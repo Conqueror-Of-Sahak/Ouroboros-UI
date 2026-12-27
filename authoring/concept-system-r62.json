@@ -1,0 +1,368 @@
+{
+  "revision": "R63",
+  "referenceStage": [
+    1672,
+    941
+  ],
+  "nativeStage": [
+    1280,
+    720
+  ],
+  "uniformScale": 0.7651424017003188,
+  "sourcePixelsUnmodified": true,
+  "material": "Original reference plate retained; only glyph-shaped holes reveal matching source-grain samples. Alternate Characters list uses authored black-leather-r62.png.",
+  "world": "main-world-r62.png",
+  "rules": [
+    "Original sculpted perimeter, relief, static captions, dividers and surrounding reference material remain unchanged source pixels.",
+    "Mutable source lettering is removed with source-derived glyph-shaped masks, including punctuation; browser and AS2 masks share exact geometry.",
+    "Save identity, selection, loading, character filtering, options, lore, counters and platform callbacks remain live owners.",
+    "No complete frame tiling or nonuniform corner scaling.",
+    "Native per-row screenshot and 3-line identity metadata provider is REQUIRED but remains unavailable/unverified. The selectedScreenshotHolder retains the actual selected save capture.",
+    "Browser world, model and save metadata images are explicitly offline fixtures; installed Skyrim retains native 3D/rendering owners."
+  ],
+  "main": {
+    "scene": "01_Main_Menu_Load",
+    "plaque": [
+      0,
+      0,
+      521,
+      941
+    ],
+    "logo": [
+      63,
+      150,
+      313,
+      153
+    ],
+    "buttons": [
+      [
+        60,
+        391,
+        235,
+        40
+      ],
+      [
+        60,
+        450,
+        235,
+        40
+      ],
+      [
+        60,
+        512,
+        235,
+        40
+      ],
+      [
+        60,
+        576,
+        235,
+        40
+      ],
+      [
+        60,
+        636,
+        235,
+        40
+      ]
+    ],
+    "load": [
+      535,
+      170,
+      935,
+      585
+    ],
+    "list": [
+      557,
+      291,
+      462,
+      392
+    ],
+    "row": [
+      557,
+      291,
+      462,
+      103
+    ],
+    "screenshot": [
+      1080,
+      292,
+      360,
+      177
+    ],
+    "facts": [
+      1100,
+      483,
+      337,
+      190
+    ],
+    "prompts": [
+      770,
+      707,
+      496,
+      35
+    ],
+    "titleSourceSize": 24,
+    "fixtureTitleSourceSizes": [
+      24,
+      21.5,
+      24,
+      24
+    ],
+    "metadataSourceSize": 20,
+    "detailSourceSize": 22,
+    "listRowStride": 100,
+    "centerScrollbar": [
+      1029,
+      292,
+      22,
+      389
+    ],
+    "centerScrollbarThumb": [
+      1034,
+      314,
+      10,
+      106
+    ],
+    "sourceSelectionSize": [
+      462,
+      103
+    ]
+  },
+  "stats": {
+    "scene": "07_General_Stats",
+    "shell": [
+      128,
+      107,
+      1417,
+      761
+    ],
+    "navigation": [
+      394,
+      57,
+      903,
+      50
+    ],
+    "sidebar": [
+      166,
+      199,
+      288,
+      606
+    ],
+    "content": [
+      538,
+      163,
+      934,
+      556
+    ],
+    "rowHeight": 49,
+    "footer": [
+      651,
+      821,
+      392,
+      37
+    ],
+    "rowTops": [
+      270,
+      329,
+      386,
+      442,
+      498,
+      553,
+      608,
+      661
+    ],
+    "rowHitHeight": 49,
+    "liveValuesFontSize": 36,
+    "identityFontSize": 28
+  },
+  "system": {
+    "scene": "08_System_Load",
+    "shell": [
+      142,
+      108,
+      1387,
+      784
+    ],
+    "navigation": [
+      282,
+      48,
+      1109,
+      57
+    ],
+    "sidebar": [
+      172,
+      217,
+      305,
+      421
+    ],
+    "content": [
+      539,
+      138,
+      906,
+      634
+    ],
+    "rowHeight": 41.5,
+    "footer": [
+      638,
+      839,
+      410,
+      37
+    ],
+    "saveSelectionArtwork": [
+      540,
+      207,
+      902,
+      54
+    ],
+    "saveSelectionOffset": [
+      -2,
+      -6
+    ],
+    "listViewport": [
+      542,
+      207,
+      903,
+      507
+    ],
+    "listTopPadding": 6,
+    "liveRowFontSize": 32,
+    "scrollbar": [
+      1459,
+      207,
+      27,
+      517
+    ]
+  },
+  "mcm": {
+    "scene": "09_Mod_Configuration",
+    "shell": [
+      152,
+      111,
+      1367,
+      761
+    ],
+    "navigation": [
+      353,
+      41,
+      970,
+      55
+    ],
+    "sidebar": [
+      177,
+      230,
+      282,
+      570
+    ],
+    "content": [
+      548,
+      202,
+      857,
+      447
+    ],
+    "checkbox": [
+      1252,
+      304,
+      40,
+      42
+    ],
+    "slider": [
+      1073,
+      587,
+      340,
+      43
+    ],
+    "footer": [
+      666,
+      822,
+      353,
+      39
+    ],
+    "liveValueFontSize": 32
+  },
+  "loading": {
+    "scene": "11_Loading",
+    "level": [
+      36,
+      48,
+      414,
+      76
+    ],
+    "location": [
+      1143,
+      47,
+      489,
+      69
+    ],
+    "lore": [
+      782,
+      260,
+      764,
+      438
+    ],
+    "modelFixture": [
+      300,
+      102,
+      432,
+      800
+    ],
+    "spinner": [
+      1566,
+      832,
+      57,
+      57
+    ],
+    "liveBodyFontSize": 42.5,
+    "liveLineHeight": 48,
+    "nativeBody": [
+      855,
+      415,
+      650,
+      167
+    ],
+    "browserBody": [
+      855,
+      415,
+      660,
+      167
+    ],
+    "bodyWidthDifferenceSourcePixels": 10,
+    "progressSemantics": "70% for 700/1000; the reference AI artwork depicts a slightly different fill proportion. The native 140-frame fill timeline is unchanged."
+  },
+  "confirmation": {
+    "scene": "12_Confirmation",
+    "shell": [
+      489,
+      284,
+      691,
+      304
+    ],
+    "text": [
+      556,
+      356,
+      559,
+      112
+    ],
+    "choices": [
+      [
+        641,
+        488,
+        144,
+        55
+      ],
+      [
+        897,
+        488,
+        144,
+        55
+      ]
+    ],
+    "offlineWorld": "Original12_Confirmation.png, with modal silhouette excluded",
+    "headlineSourceSize": 60,
+    "bodySourceSize": 37,
+    "choiceSourceSize": 43
+  },
+  "mainCleanInterior": "main-plaque-clean-r62.png",
+  "fontManifest": "reference-system-font-r63.json",
+  "glyphMaskManifest": "concept-system-glyph-masks-r63.json"
+}

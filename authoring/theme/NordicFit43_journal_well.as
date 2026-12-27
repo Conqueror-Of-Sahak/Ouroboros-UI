@@ -1,0 +1,1 @@
+class NordicFit43_journal_well { static function main(mc:MovieClip):Void { mc.__fit43=new OuroborosReferenceFitR43(mc,{cx:370,cy:370,parts:{TL43:[370,370],TR43:[370,370],BL43:[370,370],BR43:[370,370],T43:[466,100],B43:[466,100],L43:[100,50],R43:[100,50]},offsets:{top:0,bottom:100,left:0,right:100},scale:0.04000000000000001,fill:false,frame:true,iw:1254,ih:1254}); }}

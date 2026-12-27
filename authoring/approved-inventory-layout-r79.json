@@ -1,0 +1,1965 @@
+{
+  "revision": 85,
+  "status": "Approved inventory: tall left grid, clear actor center, right stats, shared torn-ink frame.",
+  "referenceImage": {
+    "filename": "Ouroboros_Inventory_Approved.png",
+    "role": "Approved design; retained in Approved Menu Designs, not loaded as a fake menu."
+  },
+  "sceneStage": [
+    1672,
+    941
+  ],
+  "canonicalStage": [
+    1672,
+    941
+  ],
+  "transform": {
+    "mode": "uniform contain",
+    "scale": 1,
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "sceneRects": {
+    "scene": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "allUI": [
+      28,
+      4,
+      1616,
+      930
+    ],
+    "outerFrame": [
+      56,
+      70,
+      1560,
+      860
+    ],
+    "grid": [
+      144,
+      137,
+      410,
+      697
+    ],
+    "party": [
+      658,
+      96,
+      351,
+      78
+    ],
+    "characterArch": [
+      650,
+      179,
+      380,
+      682
+    ],
+    "characterAperture": [
+      648,
+      176,
+      380,
+      671
+    ],
+    "characterModel": [
+      703,
+      199,
+      275,
+      640
+    ],
+    "characterBase": [
+      633,
+      806,
+      412,
+      73
+    ],
+    "stats": [
+      1144,
+      285,
+      408,
+      502
+    ],
+    "identity": [
+      1144,
+      137,
+      408,
+      136
+    ],
+    "identityPortrait": [
+      1147,
+      137,
+      128,
+      136
+    ],
+    "navigation": [
+      536,
+      5,
+      610,
+      74
+    ],
+    "sideBook": [
+      36,
+      183,
+      85,
+      112
+    ],
+    "tooltipExample": [
+      665,
+      222,
+      356,
+      535
+    ],
+    "footer": [
+      505,
+      875,
+      662,
+      35
+    ],
+    "gridFrame": [
+      144,
+      137,
+      410,
+      697
+    ],
+    "gridInterior": [
+      144,
+      137,
+      410,
+      697
+    ],
+    "gridFrameInterior": [
+      144,
+      137,
+      410,
+      697
+    ]
+  },
+  "rects": {
+    "scene": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "allUI": [
+      28,
+      4,
+      1616,
+      930
+    ],
+    "outerFrame": [
+      56,
+      70,
+      1560,
+      860
+    ],
+    "grid": [
+      144,
+      137,
+      410,
+      697
+    ],
+    "party": [
+      658,
+      96,
+      351,
+      78
+    ],
+    "characterArch": [
+      650,
+      179,
+      380,
+      682
+    ],
+    "characterAperture": [
+      648,
+      176,
+      380,
+      671
+    ],
+    "characterModel": [
+      703,
+      199,
+      275,
+      640
+    ],
+    "characterBase": [
+      633,
+      806,
+      412,
+      73
+    ],
+    "stats": [
+      1144,
+      285,
+      408,
+      502
+    ],
+    "identity": [
+      1144,
+      137,
+      408,
+      136
+    ],
+    "identityPortrait": [
+      1147,
+      137,
+      128,
+      136
+    ],
+    "navigation": [
+      536,
+      5,
+      610,
+      74
+    ],
+    "sideBook": [
+      36,
+      183,
+      85,
+      112
+    ],
+    "tooltipExample": [
+      665,
+      222,
+      356,
+      535
+    ],
+    "footer": [
+      505,
+      875,
+      662,
+      35
+    ],
+    "gridFrame": [
+      144,
+      137,
+      410,
+      697
+    ],
+    "gridInterior": [
+      144,
+      137,
+      410,
+      697
+    ],
+    "gridFrameInterior": [
+      144,
+      137,
+      410,
+      697
+    ]
+  },
+  "grid": {
+    "rect": [
+      144,
+      137,
+      410,
+      697
+    ],
+    "sceneRect": [
+      93.8125,
+      191,
+      279.375,
+      447
+    ],
+    "frame": [
+      144,
+      137,
+      410,
+      697
+    ],
+    "cell": 41,
+    "sceneCell": 27.9375,
+    "columns": 10,
+    "visibleRows": 17,
+    "logicalRows": 17,
+    "baseCells": 80,
+    "totalCells": 170,
+    "lastLogicalRowCells": 10,
+    "normalExtentRule": "10 columns by 17 rows; 170 actual cells; 80 initially usable and 90 padlocked.",
+    "scrollRailRule": "No scroll rail or page controls.",
+    "capacityCaption": false,
+    "emptyFooter": false,
+    "authority": "Approved inventory tall left grid; square recessed cells, no surrounding frame.",
+    "ornamentalFrame": false,
+    "presentationOwner": "One 33-unit physical lattice; cell chrome, item hit targets and padlocks share its uniform scale."
+  },
+  "party": {
+    "rect": [
+      658,
+      96,
+      351,
+      78
+    ],
+    "cells": [
+      {
+        "index": 0,
+        "rect": [
+          660,
+          103,
+          65,
+          65
+        ],
+        "selectedRect": [
+          660,
+          98,
+          65,
+          65
+        ],
+        "photoRect": [
+          665,
+          109,
+          55,
+          54
+        ],
+        "selectedPhotoRect": [
+          665,
+          104,
+          55,
+          54
+        ],
+        "sceneRect": [
+          119,
+          135,
+          47,
+          46
+        ],
+        "sceneSelectedRect": [
+          119,
+          122,
+          47,
+          59
+        ],
+        "scenePhotoRect": [
+          123,
+          141,
+          39,
+          39
+        ],
+        "sceneSelectedPhotoRect": [
+          123,
+          128,
+          39,
+          52
+        ],
+        "attachedBottomSceneY": 181
+      },
+      {
+        "index": 1,
+        "rect": [
+          731,
+          103,
+          65,
+          65
+        ],
+        "selectedRect": [
+          731,
+          98,
+          65,
+          65
+        ],
+        "photoRect": [
+          736,
+          109,
+          55,
+          54
+        ],
+        "selectedPhotoRect": [
+          736,
+          104,
+          55,
+          54
+        ],
+        "sceneRect": [
+          168,
+          135,
+          44,
+          46
+        ],
+        "sceneSelectedRect": [
+          168,
+          122,
+          44,
+          59
+        ],
+        "scenePhotoRect": [
+          172,
+          141,
+          36,
+          39
+        ],
+        "sceneSelectedPhotoRect": [
+          172,
+          128,
+          36,
+          52
+        ],
+        "attachedBottomSceneY": 181
+      },
+      {
+        "index": 2,
+        "rect": [
+          802,
+          103,
+          65,
+          65
+        ],
+        "selectedRect": [
+          802,
+          98,
+          65,
+          65
+        ],
+        "photoRect": [
+          807,
+          109,
+          55,
+          54
+        ],
+        "selectedPhotoRect": [
+          807,
+          104,
+          55,
+          54
+        ],
+        "sceneRect": [
+          213,
+          135,
+          44,
+          46
+        ],
+        "sceneSelectedRect": [
+          213,
+          122,
+          44,
+          59
+        ],
+        "scenePhotoRect": [
+          217,
+          141,
+          36,
+          39
+        ],
+        "sceneSelectedPhotoRect": [
+          217,
+          128,
+          36,
+          52
+        ],
+        "attachedBottomSceneY": 181
+      },
+      {
+        "index": 3,
+        "rect": [
+          873,
+          103,
+          65,
+          65
+        ],
+        "selectedRect": [
+          873,
+          98,
+          65,
+          65
+        ],
+        "photoRect": [
+          878,
+          109,
+          55,
+          54
+        ],
+        "selectedPhotoRect": [
+          878,
+          104,
+          55,
+          54
+        ],
+        "sceneRect": [
+          258,
+          135,
+          44,
+          46
+        ],
+        "sceneSelectedRect": [
+          258,
+          122,
+          44,
+          59
+        ],
+        "scenePhotoRect": [
+          262,
+          141,
+          36,
+          39
+        ],
+        "sceneSelectedPhotoRect": [
+          262,
+          128,
+          36,
+          52
+        ],
+        "attachedBottomSceneY": 181
+      },
+      {
+        "index": 4,
+        "rect": [
+          944,
+          103,
+          65,
+          65
+        ],
+        "selectedRect": [
+          944,
+          98,
+          65,
+          65
+        ],
+        "photoRect": [
+          949,
+          109,
+          55,
+          54
+        ],
+        "selectedPhotoRect": [
+          949,
+          104,
+          55,
+          54
+        ],
+        "sceneRect": [
+          303,
+          135,
+          44,
+          46
+        ],
+        "sceneSelectedRect": [
+          303,
+          122,
+          44,
+          59
+        ],
+        "scenePhotoRect": [
+          307,
+          141,
+          36,
+          39
+        ],
+        "sceneSelectedPhotoRect": [
+          307,
+          128,
+          36,
+          52
+        ],
+        "attachedBottomSceneY": 181
+      }
+    ],
+    "selectedLift": 5,
+    "sceneSelectedLift": 13,
+    "selectedIndexInReference": 0,
+    "previous": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "next": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nameplatesVisible": false,
+    "roundTops": true,
+    "attachedToGrid": false,
+    "bottomSceneY": 181
+  },
+  "equipment": {
+    "rect": [
+      650,
+      179,
+      380,
+      682
+    ],
+    "aperture": [
+      648,
+      176,
+      380,
+      671
+    ],
+    "model": [
+      703,
+      199,
+      275,
+      640
+    ],
+    "base": [
+      633,
+      806,
+      412,
+      73
+    ],
+    "sockets": [
+      {
+        "index": 0,
+        "illustratedRole": "head",
+        "sceneRect": [
+          399,
+          231,
+          54,
+          70
+        ],
+        "rect": [
+          566,
+          265,
+          76,
+          94
+        ]
+      },
+      {
+        "index": 1,
+        "illustratedRole": "neck",
+        "sceneRect": [
+          644,
+          231,
+          54,
+          70
+        ],
+        "rect": [
+          1033,
+          265,
+          76,
+          94
+        ]
+      },
+      {
+        "index": 2,
+        "illustratedRole": "body",
+        "sceneRect": [
+          399,
+          303,
+          54,
+          70
+        ],
+        "rect": [
+          566,
+          372,
+          76,
+          94
+        ]
+      },
+      {
+        "index": 3,
+        "illustratedRole": "ammo",
+        "sceneRect": [
+          644,
+          303,
+          54,
+          70
+        ],
+        "rect": [
+          1033,
+          372,
+          76,
+          94
+        ]
+      },
+      {
+        "index": 4,
+        "illustratedRole": "hands",
+        "sceneRect": [
+          399,
+          374,
+          54,
+          71
+        ],
+        "rect": [
+          566,
+          479,
+          76,
+          94
+        ]
+      },
+      {
+        "index": 5,
+        "illustratedRole": "shield",
+        "sceneRect": [
+          644,
+          374,
+          54,
+          71
+        ],
+        "rect": [
+          1033,
+          479,
+          76,
+          94
+        ]
+      },
+      {
+        "index": 6,
+        "illustratedRole": "feet",
+        "sceneRect": [
+          399,
+          445,
+          54,
+          71
+        ],
+        "rect": [
+          566,
+          586,
+          76,
+          94
+        ]
+      },
+      {
+        "index": 7,
+        "illustratedRole": "weapon",
+        "sceneRect": [
+          644,
+          445,
+          54,
+          71
+        ],
+        "rect": [
+          1033,
+          586,
+          76,
+          94
+        ]
+      },
+      {
+        "index": 8,
+        "illustratedRole": "cloak",
+        "sceneRect": [
+          399,
+          517,
+          54,
+          72
+        ],
+        "rect": [
+          566,
+          693,
+          76,
+          94
+        ]
+      },
+      {
+        "index": 9,
+        "illustratedRole": "ring",
+        "sceneRect": [
+          644,
+          517,
+          54,
+          72
+        ],
+        "rect": [
+          1033,
+          693,
+          76,
+          94
+        ]
+      }
+    ],
+    "legacySocketOrderPreserved": true,
+    "worldVisibleThroughOpening": true,
+    "separateDarkFade": true,
+    "previewActorAspect": [
+      680,
+      1440
+    ],
+    "previewActorFit": "Uniform contain at the intact 680:1440 actor aspect inside the restored R81 model envelope; no image stretching."
+  },
+  "sockets": [
+    [
+      566,
+      265,
+      76,
+      94
+    ],
+    [
+      1033,
+      265,
+      76,
+      94
+    ],
+    [
+      566,
+      372,
+      76,
+      94
+    ],
+    [
+      1033,
+      372,
+      76,
+      94
+    ],
+    [
+      566,
+      479,
+      76,
+      94
+    ],
+    [
+      1033,
+      479,
+      76,
+      94
+    ],
+    [
+      566,
+      586,
+      76,
+      94
+    ],
+    [
+      1033,
+      586,
+      76,
+      94
+    ],
+    [
+      566,
+      693,
+      76,
+      94
+    ],
+    [
+      1033,
+      693,
+      76,
+      94
+    ]
+  ],
+  "identity": {
+    "rect": [
+      1144,
+      137,
+      408,
+      136
+    ],
+    "fields": {
+      "portrait": [
+        1163,
+        149,
+        96,
+        113
+      ],
+      "portraitFrame": [
+        1147,
+        137,
+        128,
+        136
+      ],
+      "name": [
+        1281,
+        142,
+        271,
+        25
+      ],
+      "raceLevel": [
+        1281,
+        173,
+        271,
+        24
+      ],
+      "race": [
+        1281,
+        173,
+        75,
+        24
+      ],
+      "level": [
+        1360,
+        173,
+        192,
+        24
+      ],
+      "xpText": [
+        1281,
+        206,
+        271,
+        24
+      ],
+      "xp": [
+        1294,
+        247,
+        245,
+        11
+      ],
+      "xpFrame": [
+        1281,
+        239,
+        271,
+        27
+      ]
+    },
+    "sceneFields": {
+      "portrait": [
+        734,
+        132,
+        72,
+        70
+      ],
+      "portraitFrame": [
+        728,
+        122,
+        84,
+        86
+      ],
+      "name": [
+        819,
+        120,
+        180,
+        22
+      ],
+      "raceLevel": [
+        819,
+        143,
+        180,
+        20
+      ],
+      "race": [
+        819,
+        143,
+        73,
+        20
+      ],
+      "level": [
+        897,
+        143,
+        102,
+        20
+      ],
+      "xpText": [
+        819,
+        165,
+        180,
+        20
+      ],
+      "xp": [
+        823,
+        191,
+        170,
+        9
+      ],
+      "xpFrame": [
+        819,
+        187,
+        180,
+        20
+      ]
+    },
+    "separateAboveStats": true,
+    "largePortrait": true,
+    "oldEmbeddedPortraitProhibited": true
+  },
+  "stats": {
+    "rect": [
+      1144,
+      285,
+      408,
+      502
+    ],
+    "cells": {
+      "health": [
+        1144,
+        285,
+        134,
+        104
+      ],
+      "magicka": [
+        1281,
+        285,
+        134,
+        104
+      ],
+      "stamina": [
+        1418,
+        285,
+        134,
+        104
+      ],
+      "armor": [
+        1144,
+        398,
+        134,
+        104
+      ],
+      "damage": [
+        1281,
+        398,
+        134,
+        104
+      ],
+      "carry": [
+        1418,
+        398,
+        134,
+        104
+      ],
+      "fire": [
+        1144,
+        526,
+        200,
+        30
+      ],
+      "frost": [
+        1352,
+        526,
+        200,
+        30
+      ],
+      "shock": [
+        1144,
+        564,
+        200,
+        30
+      ],
+      "poison": [
+        1352,
+        564,
+        200,
+        30
+      ],
+      "regen_health": [
+        1144,
+        623,
+        408,
+        25
+      ],
+      "regen_magicka": [
+        1144,
+        660,
+        408,
+        25
+      ],
+      "regen_stamina": [
+        1144,
+        697,
+        408,
+        25
+      ],
+      "gold": [
+        1144,
+        752,
+        408,
+        29
+      ]
+    },
+    "fields": {
+      "healthLabel": [
+        1152,
+        326,
+        118,
+        20
+      ],
+      "healthValue": [
+        1152,
+        350,
+        118,
+        26
+      ],
+      "magickaLabel": [
+        1289,
+        326,
+        118,
+        20
+      ],
+      "magickaValue": [
+        1289,
+        350,
+        118,
+        26
+      ],
+      "staminaLabel": [
+        1426,
+        326,
+        118,
+        20
+      ],
+      "staminaValue": [
+        1426,
+        350,
+        118,
+        26
+      ],
+      "armorLabel": [
+        1152,
+        439,
+        118,
+        20
+      ],
+      "armorValue": [
+        1152,
+        463,
+        118,
+        26
+      ],
+      "damageLabel": [
+        1289,
+        439,
+        118,
+        20
+      ],
+      "damageValue": [
+        1289,
+        463,
+        118,
+        26
+      ],
+      "carryLabel": [
+        1426,
+        439,
+        118,
+        20
+      ],
+      "carryValue": [
+        1426,
+        463,
+        118,
+        26
+      ],
+      "fireLabel": [
+        1178,
+        530,
+        95,
+        22
+      ],
+      "fireValue": [
+        1279,
+        530,
+        58,
+        22
+      ],
+      "frostLabel": [
+        1386,
+        530,
+        95,
+        22
+      ],
+      "frostValue": [
+        1487,
+        530,
+        58,
+        22
+      ],
+      "shockLabel": [
+        1178,
+        568,
+        95,
+        22
+      ],
+      "shockValue": [
+        1279,
+        568,
+        58,
+        22
+      ],
+      "poisonLabel": [
+        1386,
+        568,
+        95,
+        22
+      ],
+      "poisonValue": [
+        1487,
+        568,
+        58,
+        22
+      ],
+      "regen_healthLabel": [
+        1152,
+        624,
+        290,
+        23
+      ],
+      "regen_healthValue": [
+        1450,
+        624,
+        94,
+        23
+      ],
+      "regen_magickaLabel": [
+        1152,
+        661,
+        290,
+        23
+      ],
+      "regen_magickaValue": [
+        1450,
+        661,
+        94,
+        23
+      ],
+      "regen_staminaLabel": [
+        1152,
+        698,
+        290,
+        23
+      ],
+      "regen_staminaValue": [
+        1450,
+        698,
+        94,
+        23
+      ],
+      "goldLabel": [
+        1152,
+        754,
+        290,
+        25
+      ],
+      "goldValue": [
+        1450,
+        754,
+        94,
+        25
+      ]
+    },
+    "icons": {
+      "health": [
+        1199,
+        295,
+        23,
+        23
+      ],
+      "magicka": [
+        1336,
+        295,
+        23,
+        23
+      ],
+      "stamina": [
+        1473,
+        295,
+        23,
+        23
+      ],
+      "armor": [
+        1199,
+        408,
+        23,
+        23
+      ],
+      "damage": [
+        1336,
+        408,
+        23,
+        23
+      ],
+      "carry": [
+        1473,
+        408,
+        23,
+        23
+      ],
+      "fire": [
+        1149,
+        529,
+        24,
+        24
+      ],
+      "frost": [
+        1357,
+        529,
+        24,
+        24
+      ],
+      "shock": [
+        1149,
+        567,
+        24,
+        24
+      ],
+      "poison": [
+        1357,
+        567,
+        24,
+        24
+      ]
+    },
+    "sceneCells": {
+      "health": [
+        720,
+        223,
+        97,
+        88
+      ],
+      "magicka": [
+        818,
+        223,
+        97,
+        88
+      ],
+      "stamina": [
+        916,
+        223,
+        97,
+        88
+      ],
+      "armor": [
+        720,
+        318,
+        97,
+        88
+      ],
+      "damage": [
+        818,
+        318,
+        97,
+        88
+      ],
+      "carry": [
+        916,
+        318,
+        97,
+        88
+      ],
+      "fire": [
+        720,
+        433,
+        144,
+        35
+      ],
+      "frost": [
+        866,
+        433,
+        147,
+        35
+      ],
+      "shock": [
+        720,
+        469,
+        144,
+        35
+      ],
+      "poison": [
+        866,
+        469,
+        147,
+        35
+      ],
+      "regen_health": [
+        720,
+        510,
+        293,
+        25
+      ],
+      "regen_magicka": [
+        720,
+        535,
+        293,
+        25
+      ],
+      "regen_stamina": [
+        720,
+        560,
+        293,
+        25
+      ],
+      "gold": [
+        720,
+        592,
+        293,
+        38
+      ]
+    },
+    "sceneFields": {
+      "healthLabel": [
+        725,
+        267,
+        87,
+        17
+      ],
+      "healthValue": [
+        724,
+        286,
+        89,
+        22
+      ],
+      "magickaLabel": [
+        823,
+        267,
+        87,
+        17
+      ],
+      "magickaValue": [
+        822,
+        286,
+        89,
+        22
+      ],
+      "staminaLabel": [
+        921,
+        267,
+        87,
+        17
+      ],
+      "staminaValue": [
+        920,
+        286,
+        89,
+        22
+      ],
+      "armorLabel": [
+        725,
+        362,
+        87,
+        17
+      ],
+      "armorValue": [
+        724,
+        381,
+        89,
+        22
+      ],
+      "damageLabel": [
+        823,
+        362,
+        87,
+        17
+      ],
+      "damageValue": [
+        822,
+        381,
+        89,
+        22
+      ],
+      "carryLabel": [
+        921,
+        362,
+        87,
+        17
+      ],
+      "carryValue": [
+        920,
+        381,
+        89,
+        22
+      ],
+      "fireLabel": [
+        756,
+        440,
+        51,
+        20
+      ],
+      "fireValue": [
+        808,
+        440,
+        51,
+        20
+      ],
+      "frostLabel": [
+        902,
+        440,
+        51,
+        20
+      ],
+      "frostValue": [
+        954,
+        440,
+        54,
+        20
+      ],
+      "shockLabel": [
+        756,
+        476,
+        51,
+        20
+      ],
+      "shockValue": [
+        808,
+        476,
+        51,
+        20
+      ],
+      "poisonLabel": [
+        902,
+        476,
+        51,
+        20
+      ],
+      "poisonValue": [
+        954,
+        476,
+        54,
+        20
+      ],
+      "regen_healthLabel": [
+        733,
+        512,
+        202,
+        21
+      ],
+      "regen_healthValue": [
+        947,
+        512,
+        60,
+        21
+      ],
+      "regen_magickaLabel": [
+        733,
+        537,
+        202,
+        21
+      ],
+      "regen_magickaValue": [
+        947,
+        537,
+        60,
+        21
+      ],
+      "regen_staminaLabel": [
+        733,
+        562,
+        202,
+        21
+      ],
+      "regen_staminaValue": [
+        947,
+        562,
+        60,
+        21
+      ],
+      "goldLabel": [
+        733,
+        595,
+        160,
+        26
+      ],
+      "goldValue": [
+        923,
+        595,
+        84,
+        26
+      ]
+    },
+    "sceneIcons": {
+      "health": [
+        756,
+        241,
+        25,
+        24
+      ],
+      "magicka": [
+        854,
+        241,
+        25,
+        24
+      ],
+      "stamina": [
+        952,
+        241,
+        25,
+        24
+      ],
+      "armor": [
+        756,
+        336,
+        25,
+        24
+      ],
+      "damage": [
+        854,
+        336,
+        25,
+        24
+      ],
+      "carry": [
+        952,
+        336,
+        25,
+        24
+      ],
+      "fire": [
+        727,
+        438,
+        25,
+        25
+      ],
+      "frost": [
+        873,
+        438,
+        25,
+        25
+      ],
+      "shock": [
+        727,
+        474,
+        25,
+        25
+      ],
+      "poison": [
+        873,
+        474,
+        25,
+        25
+      ]
+    },
+    "resistanceHeading": [
+      1144,
+      506,
+      408,
+      20
+    ],
+    "identityInsideHousing": false,
+    "resistanceLayout": "two compact paired rows with inline label/value",
+    "regenIconsVisible": false,
+    "goldIconVisible": false,
+    "fieldGeometrySource": "Compact reference-style card/row layout with explicit stable label/value sizes.",
+    "compactCards": true,
+    "chromeComponents": [
+      "CardHealth",
+      "CardMagicka",
+      "CardStamina",
+      "CardArmor",
+      "CardDamage",
+      "CardCarry",
+      "CardFire",
+      "CardFrost",
+      "CardShock",
+      "CardPoison"
+    ],
+    "dividers": [
+      [
+        1144,
+        608,
+        408,
+        6
+      ],
+      [
+        1152,
+        653,
+        392,
+        2
+      ],
+      [
+        1152,
+        690,
+        392,
+        2
+      ],
+      [
+        1144,
+        734,
+        408,
+        6
+      ]
+    ]
+  },
+  "nav": {
+    "rect": [
+      536,
+      5,
+      610,
+      74
+    ],
+    "tabs": [
+      {
+        "id": "inventory",
+        "sceneRect": [
+          115,
+          38,
+          51,
+          56
+        ],
+        "rect": [
+          599,
+          14,
+          72,
+          56
+        ],
+        "iconRect": [
+          614,
+          24,
+          42,
+          34
+        ],
+        "sourceIndex": 0
+      },
+      {
+        "id": "magic",
+        "sceneRect": [
+          169,
+          52,
+          44,
+          42
+        ],
+        "rect": [
+          680,
+          14,
+          72,
+          56
+        ],
+        "iconRect": [
+          695,
+          24,
+          42,
+          34
+        ],
+        "sourceIndex": 1
+      },
+      {
+        "id": "perks",
+        "sceneRect": [
+          216,
+          53,
+          44,
+          41
+        ],
+        "rect": [
+          761,
+          14,
+          72,
+          56
+        ],
+        "iconRect": [
+          776,
+          24,
+          42,
+          34
+        ],
+        "sourceIndex": 2
+      },
+      {
+        "id": "map",
+        "sceneRect": [
+          262,
+          53,
+          46,
+          41
+        ],
+        "rect": [
+          842,
+          14,
+          72,
+          56
+        ],
+        "iconRect": [
+          857,
+          24,
+          42,
+          34
+        ],
+        "sourceIndex": 3
+      },
+      {
+        "id": "journal",
+        "sceneRect": [
+          310,
+          53,
+          45,
+          41
+        ],
+        "rect": [
+          923,
+          14,
+          72,
+          56
+        ],
+        "iconRect": [
+          938,
+          24,
+          42,
+          34
+        ],
+        "sourceIndex": 4,
+        "label": "Quests"
+      },
+      {
+        "id": "system",
+        "sceneRect": [
+          410,
+          52,
+          49,
+          42
+        ],
+        "rect": [
+          1004,
+          14,
+          72,
+          56
+        ],
+        "iconRect": [
+          1019,
+          24,
+          42,
+          34
+        ],
+        "sourceIndex": 6
+      }
+    ],
+    "previous": [
+      538,
+      25,
+      42,
+      31
+    ],
+    "next": [
+      1099,
+      25,
+      42,
+      31
+    ],
+    "iconsOnly": true,
+    "activeTabInReference": "inventory",
+    "activeTopLiftScene": 14,
+    "attachedToOuterFrame": true,
+    "selectedLift": 7,
+    "topLevelGeneralStats": false
+  },
+  "storage": {
+    "access": [
+      34,
+      133,
+      96,
+      183
+    ],
+    "frame": [
+      134,
+      191,
+      412,
+      310
+    ],
+    "tabs": [
+      [
+        149,
+        203,
+        188,
+        34
+      ],
+      [
+        341,
+        203,
+        188,
+        34
+      ]
+    ],
+    "grid": [
+      154,
+      253,
+      372,
+      186
+    ],
+    "cell": 62,
+    "columns": 6,
+    "visibleRows": 3,
+    "scene": {
+      "access": [
+        28,
+        165,
+        40,
+        47
+      ],
+      "frame": [
+        98,
+        212,
+        271,
+        182
+      ],
+      "tabs": [
+        [
+          104,
+          218,
+          126,
+          28
+        ],
+        [
+          235,
+          218,
+          128,
+          28
+        ]
+      ],
+      "grid": [
+        112,
+        253,
+        240,
+        120
+      ]
+    },
+    "closedInReference": true,
+    "popoverGeometryIsImplementationChoice": true,
+    "overlays": "left inventory grid",
+    "labels": [
+      "QUEST ITEMS",
+      "KEYS"
+    ],
+    "accessAsset": "r82/quest-book.png",
+    "accessArtworkNote": "Existing clean-alpha silver field book; the reference orange book has not been recovered as a standalone sprite.",
+    "pagination": "None. Fixed cells; no pages, no scrolling, no content-driven scaling."
+  },
+  "tooltip": {
+    "exampleRect": [
+      665,
+      222,
+      356,
+      535
+    ],
+    "bounds": [
+      654,
+      220,
+      378,
+      615
+    ],
+    "owner": "center character bay",
+    "inventoryGridOverlap": false,
+    "exampleContentIsNotRuntimeData": true
+  },
+  "observed": [
+    "Grid left; party above clear live actor; all stats right.",
+    "One hanging book for Quest Items and Keys.",
+    "Five centered footer actions.",
+    "Shared weathered silver top/sides; entire bottom including metal dissolves into torn ink."
+  ],
+  "implementationChoices": [
+    "Native ownership and record callbacks remain authoritative.",
+    "Restore R81 inventory geometry with the approved R82 artwork; 153 square cells remain fixed.",
+    "Uniform whole-asset placement; 2K evidence exports. Native gameplay ownership remains authoritative."
+  ],
+  "footer": {
+    "rect": [
+      505,
+      875,
+      662,
+      35
+    ],
+    "sceneRect": [
+      84,
+      648.5,
+      930,
+      9
+    ],
+    "optional": false,
+    "purpose": "Five centered context-aware action prompts; no close, rotation or navigation clutter.",
+    "visible": true,
+    "housingEllipses": [
+      {
+        "cx": 836,
+        "cy": 893,
+        "rx": 375,
+        "ry": 32,
+        "alpha": 0.55
+      },
+      {
+        "cx": 836,
+        "cy": 892,
+        "rx": 310,
+        "ry": 24,
+        "alpha": 0.45
+      },
+      {
+        "cx": 836,
+        "cy": 892,
+        "rx": 220,
+        "ry": 18,
+        "alpha": 0.35
+      }
+    ]
+  }
+}

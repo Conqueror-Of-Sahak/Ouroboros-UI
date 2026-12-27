@@ -1,0 +1,550 @@
+{
+  "ouroboros_skill_glyphs_norse.png": [
+    768,
+    512
+  ],
+  "ouroboros_skill_glyphs_v031.png": [
+    1536,
+    1024
+  ],
+  "ouroboros_title_medallion_v030.png": [
+    768,
+    768
+  ],
+  "ouroboros_tab_rim.png": [
+    440,
+    64
+  ],
+  "ouroboros_stats_equipment_joint.png": [
+    326,
+    36
+  ],
+  "ouroboros_lore_frame_v024.png": [
+    724,
+    543
+  ],
+  "ouroboros_equipment_knot_dial.png": [
+    512,
+    512
+  ],
+  "ouroboros_raster_slot_source.png": [
+    96,
+    96
+  ],
+  "ouroboros_empty_belt.png": [
+    264,
+    119
+  ],
+  "ouroboros_raster_equipment_source.png": [
+    2047,
+    482
+  ],
+  "ouroboros_tab_face_v023.png": [
+    1111,
+    1416
+  ],
+  "ouroboros_constellation_iron_v033.png": [
+    1111,
+    1416
+  ],
+  "ouroboros_empty_shield.png": [
+    183,
+    264
+  ],
+  "ouroboros_levelup_plus_v027.png": [
+    256,
+    256
+  ],
+  "ouroboros_equipment_rune_brown.png": [
+    1111,
+    1416
+  ],
+  "ouroboros_empty_circlet.png": [
+    264,
+    121
+  ],
+  "ouroboros_pearl_blue_fill.png": [
+    348,
+    19
+  ],
+  "ouroboros_empty_weapon.png": [
+    120,
+    264
+  ],
+  "ouroboros_panel_joint_bracket.png": [
+    128,
+    320
+  ],
+  "ouroboros_empty_accessory.png": [
+    237,
+    207
+  ],
+  "ouroboros_empty_head.png": [
+    264,
+    173
+  ],
+  "ouroboros_sort_button_v025.png": [
+    256,
+    256
+  ],
+  "ouroboros_vine_rail.png": [
+    814,
+    52
+  ],
+  "ouroboros_sort_restore_v024.png": [
+    128,
+    128
+  ],
+  "ouroboros_empty_boots.png": [
+    238,
+    264
+  ],
+  "ouroboros_xp_frame_source.png": [
+    2008,
+    124
+  ],
+  "ouroboros_frame_small_ice.png": [
+    300,
+    660
+  ],
+  "ouroboros_grid_metal_strip.png": [
+    320,
+    5
+  ],
+  "ouroboros_socket_vignette.png": [
+    128,
+    128
+  ],
+  "ouroboros_empty_amulet.png": [
+    205,
+    264
+  ],
+  "ouroboros_perk_magic_v031.png": [
+    1254,
+    1254
+  ],
+  "ouroboros_frame_main_ice.png": [
+    1200,
+    460
+  ],
+  "ouroboros_journal_centered.png": [
+    2408,
+    1272
+  ],
+  "ouroboros_perk_nodes_norse.png": [
+    512,
+    512
+  ],
+  "ouroboros_gauge_fill.png": [
+    385,
+    42
+  ],
+  "ouroboros_enchantment_runes.png": [
+    384,
+    256
+  ],
+  "ouroboros_progress_frame_v033.png": [
+    2172,
+    724
+  ],
+  "ouroboros_worn_metal_strip.png": [
+    320,
+    20
+  ],
+  "ouroboros_panel_grit.png": [
+    1111,
+    1416
+  ],
+  "ouroboros_potion_consume_spark.png": [
+    29,
+    28
+  ],
+  "ouroboros_raster_main_source.png": [
+    1420,
+    921
+  ],
+  "ouroboros_empty_gaunt.png": [
+    257,
+    263
+  ],
+  "ouroboros_empty_body.png": [
+    245,
+    264
+  ],
+  "ouroboros_grape_leaf_clasp.png": [
+    1990,
+    400
+  ],
+  "ouroboros_tab_mount_v025.png": [
+    510,
+    102
+  ],
+  "ouroboros_raster_bar_source.png": [
+    2008,
+    124
+  ],
+  "ouroboros_menu_carved_v030.png": [
+    1111,
+    1416
+  ],
+  "ouroboros_folio_leather_v033.png": [
+    1111,
+    1416
+  ],
+  "ouroboros_compass_dial_frame.png": [
+    300,
+    294
+  ],
+  "ouroboros_perk_magic_norse.png": [
+    512,
+    512
+  ],
+  "ouroboros_tab_plate_v024.png": [
+    800,
+    200
+  ],
+  "ouroboros_gold_coins_v024.png": [
+    144,
+    112
+  ],
+  "ouroboros_tab_bolt_v024.png": [
+    128,
+    128
+  ],
+  "ouroboros_empty_ring.png": [
+    203,
+    159
+  ],
+  "ouroboros_enchantment_runes_v024.png": [
+    384,
+    256
+  ],
+  "ouroboros_carved_brown.png": [
+    1111,
+    1416
+  ],
+  "ouroboros_empty_ammo.png": [
+    107,
+    264
+  ],
+  "ouroboros_nordic_brown_translucent.png": [
+    1111,
+    1416
+  ],
+  "ouroboros_worn_metal_face.png": [
+    799,
+    40
+  ],
+  "ouroboros_raster_portrait_source.png": [
+    937,
+    1283
+  ],
+  "ouroboros_grape_leaf_centre.png": [
+    745,
+    400
+  ],
+  "ouroboros_housing_arch.png": [
+    422,
+    635
+  ],
+  "ouroboros_housing_frame.png": [
+    646,
+    623
+  ],
+  "ouroboros_housing_cap_top_v035.png": [
+    126,
+    152
+  ],
+  "ouroboros_housing_cap_bottom_v035.png": [
+    126,
+    120
+  ],
+  "ouroboros_housing_side_v035.png": [
+    126,
+    351
+  ],
+  "ouroboros_housing_rail_v035.png": [
+    814,
+    52
+  ],
+  "ouroboros_housing_surface_v035.png": [
+    1111,
+    1416
+  ],
+  "ouroboros_housing_finial_v035.png": [
+    43,
+    53
+  ],
+  "ouroboros_lock_x_v035.png": [
+    192,
+    192
+  ],
+  "ouroboros_quest_metal_v035.png": [
+    799,
+    40
+  ],
+  "ouroboros_label_spells_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_load_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_continue_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_continue_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_continue_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_system_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_quit_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_backpack_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_general_stats_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_backpack_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_journal_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_general_stats_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_general_stats_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_new_game_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_system_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_system_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_skills_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_skills_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_backpack_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_journal_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_new_game_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_load_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_spells_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_load_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_effects_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_quit_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_effects_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_new_game_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_skills_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_spells_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_quit_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_effects_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_journal_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_main_button_continue_pc.png": [
+    800,
+    200
+  ],
+  "ouroboros_main_button_new_game_pc.png": [
+    800,
+    200
+  ],
+  "ouroboros_main_button_load_pc.png": [
+    800,
+    200
+  ],
+  "ouroboros_main_button_quit_pc.png": [
+    800,
+    200
+  ],
+  "ouroboros_scroll_thumb_v036.png": [
+    96,
+    232
+  ],
+  "ouroboros_scroll_track_v036.png": [
+    48,
+    512
+  ],
+  "ouroboros_label_map_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_skill_tree_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_map_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_map_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_skill_tree_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_skill_tree_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_pose_male_v037.png": [
+    1254,
+    1254
+  ],
+  "ouroboros_pose_female_v037.png": [
+    1254,
+    1254
+  ],
+  "ouroboros_label_magic_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_inventory_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_inventory_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_magic_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_inventory_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_magic_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_powers_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_powers_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_shouts_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_powers_hover_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_shouts_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_label_shouts_glow_v035.png": [
+    800,
+    200
+  ],
+  "ouroboros_housing_top_joined_r22.png": [
+    176,
+    152
+  ],
+  "ouroboros_housing_bottom_joined_r22.png": [
+    176,
+    120
+  ],
+  "ouroboros_housing_footer_return_r22.png": [
+    176,
+    120
+  ],
+  "ouroboros_housing_infill_r23.png": [
+    292,
+    180
+  ],
+  "ouroboros_hooked_frame_r25.png": [
+    1105,
+    1424
+  ],
+  "ouroboros_control_ends_r27.png": [
+    2048,
+    688
+  ],
+  "r77/frame-inner.png": [
+    3840,
+    2160
+  ]
+}

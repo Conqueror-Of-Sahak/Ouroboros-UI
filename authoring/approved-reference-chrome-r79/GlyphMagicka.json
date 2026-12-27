@@ -1,0 +1,43 @@
+{
+  "name": "GlyphMagicka",
+  "bounds": [
+    1252,
+    348,
+    43,
+    40
+  ],
+  "keep": [
+    [
+      [
+        1252,
+        348
+      ],
+      [
+        1295,
+        348
+      ],
+      [
+        1295,
+        388
+      ],
+      [
+        1252,
+        388
+      ]
+    ]
+  ],
+  "holes": [],
+  "target": [
+    1314.0,
+    282.7325581395349,
+    21.0,
+    19.53488372093023
+  ],
+  "notes": "Original monochrome magicka symbol. Separate draw owner; no baked caption/value included. Resistance medallion rim remains in Stats component.",
+  "sourceImage": "authoring/reference-approved/20_inventory_tooltip.png",
+  "sourceSize": [
+    1585,
+    992
+  ],
+  "sourcePixelsChanged": false
+}

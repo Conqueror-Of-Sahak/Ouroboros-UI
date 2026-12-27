@@ -1,0 +1,407 @@
+{
+  "revision": 79,
+  "sourcePixelsUnmodified": false,
+  "tileOrder": [
+    "top",
+    "bottom",
+    "left",
+    "right",
+    "topLeft",
+    "topRight",
+    "bottomLeft",
+    "bottomRight"
+  ],
+  "styles": {
+    "Plain": {
+      "runtimeFile": "r77/frame-inner.png",
+      "physicalSize": [
+        2560,
+        1440
+      ],
+      "sha256": "64be7d8e3a1f49c6d5e15caa7b684e7ae767e86ade390900ae58ff8c3fdf64f4",
+      "sourceRectangles": [
+        [
+          360,
+          154,
+          3120,
+          300
+        ],
+        [
+          360,
+          1699,
+          3120,
+          300
+        ],
+        [
+          60,
+          454,
+          300,
+          1245
+        ],
+        [
+          3480,
+          454,
+          300,
+          1245
+        ],
+        [
+          60,
+          154,
+          300,
+          300
+        ],
+        [
+          3480,
+          154,
+          300,
+          300
+        ],
+        [
+          60,
+          1699,
+          300,
+          300
+        ],
+        [
+          3480,
+          1699,
+          300,
+          300
+        ]
+      ],
+      "cornerUnits": 8,
+      "scaleformLogicalExportSizes": [
+        [
+          1404,
+          100
+        ],
+        [
+          1404,
+          100
+        ],
+        [
+          100,
+          646
+        ],
+        [
+          100,
+          646
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          100
+        ]
+      ],
+      "logicalSourceSize": [
+        3840,
+        2160
+      ]
+    },
+    "Outer": {
+      "runtimeFile": "r79/approved-outer-frame.png",
+      "physicalSize": [
+        2048,
+        1152
+      ],
+      "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+      "sourceRectangles": [
+        [
+          192,
+          79,
+          1664,
+          163
+        ],
+        [
+          192,
+          906,
+          1664,
+          163
+        ],
+        [
+          30,
+          242,
+          162,
+          664
+        ],
+        [
+          1856,
+          242,
+          161,
+          664
+        ],
+        [
+          30,
+          79,
+          162,
+          163
+        ],
+        [
+          1856,
+          79,
+          161,
+          163
+        ],
+        [
+          30,
+          906,
+          162,
+          163
+        ],
+        [
+          1856,
+          906,
+          161,
+          163
+        ]
+      ],
+      "cornerUnits": 32,
+      "scaleformLogicalExportSizes": [
+        [
+          1392,
+          116
+        ],
+        [
+          1392,
+          116
+        ],
+        [
+          116,
+          659
+        ],
+        [
+          116,
+          659
+        ],
+        [
+          116,
+          116
+        ],
+        [
+          116,
+          116
+        ],
+        [
+          116,
+          116
+        ],
+        [
+          116,
+          116
+        ]
+      ],
+      "logicalSourceSize": [
+        2048,
+        1152
+      ]
+    },
+    "Message": {
+      "runtimeFile": "r77/frame-message.png",
+      "physicalSize": [
+        1671,
+        941
+      ],
+      "sha256": "d56abbe7f5ccfc62f02727ca83329af8587cd023efdc8c1ace239cdb982bad01",
+      "sourceRectangles": [
+        [
+          213,
+          9,
+          1245,
+          200
+        ],
+        [
+          213,
+          731,
+          1245,
+          200
+        ],
+        [
+          13,
+          209,
+          200,
+          522
+        ],
+        [
+          1458,
+          209,
+          200,
+          522
+        ],
+        [
+          13,
+          9,
+          200,
+          200
+        ],
+        [
+          1458,
+          9,
+          200,
+          200
+        ],
+        [
+          13,
+          731,
+          200,
+          200
+        ],
+        [
+          1458,
+          731,
+          200,
+          200
+        ]
+      ],
+      "cornerUnits": 64,
+      "scaleformLogicalExportSizes": [
+        [
+          1132,
+          250
+        ],
+        [
+          1132,
+          250
+        ],
+        [
+          250,
+          425
+        ],
+        [
+          250,
+          425
+        ],
+        [
+          260,
+          250
+        ],
+        [
+          260,
+          250
+        ],
+        [
+          260,
+          250
+        ],
+        [
+          260,
+          250
+        ]
+      ]
+    },
+    "Dialogue": {
+      "runtimeFile": "r77/frame-inner.png",
+      "physicalSize": [
+        2560,
+        1440
+      ],
+      "sha256": "64be7d8e3a1f49c6d5e15caa7b684e7ae767e86ade390900ae58ff8c3fdf64f4",
+      "sourceRectangles": [
+        [
+          360,
+          154,
+          3120,
+          300
+        ],
+        [
+          360,
+          1699,
+          3120,
+          300
+        ],
+        [
+          60,
+          454,
+          300,
+          1245
+        ],
+        [
+          3480,
+          454,
+          300,
+          1245
+        ],
+        [
+          60,
+          154,
+          300,
+          300
+        ],
+        [
+          3480,
+          154,
+          300,
+          300
+        ],
+        [
+          60,
+          1699,
+          300,
+          300
+        ],
+        [
+          3480,
+          1699,
+          300,
+          300
+        ]
+      ],
+      "cornerUnits": 36,
+      "scaleformLogicalExportSizes": [
+        [
+          1404,
+          100
+        ],
+        [
+          1404,
+          100
+        ],
+        [
+          100,
+          646
+        ],
+        [
+          100,
+          646
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          100,
+          100
+        ]
+      ],
+      "logicalSourceSize": [
+        3840,
+        2160
+      ]
+    }
+  },
+  "notes": [
+    "Physical source rectangles and logical symbol export dimensions are deliberately separate.",
+    "The four triquetra motifs on the message frame are retained.",
+    "Plain source rectangles retain their logical reference coordinates. All physical textures are at most 2560 pixels; no 4K upload exemption remains."
+  ],
+  "materialRepainted": false,
+  "resampling": "Single Lanczos downsample from approved 3840x2160 to 2560x1440"
+}

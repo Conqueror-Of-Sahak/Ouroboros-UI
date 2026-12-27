@@ -1,0 +1,19 @@
+{
+  "revision": "R24",
+  "tool": "built-in imagegen",
+  "design": "rolling acanthus side rails; thin weathered Dragon-script top/bottom; fully curved inner corners",
+  "source_files": {
+    "Ultra_Silver": [
+      "exec-08e50136-4284-4fde-ba21-8e1db0ee5916.png",
+      "exec-2e3e7d4d-abe7-46f9-809e-9d8b65c95438.png"
+    ],
+    "Silver": [
+      "exec-aa196313-5ae4-433c-a3d4-b8d9e3079f30.png",
+      "exec-688260bd-041f-44fa-ad09-eb663febb8d1.png"
+    ],
+    "Crimson": [
+      "exec-a57af23d-1d19-47b7-9ade-cfe3b077568b.png",
+      "exec-0b104556-1a26-40a7-933c-6b7bc3b2f313.png"
+    ]
+  }
+}

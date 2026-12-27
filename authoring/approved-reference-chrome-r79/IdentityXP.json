@@ -1,0 +1,104 @@
+{
+  "name": "IdentityXP",
+  "bounds": [
+    1202,
+    278,
+    264,
+    24
+  ],
+  "keep": [
+    [
+      [
+        1212,
+        278
+      ],
+      [
+        1455,
+        278
+      ],
+      [
+        1466,
+        289
+      ],
+      [
+        1455,
+        302
+      ],
+      [
+        1213,
+        302
+      ],
+      [
+        1202,
+        290
+      ]
+    ]
+  ],
+  "holes": [
+    [
+      [
+        1215,
+        284
+      ],
+      [
+        1452,
+        284
+      ],
+      [
+        1459,
+        290
+      ],
+      [
+        1452,
+        296
+      ],
+      [
+        1215,
+        296
+      ],
+      [
+        1209,
+        290
+      ]
+    ]
+  ],
+  "target": [
+    1187.53826929,
+    238.85531061,
+    374.46173071,
+    21.43698249
+  ],
+  "notes": "Original pointed XP rail. All baked bright diamonds and fill pixels excluded; native/live fill remains separate.",
+  "sourceImage": "authoring/reference-approved/20_inventory_tooltip.png",
+  "sourceSize": [
+    1585,
+    992
+  ],
+  "sourcePixelsChanged": false,
+  "liveInteriorSource": [
+    [
+      1215,
+      284
+    ],
+    [
+      1452,
+      284
+    ],
+    [
+      1459,
+      290
+    ],
+    [
+      1452,
+      296
+    ],
+    [
+      1215,
+      296
+    ],
+    [
+      1209,
+      290
+    ]
+  ]
+}

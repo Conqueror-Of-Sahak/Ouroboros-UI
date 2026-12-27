@@ -1,0 +1,30 @@
+{
+  "revision": 84,
+  "status": "user-requested tonal edit of the user-supplied thin frame; awaiting visual review",
+  "instruction": "Use the frame I am giving you but make the black parts 30% blacker.",
+  "source": "authoring/frame-thickness-review-r83/frame-thickness-candidate-2k.png",
+  "sourceSha256": "8e37b868198d8198f137389a7005ace9f6af42b474b7cfbfb65d9902ab56af1e",
+  "output": "authoring/frame-darkened-r84/frame-darkened-2k.png",
+  "sha256": "541562e02089bffd95a3d035991755489b4a0a125c0269733f4b3b3093f6d314",
+  "size": [
+    2048,
+    1152
+  ],
+  "method": "RGB x0.70 where luminance<=40, smoothstep fade to x1.00 at luminance>=90; alpha unchanged",
+  "alphaChanged": false,
+  "opaquePixels": 224909,
+  "fullyDarkenedPixels": 60048,
+  "meanLuminanceOfBlackPartsBefore": 25.48,
+  "meanLuminanceOfBlackPartsAfter": 17.84,
+  "installed": [
+    "authoring/original-assets-r82/menu-frame.png",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r82/menu-frame.png",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r82/menu-frame.png"
+  ],
+  "hashOwnersUpdated": [
+    "PC-Preview/original-assets-r81.js",
+    "authoring/original-assets-r82.json",
+    "authoring/original-assets-r81.json"
+  ],
+  "notUpdated": "texture-exports-r82.json, generation-provenance-r82.json, R83 review-contract and docs/qa-r82-render still describe the undarkened R83 export; SWF image libraries are not rebuilt"
+}

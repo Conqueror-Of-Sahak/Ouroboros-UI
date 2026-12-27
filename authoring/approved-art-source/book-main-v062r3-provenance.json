@@ -1,0 +1,16 @@
+{
+  "mode": "built-in image_gen",
+  "prompt": "Replace the former background with the supplied black leather book-cover material and thin embossed borders at all four screen edges. Preserve the Skyrim dragon emblem at its existing upper-left position. Landscape 16:9, no text, no new UI. Request true 3840x2160 output.",
+  "returned_pixels": [
+    1672,
+    941
+  ],
+  "export_pixels": [
+    2560,
+    1440
+  ],
+  "export_method": "2560 × 1440 proportional Lanczos export of the earlier approved book artwork.",
+  "source": "ouroboros_book_main_v062r3.png",
+  "export": "ouroboros_book_main_2k_v062r3.png",
+  "sha256": "b504d1b675519c2326c6dd289f1da9134f0060132c52530cad057a3adb8fafb2"
+}

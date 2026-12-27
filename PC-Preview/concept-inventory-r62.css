@@ -1,0 +1,521 @@
+/* Exact measured Inventory chrome. All content owners remain live. */
+html[data-concept-inventory-r62] #screen #menuWindow48 {
+ left:0!important;top:0!important;width:1280px!important;height:720px!important;
+ transform:none!important;transform-origin:0 0!important;margin:0!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] {
+ /* Visible-bounds fit: one scale for artwork, text, cells and hit targets. */
+ left:var(--inventory-fit-left79,0.540903225806px)!important;top:var(--inventory-fit-top79,1.260387096774px)!important;width:1536px!important;height:864.459330144px!important;
+ transform:scale(var(--inventory-fit-scale79,0.832629032258))!important;transform-origin:0 0!important;
+ overflow:visible!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack {
+ inset:0!important;width:1536px!important;height:864.459330144px!important;background:none!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #menuFrame48,
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory :is(#forgedHousing,#inventoryShell34,#modernCharacterArchitecture,#characterPanel46,.bag-frame,#forgedCard,#forgedFilters,#forgedTools,#gridCap35,#itemInfo,.inventory-footer) {
+ display:none!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] :is(.modern-metal,.book-frame-canvas,.reference-frame37,.concept-frame43,.wire-rim44,.choice-metal,.frame34,.perimeter46,.fit52-layer,.ornate-border22,.hooked-frame-r25,.control47-frame,.selection48-border,.joined-frame22,.caustic-metal39,.component-book64,.book-material-canvas) {
+ display:none!important;visibility:hidden!important;opacity:0!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack .concept-inventory62-layer {
+ position:absolute!important;inset:0!important;width:1536px!important;height:864.459330144px!important;
+ pointer-events:none!important;overflow:visible!important;
+}
+#conceptInventoryUnderlay62 {z-index:0!important}
+#conceptInventoryBase82 {z-index:9!important}
+#conceptInventoryChrome62 {z-index:8!important}
+#conceptInventoryGridFrame62 {z-index:9!important}
+.concept63-stat-well{position:absolute!important;z-index:0!important;pointer-events:none!important;display:block}
+.concept64-stat-artwork{position:absolute!important;z-index:2!important;pointer-events:none!important;display:block;overflow:visible!important}
+.concept64-stat-edge{position:absolute!important;z-index:0!important;pointer-events:none!important;display:block;overflow:visible!important}
+.concept64-stat-material{position:absolute!important;z-index:0!important;pointer-events:none!important;display:block;overflow:hidden!important}
+.concept64-stat-material>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.concept63-stat-well[hidden],.concept63-party-name[hidden]{display:none!important}
+.concept63-party-name{position:absolute!important;z-index:12!important;pointer-events:none!important}
+.concept63-footer-ground{position:absolute!important;z-index:0!important;pointer-events:none!important}
+.concept63-footer-ground[hidden]{display:none!important}
+.concept63-cell-lock{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;display:block!important;overflow:hidden!important;pointer-events:none!important;z-index:1!important;opacity:1!important;filter:drop-shadow(0 1.5px 2px rgba(0,0,0,0.92))!important}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #boardInner>.locked-cell::before{display:none!important}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #referenceControls34[data-concept63-reference-footer]{display:block!important}
+html:not([data-concept-inventory-r62]) :is(#conceptInventoryUnderlay62,#conceptInventoryBase82,#conceptInventoryChrome62,#conceptInventoryGridFrame62,#conceptInventoryPage62,#conceptInventoryScroll62) {display:none!important}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #board {
+ padding:0!important;margin:0!important;background:#030406!important;
+ overflow:hidden!important;scrollbar-width:none!important;
+ overscroll-behavior:contain!important;scroll-behavior:auto!important;
+ box-shadow:inset 0 8px 16px rgba(0,0,0,0.96),inset 6px 0 14px rgba(0,0,0,0.88),inset 0 -1px 0 rgba(224,220,208,0.22),inset -1px 0 0 rgba(224,220,208,0.20)!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #board::-webkit-scrollbar {display:none!important}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #boardInner {
+ left:var(--grid-left82,0px)!important;top:var(--grid-top82,0px)!important;width:var(--grid-width82,297px)!important;min-height:0!important;
+ height:var(--grid-height82,561px)!important;zoom:var(--grid-zoom82,1)!important;transform:none!important;transform-origin:0 0!important;
+ background-color:transparent!important;border:0!important;padding:0!important;margin:0!important;
+ background-image:none!important;
+ background-size:33px 33px!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #boardInner::before,
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #boardInner::after {display:none!important}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #boardInner>.bag-item {
+ background:none!important;box-shadow:none!important;border:0!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #boardInner>.locked-cell {
+ position:absolute!important;box-sizing:border-box!important;padding:0!important;margin:0!important;border:0!important;background:none!important;box-shadow:none!important;
+}
+html[data-concept-inventory-r62] #backpack #boardInner>:is(.locked-cell,.grid-padding79)[hidden]{display:none!important}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #sideStorage65 {
+ overflow:visible!important;transform:none!important;background:none!important;
+}
+html[data-concept-inventory-r62] #backpack #sideStorage65[hidden]{display:block!important}
+html[data-concept-inventory-r62] #backpack #sideStorage65>.storage-ground79{z-index:0!important;pointer-events:none!important}
+html[data-concept-inventory-r62] #backpack #sideStorage65>:is(#specialTabs65,section){z-index:2!important}
+html[data-concept-inventory-r62] #backpack #sideStorage65>.nordic-frame71{z-index:3!important}
+html[data-concept-inventory-r62] #backpack #specialStorageAccess79{position:absolute!important;z-index:32!important;border:0!important;padding:0!important;background:none!important;box-shadow:none!important;outline:none!important;pointer-events:auto!important}
+html[data-concept-inventory-r62] #backpack #specialStorageAccess79>img{width:100%;height:100%;object-fit:contain;pointer-events:none}
+html[data-concept-inventory-r62] #backpack #specialStorageAccess79:is(:hover,:focus,:focus-visible,:active,[data-pad-focus]){outline:none!important;box-shadow:none!important;border:0!important;background:none!important}
+@keyframes bookWingOpenL86 {
+ 0% { transform: scaleX(0.16); opacity: 0.42; }
+ 100% { transform: scaleX(1); opacity: 1; }
+}
+@keyframes bookWingOpenR86 {
+ 0% { transform: scaleX(0.16); opacity: 0.42; }
+ 100% { transform: scaleX(1); opacity: 1; }
+}
+@keyframes bookWingCloseL86 {
+ 0% { transform: scaleX(1); opacity: 1; }
+ 100% { transform: scaleX(0.16); opacity: 0.35; }
+}
+@keyframes bookWingCloseR86 {
+ 0% { transform: scaleX(1); opacity: 1; }
+ 100% { transform: scaleX(0.16); opacity: 0.35; }
+}
+@keyframes reliquaryUnfold86 {
+ 0% { opacity: 0; transform: translateX(-10px) scaleX(0.96); }
+ 100% { opacity: 1; transform: translateX(0) scaleX(1); }
+}
+html[data-concept-inventory-r62] #specialStorageAccess79 .book-wing-left86,
+html[data-concept-inventory-r62] #specialStorageAccess79 .book-wing-right86 {
+ transform-origin: 60px 115px;
+ transform-box: view-box;
+}
+html[data-concept-inventory-r62] #specialStorageAccess79 svg.qb-open-anim86 .book-wing-left86 {
+ animation: bookWingOpenL86 280ms cubic-bezier(.22,.85,.32,1) forwards;
+}
+html[data-concept-inventory-r62] #specialStorageAccess79 svg.qb-open-anim86 .book-wing-right86 {
+ animation: bookWingOpenR86 280ms cubic-bezier(.22,.85,.32,1) forwards;
+}
+html[data-concept-inventory-r62] #specialStorageAccess79 svg.qb-close-anim86 .book-wing-left86 {
+ animation: bookWingCloseL86 440ms cubic-bezier(.42,0,.78,.42) forwards;
+}
+html[data-concept-inventory-r62] #specialStorageAccess79 svg.qb-close-anim86 .book-wing-right86 {
+ animation: bookWingCloseR86 440ms cubic-bezier(.42,0,.78,.42) forwards;
+}
+html[data-concept-inventory-r62] #sideStorage65.tray-open-anim86 {
+ transform-origin: left center;
+ animation: reliquaryUnfold86 240ms cubic-bezier(.22,.85,.32,1);
+}
+html[data-concept-inventory-r62] #backpack #specialStorageAccess79 svg[data-open-book86] .open-book-spread86 {
+ animation: openBookSpreadAnim86 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #sideStorage65 > section {
+ position:absolute!important;background:none!important;box-shadow:none!important;border:0!important;outline:0!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #sideStorage65 .side-viewport65 {
+ position:absolute!important;background:#030406!important;outline:0!important;overflow:hidden!important;
+ box-shadow:inset 0 7px 14px rgba(0,0,0,0.96),inset 5px 0 12px rgba(0,0,0,0.88),inset 0 -1px 0 rgba(224,220,208,0.22),inset -1px 0 0 rgba(224,220,208,0.20)!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #sideStorage65 > section + section::before,
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #sideStorage65 .side-cells65::before,
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #sideStorage65 .side-cells65::after {
+ display:none!important;content:none!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #sideStorage65 .side-cells65 {
+ left:var(--grid-left82,0px)!important;top:var(--grid-top82,0px)!important;width:var(--grid-width82,165px)!important;height:var(--grid-height82,66px)!important;zoom:var(--grid-zoom82,1)!important;transform:none!important;min-height:0!important;
+ background-color:transparent!important;
+ background-image:none!important;
+ outline:0!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #sideStorage65 .selection-outline{display:block!important;}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #specialTabs65 {
+ display:block!important;background:none!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #specialTabs65 button {
+ position:absolute!important;border:0!important;border-radius:0!important;background:none!important;
+ box-shadow:none!important;outline:none!important;padding:0!important;color:#e7e2d5!important;text-transform:uppercase;
+ font-family:var(--concept62-type)!important;letter-spacing:0!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #specialTabs65 button:is(:hover,:focus,:focus-visible,[data-pad-focus]) {
+ outline:none!important;box-shadow:none!important;border:0!important;background:none!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #characterIdentity {
+ position:absolute!important;overflow:visible!important;background:none!important;box-shadow:none!important;
+ border:0!important;padding:0!important;margin:0!important;isolation:isolate;
+ color:#e7e2d6!important;font-family:var(--concept62-type)!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #characterIdentity>.concept62-art {z-index:1}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #characterIdentity :is(h2,p,span,b) {
+ margin:0!important;padding:0!important;background:none!important;border:0!important;
+ box-shadow:none!important;text-shadow:0 1px 1px #000!important;color:#e7e2d6!important;
+ font-family:var(--concept62-type)!important;font-weight:normal!important;
+ white-space:nowrap!important;text-overflow:ellipsis!important;overflow:hidden!important;
+ letter-spacing:0!important;transform:none!important;z-index:3!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #characterIdentity :is(.identity-stat-group,#characterIdentityPools),
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #characterIdentity :is(.identity-stat-group,#characterIdentityPools)>div {
+ position:static!important;display:contents!important;background:none!important;border:0!important;
+ box-shadow:none!important;transform:none!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #characterIdentity :is(img[id^=characterIdentityIcon],img[id^=characterIdentityStatIcon],.modern-stat-icon) {display:none!important}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack .concept-stat62-icon {
+ position:absolute!important;z-index:2!important;pointer-events:none!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #characterIdentityPortraitFrame {
+ padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;z-index:3!important;border-radius:0!important;overflow:hidden!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #characterIdentityPortrait {
+ inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;
+ object-position:center!important;filter:brightness(1.24) contrast(1.05) saturate(1.08)!important;transform:none!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #characterIdentityXP {
+ padding:0!important;border:0!important;border-radius:1px!important;overflow:hidden!important;
+ box-shadow:inset 0 1px 2px rgba(0,0,0,0.95)!important;background:#05080a!important;z-index:1!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #characterIdentityXPFill {
+ display:block!important;height:100%!important;box-shadow:inset 0 1px rgba(235,250,255,0.85), 0 0 8px rgba(100,200,235,0.75)!important;
+ background:linear-gradient(180deg,#e4f9ff 0%,#68c6e8 35%,#1a6b8c 78%,#42a8cc 100%)!important;
+}
+html[data-weathered-finish="crimson"][data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #characterIdentityXPFill {
+ box-shadow:inset 0 1px rgba(255,190,198,0.55), 0 0 9px rgba(176,18,32,0.72)!important;
+ background:linear-gradient(180deg,#d86a74 0%,#a61522 36%,#54060d 78%,#8c121e 100%)!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack .side-stats {
+ overflow:visible!important;transform:none!important;transform-origin:0 0!important;background:none!important;
+ border:0!important;box-shadow:none!important;padding:0!important;z-index:12!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack .side-stats>.stats42 {display:none!important}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack .side-stats>.concept62-art {z-index:9!important}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack .side-stats .party43-tabs {
+ inset:0!important;width:100%!important;height:100%!important;transform:none!important;display:block!important;overflow:visible!important;z-index:2!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack .side-stats .party43-tab {
+ position:absolute!important;overflow:visible!important;background:none!important;border:0!important;
+ box-shadow:none!important;transform:none!important;border-radius:0!important;filter:none!important;
+ padding:0!important;margin:0!important;scale:1!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack .side-stats .party43-tab::before,
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack .side-stats .party43-tab::after {display:none!important}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack .side-stats .party43-tab .photo {
+ right:auto!important;bottom:auto!important;background-color:#c6c0b2!important;filter:none!important;
+ background-size:contain,100% 100%!important;background-repeat:no-repeat,no-repeat!important;background-position:center bottom,center!important;
+ overflow:hidden!important;border:0!important;transform:none!important;opacity:1!important;z-index:1!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack .side-stats .party43-tab[data-actor="player"] .photo {
+ background-size:auto 82%,100% 100%!important;background-position:center,center!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack .side-stats .party43-tab .name {
+ position:absolute!important;right:auto!important;bottom:auto!important;border:0!important;background:none!important;
+ color:#ebe4d6!important;font-family:var(--concept62-type)!important;font-weight:normal!important;
+ text-transform:uppercase!important;letter-spacing:0!important;text-shadow:0 1px 1px #000!important;
+ padding:0!important;margin:0!important;text-align:center!important;overflow:hidden!important;text-overflow:ellipsis!important;
+}
+html[data-concept-inventory-r62] #backpack .party43-tab>svg[data-silver79]{z-index:2!important;pointer-events:none!important}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack .side-stats .party-trigger34 {
+ position:absolute!important;right:auto!important;border:0!important;padding:0!important;margin:0!important;
+ background:none!important;box-shadow:none!important;font-family:var(--concept62-type)!important;color:#e9e5d9!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #equipment {
+ inset:0!important;width:1536px!important;height:864.459330144px!important;transform:none!important;pointer-events:none!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #equipment>.slot42[data-forged-slot] {
+ position:absolute!important;right:auto!important;bottom:auto!important;pointer-events:auto!important;
+ border:0!important;border-radius:14px!important;background:transparent!important;box-shadow:none!important;
+ transform:none!important;padding:0!important;overflow:visible!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #equipment>.slot42::before,
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #equipment .square42::before,
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #equipment .square42::after {display:none!important}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #equipment .square42 {
+ position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+ border:0!important;background:none!important;box-shadow:none!important;transform:none!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #equipment .equipment-symbol-r31 {
+ inset:12%!important;transform:none!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #equipment .equipment-symbol-r31 img,
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #equipment .square42 img {
+ object-fit:contain!important;object-position:center!important;width:100%!important;height:100%!important;transform:none!important;
+ filter:drop-shadow(0 3px 5px rgba(0,0,0,0.92))!important;
+ transition:transform 0.18s cubic-bezier(0.22,1,0.36,1),filter 0.18s ease!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #equipment .slot42:is(:hover,:focus-visible,[data-pad-focus]) :is(.equipment-symbol-r31,.square42) img {
+ transform:translateY(-1px) scale(1.04)!important;
+ filter:drop-shadow(0 5px 8px rgba(0,0,0,0.96)) brightness(1.06)!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #character45 {
+ position:absolute!important;transform:none!important;margin:0!important;z-index:11!important;background:transparent!important;overflow:visible!important;
+}
+/* The offline actor is one complete transparent sprite. The live-world opening
+   cannot inherit a rectangular menu/reference screenshot from an older layer. */
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #character45:not([data-undressed=true])::before {
+ content:""!important;display:block!important;position:absolute!important;inset:0!important;
+ background:transparent url("art-r60/warrior.png") center bottom/contain no-repeat!important;
+ mask-image:none!important;filter:none!important;
+ transform:translateX(var(--pan41,0px)) rotateY(var(--yaw46,0deg)) rotateX(var(--pitch46,0deg))!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #character45:not([data-undressed=true])[data-flat-pose=true]::before {transform:translateX(var(--pan41,0px))!important}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #referenceControls34 {
+ margin:0!important;padding:0!important;display:flex!important;justify-content:center!important;
+ align-items:center!important;gap:0!important;border:0!important;background:none!important;box-shadow:none!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #referenceControls34::before {display:none!important}
+html[data-concept-inventory-r62] #unifiedNav44[data-inventory-icons79] button:is(:hover,:focus-visible) .nav-tab79-inner{stroke:#d3d2c7!important;}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #referenceControls34>[data-action] {
+ height:27px!important;padding:0 8px!important;gap:5px!important;min-width:0!important;flex:0 1 auto!important;
+ border:0!important;background:none!important;box-shadow:none!important;transform:none!important;
+ font-family:var(--concept62-type)!important;color:#e8e1d3!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #referenceControls34>[data-action]>.key34+span {
+ font:normal 17.1px/25px var(--concept62-type)!important;letter-spacing:0!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #referenceControls34 .key34 {
+ flex:0 0 27px!important;width:27px!important;height:27px!important;opacity:.9!important;
+}
+html[data-concept-inventory-r62] #viewport>#unifiedNav44 {
+ border:0!important;background:none!important;box-shadow:none!important;overflow:visible!important;
+ transform-origin:0 0!important;pointer-events:none!important;
+}
+html[data-concept-inventory-r62] #viewport>#unifiedNav44::before,
+html[data-concept-inventory-r62] #viewport>#unifiedNav44::after {display:none!important}
+html[data-concept-inventory-r62] #viewport>#unifiedNav44 :is(.modern-metal,.book-frame-canvas,.component-book64,.book-material-canvas,.unified-tabs44,.native44-orbit,.nav-orbit44) {display:none!important;visibility:hidden!important;opacity:0!important}
+html[data-concept-inventory-r62] #viewport>#unifiedNav44 :is(.concept62-nav-backings,.concept62-system-nav-ground,svg.concept62-art) {display:none!important;}
+html[data-concept-inventory-r62] #viewport>#unifiedNav44 .menu-title45,
+html[data-concept-inventory-r62] #viewport>#unifiedNav44 .shoulder44 {
+ margin:0!important;padding:0!important;transform:none!important;text-shadow:0 1px 2px #000!important;
+ font-family:var(--concept62-type)!important;color:#e7dfce!important;letter-spacing:1px!important;
+ border:0!important;background:none!important;box-shadow:none!important;
+}
+html[data-concept-inventory-r62] #viewport>#unifiedNav44 .shoulder44 {pointer-events:auto!important}
+html[data-concept-inventory-r62] #viewport>#unifiedNav44 .shoulder44 kbd {
+ position:absolute!important;margin:0!important;padding:0!important;border:0!important;transform:none!important;
+ border-radius:0!important;background:none!important;box-shadow:none!important;color:#e7dfce!important;
+ font-family:var(--concept62-type)!important;letter-spacing:0!important;
+}
+html[data-concept-inventory-r62] #unifiedNav44[data-inventory-icons79] .unified-tabs44{display:block!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important;transform:none!important}
+html[data-concept-inventory-r62] #unifiedNav44[data-inventory-icons79] .unified-tabs44 button::before,
+html[data-concept-inventory-r62] #unifiedNav44[data-inventory-icons79] .unified-tabs44 button::after{display:none!important}
+html[data-concept-inventory-r62] #unifiedNav44[data-inventory-icons79] .unified-tabs44 button{position:absolute!important;transform:none!important;box-shadow:none!important}
+html:not([data-concept-inventory-r62]) #unifiedNav44:not([data-shared-icons79]) :is(.inventory-tab79,.inventory-icon79){display:none!important}
+#conceptInventoryPage62 {
+ position:absolute;z-index:12;pointer-events:none;text-align:center;overflow:hidden;white-space:nowrap;
+ color:#e5ddcd;font-family:var(--concept62-type);font-weight:normal;text-shadow:0 1px 1px #000;
+}
+
+@layer ouroborosPlayerFont {
+ html[data-concept-inventory-r62] #backpack :is(#characterIdentity,#characterIdentity *,#specialTabs65 button,.party43-tab .name,.party-trigger34,#referenceControls34 button>span:not(.key34),#conceptInventoryPage62) {font-family:var(--concept62-type)!important;}
+}
+
+html[data-concept-inventory-r62] #backpack #conceptInventoryScroll62{position:absolute;z-index:11;pointer-events:none;background:#0e1214f5;border-radius:3px;}
+html[data-concept-inventory-r62] #backpack #conceptInventoryScroll62>i{position:absolute;left:0;right:0;background:linear-gradient(90deg,#6d7473,#c4c8c3 45%,#8f9796);border-radius:3px;}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack :is(#boardInner,.side-cells65){box-shadow:inset 1px 1px 4px rgba(0,0,0,0.75),inset -1px -1px 0 rgba(212,208,196,0.18)!important;outline:none!important;}
+
+/* Rarity cards retain their independently authored sculpted frames and real
+   model owner. Their neutral black material and type now match the concept. */
+html[data-concept62] #viewport #inventoryInspect57,
+html[data-concept62] #screen #popup.item-details61 .inspect-card {
+ background-color:#0d1011!important;
+ --modern-type:var(--concept62-type);
+}
+html[data-concept62] #screen #popup.item-details61>.modern-metal,
+html[data-concept62] #screen #popup.item-details61 .inspect-card>.modern-metal {display:block!important;}
+@layer ouroborosPlayerFont {
+ html[data-concept62] #viewport #inventoryInspect57,
+ html[data-concept62] #viewport #inventoryInspect57 :is(h2,h3,p,span,b,small,li),
+ html[data-concept62] #screen #popup.item-details61 :is(h2,h3,p,span,b,small,li) {
+  font-family:var(--concept62-type)!important;
+ }
+}
+
+/* R77: a single menu ground and live text. No bitmap label-patching surfaces. */
+#scene-pause [data-concept63-source-caption],#scene-pause [data-concept63-source-caption] .control-label-r30{color:var(--concept62-ink,#e7e3dc)!important;opacity:1!important;text-shadow:none!important}
+#scene-pause .concept-live-wells63,#nativePage [data-reference-well],#backpack .concept63-footer-ground,#backpack .concept63-party-name,#backpack .concept63-stat-well,#backpack .concept64-stat-material{display:none!important}
+#nativePage .magic42-info,#nativePage .magic42-names,#nativePage .magic61-categories,#backpack .eqslot{background:none!important;background-image:none!important}
+#nativePage .magic42-info::before,#nativePage .magic42-info::after,#backpack .eqslot::before,#backpack .eqslot::after{background:none!important;border:0!important}
+#nativePage .magic61-category>span,#nativePage .magic61-filter span,#nativePage .magic42-pager button{opacity:1!important}
+#unifiedNav44 [data-tab-ghost],#unifiedNav44 .tab-caption-ghost{display:none!important}
+#unifiedNav44 .menu-title45,#unifiedNav44 .shoulder-caption{transition:none!important;animation:none!important;filter:none!important}
+.main50-mist,.main49-mist,.lake57-mist,.tab-mist62,.category-mist62,.mist62,#titleRealFog35,[data-fog-replay]{display:none!important}
+
+/* Compact, live controls inside the existing character-base silver panel. */
+html[data-concept-inventory-r62] #screen #referenceControls34[data-concept63-reference-footer=compact]{
+ display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:repeat(2,minmax(0,1fr))!important;
+ gap:0!important;padding:0!important;min-height:0!important;background:none!important;border:0!important;box-shadow:none!important;z-index:18!important;
+}
+html[data-concept-inventory-r62] #screen #referenceControls34[data-concept63-reference-footer=compact]>[data-action]{
+ position:relative!important;left:auto!important;top:auto!important;right:auto!important;bottom:auto!important;
+ width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;margin:0!important;padding:0 2px!important;
+ align-items:center!important;justify-content:flex-start!important;gap:3px!important;border:0!important;background:none!important;
+ transform:none!important;box-shadow:none!important;filter:none!important;overflow:visible!important;
+}
+html[data-concept-inventory-r62] #screen #referenceControls34[data-concept63-reference-footer=compact]>[data-action]::before,
+html[data-concept-inventory-r62] #screen #referenceControls34[data-concept63-reference-footer=compact]>[data-action]::after{display:none!important}
+html[data-concept-inventory-r62] #screen #referenceControls34[data-concept63-reference-footer=compact] .key34{
+ width:21px!important;height:21px!important;flex:0 0 21px!important;margin:0!important;
+}
+html[data-concept-inventory-r62] #screen #referenceControls34[data-concept63-reference-footer=compact]>[data-action]>span:not(.key34){
+ font-size:15.6px!important;line-height:20px!important;letter-spacing:0!important;white-space:nowrap!important;
+}
+html[data-concept-inventory-r62] #screen #referenceControls34[data-concept63-reference-footer=compact]>[data-action=actions]>span:not(.key34){font-size:0!important}
+html[data-concept-inventory-r62] #screen #referenceControls34[data-concept63-reference-footer=compact]>[data-action=actions]>span:not(.key34)::after{content:'Actions';font-size:17.5px}
+html[data-concept-inventory-r62] #screen #referenceControls34[data-concept63-reference-footer=compact]>button:is(:hover,:focus-visible){outline:1px solid #a6acab!important;outline-offset:-1px!important}
+/* Silver focus stays crisp inside the item; no exterior bloom or halo. */
+html[data-concept-inventory-r62] #screen #backpack :is(#boardInner,.side-cells65)>.bag-item:is(:hover,:focus-visible,.active,.held57)>.loot-frame .focus-cut{
+ stroke:#d6d8d2!important;stroke-width:2.6px!important;opacity:1!important;filter:none!important;
+}
+html[data-concept-inventory-r62] #screen #padFocus34{border:2px solid #d6d8d2!important;box-shadow:none!important;outline:none!important;box-sizing:border-box!important}
+
+html[data-concept-inventory-r62] #backpack .side-viewport65{overflow:hidden!important;overscroll-behavior:contain!important}
+
+/* R81: complete transparent originals, no filter or disproportionate stretch. */
+html[data-concept-inventory-r62] #equipment .slot42[data-forged-slot],
+html[data-concept-inventory-r62] #equipment .square42 {background:transparent!important;border:0!important;box-shadow:none!important;filter:none!important;overflow:visible!important}
+html[data-concept-inventory-r62] #equipment .slot42>svg[data-original-asset81]{z-index:0!important}
+html[data-concept-inventory-r62] #equipment .square42{z-index:1!important}
+html[data-concept-inventory-r62] #specialStorageAccess79{overflow:visible!important;background:none!important;filter:none!important}
+html[data-concept-inventory-r62] .party43-tab>svg[data-approved79]{z-index:3!important}
+html[data-concept-inventory-r62] .party43-tab>svg[data-approved79],
+html[data-concept-inventory-r62] .party43-tab .photo{mask-image:none!important}
+/* The old forged rule hides every slot child other than its item owner.
+   Explicitly retain the complete frame above the well, including its base. */
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #equipment>.slot42>svg[data-original-asset81] {
+ display:block!important;visibility:visible!important;opacity:1!important;overflow:visible!important;mask-image:none!important;filter:none!important;
+}
+html[data-concept-inventory-r62] #backpack :is(#boardInner,.side-cells65)>.concept-grid75 {
+ display:block!important;max-width:none!important;max-height:none!important;margin:0!important;padding:0!important;border:0!important;transform:none!important;opacity:1!important;filter:none!important;
+}
+html[data-concept-inventory-r62] .party43-tab[aria-selected=true]{outline:none!important}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack .side-stats .party43-tab .party43-hp-bar {
+ position:absolute!important;display:block!important;overflow:hidden!important;
+ background:linear-gradient(180deg,#050404 0%,#100b0c 58%,#080607 100%)!important;
+ box-shadow:inset 0 2px 4px rgba(0,0,0,0.96),inset 1px 0 3px rgba(0,0,0,0.85),0 1px 0 rgba(214,210,198,0.22)!important;
+ z-index:4!important;pointer-events:none!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack .side-stats .party43-tab .party43-hp-fill {
+ position:absolute!important;left:0!important;top:0!important;bottom:0!important;height:100%!important;display:block!important;
+ background:linear-gradient(180deg,#bd222e 0%,#820c15 50%,#3d0308 100%)!important;
+ box-shadow:inset 0 1px 0 rgba(255,195,198,0.42),0 0 4px rgba(160,18,28,0.55)!important;
+ transition:width 0.18s ease-out!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack .side-stats .party43-tab .party43-hp-text {
+ position:absolute!important;inset:0!important;display:flex!important;align-items:center!important;justify-content:center!important;
+ font-family:var(--concept62-type)!important;font-size:13px!important;line-height:1!important;font-weight:normal!important;
+ color:#f5efe4!important;text-shadow:0 1px 2px #000,0 0 3px #000!important;letter-spacing:0.2px!important;
+ z-index:2!important;pointer-events:none!important;
+}
+#unifiedNav44 svg.inventory-tab79{filter:none}
+#unifiedNav44 .unified-tabs44 button,
+#unifiedNav44 .unified-tabs44 button:hover,
+#unifiedNav44 .unified-tabs44 button:focus-visible,
+#unifiedNav44 .unified-tabs44 button:active,
+#unifiedNav44 .unified-tabs44 button[aria-selected="true"]{transform:none!important;translate:none!important;transition:none!important}
+#unifiedNav44 .unified-tabs44 button:hover>svg.inventory-tab79 polygon:first-child{stroke:#e5d6b8!important}
+html[data-weathered-finish="crimson"] #unifiedNav44 .unified-tabs44 button:hover>svg.inventory-tab79 polygon:first-child{stroke:#d42e3c!important}
+#unifiedNav44 .unified-tabs44 button:hover{outline:none!important}
+html[data-weathered-finish="crimson"] #padFocus34{border-color:#c41c2c!important}
+html[data-weathered-finish="crimson"][data-concept-inventory-r62] #equipment>.slot42[data-pad-focus]::after{border-color:#c41c2c!important;box-shadow:inset 0 0 10px rgba(180,22,36,0.28)!important;background:linear-gradient(135deg,rgba(168,18,30,0.14),transparent 55%)!important}
+html[data-weathered-finish="crimson"][data-concept-inventory-r62] #specialTabs65 button[aria-selected=true]{color:#fff4f0!important;border-bottom-color:#c41c2c!important;background:linear-gradient(0deg,rgba(156,18,30,0.24),transparent)!important}
+html[data-weathered-finish="crimson"][data-concept-inventory-r62] #specialTabs65 button[data-pad-focus]{outline-color:#c41c2c!important}
+html[data-weathered-finish="crimson"][data-concept-inventory-r62] #backpack #conceptInventoryScroll62>i{background:linear-gradient(90deg,#59121a,#a81c28 45%,#75131c)!important}
+.book-background-picker,[data-book-cover-select]{display:none!important}
+
+/* R90/R92: Extracted tab PNG artwork + smooth transitions & subtle modern-game pulse animations. */
+#unifiedNav44[data-inventory-icons79] .unified-tabs44{display:block!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important;transform:none!important}
+#unifiedNav44[data-inventory-icons79] .unified-tabs44 button{position:absolute!important;transform:none!important;box-shadow:none!important;cursor:pointer!important}
+#unifiedNav44[data-inventory-icons79] .unified-tabs44 button::before,
+#unifiedNav44[data-inventory-icons79] .unified-tabs44 button::after{display:none!important}
+#unifiedNav44[data-inventory-icons79] .unified-tabs44 button>img.tab-art86{
+ position:relative!important;z-index:3!important;display:block!important;
+ width:100%!important;height:96%!important;margin-top:2%!important;
+ object-fit:contain!important;object-position:center!important;pointer-events:none!important;
+ opacity:0.86!important;filter:none!important;
+ transition:opacity 0.2s cubic-bezier(0.22,1,0.36,1),filter 0.2s cubic-bezier(0.22,1,0.36,1),transform 0.2s cubic-bezier(0.22,1,0.36,1)!important;
+}
+#unifiedNav44[data-inventory-icons79] .unified-tabs44 button[aria-selected="false"]:is(:hover,:focus-visible)>img.tab-art86{
+ opacity:1!important;transform:translateY(-1.5px)!important;filter:drop-shadow(0 0 6px rgba(255,255,255,0.26))!important;
+}
+#unifiedNav44[data-inventory-icons79] .unified-tabs44 button[aria-selected="true"]>img.tab-art86{
+ opacity:1!important;filter:drop-shadow(0 1px 0 rgba(255,255,255,0.32))!important;
+ animation:r92TabIconSelectIn 0.26s cubic-bezier(0.22,1,0.36,1) both!important;
+}
+html[data-weathered-finish="crimson"] #unifiedNav44[data-inventory-icons79] .unified-tabs44 button[aria-selected="true"]>img.tab-art86{
+ filter:brightness(1.08) contrast(1.06) drop-shadow(0 1px 2px rgba(0,0,0,0.85))!important;
+}
+html[data-concept-inventory-r62] #backpack .side-stats{display:block!important}
+html[data-concept-inventory-r62] #backpack .side-stats .party43-tab{
+ transition:filter 0.2s cubic-bezier(0.22,1,0.36,1),transform 0.2s cubic-bezier(0.22,1,0.36,1)!important;
+}
+html[data-concept-inventory-r62] #backpack .side-stats .party43-tab:not([aria-selected="true"]):is(:hover,:focus-visible){
+ filter:brightness(1.12)!important;
+ animation:r92HoverPulse 2.8s ease-in-out infinite!important;
+}
+html[data-concept-inventory-r62] #backpack .side-stats .party43-tab[aria-selected="true"]>svg.party-cell-frame86{
+ animation:r92SlotFocusPulse 3.2s ease-in-out infinite!important;
+}
+html[data-concept-inventory-r62] #screen #backpack :is(#boardInner,.side-cells65)>.bag-item>img:not(.selection-outline){
+ filter:drop-shadow(0 2.5px 3.5px rgba(0,0,0,0.88))!important;
+ transition:transform 0.18s cubic-bezier(0.22,1,0.36,1),filter 0.18s ease!important;
+}
+html[data-concept-inventory-r62] #screen #backpack :is(#boardInner,.side-cells65)>.bag-item:is(:hover,:focus-visible,.active)>img:not(.selection-outline){
+ transform:translateY(-1px) scale(1.04)!important;filter:drop-shadow(0 5px 8px rgba(0,0,0,0.95)) brightness(1.06)!important;
+}
+html[data-concept-inventory-r62] #screen #backpack :is(#boardInner,.side-cells65)>.bag-item:is(:hover,:focus-visible,.active,.held57)>.selection-outline,
+html[data-concept-inventory-r62] #screen #backpack :is(#boardInner,.side-cells65)>.bag-item:is(:hover,:focus-visible,.active,.held57)>.loot-frame .focus-cut{
+ animation:r92SlotFocusPulse 3s ease-in-out infinite!important;
+}
+html[data-concept-inventory-r62] #screen #padFocus34{
+ transition:left 0.14s cubic-bezier(0.22,1,0.36,1),top 0.14s cubic-bezier(0.22,1,0.36,1),width 0.14s cubic-bezier(0.22,1,0.36,1),height 0.14s cubic-bezier(0.22,1,0.36,1)!important;
+ animation:r92SlotFocusPulse 3s ease-in-out infinite!important;
+}
+html[data-concept-inventory-r62] #equipment .slot42{
+ transition:filter 0.2s cubic-bezier(0.22,1,0.36,1),transform 0.2s cubic-bezier(0.22,1,0.36,1)!important;
+}
+html[data-concept-inventory-r62] #equipment .slot42:is(:hover,:focus-visible,[data-pad-focus]){
+ animation:r92HoverPulse 2.8s ease-in-out infinite!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #referenceControls34>[data-action]+[data-action]{
+ border-left:1px solid rgba(212,206,192,0.28)!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #referenceControls34>[data-action]{
+ height:26px!important;min-width:0!important;padding:0 15px!important;gap:7px!important;
+ transition:color 0.18s ease,filter 0.18s ease!important;
+}
+html[data-concept-inventory-r62] #screen #menuWindow48 #scene-inventory #invCanvas.concept43[data-forged] #backpack #referenceControls34>[data-action]:is(:hover,:focus-visible){
+ color:#ffffff!important;filter:drop-shadow(0 0 6px rgba(226,220,206,0.28))!important;
+}
+/* R92: Usable locked slots turn crimson red when occupied and engage vanilla Skyrim encumbrance. */
+html[data-concept-inventory-r62] #screen #backpack #boardInner>.locked-cell.locked-cell-occupied{
+ background:rgba(168,22,28,0.58)!important;
+ box-shadow:inset 0 0 0 1.3px rgba(240,66,74,0.92),inset 0 0 8px rgba(186,18,24,0.68)!important;
+ z-index:2!important;
+ animation:r92JournalCrimsonPulse 2.8s ease-in-out infinite!important;
+}
+html[data-concept-inventory-r62] #screen #backpack #boardInner>.locked-cell.locked-cell-occupied>svg.concept63-cell-lock{
+ filter:sepia(1) hue-rotate(-52deg) saturate(4.2) brightness(0.96)!important;opacity:0.95!important;
+}
+html[data-concept-inventory-r62] #screen #backpack #boardInner>.bag-item.in-locked-slot{
+ background:rgba(176,22,30,0.34)!important;
+ box-shadow:inset 0 0 0 1.4px rgba(242,68,76,0.94),inset 0 0 10px rgba(176,18,24,0.58)!important;
+ z-index:4!important;
+}
+html[data-concept-inventory-r62] #screen #padFocus34.pad-focus-locked{
+ border-color:#f0464e!important;background:rgba(188,24,32,0.30)!important;
+}
+html[data-concept-inventory-r62] #backpack #overencumberedBadge92{
+ display:flex!important;align-items:center!important;justify-content:center!important;white-space:nowrap!important;overflow:hidden!important;
+ font-family:var(--concept62-type)!important;font-size:10.5px!important;line-height:1!important;
+ letter-spacing:0.45px!important;text-transform:uppercase!important;
+ color:#ff7c82!important;text-shadow:0 1px 3px #000,0 0 8px rgba(196,24,32,0.65)!important;
+ background:linear-gradient(90deg,transparent,rgba(148,18,26,0.55) 18%,rgba(168,22,30,0.68) 50%,rgba(148,18,26,0.55) 82%,transparent)!important;
+ border-top:1px solid rgba(236,78,86,0.45)!important;border-bottom:1px solid rgba(236,78,86,0.45)!important;
+ pointer-events:none!important;
+ animation:r92JournalCrimsonPulse 3s ease-in-out infinite!important;
+}

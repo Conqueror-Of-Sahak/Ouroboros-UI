@@ -1,0 +1,184 @@
+{
+  "version": "UI Fix 22",
+  "source_pngs_preserved_byte_for_byte": true,
+  "assets": [
+    {
+      "filename": "hud-potion-shrine-v22.png",
+      "role": "Ouroboros Crimson three-potion rack attached structurally to HUD frame",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "transparent_background": true,
+      "bytes": 2995245,
+      "sha256": "7620897c0cba250e2f8c94c8ea605f93156fd01240bca796cadec2a61353c690",
+      "source_bytes_preserved": true,
+      "tool": "Built-in image generation",
+      "prompt": "Use case: sketch-to-render.\nAsset type: production high-resolution transparent PNG game HUD frame sprite, front-facing orthographic, empty potion shrine with three recessed niches.\nImage 1 is the exact layout/silhouette guide to render. Image 2 is the Ouroboros Crimson journal palette and engraving reference. Image 3 is only the visual-depth and physically connected construction reference; do not copy its bottles, figures, orb, icons or text.\nPrimary request: render Image 1 as a single continuous deeply carved and weathered Ouroboros Crimson shrine frame with EXACTLY THREE tall empty Gothic arched potion niches, physically sharing one stepped top rail, one continuous lower base and two slender carved dividers. Preserve Image 1's framing, canvas, proportions and niche centerlines exactly. This is a three-dimensional material render for a polished game HUD, not vector linework.\nCanvas/framing: landscape 1536x1024, real transparent alpha outside the silhouette; do not crop or zoom the guide. On this pixel canvas the three niche centerlines are x367,794,1220. Clear dark interiors are about330px wide. The common top rail spans x159..1420, y64..121; common base spans x159..1420,y870..933. The arches crown at y156. Keep all three interiors empty, with very dark subtly textured soot-black backplates. Leave their lower interiors uncluttered for separate live text overlays. No subdivided footer boxes.\nLeft side: turn only the guide's scalloped side area x10..160 into a compact, substantial sculpted scroll/stone coupler physically continuous with the header, pilaster and base. It will be joined to a separate orb frame in game. Do not draw an orb or long curling tendril; do not extend any artwork outside the guide's overall limits. Preserve the intentional close framing without adding margins.\nMaterials and style: match Image 2's red-crimson engraved metal edges and ornate red arabesque relief over ancient nearly-black stone. Deeply recessed chisel carving, realistic chipped warm-gray stone edges, dark crimson metallic ribs/inlays, soot inside crevices, small worn bevels. Use the detailed physically believable material depth of Image 3: directionally lit upper-left edges, darker right/down faces, narrow polished bevels and strong ambient occlusion inside the niches. Elegant slender construction, visually dense craftsmanship, tactile relief. Dark blood-red/crimson, charcoal and muted gray palette. Crimson color stays visible on raised edges, but no pink or gold wash.\nConstraints: EXACTLY three empty niches; no potion bottles, liquids, orb, character, skull, letters, numbers, runes that read as text, symbols, control widgets, key prompts, badges, extra slots, text or watermark. No glow fog, blur, smooth plastic, thin floating outlined cards, huge flat plates, glossy tin, bright white or dominant bronze/gold. The empty wells have a dark solid recessed back, while all pixels outside the actual sculpted frame are genuinely transparent. Crisp high-resolution physical texture and clear depth.",
+      "source_generated_filename": "exec-4b0b9387-339a-442e-81e6-511227b0dc9c.png",
+      "material_review": {
+        "status": "pass",
+        "findings": [
+          "Exactly three dark recessed empty arches",
+          "Continuous stepped top rail and lower shared carved base",
+          "Engraved crimson ribs with relief arabesques against soot-black stone",
+          "Substantial left coupler joined to header and base",
+          "Restrained warm worn bevels supply directional volume",
+          "No bottles, labels, numbers, controller widgets, orb or statue baked in"
+        ],
+        "limits": [
+          "Right outside cap extends beyond guide while three niche centerlines remain aligned; code placement must be visually checked.",
+          "Full-resolution PNG appearance inspected; final scaled HUD integration is root-owned."
+        ]
+      }
+    },
+    {
+      "filename": "hud-statue-corbel-v22.png",
+      "role": "Dimensional statue base and orb attachment",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "transparent_background": true,
+      "bytes": 2473861,
+      "sha256": "bea7baf908f78642e97ce20d3d3df7a821e13ebd8265002d37af6c7d7d29a8ff",
+      "source_bytes_preserved": true,
+      "tool": "Built-in image generation",
+      "prompt": "Use case: sketch-to-render.\nAsset type: small high-fidelity sculpted HUD support sprite with a genuinely transparent background, landscape 768x512 or the same exact 3:2 aspect at higher native resolution.\nInput1 is an exact silhouette/layout guide. Input2 is the completed Ouroboros Crimson shrine material. Input3 is the dark weathered all-marble Kawa figure this base supports.\nRender Input1 into a single sculpted dark weathered marble corbel/root that grounds a marble statue and physically connects to an orb frame on its right. Preserve the guide silhouette, aspect and tight composition. A low swept root starts left, grows into a solid lower cradle with a worn front edge, and rises on the right into a shallow curving carved lip. Keep the entire top/upper-left area open and transparent as in the guide: this sits partly beneath a separate statue. No figure or orb in this asset.\nMaterials: ancient soot-black and charcoal weathered marble exactly compatible with the figure in Input3. Fine pitting, irregular fissures, subdued gray chipped edges, deep carved undercuts and strong small contact shadows. Work a narrow Ouroboros Crimson engraved vine band into the edge, matching the red metal arabesque of Input2. The red occupies only a small border and carved recesses, never the broad stone body. The form has a real front face and darker downward/rightward return faces, visibly dimensional, lit from upper left, restrained glancing stone highlights. Refined and elegant, no bright gold, no bright pink, no white marble.\nMake the support look like the lower root of a carved altar rather than a rock pile or rectangular pedestal. Realistic physical texture and strong readable beveled depth at small HUD size. Do not put a giant untextured smooth panel in the middle: subtle carved shallow relief and stone veins, without clutter.\nConstraints: only this one support object, no statue, orb, bottles, circles, liquids, lettering, readable symbols, badges, skull, UI controls or watermark. No haze, cast shadow beyond the cutout, ground plane or colored backdrop. Preserve genuine transparent alpha everywhere outside the sculpted silhouette. Crisp details, no blur, no plastic, no flat vector outlines.",
+      "source_generated_filename": "exec-8f16deda-d4c5-4b09-8b72-f2348e9e56b7.png",
+      "material_review": {
+        "status": "pass",
+        "findings": [
+          "Carved dark marble root with visible front and return faces",
+          "Thin crimson engraved bands continue along upper and lower edges",
+          "Swept upper-right lip and open upper-left silhouette",
+          "No figure, orb, bottles, live labels or controls baked in"
+        ],
+        "alpha": "Actual outer border alpha max1/255; no opaque backdrop."
+      }
+    },
+    {
+      "filename": "hud-orb-rim-v22.png",
+      "role": "Journal-matched engraved crimson material for exact runtime health rim",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "transparent_background": true,
+      "bytes": 957336,
+      "sha256": "ee9afba3191cd8e4614a5b788d2a2e099f9bfc01bda559d41355d31dc38bbdb0",
+      "source_bytes_preserved": true,
+      "tool": "Built-in image generation",
+      "prompt": "Use case: sketch-to-render.\nAsset type: production transparent PNG circular health-orb rim sprite for a Ouroboros Crimson Skyrim HUD, exact square 1024x1024.\nInput1 is the exact ring silhouette and geometry to preserve. Input2 is the completed Ouroboros Crimson shrine frame whose carving and material must match. Input3 is the user's Ouroboros Crimson journal palette reference.\nRender ONLY the thin ring in Input1 as a continuous deeply engraved Ouroboros Crimson metal-and-dark-stone rim. EXACT centered circle at pixel512,512, outer radius500, inner transparent hole radius458; ring band only42pixels wide. Preserve these exact proportions and keep the entire inner hole transparent. Do not thicken the ring or add a border beyond the guide. Keep the outer and inner circular silhouette smooth; all ornament is inset within the thin band.\nUse a continuous tiny carved crimson vine/arabesque winding around the band, two slender raised bevels, nearly-black recessed cuts, small realistically worn gray chips and dark crimson metal red edges like Inputs2 and3. Physically dimensional with subtle upper-left directional highlights and dark lower-right returns, restrained glints only. A carved weathered shrine frame, not a flat colored outline, vector gradient or shiny tin hoop.\nPalette: dominant dark blood-crimson and blackened recesses, occasional muted warm-gray worn edges. No dominant bronze/gold, no bright pink, no white strip, no neon glow.\nCritical constraints: one thin circular rim only. NO crossbars, divider bars, rivets, protruding leaves, spurs, gems, snakes, skulls, statues, potions, blood, colored liquid, orb glass, text, numbers, runes, labels, compass directions or controls. No outer rings or additional elements. Nothing in the center hole. Do not add a backdrop, fog, cast shadow outside the object or colored halo. Full real alpha outside the outer radius and inside the inner hole, preserve the tight1024-square ring geometry. Sharp high-resolution material, no blur.",
+      "source_generated_filename": "exec-53e8baef-7636-4177-b08b-aca8d3f71d4f.png",
+      "material_review": {
+        "status": "material_pass_runtime_mask_required",
+        "findings": [
+          "One continuous circular crimson vine rim with worn bevels",
+          "Clear transparent center; no liquids, crossbars, spurs or controls",
+          "Match to journal/shrine engraving and material"
+        ],
+        "limits": [
+          "Generator returned1254 square rather than requested1024; preserve native pixels.",
+          "Generated source band is~84px broad; code must enforce exact thin annulus so material cannot obscure liquid channels or widen rim.",
+          "One corrective edit did not reach requested width and reduced weathered detail; retained original material source."
+        ],
+        "suggested_integration": "Display around218px and mask to exact existing circular geometry (e.g. r98.5..107), keeping source bytes unchanged."
+      }
+    }
+  ],
+  "reused_journal_assets": [
+    {
+      "filename": "hud-ouroboros-vine-rail-v22.png",
+      "source": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_vine_rail.png",
+      "bytes": 159470,
+      "sha256": "0ccfd5bec0f6def7c8021ab6196c6e8d2a69f056a4089333e000dcbb0714e236",
+      "source_bytes_preserved": true
+    },
+    {
+      "filename": "hud-ouroboros-leaf-v22.png",
+      "source": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_centre.png",
+      "bytes": 611168,
+      "sha256": "030c4cff7fcc4da548370515fc3043aa5e1ba40f4f97a14baae1487f7c42b8e5",
+      "source_bytes_preserved": true
+    }
+  ],
+  "reference_roles": [
+    {
+      "role": "exact geometry guide",
+      "path": "rack_geometry_guide.png"
+    },
+    {
+      "role": "journal color and engraved trim",
+      "path": "image(20261019-131527).png"
+    },
+    {
+      "role": "physical depth and shared rails",
+      "path": "PoE2_Exact_Health_HUD(1).png"
+    }
+  ],
+  "potion_housing_geometry": {
+    "logical_canvas": [
+      1080,
+      720
+    ],
+    "image_position": [
+      -152,
+      -90
+    ],
+    "runtime_niche_centers": [
+      106,
+      406,
+      706
+    ],
+    "pixel_niche_centers": [
+      367,
+      794,
+      1220
+    ],
+    "preserved_functionality": "No bottles, numbers, names, controller prompts or state baked into frame; live overlays remain external."
+  },
+  "runtime_fitting": {
+    "orb_center": [
+      233,
+      150
+    ],
+    "health_liquid_radius": 98,
+    "rim_source_display": [
+      124,
+      41,
+      218,
+      218
+    ],
+    "rim_visible_annulus_radii": [
+      99,
+      108.5
+    ],
+    "magicka_radius_and_width": [
+      116,
+      14
+    ],
+    "stamina_radius_and_width": [
+      132,
+      11
+    ],
+    "orb_rack_origin": [
+      384,
+      123
+    ],
+    "orb_rack_scale": 0.28,
+    "rack_svg_viewbox": [
+      -152,
+      -90,
+      1080,
+      720
+    ],
+    "potion_name_top": 457,
+    "small_vine_leaves": "Existing journal PNGs at native aspect, 11 to13 logicalpx wide; original stem endpoints and live-liquid masks retained.",
+    "rim_width_limitation": "Generated band was broader than requested. The selected original material is clipped by the exact runtime annulus; neither its source pixels nor the resource geometry are resampled or changed."
+  },
+  "selection": "Only these three generated sprites are packaged. The rejected ring-width edit, reference images and internal QA images are excluded."
+}

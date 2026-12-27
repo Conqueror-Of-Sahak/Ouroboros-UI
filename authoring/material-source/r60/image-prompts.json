@@ -1,0 +1,34 @@
+[
+  [
+    "objects",
+    "Use case: precise-object-edit. This reference is the approved Skyrim inventory. Make a production inventory icon ATLAS, transparent RGBA background. Exactly FIVE columns by FIVE rows with equal-size invisible cells, square canvas; centered one isolated object/pile per cell. Orthographic inventory renders of the very same tangible high-detail realistic worn objects as the reference, directional illumination from upper left, darkened recessed parts, weathered silver metal and muted earth colours. Every icon fully within its own cell with a transparent moat at least 12% wide, absolutely no visible grid, frames, digits or text, no underlay. Match the reference's layout order. Row 1 (left→right): diagonal steel sword pointing upper-right, bronze round wooden shield with eight-spoked star, closed blue rune-bound spell tome, round glass health potion ruby liquid, round glass magicka potion blue liquid. Row 2: small pile of Septim gold coins, grey wolf head pelt, raw marbled venison steak, faceted blue soul gem, curved ivory drinking horn. Row 3: small antique skeleton key, lit square metal lantern, aged brown leather book, bronze mortar and pestle, tied bundle of arrows. Row 4: green stamina potion, tawny fur pelt, silver ingot, small engraved round iron buckler, banded drinking horn. Row 5: small purple flowering mountain sprig, clustered metallic ore chunks, single pale saber-cat fang, deep red leather cloak, weathered shoulder pauldron. High-detail pre-rendered classic ARPG. Keep particularly good silhouette readability. No labels. Every cell contains exactly the specified subject. Large clean source sprite sheet."
+  ],
+  [
+    "gear",
+    "Use case: precise-object-edit. Production equipment icon atlas for the supplied Skyrim inventory concept. TRANSPARENT RGBA, exactly FIVE equal columns by TWO equal rows in a landscape 5:2 canvas. One fully isolated object or paired set per cell, equal cell centers, generous transparent padding between subjects and outer margins, no overlap. Top row left to right: Nordic enclosed steel helmet with narrow T visor, forged steel cuirass only, a matching pair of segmented silver gauntlets, a pair of tall steel boots, a gold band ring with a ruby. Bottom row left to right: ruby pendant on V-shaped silver chain, brown leather quiver full of arrows, Nordic round silver shield with engraved star, straight steel sword on an upwards-right diagonal, silver ring with blue cabochon. Reproduce the exact objects from the two equipment columns around the character in the source. High-detail realistic pre-rendered dark fantasy, engraved steel, warm but restrained bronze accents, grounded muted color, upper-left sculptural lighting. Silhouettes easy to read even on black. NO frame, no backdrop, no letters, labels, numbers or dividers. A tightly registered 10-item sheet."
+  ],
+  [
+    "figure",
+    "Use case: background-extraction. Extract only the original armored full-body warrior from the center of the supplied screenshot. Adult figure in the exact same pose, dark metallic palette, detailed helmet with narrow T visor, fur to the left, large engraved round shield at viewer-right, sword held low to viewer-left, feet shoulder width. Entire body helmet to soles including sword point, neutral standing pose. Straight-on camera. Match original sturdy proportions, photographic pre-rendered 3D dark fantasy texture, scuffed metal and lived-in warm grey fur/leather. High-resolution production item fitted into a portrait canvas. Real clean transparent alpha outside silhouette, including the gap between boots and sword. No drop shadow, arch, pedestal, glow, scene, words or other objects. Keep highlights soft, let upper-left light catch worn silver armor. This is the character only; the housing is a separate game asset."
+  ],
+  [
+    "wardrobe",
+    "Front-facing iron cuirass, brown leather cuirass, grey wool trousers. Three isolated transparent sprites in the same weathered material and lighting as the ten equipment icons."
+  ],
+  [
+    "alcove",
+    "Approved transparent cutout of the original weathered dragon arch. Preserve the right-facing dragon, the interlaced metal uprights and chipped stone dais. Remove the stone back wall and surrounding ground. Both the opening and exterior have alpha transparency."
+  ],
+  [
+    "world",
+    "Clean valley vista behind the approved inventory, no overlay or lettering."
+  ],
+  [
+    "leather",
+    "Dark aged leather stock for the new forged housing, with a quiet clear center."
+  ],
+  [
+    "navigation-backing",
+    "Create ONE genuinely new production-quality raster sprite for Ouroboros UI, an ornate Skyrim dark-fantasy inventory and journal. It is the WIDE, very slender horizontal Silver-edition backing behind the live menu tabs. Show the standalone EMPTY strip, front elevation, perfectly straight across the image, with the complete finials visible. Use the widest high-resolution landscape canvas available (ideally 3840 px or more across). Let the sprite span almost that entire width and occupy only a thin band in the middle; the object's width should be about fifteen times its total height. True transparent exterior. The middle 70 percent of the strip must be an uninterrupted, near-black forged iron nameplate with a very fine matte hammered grain and two slender, straight parallel pewter edge rails. Names will be added in code. Confine all decorative carving to the OUTERMOST fifteen percent at EACH end, where the rails weave into matching coherent Scandinavian Urnes/Borre-style open knotwork strap finials and taper into shallow spear points. No dragons, animals, crowns, shields, central emblem, runes, letters, words, UI controls or dots. Worn cool silver, raised hand-chased pewter over blackened iron, crisp rubbed ridges and darker oxidized recesses, a handful of precise hairline nicks, controlled silver glints. Readable at small scale: a few substantial interlaced bands, deliberate negative spaces, strong edge separation. Edge-to-edge optical focus, razor-clear carving, anti-aliased silhouette, clear cutouts, no motion blur, no depth-of-field, no bloom, no fog, no soft drop shadow, no yellow or gold, no soft-focus filter. Slight taper to the metal silhouette on all sides. This is one isolated functional game asset, not an illustration of a screen or a sheet of variants."
+  ]
+]

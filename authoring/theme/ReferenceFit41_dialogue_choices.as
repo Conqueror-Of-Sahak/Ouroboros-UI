@@ -1,0 +1,1 @@
+class ReferenceFit41_dialogue_choices { static function main(mc:MovieClip):Void { mc.__fit41=new OuroborosReferenceFitR41(mc,{corner:190,edge:120,rw:775,rh:775,scale:0.125,fill:true,frame:true,iw:1254,ih:1254}); }}

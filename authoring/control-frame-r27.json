@@ -1,0 +1,15 @@
+{
+  "revision": "R27",
+  "ends": "ouroboros_control_ends_r27.png",
+  "source_sha256": "5163f28706faf0c4739f9e0476a673ee7e9906863342b3739ef959b8775b77eb",
+  "source_size": [
+    2048,
+    688
+  ],
+  "material_color_shine_weathering_unchanged": true,
+  "uniform_sampling": true,
+  "max_visible_aspect": 3.6,
+  "rune_rails_excluded": true,
+  "top_bottom": "ouroboros_hooked_frame_r25.png",
+  "quest_sides": "quest_sides_r27.py"
+}

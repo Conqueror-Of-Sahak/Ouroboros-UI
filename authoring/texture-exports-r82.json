@@ -1,0 +1,787 @@
+{
+  "revision": 85,
+  "textureLongEdge": 2048,
+  "note": "2K delivery dimensions do not imply that a lower-resolution generated master gained new native detail.",
+  "files": [
+    {
+      "key": "banner",
+      "source": "authoring/generated-assets-r82/banner.png",
+      "sourceSize": [
+        819,
+        2048
+      ],
+      "sourceSha256": "7e9229f5742d96c105446e4968a79f09e3cd17490b7398fc42cbdf9bf47b3552",
+      "export": "authoring/original-assets-r82/banner.png",
+      "size": [
+        819,
+        2048
+      ],
+      "sha256": "3e137ddd7a2a0fe18e00a18a1f388b687493be3499c902a9e49b5a32db41ead1",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "equipment-slot",
+      "source": "authoring/generated-assets-r85/equipment-slot.png",
+      "sourceSize": [
+        1128,
+        1394
+      ],
+      "sourceSha256": "3a32c12c4a42fb73db0dfcc5525bd22c339762aa28cb3bfd5b97033a4d5c72e6",
+      "export": "authoring/original-assets-r82/equipment-slot.png",
+      "size": [
+        1657,
+        2048
+      ],
+      "sha256": "18fb75d6625c4af1b4d632a413f9aebfb9b9937242cf579e7b748110f2212258",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": false,
+      "transparent": true
+    },
+    {
+      "key": "grid-cell",
+      "source": "authoring/generated-assets-r85/grid-cell.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sourceSha256": "cfaa18417fbb2c277e0e066c88b61b0e2a00d8217c5a8157d9c33732efd14e67",
+      "export": "authoring/original-assets-r82/grid-cell.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "sha256": "f8391d97b54843ee0bbfa514089017d14bbbe22c2c05330a804f60bbdc12761c",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": false,
+      "transparent": false
+    },
+    {
+      "key": "journal-detail-main",
+      "source": "authoring/generated-assets-r82/journal-detail-main.png",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sourceSha256": "80ec42e812ae112c06363dce9b26919031621b81044c0ec98c092663a7bedbd3",
+      "export": "authoring/original-assets-r82/journal-detail-main.png",
+      "size": [
+        2048,
+        1365
+      ],
+      "sha256": "54f729a85b3e454d288849175642fd829b524536d2d7cdb5e6e0e860811d6746",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": false,
+      "transparent": true
+    },
+    {
+      "key": "journal-strip-brotherhood",
+      "source": "authoring/generated-assets-r82/journal-strip-brotherhood.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "9e3713a6967ab1c0b76146d39f4652f716eef13c98f4cb92d085d39109192749",
+      "export": "authoring/original-assets-r82/journal-strip-brotherhood.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "c75ced1607c18eff9f9a208fc7476ceb3ffd1146979f51c818821b995b64aba0",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "journal-strip-civilwar",
+      "source": "authoring/generated-assets-r82/journal-strip-civilwar.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "47136d75152917b5002515b73dc813fe3a97d026cb53e6edb8700c3b1bd9919d",
+      "export": "authoring/original-assets-r82/journal-strip-civilwar.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "27b52ea7fb8bb4a526c87b96258e4a299a7de9aa500b8dc8f8aae3a5f10da082",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "journal-strip-college",
+      "source": "authoring/generated-assets-r82/journal-strip-college.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "55f00f6defad1b7e1cd393c5d0da6c6ed7687c4c54ae9c68d2b01f79652ed053",
+      "export": "authoring/original-assets-r82/journal-strip-college.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "c25d78122fd2e48d0085bce713b67b43354dfbd7093dc4395e17ecd8d18c4441",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "journal-strip-companions",
+      "source": "authoring/generated-assets-r82/journal-strip-companions.png",
+      "sourceSize": [
+        1827,
+        861
+      ],
+      "sourceSha256": "1791ea817eeda0dd81a76ab81b3b362ea5d817f3209c0d2b20bf60feb57e2196",
+      "export": "authoring/original-assets-r82/journal-strip-companions.png",
+      "size": [
+        2048,
+        965
+      ],
+      "sha256": "8a19cc74d9f07c17aa5f1d9aaacb083e80ab50c8f3b422a1b0bf7542558ee5dd",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": false,
+      "transparent": true
+    },
+    {
+      "key": "journal-strip-daedric",
+      "source": "authoring/generated-assets-r82/journal-strip-daedric.png",
+      "sourceSize": [
+        1827,
+        861
+      ],
+      "sourceSha256": "ff14a5f168d6f9bc223c78a54ba185c71e1c7446ebe2481013729872e75b9289",
+      "export": "authoring/original-assets-r82/journal-strip-daedric.png",
+      "size": [
+        2048,
+        965
+      ],
+      "sha256": "b8e6314fb6dc71e31330dadfe13655c22156f00449131349909bb51ea4e09759",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": false,
+      "transparent": true
+    },
+    {
+      "key": "journal-strip-dawnguard",
+      "source": "authoring/generated-assets-r82/journal-strip-dawnguard.png",
+      "sourceSize": [
+        1827,
+        861
+      ],
+      "sourceSha256": "23a8c29e6cc27b493f06d507412509ce1748cca98a2f326e9173edb404f435f8",
+      "export": "authoring/original-assets-r82/journal-strip-dawnguard.png",
+      "size": [
+        2048,
+        965
+      ],
+      "sha256": "7c02cb08bebac50f2d58737135185b4c9392615a0c64eaddc3595382bc0e4d41",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": false,
+      "transparent": true
+    },
+    {
+      "key": "journal-strip-dragonborn",
+      "source": "authoring/generated-assets-r82/journal-strip-dragonborn.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "72a58eb43f5a643f2f3ff1747d165d4680e541ef9bcce69ff400ba7b6655a93d",
+      "export": "authoring/original-assets-r82/journal-strip-dragonborn.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "aed7cbcd2d2a17dc015d4e2c6840d890d04f697d4d8e1862ca44b1cbdd604bb6",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "journal-strip-main",
+      "source": "authoring/generated-assets-r82/journal-strip-main.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "38207541b57d6164ef64ff658d90ee97285f6b0e5d8e7b72183acb9b1ac2163d",
+      "export": "authoring/original-assets-r82/journal-strip-main.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "6345584ef22d92ea826bdd6a1c904e5ba71f4ad904dd52e3996261861651420d",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "journal-strip-side",
+      "source": "authoring/generated-assets-r82/journal-strip-side.png",
+      "sourceSize": [
+        1827,
+        861
+      ],
+      "sourceSha256": "a2675a817ffc9cc60262bfd7193eda9cadb333cf472621c78885d34bd89c2846",
+      "export": "authoring/original-assets-r82/journal-strip-side.png",
+      "size": [
+        2048,
+        965
+      ],
+      "sha256": "44eefa8d0c4adef458a941d1c4d41f58b205ad4cfe8a76c3114869b9c97c0a8b",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": false,
+      "transparent": true
+    },
+    {
+      "key": "journal-strip-thieves",
+      "source": "authoring/generated-assets-r82/journal-strip-thieves.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "25f8ae884f2bf7aaa82ad69d2a49a01732f9a5705dd297cdd66f2f9d5e009a27",
+      "export": "authoring/original-assets-r82/journal-strip-thieves.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "ef8debf9e324e5eabcfcaee130ef33b36efac6d19df0d05c342463c56ccb044c",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "lock",
+      "source": "authoring/generated-assets-r82/lock.png",
+      "sourceSize": [
+        1365,
+        2048
+      ],
+      "sourceSha256": "b6056fbb38bd6b2ed9cbd06d45415d067fa778e7946ea103e73853ec84e8ed4b",
+      "export": "authoring/original-assets-r82/lock.png",
+      "size": [
+        1365,
+        2048
+      ],
+      "sha256": "988234f39b0e95e87045fb5330eea560b2261e55a2335eed887a19ec43c83082",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "menu-frame",
+      "source": "authoring/frame-darkened-r84/frame-darkened-2k.png",
+      "sourceSize": [
+        2048,
+        1152
+      ],
+      "sourceSha256": "541562e02089bffd95a3d035991755489b4a0a125c0269733f4b3b3093f6d314",
+      "export": "authoring/original-assets-r82/menu-frame.png",
+      "size": [
+        2048,
+        1152
+      ],
+      "sha256": "541562e02089bffd95a3d035991755489b4a0a125c0269733f4b3b3093f6d314",
+      "conversion": "byte-identical 2K copy; no resampling or re-encoding",
+      "native2KSource": false,
+      "transparent": true,
+      "generationSourceSize": [
+        1672,
+        941
+      ],
+      "generationSource": "authoring/frame-thickness-review-r83/frame-thickness-candidate-master.png",
+      "generationSourceSha256": "12506ceb82f7170fd5133181ea5733481f07b0c2efc461232c10458513e95774"
+    },
+    {
+      "key": "menu-leather",
+      "source": "authoring/generated-assets-r82/menu-leather.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "708ef341089254addbee984e0d282c51a2bd73c1b44d2bcfe1ebfd8171fd275c",
+      "export": "authoring/original-assets-r82/menu-leather.png",
+      "size": [
+        2048,
+        1152
+      ],
+      "sha256": "5ee9f913bf35500cd71a13f2690e1856ab2959e3afd66f8205bc49ca88e78ade",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": false,
+      "transparent": false
+    },
+    {
+      "key": "nordic-divider",
+      "source": "authoring/generated-assets-r82/nordic-divider.png",
+      "sourceSize": [
+        2048,
+        1024
+      ],
+      "sourceSha256": "566bd1745409deb3eacd95d6ec2a1aa7fb1fe11e3b6ff749c839868a8aaaba03",
+      "export": "authoring/original-assets-r82/nordic-divider.png",
+      "size": [
+        2048,
+        1024
+      ],
+      "sha256": "2d2bb753ae320c02085864817d7f11b632d4491df897f46ffc32762f82e0977a",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "pedestal",
+      "source": "authoring/generated-assets-r82/pedestal.png",
+      "sourceSize": [
+        2048,
+        683
+      ],
+      "sourceSha256": "3df565b8b57e26c0f89f76ffe677353b836c90baceffe7265e732ca6e1d79c89",
+      "export": "authoring/original-assets-r82/pedestal.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "988e5880f4522de139cee0c9874b85490052af193748762eb65fa3d2f0d03491",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "portrait-frame",
+      "source": "authoring/generated-assets-r82/portrait-frame.png",
+      "sourceSize": [
+        2048,
+        2020
+      ],
+      "sourceSha256": "3e1ea60551288105289248cbe55719fc3746c551a659b3e342f8e525137b01ce",
+      "export": "authoring/original-assets-r82/portrait-frame.png",
+      "size": [
+        2048,
+        2020
+      ],
+      "sha256": "72fc6661dc27473d088eda8b5f3d222424dcea6d330653ff2e2d4e006e81d700",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "quest-book",
+      "source": "authoring/generated-assets-r82/quest-book.png",
+      "sourceSize": [
+        1126,
+        2048
+      ],
+      "sourceSha256": "bdb5ad9e9ccfc8e94d6eb7b1a4afc08976ca1d13fe436dc51da8307976023928",
+      "export": "authoring/original-assets-r82/quest-book.png",
+      "size": [
+        1126,
+        2048
+      ],
+      "sha256": "c8f91eee21752ffb914534bfc9a85a0e634e6addab7f4c49976cba79cce6463e",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "quest-brotherhood",
+      "source": "authoring/generated-assets-r82/quest-brotherhood.png",
+      "sourceSize": [
+        2048,
+        683
+      ],
+      "sourceSha256": "6669c5ff4295133bbe1a88b487fdcae7c618f7b0befece9122edc8e889053d94",
+      "export": "authoring/original-assets-r82/quest-brotherhood.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "f88706b8617d94993cf2e3c2c711d10786acb121ef716162778e529a69a7446b",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": false
+    },
+    {
+      "key": "quest-civilwar",
+      "source": "authoring/generated-assets-r82/quest-civilwar.png",
+      "sourceSize": [
+        2048,
+        683
+      ],
+      "sourceSha256": "5da4ebf059700e02b4d6afc75d2431e103a21f75694a1510bfd1cb6c906e6256",
+      "export": "authoring/original-assets-r82/quest-civilwar.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "487e62f13042180602828a34ff621aaac278d934f554f5bedcdd844e117456d9",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": false
+    },
+    {
+      "key": "quest-college",
+      "source": "authoring/generated-assets-r82/quest-college.png",
+      "sourceSize": [
+        2048,
+        683
+      ],
+      "sourceSha256": "456496c33c54143037bce895b8e33011b72c532ee44e070dc5cc8ef839ef8050",
+      "export": "authoring/original-assets-r82/quest-college.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "6b0c72b41045ff613570d6ca01dfb64c311b725ec4c852825a2ba3b89ddab625",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": false
+    },
+    {
+      "key": "quest-companions",
+      "source": "authoring/generated-assets-r82/quest-companions.png",
+      "sourceSize": [
+        2048,
+        683
+      ],
+      "sourceSha256": "7b1adcbf5033743fa528cf948882622bc2d74ad201fad9d6e89dd38be7a26463",
+      "export": "authoring/original-assets-r82/quest-companions.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "3f1cc96d66246fc518ef739803112443c6e999671cbb50bb0095b7bef6795336",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": false
+    },
+    {
+      "key": "quest-daedric",
+      "source": "authoring/generated-assets-r82/quest-daedric.png",
+      "sourceSize": [
+        2048,
+        683
+      ],
+      "sourceSha256": "04755f0bb7d85012f9178d2b331dfabca70d62b244ffc336fffb64fb3605f8ca",
+      "export": "authoring/original-assets-r82/quest-daedric.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "6e9185d2ebf55a8c0fd756720598ab572fd557cb4164b16983ff6c8c5b0d6e0e",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": false
+    },
+    {
+      "key": "quest-dawnguard",
+      "source": "authoring/generated-assets-r82/quest-dawnguard.png",
+      "sourceSize": [
+        2048,
+        683
+      ],
+      "sourceSha256": "f7b532a55a575fed199ca0c1ba3dab014912e0f8c7c597f38d7e85326a7d78ac",
+      "export": "authoring/original-assets-r82/quest-dawnguard.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "2c42db481e199987ce476ba8ee25f23b92e4e0b2ec22e708be0550b17e6217e7",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": false
+    },
+    {
+      "key": "quest-dragonborn",
+      "source": "authoring/generated-assets-r82/quest-dragonborn.png",
+      "sourceSize": [
+        2048,
+        683
+      ],
+      "sourceSha256": "57d38b4ffefdf38d5c76e064519c9c69fc160dfe4a227f21b65f281837832852",
+      "export": "authoring/original-assets-r82/quest-dragonborn.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "b4d2414be4195c7be2ba25584a8808b9efddd59eecb1b7a59363b19a43676555",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": false
+    },
+    {
+      "key": "quest-main",
+      "source": "authoring/generated-assets-r82/quest-main.png",
+      "sourceSize": [
+        2048,
+        683
+      ],
+      "sourceSha256": "7553fd48e87a6c4c2f296d4222eee8e87a715dd936c0fb735d37be4dcd96b745",
+      "export": "authoring/original-assets-r82/quest-main.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "f7b79431421ddd8a7889804c16069fe77760279ee0f5b8d790bd13b2663f763b",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": false
+    },
+    {
+      "key": "quest-side",
+      "source": "authoring/generated-assets-r82/quest-side.png",
+      "sourceSize": [
+        2048,
+        683
+      ],
+      "sourceSha256": "2a52479d64d5cf3a7f3e1ccbf49b265d237471effcdf19e5eebb9006a58fc3c4",
+      "export": "authoring/original-assets-r82/quest-side.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "241e42ebe37b4f9169b971eaed3973be98095b200cded339fd3143b505892e42",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": false
+    },
+    {
+      "key": "quest-thieves",
+      "source": "authoring/generated-assets-r82/quest-thieves.png",
+      "sourceSize": [
+        2048,
+        683
+      ],
+      "sourceSha256": "b46dc4ffadc9965aafb98f693c642ddbedfede985e314e86b29409f7974a5cbf",
+      "export": "authoring/original-assets-r82/quest-thieves.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "7fd200d657807ca1c563965b493d99269501ed101135b0c95a33d3225aa36fd1",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": false
+    },
+    {
+      "key": "resist-frame",
+      "source": "authoring/generated-assets-r82/resist-frame.png",
+      "sourceSize": [
+        2048,
+        709
+      ],
+      "sourceSha256": "664dc70d67ceb5bff2e454852e0470176595edad414a62c6be3d346994d411d7",
+      "export": "authoring/original-assets-r82/resist-frame.png",
+      "size": [
+        2048,
+        709
+      ],
+      "sha256": "bd17ee23dc0194ee61571891d66a919ac2e091dff55c5c25a5848cf3e14f2ddf",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "sculpted-divider",
+      "source": "authoring/generated-assets-r85/sculpted-divider.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "caf0cd2643d489b577c36ce8723ec2e23fb6f9b30583528ac106e64f465d956a",
+      "export": "authoring/original-assets-r82/sculpted-divider.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "13f0165488bff48f961e1d5539754956b33c3a44a500dfc415b9c3b522e26c91",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "stat-frame",
+      "source": "authoring/generated-assets-r82/stat-frame.png",
+      "sourceSize": [
+        2048,
+        1518
+      ],
+      "sourceSha256": "5dcce5055b590604b4edf546847527ad7f48b9baa8eb8da3749e0ae0cbfa0630",
+      "export": "authoring/original-assets-r82/stat-frame.png",
+      "size": [
+        2048,
+        1518
+      ],
+      "sha256": "2a0e245d32c8b2396b5a0947a0c8118ca6277f38c5464dafbb73324cf35315be",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "system-standing-stone",
+      "source": "authoring/generated-assets-r82/system-standing-stone.png",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sourceSha256": "7ec5490b07ebe10bd784a46a8530b6101f17b84fbe925d684ce94494006b0704",
+      "export": "authoring/original-assets-r82/system-standing-stone.png",
+      "size": [
+        2048,
+        1365
+      ],
+      "sha256": "dfeb55139d272a42a7827b1090ec0ab0cc7eaeb07f594695dfa78fea6e542eed",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": false,
+      "transparent": true
+    },
+    {
+      "key": "tab-inventory",
+      "source": "authoring/generated-assets-r82/tab-inventory.png",
+      "sourceSize": [
+        2048,
+        1599
+      ],
+      "sourceSha256": "d32065ab0adf4bfa0605f84719cea9590fa8191596d0074d0225ea1e2de1a90d",
+      "export": "authoring/original-assets-r82/tab-inventory.png",
+      "size": [
+        2048,
+        1599
+      ],
+      "sha256": "f15f5cb0c8fc11f8f9591465bdb4378a9becffe4b340cadab6f72872ba23a7ba",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "tab-journal",
+      "source": "authoring/generated-assets-r82/tab-journal.png",
+      "sourceSize": [
+        2048,
+        1599
+      ],
+      "sourceSha256": "15ded3c2f27f9dfb37f0ad0d729b38019aca6b5f72f34a66ac1d287988dc4056",
+      "export": "authoring/original-assets-r82/tab-journal.png",
+      "size": [
+        2048,
+        1599
+      ],
+      "sha256": "7d8882e5f203700e464cf0a6a27c780a92b5b3524b5a95b0d941c25efc284347",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "tab-magic",
+      "source": "authoring/generated-assets-r82/tab-magic.png",
+      "sourceSize": [
+        2048,
+        1599
+      ],
+      "sourceSha256": "7ceb5eb40d9c7dc78779e8b0bc0136cc42426b16e1df01d1824965032a5dc7ef",
+      "export": "authoring/original-assets-r82/tab-magic.png",
+      "size": [
+        2048,
+        1599
+      ],
+      "sha256": "3cb4cf1ff1835213cea80894305ce219763d9c9d869b27cb634cbbe2a55dc941",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "tab-map",
+      "source": "authoring/generated-assets-r82/tab-map.png",
+      "sourceSize": [
+        2048,
+        1599
+      ],
+      "sourceSha256": "41ec256c92317efa45ab7b99654731846890f635d96b09d54d6d919a7e052c32",
+      "export": "authoring/original-assets-r82/tab-map.png",
+      "size": [
+        2048,
+        1599
+      ],
+      "sha256": "de37b418aef55d58d1deb7704ce54765c59ccc43b83568e29574a9f263e18bf1",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "tab-perks",
+      "source": "authoring/generated-assets-r82/tab-perks.png",
+      "sourceSize": [
+        2048,
+        1599
+      ],
+      "sourceSha256": "d757b4f45763920d0628d46d738329c34e72a715e3a8145cffc30d82eca475c1",
+      "export": "authoring/original-assets-r82/tab-perks.png",
+      "size": [
+        2048,
+        1599
+      ],
+      "sha256": "1653dd3a1c9b05fd932070b0d09019702a93a84ba2cc54a3dcbf93dd60425ffa",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "tab-system",
+      "source": "authoring/generated-assets-r82/tab-system.png",
+      "sourceSize": [
+        2048,
+        1599
+      ],
+      "sourceSha256": "a0f6d51bdc75503a3fdf260b4d24abdabca164ff6640e9eb8d9a5d1030c69313",
+      "export": "authoring/original-assets-r82/tab-system.png",
+      "size": [
+        2048,
+        1599
+      ],
+      "sha256": "945866c18356d9381ee91e0bc3f03f095004b2126442820bc54ae17d437a46f5",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "tooltip-ink",
+      "source": "authoring/generated-assets-r82/tooltip-ink.png",
+      "sourceSize": [
+        2048,
+        683
+      ],
+      "sourceSha256": "20b6979d8b72a8442ffcca609bdddc6c79a50331312740d284cc51a46825418c",
+      "export": "authoring/original-assets-r82/tooltip-ink.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "c61704058fd18d118cbd0431792aee50eba8f9d461fa33ca4c0781e968f52562",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    },
+    {
+      "key": "xp-frame",
+      "source": "authoring/generated-assets-r82/xp-frame.png",
+      "sourceSize": [
+        2048,
+        683
+      ],
+      "sourceSha256": "c1dee17e035abec71ee5d2ff61a7eba5f6c931b1a20203e5604e0bbb86ef51c4",
+      "export": "authoring/original-assets-r82/xp-frame.png",
+      "size": [
+        2048,
+        683
+      ],
+      "sha256": "a3132dab37621ff74b5512a5a43102abfc422023a97575975a0a11b843bc63bf",
+      "conversion": "uniform Lanczos resolution export; no crop or recolour",
+      "native2KSource": true,
+      "transparent": true
+    }
+  ]
+}

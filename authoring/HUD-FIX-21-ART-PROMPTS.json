@@ -1,0 +1,57 @@
+{
+  "version": "UI Fix 21",
+  "workflow": "Built-in image_gen edit; original generated PNG bytes copied unchanged.",
+  "source_pngs_preserved_byte_for_byte": true,
+  "postprocessing": "None",
+  "vinework": "Code-native paths fitted to existing HUD frames; orbital glass/liquid clearances masked.",
+  "assets": [
+    {
+      "filename": "hud-character-dragon-v21.png",
+      "role": "dragon dark weathered marble statue",
+      "source_filename": "hud-character-dragon.png",
+      "source_sha256": "91881e690aa70e30ff693e74c165bff2b2fb7e7b36cf5b6ab9e2dc51bad7cbe0",
+      "sha256": "ac9493ee2be3df78a262f7276a108266c32989a6039d665dea1ffb3c64bbfd31",
+      "bytes": 2778928,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent_background": true,
+      "source_bytes_preserved": true,
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution transparent game HUD statue cutout. The supplied image is the exact edit target, not a loose reference.\nEdit ONLY the stone material and weathering of the same horned Skyrim-style dragon statue, including every swept horn, layered neck scale, curled body, and claw. The user wants this statue MUCH darker and much more weathered than the target. Make it old warm soot-grey/dark charcoal marble, with dark medium tones around RGB 45\u201365, deep uneven mineral deposits, blackened crevices, tiny pits, fine grain, aged fissures and rubbed but restrained gray edges. Keep enough nuanced gray relief for the carving to remain readable. Faded highlights should be sparse mid-gray, not bright ivory or white. This must be an actual detailed aged-stone material change, not merely a uniform dark overlay or underexposed lighting.\nKeep EVERYTHING sculptural made of marble, including any skin, hair, clothes, armor, trim, sun motif, sword and ornaments. Preserve the exact identity, pose, camera, framing, outer silhouette, size, placement, anatomy and proportions. Do not redesign, add or remove anything. Preserve all fine carved detail and natural edge sharpness, without blur, bloom, smearing, or artificial sharpening halos.\nKeep the exact original 1024\u00d71536 portrait canvas and object position. Produce a real PNG alpha cutout with a fully transparent background, preserving the existing negative spaces and clear outer silhouette. No backdrop, cast-shadow patch, vignette, scenery, lettering, pedestal, glow, or vines. The connecting Ouroboros Crimson vines will be added separately by code; do not paint any vines into this image.",
+      "median_luminance_reduction_percent": 32.63
+    },
+    {
+      "filename": "hud-character-paladin-v21.png",
+      "role": "paladin dark weathered marble statue",
+      "source_filename": "hud-character-paladin.png",
+      "source_sha256": "b99ef3a379f50c7e5f05b462bdb06718b93b03f58bd9522cfee14182bb54e06e",
+      "sha256": "4268c82d363a84ee2b6c1d4c8641f34b705c7cfa78da06931928d8f66fb666d4",
+      "bytes": 2586948,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent_background": true,
+      "source_bytes_preserved": true,
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution transparent game HUD statue cutout. The supplied image is the exact edit target, not a loose reference.\nEdit ONLY the stone material and weathering of the same full-length male paladin statue, including the same face, hair, sword, hand position, cloak, carved armor and boots. The user wants this statue MUCH darker and much more weathered than the target. Make it old warm soot-grey/dark charcoal marble, with dark medium tones around RGB 45\u201365, deep uneven mineral deposits, blackened crevices, tiny pits, fine grain, aged fissures and rubbed but restrained gray edges. Keep enough nuanced gray relief for the carving to remain readable. Faded highlights should be sparse mid-gray, not bright ivory or white. This must be an actual detailed aged-stone material change, not merely a uniform dark overlay or underexposed lighting.\nKeep EVERYTHING sculptural made of marble, including any skin, hair, clothes, armor, trim, sun motif, sword and ornaments. Preserve the exact identity, pose, camera, framing, outer silhouette, size, placement, anatomy and proportions. Do not redesign, add or remove anything. Preserve all fine carved detail and natural edge sharpness, without blur, bloom, smearing, or artificial sharpening halos.\nKeep the exact original 1024\u00d71536 portrait canvas and object position. Produce a real PNG alpha cutout with a fully transparent background, preserving the existing negative spaces and clear outer silhouette. No backdrop, cast-shadow patch, vignette, scenery, lettering, pedestal, glow, or vines. The connecting Ouroboros Crimson vines will be added separately by code; do not paint any vines into this image.",
+      "median_luminance_reduction_percent": 42.84
+    },
+    {
+      "filename": "hud-character-kawa-v21.png",
+      "role": "kawa dark weathered marble statue",
+      "source_filename": "hud-character-kawa.png",
+      "source_sha256": "cae2ad6061e2d5f9b98334daf1a336dd61f82ae1e16392a5feddbc1763957779",
+      "sha256": "62ac4d5f5c274136ef7b54b34225a71bccb10d819d6c9f761d322e6b1d03151c",
+      "bytes": 2899925,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent_background": true,
+      "source_bytes_preserved": true,
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution transparent game HUD statue cutout. The supplied image is the exact edit target, not a loose reference.\nEdit ONLY the stone material and weathering of the same Kawa statue, including the same masculine face, swept hair, sun halo and rays, layered cloak, armor, chainmail, belt and sword hilt. The user wants this statue MUCH darker and much more weathered than the target. Make it old warm soot-grey/dark charcoal marble, with dark medium tones around RGB 45\u201365, deep uneven mineral deposits, blackened crevices, tiny pits, fine grain, aged fissures and rubbed but restrained gray edges. Keep enough nuanced gray relief for the carving to remain readable. Faded highlights should be sparse mid-gray, not bright ivory or white. This must be an actual detailed aged-stone material change, not merely a uniform dark overlay or underexposed lighting.\nKeep EVERYTHING sculptural made of marble, including any skin, hair, clothes, armor, trim, sun motif, sword and ornaments. Preserve the exact identity, pose, camera, framing, outer silhouette, size, placement, anatomy and proportions. Do not redesign, add or remove anything. Preserve all fine carved detail and natural edge sharpness, without blur, bloom, smearing, or artificial sharpening halos.\nKeep the exact original 1024\u00d71536 portrait canvas and object position. Produce a real PNG alpha cutout with a fully transparent background, preserving the existing negative spaces and clear outer silhouette. No backdrop, cast-shadow patch, vignette, scenery, lettering, pedestal, glow, or vines. The connecting Ouroboros Crimson vines will be added separately by code; do not paint any vines into this image.",
+      "median_luminance_reduction_percent": 40.05
+    }
+  ]
+}

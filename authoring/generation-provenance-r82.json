@@ -1,0 +1,109 @@
+{
+  "revision": 82,
+  "recordKind": "Preserved creative masters and production export provenance",
+  "assets": [
+    {
+      "key": "menu-frame",
+      "generator": "OpenAI image_gen.imagegen",
+      "creativeInstructionsSummary": "Thickness-only edit of approved frame using R81 for rail dimensions; preserve weathered silver, black recesses, braid and dark torn bottom; user review pending.",
+      "summaryIsVerbatimToolPrompt": false,
+      "rawMaster": "authoring/frame-thickness-review-r83/frame-thickness-candidate-master.png",
+      "rawSize": [
+        1672,
+        941
+      ],
+      "rawMode": "RGBA",
+      "rawSha256": "12506ceb82f7170fd5133181ea5733481f07b0c2efc461232c10458513e95774",
+      "productionExport": "authoring/original-assets-r82/menu-frame.png",
+      "exportSize": [
+        2048,
+        1152
+      ],
+      "exportSha256": "8e37b868198d8198f137389a7005ace9f6af42b474b7cfbfb65d9902ab56af1e",
+      "approvedR82MasterProvenance": {
+        "key": "menu-frame",
+        "generator": "OpenAI image_gen.imagegen",
+        "creativeInstructionsSummary": "Approved bottom-only frame edit; preserve supplied interwoven metal design, weathered silver, blackened recesses and the accepted dark ragged bottom. User approved with YESSS THAT'S IT.",
+        "summaryIsVerbatimToolPrompt": false,
+        "rawMaster": "authoring/generated-assets-r82/menu-frame.png",
+        "rawSize": [
+          1672,
+          941
+        ],
+        "rawMode": "RGBA",
+        "rawSha256": "4ab043d0a276514a6a7cec3d07cb2bcbb092408cd0a03e48f8241165bfe58107",
+        "productionExport": "authoring/original-assets-r82/menu-frame.png",
+        "exportSize": [
+          2048,
+          1152
+        ],
+        "exportSha256": "449afd8078d42ca7b3bd330116e68ecea83f83fbf0c743dbe38962275d4b1c66"
+      },
+      "approvalStatus": "pending visual review"
+    },
+    {
+      "key": "menu-leather",
+      "generator": "OpenAI image_gen.imagegen",
+      "creativeInstructionsSummary": "Dark fine leather background, consistent across the shared menus.",
+      "summaryIsVerbatimToolPrompt": false,
+      "rawMaster": "authoring/generated-assets-r82/menu-leather.png",
+      "rawSize": [
+        1672,
+        941
+      ],
+      "rawMode": "RGB",
+      "rawSha256": "708ef341089254addbee984e0d282c51a2bd73c1b44d2bcfe1ebfd8171fd275c",
+      "productionExport": "authoring/original-assets-r82/menu-leather.png",
+      "exportSize": [
+        2048,
+        1152
+      ],
+      "exportSha256": "5ee9f913bf35500cd71a13f2690e1856ab2959e3afd66f8205bc49ca88e78ade"
+    },
+    {
+      "key": "journal-detail-main",
+      "generator": "OpenAI image_gen.imagegen",
+      "creativeInstructionsSummary": "Independent grayscale Whiterun illustration with transparent fading edges for the Journal detail panel.",
+      "summaryIsVerbatimToolPrompt": false,
+      "rawMaster": "authoring/generated-assets-r82/journal-detail-main.png",
+      "rawSize": [
+        1536,
+        1024
+      ],
+      "rawMode": "RGBA",
+      "rawSha256": "80ec42e812ae112c06363dce9b26919031621b81044c0ec98c092663a7bedbd3",
+      "productionExport": "authoring/original-assets-r82/journal-detail-main.png",
+      "exportSize": [
+        2048,
+        1365
+      ],
+      "exportSha256": "54f729a85b3e454d288849175642fd829b524536d2d7cdb5e6e0e860811d6746"
+    },
+    {
+      "key": "system-standing-stone",
+      "generator": "OpenAI image_gen.imagegen",
+      "creativeInstructionsSummary": "Independent subdued Nordic standing-stone illustration with transparent edges for System and Stats.",
+      "summaryIsVerbatimToolPrompt": false,
+      "rawMaster": "authoring/generated-assets-r82/system-standing-stone.png",
+      "rawSize": [
+        1536,
+        1024
+      ],
+      "rawMode": "RGBA",
+      "rawSha256": "7ec5490b07ebe10bd784a46a8530b6101f17b84fbe925d684ce94494006b0704",
+      "productionExport": "authoring/original-assets-r82/system-standing-stone.png",
+      "exportSize": [
+        2048,
+        1365
+      ],
+      "exportSha256": "dfeb55139d272a42a7827b1090ec0ab0cc7eaeb07f594695dfa78fea6e542eed"
+    }
+  ],
+  "frameApprovalReference": "authoring/approved-designs-r82/frame-bottom-approved.png",
+  "framePatternReference": "authoring/approved-designs-r82/frame-pattern-authority-2k.png",
+  "journalStripGeneration": "authoring/original-assets-r82/journal-strip-generation.json",
+  "retainedR81MasterProvenance": "authoring/original-assets-r81/generation-sources.json",
+  "resolutionExportManifest": "authoring/texture-exports-r82.json",
+  "resolutionNote": "Some approved generated masters are below 2K. Production exports use proportional Lanczos resampling; this does not add native source detail. No separate crop, sharpening, recolour or artwork reconstruction was applied during export.",
+  "frameThicknessReview": "authoring/frame-thickness-review-r83/review-contract.json"
+}

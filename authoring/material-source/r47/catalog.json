@@ -1,0 +1,106 @@
+[
+  {
+    "label": "Inventory",
+    "kind": "globalMenu",
+    "position": 1,
+    "master": "authoring/approved-art-source/ouroboros_tab_inventory_v061.png",
+    "masterSha256": "9d51a6576c5e9f9cef92f7f435b0ba2330c41c1a79de90775fe33a00f6f3d322",
+    "runtime": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_inventory_v061.png",
+    "runtimeSha256": "9d51a6576c5e9f9cef92f7f435b0ba2330c41c1a79de90775fe33a00f6f3d322",
+    "runtimePixels": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "label": "Magic",
+    "kind": "globalMenu",
+    "position": 2,
+    "master": "authoring/approved-art-source/ouroboros_tab_magic_v061.png",
+    "masterSha256": "cef72258e613c7148c76aa4d8f6968a7abf03446222b6812e953421768040c1e",
+    "runtime": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_magic_v061.png",
+    "runtimeSha256": "cef72258e613c7148c76aa4d8f6968a7abf03446222b6812e953421768040c1e",
+    "runtimePixels": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "label": "Perk Tree",
+    "kind": "globalMenu",
+    "position": 3,
+    "master": "authoring/approved-art-source/ouroboros_tab_skill_tree_v061.png",
+    "masterSha256": "4e09a2e24da59dffbbd8ab813480d80a3a16cd1f67c9441b2573a757b8b672f2",
+    "runtime": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_skill_tree_v061.png",
+    "runtimeSha256": "4e09a2e24da59dffbbd8ab813480d80a3a16cd1f67c9441b2573a757b8b672f2",
+    "runtimePixels": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "label": "Map",
+    "kind": "globalMenu",
+    "position": 4,
+    "master": "authoring/approved-art-source/ouroboros_tab_map_v061.png",
+    "masterSha256": "30fdb62e893457a6a3d15b210c48f94af8bf326cee085560eb9c5b8d0fe0a555",
+    "runtime": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_tab_map_v061.png",
+    "runtimeSha256": "30fdb62e893457a6a3d15b210c48f94af8bf326cee085560eb9c5b8d0fe0a555",
+    "runtimePixels": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "label": "Journal",
+    "kind": "globalMenu",
+    "position": 5,
+    "master": "authoring/material-source/r47/journal.png",
+    "masterSha256": "ddf84719f35ba51c51b9377bdf2e077b1bb15360fd678765bc73b990c3804c30",
+    "runtime": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_menu_journal_r47.png",
+    "runtimeSha256": "a2bf75d0cd6cc37809c389dc165aebd0eb085ae1910fb00fab811ee083f3eb02",
+    "runtimePixels": [
+      256,
+      256
+    ]
+  },
+  {
+    "label": "General Stats",
+    "kind": "globalMenu",
+    "position": 6,
+    "master": "authoring/material-source/r47/stats.png",
+    "masterSha256": "cbf876a9477c0b1e0393828a7a1da283ef2248b33f2b1d8d73856b5728f06131",
+    "runtime": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_menu_stats_r47.png",
+    "runtimeSha256": "e4d9d4a04c1df10ead4d4ee1e2760da3774169e90c9753ab80f2323bbfab99c5",
+    "runtimePixels": [
+      256,
+      256
+    ]
+  },
+  {
+    "label": "System",
+    "kind": "globalMenu",
+    "position": 7,
+    "master": "authoring/material-source/r47/system.png",
+    "masterSha256": "056e1dec855ca0b5479fd3766c6b7dcca5079d632643dd8b7fa1d54809d0d53b",
+    "runtime": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_menu_system_r47.png",
+    "runtimeSha256": "c81b294170390314c4676567c4ee48d01a62158395d574cfcffa74e3653533cd",
+    "runtimePixels": [
+      256,
+      256
+    ]
+  },
+  {
+    "label": "Player",
+    "kind": "partyTab",
+    "position": null,
+    "master": "authoring/material-source/r47/player.png",
+    "masterSha256": "5f1431418f11be286acbce23db7f3e4aa15ee37ba0b393ae34239d12519d93e3",
+    "runtime": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_player_ouroboros_r47.png",
+    "runtimeSha256": "ae9d02b8d101822c45d2225327a0622a2315ce3e18dc18a1bd3b11f5e1959821",
+    "runtimePixels": [
+      256,
+      256
+    ]
+  }
+]

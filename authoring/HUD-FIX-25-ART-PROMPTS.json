@@ -1,0 +1,510 @@
+{
+  "version": "UI Fix 25",
+  "scope": "Six statue sprites only: Orb/Bars \u00d7 Dragon/Paladin/Kawa",
+  "tool": "Built-in image generation only",
+  "source_authoring": "Existing Fix23 RGBA raster originals; no editable statue SVG/3D source in delivered Fix24 kit.",
+  "source_v23_assets_preserved_byte_for_byte": true,
+  "selected_png_bytes_preserved": true,
+  "assets": [
+    {
+      "filename": "hud-statue-orb-dragon-v25.png",
+      "role": "Exact-fit weathered marble statue with restrained Ouroboros Crimson accents",
+      "layout": "orb",
+      "character": "dragon",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "transparent_background": true,
+      "bytes": 2183950,
+      "sha256": "4fed994f2cedb341bab9c0df010534f103b3dfe87bdda4b83a1400b53fab465e",
+      "tool": "Built-in image generation",
+      "selected_attempt": 2,
+      "source_filename": "hud-statue-orb-dragon-v23.png",
+      "source_sha256": "ea749ebfa752fd8bc2bb9044060025c0f102ca3fb4e5a80f7402979174b775be",
+      "source_generated_filename": "exec-9f42d752-65f3-4973-8a6a-149b53ac1f7d.png",
+      "native_path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-v25.png",
+      "runtime_path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-dragon-v25.png",
+      "prompt": "Precise local color inpainting on Image 1. This is an exact-size game sprite. Preserve Image 1 pixel placement and all subject geometry; edit small color details in place. The original picture is the finished composition, not inspiration for a new rendering.\n\nAdd only a few thin dark-crimson accents to existing recessed edges of 5\u20137 broad neck plates, and a short narrow crimson inset along the existing main horn ridge and lower tail-coil plate edge. Keep the rest of every stone surface gray. Do not outline every scale.\nUse aged, muted deep blood-crimson #641323 pigment with existing stone texture/cracks visible through it. The dark weathered gray marble stays predominant. Preserve the exact character identity and pose. Keep existing 3D carving, lighting, sharpness and weathering. No new grooves, symbols or shapes.\n\nMandatory output canvas: 1024\u00d71536, unchanged. Mandatory ORIGINAL nontransparent subject bounds: left x148, top y109, right x975, bottom y1422. The surrounding original transparent padding is INTENTIONAL and must stay empty. DO NOT fill the canvas with the subject. DO NOT zoom or center the object. The top horn's uppermost point remains y109. The straight foot's bottom remains y1422, and its far right edge remains x975. Keep the crescent's inner edge at x547 near y768. Do not stretch the crescent vertically or translate it.\n\nEvery part of the already-crimson structural frame is PROTECTED: leave its pixels, position, scale, contour, color, brightness, saturation and engraved ornament unchanged. Preserve the full alpha silhouette, negative spaces and exact receiving geometry. The only requested change is narrow crimson accents on selected gray statue surfaces. No background or haze; transparent PNG alpha. No crop, resize, shift, redraw, restyle, global tint or brightening. No glow, pink, extra ornament or text. Keep the 1024\u00d71536 composition exactly like Image 1.",
+      "postprocessing": "None. Original generated PNG copied byte-for-byte; no raster repaint, resampling, alpha replacement, sharpening or blur. Existing display transforms/masks retained.",
+      "quality_and_fit": {
+        "alpha_threshold": 128,
+        "silhouette_iou": 0.9960399819951415,
+        "source_solid_bbox": [
+          148,
+          109,
+          976,
+          1423
+        ],
+        "output_solid_bbox": [
+          149,
+          109,
+          976,
+          1424
+        ],
+        "alpha_mean_absolute_difference_0_to_255": 0.4728749593098958,
+        "output_alpha_extrema": [
+          0,
+          254
+        ],
+        "output_fully_transparent_pixels": 986598,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_runtime_bytes_match": true,
+        "source_v23_bytes_preserved": true,
+        "generator_bytes_preserved": true,
+        "visual_inspection": "Accepted: weathered stone texture, character identity and pose remain; narrow crimson accents on existing carved details; no detached parts, new decorative clutter or broad red recolor.",
+        "inner_crescent_edge_checks": {
+          "rows_in_source_px": [
+            500,
+            1099
+          ],
+          "max_absolute_edge_delta_source_px": 1,
+          "median_edge_delta_source_px": 0.0,
+          "existing_display_fit_retained": true
+        },
+        "existing_red_frame_rgb_mean_abs_difference_0_to_255": 21.885130610957756
+      },
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "source_generated_filename": "exec-84a15400-1746-4910-af48-c475086e2fac.png",
+          "prompt": "Use case: precise-object-edit.\nAsset type: exact-fit 1024\u00d71536 transparent PNG game-HUD stone statue sprite.\n\nImage 1 is the EXACT existing sprite to edit in place. This is a MINIMAL LOCAL COLOR-ACCENT EDIT only. Preserve all geometry, face/anatomy, sculptural details, silhouette, position, scale, composition, margins, camera, lighting, weathering, stone cracks and sharpness. It must remain the same asset with narrow new crimson accents on existing stone details.\n\nABSOLUTE FRAME COLOR LOCK: The already-red architectural frame, every receiving cap/socket, all arabesque carvings, support and lower foot are FINISHED APPROVED ART and MUST stay untouched. Do not change their red channel, saturation, brightness, contrast, highlights or shadows. Do not repaint red regions. Do not turn their original weathered dark crimson into brighter scarlet or neon. Focus every change entirely on currently GRAY carved figure details described below. Do not move, reshape, relight or recreate the frame.\n\nAccent material: thin aged pigment/inlay in existing recesses, deep muted oxblood and garnet around #641323 and #75172a. Restrained, chipped and weathered, with the same stone grain/cracks visible through it. Not new bright paint or shiny metal. The majority of the statue stays neutral gray-charcoal weathered marble with original dimensional relief. Face, eyes, hair, hands/claws, most of the stone remain exactly neutral. No global red tint.\n\nThe figure is the existing horned Dragon: retain every horn, scale, neck plate, jaw, claw, tail coil and all its precise folds/contour. Add thin dark-crimson inlay only in selected existing shallow ridges/grooves: a restrained narrow inner line along the two largest swept horn ridges; dark crimson in the recessed inner edges of several broad overlapping neck plates from cheek to chest; a few narrow recessed lines on the existing lower tail-coil plate borders. Make these selective accents visually echo the dark-crimson frame without turning whole scales red. All dragon anatomy remains carved gray stone. Eyes, teeth and claws remain neutral stone. Keep the entire curved red crescent molding, upper/lower receiving caps and long straight foot identical in every coordinate and color. The empty concave circular opening must remain unchanged.\nSTRICT OUTPUT AND FIT: Exactly 1024\u00d71536 pixels, same 2:3 canvas. Preserve original alpha silhouette and exact transparent negative spaces, current padding, subject bounding box and every edge coordinate. Do not zoom, crop, shift, resize, recenter, change pose or recompose anything. Preserve existing frame geometry and source pixel positions to maintain fitting into an existing live HUD. No new shapes, objects, symbols, patterns, vines, skulls, plaques, or plinths. No background, haze, glow or cast-shadow patch: transparent PNG alpha. No text. Maintain all fine stone relief and chisel detail without blur. Change only small accent colors on specified existing figure features.",
+          "silhouette_iou": 0.760188,
+          "reason": "Unrequested zoom/recentering changed original frame/socket placement. Not integrated or shipped."
+        }
+      ]
+    },
+    {
+      "filename": "hud-statue-bars-dragon-v25.png",
+      "role": "Exact-fit weathered marble statue with restrained Ouroboros Crimson accents",
+      "layout": "bars",
+      "character": "dragon",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "transparent_background": true,
+      "bytes": 2046575,
+      "sha256": "58fd62b0f752d05e3a2b39003306259b8d64386f23240ceffa17ffded386e9e6",
+      "tool": "Built-in image generation",
+      "selected_attempt": 2,
+      "source_filename": "hud-statue-bars-dragon-v23.png",
+      "source_sha256": "f279dfb434a6745bf5b4006842ea76eb3b8b22fb1d9671c77e0bb37287d3d161",
+      "source_generated_filename": "exec-6d9193f5-2450-4105-a01d-adfb77d0f07b.png",
+      "native_path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-dragon-v25.png",
+      "runtime_path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-dragon-v25.png",
+      "prompt": "Precise local color inpainting on Image 1. This is an exact-size game sprite. Preserve Image 1 pixel placement and all subject geometry; edit small color details in place. The original picture is the finished composition, not inspiration for a new rendering.\n\nAdd only a few thin dark-crimson accents to existing recessed edges of 5\u20137 broad neck plates, and a short narrow crimson inset along the existing main horn ridge and lower tail-coil plate edge. Keep the rest of every stone surface gray. Do not outline every scale.\nUse aged, muted deep blood-crimson #641323 pigment with existing stone texture/cracks visible through it. The dark weathered gray marble stays predominant. Preserve the exact character identity and pose. Keep existing 3D carving, lighting, sharpness and weathering. No new grooves, symbols or shapes.\n\nMandatory output canvas: 1024\u00d71536, unchanged. Mandatory ORIGINAL nontransparent subject bounds: left x145, top y113, right x877, bottom y1353. The surrounding original transparent padding is INTENTIONAL and must stay empty. DO NOT fill the canvas with the subject. DO NOT zoom or center the object. The top horn's uppermost point remains y113. The foot's bottom remains y1353, leaving 182 pixels below it, and far-right foot edge stays x877. EXACTLY THREE socket tip positions remain (721,360), (750,626), (789,866). Keep the frame's fixed x/y scale, position, socket separation and foot width. No circular frame.\n\nEvery part of the already-crimson structural frame is PROTECTED: leave its pixels, position, scale, contour, color, brightness, saturation and engraved ornament unchanged. Preserve the full alpha silhouette, negative spaces and exact receiving geometry. The only requested change is narrow crimson accents on selected gray statue surfaces. No background or haze; transparent PNG alpha. No crop, resize, shift, redraw, restyle, global tint or brightening. No glow, pink, extra ornament or text. Keep the 1024\u00d71536 composition exactly like Image 1.",
+      "postprocessing": "None. Original generated PNG copied byte-for-byte; no raster repaint, resampling, alpha replacement, sharpening or blur. Existing display transforms/masks retained.",
+      "quality_and_fit": {
+        "alpha_threshold": 128,
+        "silhouette_iou": 0.9955188348970733,
+        "source_solid_bbox": [
+          145,
+          113,
+          878,
+          1354
+        ],
+        "output_solid_bbox": [
+          146,
+          112,
+          878,
+          1353
+        ],
+        "alpha_mean_absolute_difference_0_to_255": 0.4951661427815755,
+        "output_alpha_extrema": [
+          0,
+          254
+        ],
+        "output_fully_transparent_pixels": 1033797,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_runtime_bytes_match": true,
+        "source_v23_bytes_preserved": true,
+        "generator_bytes_preserved": true,
+        "visual_inspection": "Accepted: weathered stone texture, character identity and pose remain; narrow crimson accents on existing carved details; no detached parts, new decorative clutter or broad red recolor.",
+        "three_socket_tip_checks": [
+          {
+            "source": [
+              721,
+              360.5
+            ],
+            "output": [
+              722,
+              360.0
+            ]
+          },
+          {
+            "source": [
+              751,
+              626.0
+            ],
+            "output": [
+              752,
+              626.5
+            ]
+          },
+          {
+            "source": [
+              789,
+              865.5
+            ],
+            "output": [
+              790,
+              865.5
+            ]
+          }
+        ],
+        "existing_display_fit_retained": true,
+        "existing_red_frame_rgb_mean_abs_difference_0_to_255": 21.629090308733698
+      },
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "source_generated_filename": "exec-fa77fb1c-4d83-4007-9301-4127a1978435.png",
+          "prompt": "Use case: precise-object-edit.\nAsset type: exact-fit 1024\u00d71536 transparent PNG game-HUD stone statue sprite.\n\nImage 1 is the EXACT existing sprite to edit in place. This is a MINIMAL LOCAL COLOR-ACCENT EDIT only. Preserve all geometry, face/anatomy, sculptural details, silhouette, position, scale, composition, margins, camera, lighting, weathering, stone cracks and sharpness. It must remain the same asset with narrow new crimson accents on existing stone details.\n\nABSOLUTE FRAME COLOR LOCK: The already-red architectural frame, every receiving cap/socket, all arabesque carvings, support and lower foot are FINISHED APPROVED ART and MUST stay untouched. Do not change their red channel, saturation, brightness, contrast, highlights or shadows. Do not repaint red regions. Do not turn their original weathered dark crimson into brighter scarlet or neon. Focus every change entirely on currently GRAY carved figure details described below. Do not move, reshape, relight or recreate the frame.\n\nAccent material: thin aged pigment/inlay in existing recesses, deep muted oxblood and garnet around #641323 and #75172a. Restrained, chipped and weathered, with the same stone grain/cracks visible through it. Not new bright paint or shiny metal. The majority of the statue stays neutral gray-charcoal weathered marble with original dimensional relief. Face, eyes, hair, hands/claws, most of the stone remain exactly neutral. No global red tint.\n\nThe figure is the existing horned Dragon: retain every horn, scale, neck plate, jaw, claw, tail coil and all its precise folds/contour. Add thin dark-crimson inlay only in selected existing shallow ridges/grooves: a restrained narrow inner line along the two largest swept horn ridges; dark crimson in the recessed inner edges of several broad overlapping neck plates from cheek to chest; a few narrow recessed lines on the existing lower tail-coil plate borders. Make these selective accents visually echo the dark-crimson frame without turning whole scales red. All dragon anatomy remains carved gray stone. Eyes, teeth and claws remain neutral stone. Keep the narrow red vertical jamb, EXACTLY THREE rightward receiving sockets and straight bottom foot identical in every coordinate and color. Do not create any circular opening or fourth socket.\nSTRICT OUTPUT AND FIT: Exactly 1024\u00d71536 pixels, same 2:3 canvas. Preserve original alpha silhouette and exact transparent negative spaces, current padding, subject bounding box and every edge coordinate. Do not zoom, crop, shift, resize, recenter, change pose or recompose anything. Preserve existing frame geometry and source pixel positions to maintain fitting into an existing live HUD. No new shapes, objects, symbols, patterns, vines, skulls, plaques, or plinths. No background, haze, glow or cast-shadow patch: transparent PNG alpha. No text. Maintain all fine stone relief and chisel detail without blur. Change only small accent colors on specified existing figure features.",
+          "silhouette_iou": 0.657841,
+          "reason": "Unrequested zoom/recentering changed original frame/socket placement. Not integrated or shipped."
+        }
+      ]
+    },
+    {
+      "filename": "hud-statue-orb-paladin-v25.png",
+      "role": "Exact-fit weathered marble statue with restrained Ouroboros Crimson accents",
+      "layout": "orb",
+      "character": "paladin",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "transparent_background": true,
+      "bytes": 2262144,
+      "sha256": "76e3da934586c14e3e5da56902c6ea43939547f9dcb2d29c0baf4a9188d924a0",
+      "tool": "Built-in image generation",
+      "selected_attempt": 2,
+      "source_filename": "hud-statue-orb-paladin-v23.png",
+      "source_sha256": "d8f9c9f2e25c812bf501023cd82affdda34653b9811bf439fac962c77581b593",
+      "source_generated_filename": "exec-b8cafaa8-eeda-4eea-ae1e-a432b37a5023.png",
+      "native_path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-v25.png",
+      "runtime_path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-paladin-v25.png",
+      "prompt": "Precise local color inpainting on Image 1. This is an exact-size game sprite. Preserve Image 1 pixel placement and all subject geometry; edit small color details in place. The original picture is the finished composition, not inspiration for a new rendering.\n\nAdd narrow dark-crimson inlaid accents only inside the existing shoulder-armor border, round cloak clasp, chest star and two long existing cloak-edge embroidered strips. Keep cloak broad planes, face, hair, hands, sword and every other gray surface unchanged.\nUse aged, muted deep blood-crimson #641323 pigment with existing stone texture/cracks visible through it. The dark weathered gray marble stays predominant. Preserve the exact character identity and pose. Keep existing 3D carving, lighting, sharpness and weathering. No new grooves, symbols or shapes.\n\nMandatory output canvas: 1024\u00d71536, unchanged. Mandatory ORIGINAL nontransparent subject bounds: left x92, top y78, right x980, bottom y1443. The surrounding original transparent padding is INTENTIONAL and must stay empty. DO NOT fill the canvas with the subject. DO NOT zoom or center the object. The uppermost hair tip remains y78. The foot's bottom remains y1443 and far-right foot edge remains x980. Keep the crescent inner edge near x537 at y764; preserve the crescent's exact size and shape, cap positions, straight foot width and placement. Do not stretch the circle or translate it.\n\nEvery part of the already-crimson structural frame is PROTECTED: leave its pixels, position, scale, contour, color, brightness, saturation and engraved ornament unchanged. Preserve the full alpha silhouette, negative spaces and exact receiving geometry. The only requested change is narrow crimson accents on selected gray statue surfaces. No background or haze; transparent PNG alpha. No crop, resize, shift, redraw, restyle, global tint or brightening. No glow, pink, extra ornament or text. Keep the 1024\u00d71536 composition exactly like Image 1.",
+      "postprocessing": "None. Original generated PNG copied byte-for-byte; no raster repaint, resampling, alpha replacement, sharpening or blur. Existing display transforms/masks retained.",
+      "quality_and_fit": {
+        "alpha_threshold": 128,
+        "silhouette_iou": 0.9971416654991779,
+        "source_solid_bbox": [
+          92,
+          78,
+          981,
+          1444
+        ],
+        "output_solid_bbox": [
+          92,
+          78,
+          982,
+          1444
+        ],
+        "alpha_mean_absolute_difference_0_to_255": 0.4842020670572917,
+        "output_alpha_extrema": [
+          0,
+          254
+        ],
+        "output_fully_transparent_pixels": 935211,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_runtime_bytes_match": true,
+        "source_v23_bytes_preserved": true,
+        "generator_bytes_preserved": true,
+        "visual_inspection": "Accepted: weathered stone texture, character identity and pose remain; narrow crimson accents on existing carved details; no detached parts, new decorative clutter or broad red recolor.",
+        "inner_crescent_edge_checks": {
+          "rows_in_source_px": [
+            500,
+            1099
+          ],
+          "max_absolute_edge_delta_source_px": 1,
+          "median_edge_delta_source_px": 0.0,
+          "existing_display_fit_retained": true
+        },
+        "existing_red_frame_rgb_mean_abs_difference_0_to_255": 16.899891540531637
+      },
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "source_generated_filename": "exec-09fc605c-22ce-4893-97a8-e4cec0b40a76.png",
+          "prompt": "Use case: precise-object-edit.\nAsset type: exact-fit 1024\u00d71536 transparent PNG game-HUD stone statue sprite.\n\nImage 1 is the EXACT existing sprite to edit in place. This is a MINIMAL LOCAL COLOR-ACCENT EDIT only. Preserve all geometry, face/anatomy, sculptural details, silhouette, position, scale, composition, margins, camera, lighting, weathering, stone cracks and sharpness. It must remain the same asset with narrow new crimson accents on existing stone details.\n\nABSOLUTE FRAME COLOR LOCK: The already-red architectural frame, every receiving cap/socket, all arabesque carvings, support and lower foot are FINISHED APPROVED ART and MUST stay untouched. Do not change their red channel, saturation, brightness, contrast, highlights or shadows. Do not repaint red regions. Do not turn their original weathered dark crimson into brighter scarlet or neon. Focus every change entirely on currently GRAY carved figure details described below. Do not move, reshape, relight or recreate the frame.\n\nAccent material: thin aged pigment/inlay in existing recesses, deep muted oxblood and garnet around #641323 and #75172a. Restrained, chipped and weathered, with the same stone grain/cracks visible through it. Not new bright paint or shiny metal. The majority of the statue stays neutral gray-charcoal weathered marble with original dimensional relief. Face, eyes, hair, hands/claws, most of the stone remain exactly neutral. No global red tint.\n\nThe figure is the existing masculine Paladin with short swept hair, beard, layered armor, cloak and hands resting on a downward sword. Preserve his exact face, anatomy, pose and every garment fold. Add dark-crimson inlays to the existing recessed narrow edge engravings of the shoulder armor and gauntlet cuffs; a small dark-crimson detail inside the existing round cloak clasp and central chest star; thin oxblood pigment within selected existing cloak border embroidery and the sword's central engraved groove. Keep broad armor panels and cloth surfaces gray weathered stone. Keep the sword, face, hair, hands and dimensional stone carvings identical. The entire red curved crescent molding, upper/lower receiving caps and long straight foot remain identical in every coordinate and color. Keep the empty concave circular opening unchanged.\nSTRICT OUTPUT AND FIT: Exactly 1024\u00d71536 pixels, same 2:3 canvas. Preserve original alpha silhouette and exact transparent negative spaces, current padding, subject bounding box and every edge coordinate. Do not zoom, crop, shift, resize, recenter, change pose or recompose anything. Preserve existing frame geometry and source pixel positions to maintain fitting into an existing live HUD. No new shapes, objects, symbols, patterns, vines, skulls, plaques, or plinths. No background, haze, glow or cast-shadow patch: transparent PNG alpha. No text. Maintain all fine stone relief and chisel detail without blur. Change only small accent colors on specified existing figure features.",
+          "silhouette_iou": 0.849487,
+          "reason": "Unrequested zoom/recentering changed original frame/socket placement. Not integrated or shipped."
+        }
+      ]
+    },
+    {
+      "filename": "hud-statue-bars-paladin-v25.png",
+      "role": "Exact-fit weathered marble statue with restrained Ouroboros Crimson accents",
+      "layout": "bars",
+      "character": "paladin",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "transparent_background": true,
+      "bytes": 2074043,
+      "sha256": "2bb4e73eb33164f409b16bdf3a8c54bac9e609d2bef68d852b588acb8d12acd0",
+      "tool": "Built-in image generation",
+      "selected_attempt": 2,
+      "source_filename": "hud-statue-bars-paladin-v23.png",
+      "source_sha256": "e25d232101a664bc8310b5d602f342c1a865c22b4b2ff086ff5f5d4f43953ff4",
+      "source_generated_filename": "exec-b11184f4-fef0-4b32-b817-01ab765ec368.png",
+      "native_path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-paladin-v25.png",
+      "runtime_path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-paladin-v25.png",
+      "prompt": "Precise local color inpainting on Image 1. This is an exact-size game sprite. Preserve Image 1 pixel placement and all subject geometry; edit small color details in place. The original picture is the finished composition, not inspiration for a new rendering.\n\nAdd narrow dark-crimson inlaid accents only inside the existing shoulder-armor border, round cloak clasp, chest star and two long existing cloak-edge embroidered strips. Keep cloak broad planes, face, hair, hands, sword and every other gray surface unchanged.\nUse aged, muted deep blood-crimson #641323 pigment with existing stone texture/cracks visible through it. The dark weathered gray marble stays predominant. Preserve the exact character identity and pose. Keep existing 3D carving, lighting, sharpness and weathering. No new grooves, symbols or shapes.\n\nMandatory output canvas: 1024\u00d71536, unchanged. Mandatory ORIGINAL nontransparent subject bounds: left x149, top y48, right x881, bottom y1353. The surrounding original transparent padding is INTENTIONAL and must stay empty. DO NOT fill the canvas with the subject. DO NOT zoom or center the object. The uppermost hair tip remains y48. The foot's bottom remains y1353, leaving 182 pixels below it, and far-right foot edge remains x881. EXACTLY THREE socket tip positions remain (724,360), (752,627), (791,866). Keep the frame's fixed x/y scale, position, socket separation and foot width. No circular frame.\n\nEvery part of the already-crimson structural frame is PROTECTED: leave its pixels, position, scale, contour, color, brightness, saturation and engraved ornament unchanged. Preserve the full alpha silhouette, negative spaces and exact receiving geometry. The only requested change is narrow crimson accents on selected gray statue surfaces. No background or haze; transparent PNG alpha. No crop, resize, shift, redraw, restyle, global tint or brightening. No glow, pink, extra ornament or text. Keep the 1024\u00d71536 composition exactly like Image 1.",
+      "postprocessing": "None. Original generated PNG copied byte-for-byte; no raster repaint, resampling, alpha replacement, sharpening or blur. Existing display transforms/masks retained.",
+      "quality_and_fit": {
+        "alpha_threshold": 128,
+        "silhouette_iou": 0.9959804782056945,
+        "source_solid_bbox": [
+          149,
+          48,
+          882,
+          1354
+        ],
+        "output_solid_bbox": [
+          150,
+          48,
+          883,
+          1354
+        ],
+        "alpha_mean_absolute_difference_0_to_255": 0.5116996765136719,
+        "output_alpha_extrema": [
+          0,
+          254
+        ],
+        "output_fully_transparent_pixels": 1021405,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_runtime_bytes_match": true,
+        "source_v23_bytes_preserved": true,
+        "generator_bytes_preserved": true,
+        "visual_inspection": "Accepted: weathered stone texture, character identity and pose remain; narrow crimson accents on existing carved details; no detached parts, new decorative clutter or broad red recolor.",
+        "three_socket_tip_checks": [
+          {
+            "source": [
+              724,
+              360.0
+            ],
+            "output": [
+              725,
+              361.0
+            ]
+          },
+          {
+            "source": [
+              753,
+              626.0
+            ],
+            "output": [
+              754,
+              627.0
+            ]
+          },
+          {
+            "source": [
+              791,
+              865.5
+            ],
+            "output": [
+              793,
+              866.0
+            ]
+          }
+        ],
+        "existing_display_fit_retained": true,
+        "existing_red_frame_rgb_mean_abs_difference_0_to_255": 16.673360422189738
+      },
+      "rejected_attempts": [
+        {
+          "attempt": 1,
+          "source_generated_filename": "exec-04203dc0-559c-440f-a5d7-068706f3d096.png",
+          "prompt": "Use case: precise-object-edit.\nAsset type: exact-fit 1024\u00d71536 transparent PNG game-HUD stone statue sprite.\n\nImage 1 is the EXACT existing sprite to edit in place. This is a MINIMAL LOCAL COLOR-ACCENT EDIT only. Preserve all geometry, face/anatomy, sculptural details, silhouette, position, scale, composition, margins, camera, lighting, weathering, stone cracks and sharpness. It must remain the same asset with narrow new crimson accents on existing stone details.\n\nABSOLUTE FRAME COLOR LOCK: The already-red architectural frame, every receiving cap/socket, all arabesque carvings, support and lower foot are FINISHED APPROVED ART and MUST stay untouched. Do not change their red channel, saturation, brightness, contrast, highlights or shadows. Do not repaint red regions. Do not turn their original weathered dark crimson into brighter scarlet or neon. Focus every change entirely on currently GRAY carved figure details described below. Do not move, reshape, relight or recreate the frame.\n\nAccent material: thin aged pigment/inlay in existing recesses, deep muted oxblood and garnet around #641323 and #75172a. Restrained, chipped and weathered, with the same stone grain/cracks visible through it. Not new bright paint or shiny metal. The majority of the statue stays neutral gray-charcoal weathered marble with original dimensional relief. Face, eyes, hair, hands/claws, most of the stone remain exactly neutral. No global red tint.\n\nThe figure is the existing masculine Paladin with short swept hair, beard, layered armor, cloak and hands resting on a downward sword. Preserve his exact face, anatomy, pose and every garment fold. Add dark-crimson inlays to the existing recessed narrow edge engravings of the shoulder armor and gauntlet cuffs; a small dark-crimson detail inside the existing round cloak clasp and central chest star; thin oxblood pigment within selected existing cloak border embroidery and the sword's central engraved groove. Keep broad armor panels and cloth surfaces gray weathered stone. Keep the sword, face, hair, hands and dimensional stone carvings identical. Keep the red narrow vertical jamb, EXACTLY THREE rightward receiving sockets and straight bottom foot identical in every coordinate and color. Do not create any circular opening or fourth socket.\nSTRICT OUTPUT AND FIT: Exactly 1024\u00d71536 pixels, same 2:3 canvas. Preserve original alpha silhouette and exact transparent negative spaces, current padding, subject bounding box and every edge coordinate. Do not zoom, crop, shift, resize, recenter, change pose or recompose anything. Preserve existing frame geometry and source pixel positions to maintain fitting into an existing live HUD. No new shapes, objects, symbols, patterns, vines, skulls, plaques, or plinths. No background, haze, glow or cast-shadow patch: transparent PNG alpha. No text. Maintain all fine stone relief and chisel detail without blur. Change only small accent colors on specified existing figure features.",
+          "silhouette_iou": 0.822319,
+          "reason": "Unrequested zoom/recentering changed original frame/socket placement. Not integrated or shipped."
+        }
+      ]
+    },
+    {
+      "filename": "hud-statue-orb-kawa-v25.png",
+      "role": "Exact-fit weathered marble statue with restrained Ouroboros Crimson accents",
+      "layout": "orb",
+      "character": "kawa",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "transparent_background": true,
+      "bytes": 2501030,
+      "sha256": "976b17130fde36a8f0f4b36b0deb9f5e20e4e97fe7759c6f5ab081f109623122",
+      "tool": "Built-in image generation",
+      "selected_attempt": 1,
+      "source_filename": "hud-statue-orb-kawa-v23.png",
+      "source_sha256": "3dba118b86f38f1f5687ed64e6b3eb6664e2fa436480ba6f14ea0c985bc0ec1e",
+      "source_generated_filename": "exec-701c9d0f-abed-4b0e-86e8-5a6c16849755.png",
+      "native_path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-v25.png",
+      "runtime_path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-orb-kawa-v25.png",
+      "prompt": "Use case: precise-object-edit.\nAsset type: exact-fit 1024\u00d71536 transparent PNG game-HUD stone statue sprite.\n\nImage 1 is the exact existing Orb Kawa statue asset. Edit that asset in place. This is a MINIMAL COLOR-ACCENT EDIT only. Keep the same carved man's face, cheek scar, hair, sun disk and rays, armor, woven sash, sword, cloak, all folds and weathered dark-gray stone relief. Keep the EXACT silhouette, scale, pixel placement, composition, margins, perspective and lighting. Keep the existing narrow red crescent frame, top and bottom receiving caps, all arabesque ornament and the entire straight lower foot completely unchanged in geometry, placement, colors and materials.\n\nAdd aged Ouroboros Crimson accents to selected EXISTING carved details on the gray statue itself:\n- muted dark blood-crimson pigment in the carved recessed interior motif of each existing sun ray, leaving every ray's stone rim gray;\n- one narrow deep-crimson inlaid border along the existing diagonal woven sash, with the woven motif still readable;\n- dark-crimson inlay in the existing shoulder-armor edge engraving and a small accent inside the round cloak clasp;\n- a few narrow crimson seams in the existing lower cloak edging where it merges into the crimson foot.\n\nKeep accents restrained and harmonious with the existing crimson metal frame: oxblood/deep garnet around #641323 and #75172a, aged, dark, subtly rubbed, with stone texture continuing visibly through the pigment. The majority of the statue stays the same charcoal weathered marble. Face, eyes, hair, hands and broad cloak planes remain neutral gray stone. No broad red coat, no global hue/brightness/contrast change, no pink or orange, no glow, no glossy metal conversion, no bright new paint.\n\nSTRICT ASSET FIT:\nReturn exactly 1024\u00d71536, same 2:3 canvas. Do not enlarge, shrink, zoom, crop, recenter or recompose anything. Preserve the original alpha silhouette and exact transparent negative spaces. The right-hand concave circular receiving edge and lower foot MUST remain at the exact source coordinates so this sprite continues to fit the live health orb and potion rail. No new shapes, no extra vines, no skulls, no added emblem, no extra base, no text. No background, haze or cast-shadow patch: actual transparent PNG alpha. Preserve crisp weathering, cracks, chisel marks and fine detail. Change only the specified accent colors.",
+      "postprocessing": "None. Original generated PNG copied byte-for-byte; no raster repaint, resampling, alpha replacement, sharpening or blur. Existing display transforms/masks retained.",
+      "quality_and_fit": {
+        "alpha_threshold": 128,
+        "silhouette_iou": 0.9952889451664803,
+        "source_solid_bbox": [
+          93,
+          33,
+          973,
+          1470
+        ],
+        "output_solid_bbox": [
+          93,
+          33,
+          973,
+          1471
+        ],
+        "alpha_mean_absolute_difference_0_to_255": 0.7742335001627604,
+        "output_alpha_extrema": [
+          0,
+          254
+        ],
+        "output_fully_transparent_pixels": 830409,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_runtime_bytes_match": true,
+        "source_v23_bytes_preserved": true,
+        "generator_bytes_preserved": true,
+        "visual_inspection": "Accepted: weathered stone texture, character identity and pose remain; narrow crimson accents on existing carved details; no detached parts, new decorative clutter or broad red recolor.",
+        "inner_crescent_edge_checks": {
+          "rows_in_source_px": [
+            500,
+            1099
+          ],
+          "max_absolute_edge_delta_source_px": 1,
+          "median_edge_delta_source_px": 0.0,
+          "existing_display_fit_retained": true
+        },
+        "existing_red_frame_rgb_mean_abs_difference_0_to_255": 19.265359262402544
+      }
+    },
+    {
+      "filename": "hud-statue-bars-kawa-v25.png",
+      "role": "Exact-fit weathered marble statue with restrained Ouroboros Crimson accents",
+      "layout": "bars",
+      "character": "kawa",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "transparent_background": true,
+      "bytes": 2280495,
+      "sha256": "112e9b88895763bca09028f2770828bd2ed71a9c2388e5965812e3462195b3d9",
+      "tool": "Built-in image generation",
+      "selected_attempt": 1,
+      "source_filename": "hud-statue-bars-kawa-v23.png",
+      "source_sha256": "eec14d4a7cd0fdc6b7c8521dcf6bfc92ee22fbb5330a963896893ba3eb227a1d",
+      "source_generated_filename": "exec-efccfd04-ed7e-4f69-93d5-21abafb454e7.png",
+      "native_path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-kawa-v25.png",
+      "runtime_path": "runtime/41-Ouroboros-HUD/PrismaUI/views/OuroborosHUD/assets/hud-statue-bars-kawa-v25.png",
+      "prompt": "Use case: precise-object-edit.\nAsset type: exact-fit 1024\u00d71536 transparent PNG game-HUD stone statue sprite.\n\nImage 1 is the EXACT existing sprite to edit in place. This is a MINIMAL LOCAL COLOR-ACCENT EDIT only. Preserve all geometry, face/anatomy, sculptural details, silhouette, position, scale, composition, margins, camera, lighting, weathering, stone cracks and sharpness. It must remain the same asset with narrow new crimson accents on existing stone details.\n\nABSOLUTE FRAME COLOR LOCK: The already-red architectural frame, every receiving cap/socket, all arabesque carvings, support and lower foot are FINISHED APPROVED ART and MUST stay untouched. Do not change their red channel, saturation, brightness, contrast, highlights or shadows. Do not repaint red regions. Do not turn their original weathered dark crimson into brighter scarlet or neon. Focus every change entirely on currently GRAY carved figure details described below. Do not move, reshape, relight or recreate the frame.\n\nAccent material: thin aged pigment/inlay in existing recesses, deep muted oxblood and garnet around #641323 and #75172a. Restrained, chipped and weathered, with the same stone grain/cracks visible through it. Not new bright paint or shiny metal. The majority of the statue stays neutral gray-charcoal weathered marble with original dimensional relief. Face, eyes, hair, hands/claws, most of the stone remain exactly neutral. No global red tint.\n\nThe figure is the existing masculine Kawa warrior with cheek scar, swept hair, carved sun halo, armor, woven sash, sword and cloak. Preserve his exact face, anatomy, pose, sun rays, sash and every garment fold. Add muted dark blood-crimson pigment inside the existing carved recessed motif of each sun ray, leaving ray borders gray; one narrow deep-crimson inlaid border along the existing diagonal woven sash while preserving its woven motif; dark-crimson inlay in existing shoulder-armor edge engraving and a small accent inside the round cloak clasp; a few narrow crimson seams in existing lower cloak edges where they merge into the foot. The sun disk face stays gray; no red background disk. Keep broad armor panels and cloak planes gray weathered stone. Keep the red narrow vertical jamb, EXACTLY THREE rightward receiving sockets and straight bottom foot identical in every coordinate and color. Do not create any circular opening or fourth socket.\nSTRICT OUTPUT AND FIT: Exactly 1024\u00d71536 pixels, same 2:3 canvas. Preserve original alpha silhouette and exact transparent negative spaces, current padding, subject bounding box and every edge coordinate. Do not zoom, crop, shift, resize, recenter, change pose or recompose anything. Preserve existing frame geometry and source pixel positions to maintain fitting into an existing live HUD. No new shapes, objects, symbols, patterns, vines, skulls, plaques, or plinths. No background, haze, glow or cast-shadow patch: transparent PNG alpha. No text. Maintain all fine stone relief and chisel detail without blur. Change only small accent colors on specified existing figure features.",
+      "postprocessing": "None. Original generated PNG copied byte-for-byte; no raster repaint, resampling, alpha replacement, sharpening or blur. Existing display transforms/masks retained.",
+      "quality_and_fit": {
+        "alpha_threshold": 128,
+        "silhouette_iou": 0.9907211647424556,
+        "source_solid_bbox": [
+          121,
+          39,
+          891,
+          1385
+        ],
+        "output_solid_bbox": [
+          120,
+          36,
+          892,
+          1386
+        ],
+        "alpha_mean_absolute_difference_0_to_255": 1.0059998830159504,
+        "output_alpha_extrema": [
+          0,
+          254
+        ],
+        "output_fully_transparent_pixels": 956764,
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_runtime_bytes_match": true,
+        "source_v23_bytes_preserved": true,
+        "generator_bytes_preserved": true,
+        "visual_inspection": "Accepted: weathered stone texture, character identity and pose remain; narrow crimson accents on existing carved details; no detached parts, new decorative clutter or broad red recolor.",
+        "three_socket_tip_checks": [
+          {
+            "source": [
+              733,
+              337.5
+            ],
+            "output": [
+              735,
+              338.0
+            ]
+          },
+          {
+            "source": [
+              778,
+              625.0
+            ],
+            "output": [
+              780,
+              625.5
+            ]
+          },
+          {
+            "source": [
+              794,
+              873.0
+            ],
+            "output": [
+              796,
+              874.0
+            ]
+          }
+        ],
+        "existing_display_fit_retained": true,
+        "existing_red_frame_rgb_mean_abs_difference_0_to_255": 20.90476242858924
+      }
+    }
+  ],
+  "precision_note": "Image-generation edits preserve the original fitted silhouettes and attachment geometry to within a few source pixels, not bit-identical raster RGB/alpha. Alpha silhouette IoU is >99% on every accepted sprite. Existing crimson frame pixels exhibit small local generation differences; the supplied display placement and visual masks are retained.",
+  "selection_note": "Only six selected v25 PNGs added in native/runtime mirrors. Rejected candidate PNGs and QA images are not part of the kit."
+}

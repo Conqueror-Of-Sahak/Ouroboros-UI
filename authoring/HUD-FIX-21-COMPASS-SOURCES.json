@@ -1,0 +1,27 @@
+{
+  "version": "UI Fix 21",
+  "compass_integration": "Static-frame-only overlay; no third-party implementation redistributed.",
+  "primary_sources": [
+    "https://www.nexusmods.com/skyrimspecialedition/mods/74483",
+    "https://www.nexusmods.com/skyrimspecialedition/mods/74484",
+    "https://github.com/alexsylex/CompassNavigationOverhaul"
+  ],
+  "CNO_commit": "4055b008dff7c78d692897a8d10cba14796ea100",
+  "CommonLibSSE_commit": "b93280e832f263dbef44e44cbe2936622a02f91a",
+  "native_path": "HUDMovieBaseInstance.CompassShoutMeterHolder.Compass",
+  "decoration_bounds": [
+    "CompassFrame",
+    "CompassFrameAlt",
+    "CompassMask_mc (fallback only)"
+  ],
+  "preserved_dynamic_components": [
+    "DirectionRect.MarkerHolder",
+    "DirectionRect.QuestHolder",
+    "FocusedMarkerInfo",
+    "HUDMovieBaseInstance.QuestItemList"
+  ],
+  "pinned_headers": {
+    "GFxMovie.h": "32312f78df9878f9eeb5a7e0fd25214886d8edfe31deaca8e895aa8343860aed",
+    "GRenderer.h": "abb294e4871e52a011285b87b0a6ddeb93e3b7dbcbbe28119abf500a1693d653"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "revision": "R31",
+  "source": "User-supplied Ancient Nordic Dragon Relief Frame(1).png",
+  "sha256": "b475071ab6d655d675cb1fd70552fb16bf1d27ff49bfa7a2df69731c41bc6bb6",
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "source_pixels_changed": false,
+  "material": "Exact supplied silver metal, shared by Crimson, Silver and Ultra Silver inventory editions",
+  "main_loading_hud_frames_changed": false,
+  "parts": {
+    "TL": [
+      29,
+      46,
+      211,
+      154
+    ],
+    "TR": [
+      1296,
+      46,
+      211,
+      154
+    ],
+    "BL": [
+      29,
+      840,
+      211,
+      146
+    ],
+    "BR": [
+      1296,
+      840,
+      211,
+      146
+    ],
+    "T": [
+      240,
+      46,
+      1056,
+      74
+    ],
+    "B": [
+      240,
+      900,
+      1056,
+      86
+    ],
+    "L": [
+      29,
+      200,
+      125,
+      640
+    ],
+    "R": [
+      1382,
+      200,
+      125,
+      640
+    ]
+  },
+  "fitting": "One uniform source scale; repeat rails, blend 24 source pixels at joins, preserve original corners and final rail/corner contact. Never stretch a full frame.",
+  "native": "native/GridInventory/src/ui/OuroborosInventoryFrameR31.h",
+  "preview": "PC-Preview/inventory-frames-r31.js"
+}

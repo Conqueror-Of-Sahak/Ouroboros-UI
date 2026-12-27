@@ -1,0 +1,56 @@
+{
+  "revision": "Weathered brown leather for upper tabs, full inventory and footer controls",
+  "date": "2026-11-05",
+  "method": "Built-in image generation, reference-based edit",
+  "actual_asset": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/tab-brown-leather.png",
+  "actual_dimensions": [
+    1672,
+    941
+  ],
+  "actual_format": "PNG RGB",
+  "reference_image": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r58/cover-hd.png",
+  "reference_note": "The same corner-knotwork leather design family as PC-Preview/art-r54/pause-cover.png, which is the current computed Magic/Journal preview background.",
+  "source_exposure": "Normal readable brown leather; display darkening is not baked into the image.",
+  "rendering": {
+    "brightness_multiplier": 0.6,
+    "darkening_fraction": 0.4,
+    "maximum_opacity": 0.8,
+    "native_tint_rgb": [
+      153,
+      153,
+      153
+    ],
+    "native_maximum_alpha": 204,
+    "horizontal_edge_fade": 72,
+    "vertical_edge_fade": 12,
+    "fit": "centered cover; original aspect ratio preserved",
+    "scope": "Upper navigation background"
+  },
+  "unchanged": "Magic/Journal page background assets, upper-tab 80% opacity and all-edge feathering, and the removed inner inventory border are preserved.",
+  "prompt": "Use case: style-transfer. Create a production raster background asset for the existing Ouroboros Skyrim UI. Edit the supplied existing Magic/Journal book-cover background into WEATHERED BROWN LEATHER. Preserve the broad embossed Norse interlacing/scrollwork structure in the upper-left and lower-right areas and the quiet open leather center. Change the nearly black material to clearly readable, natural aged walnut/chestnut brown leather: rough leather pores, rubbed high spots, fine shallow scratches, creases and dry worn areas. All relief must be worked or embossed into the same brown leather, with realistic restrained shadows and highlights. Flat, front-facing orthographic texture, edge-to-edge crop, landscape 2560 by 1440 if possible, high texture detail suitable for 2K game UI. Keep the composition clean and cohesive, matching the reference style. No words, no letters, no runes added, no logo, no objects, no metal border, no enclosing outline, no dotted lines, no stitching, no decorative edge frame, no gold. This is a reusable texture asset, not a screenshot or a photograph of a physical book. Author the brown leather at a normal readable exposure: the application will then apply the user's exact 40% darkening (brightness 0.60), so do not bake that extra darkening into this source. Preserve the existing grain and general weathered character rather than making smooth shiny plastic. Opaque background.",
+  "updated": "2026-11-06",
+  "inventory_rendering": {
+    "scope": "Main inventory housing, visible below main and special grids, party, statistics and equipment; footer controls",
+    "brightness_multiplier": 0.6,
+    "darkening_fraction": 0.4,
+    "opacity": 1,
+    "native_tint_rgb": [
+      153,
+      153,
+      153
+    ],
+    "native_alpha": 255,
+    "main_fit": "One aspect-preserving centered cover over the complete inventory shell, with original character arch aperture cleared",
+    "grid_fit": "Continuous with the underlying housing; no independent black leather layers",
+    "footer_fit": "Separate aspect-preserving centered cover behind the existing controls",
+    "foreground": "Original metal frame, arch, item art, selection cues and text retain their exposure",
+    "arch_outline": {
+      "source": "authoring/material-source/r60/alcove.png existing alpha channel",
+      "generator": "authoring/build_inventory_arch_outline.py",
+      "native_geometry": "native/GridInventory/src/ui/OuroborosArchOutline.h",
+      "shared_span_count": 150,
+      "purpose": "Draw only the original arch silhouette and its world aperture; expose brown leather outside it",
+      "image_assets_modified": false
+    }
+  }
+}

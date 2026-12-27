@@ -1,0 +1,46 @@
+{
+  "revision": 80,
+  "asset": "r80/magic-sigils.png",
+  "size": [
+    1774,
+    887
+  ],
+  "columns": 4,
+  "rows": 2,
+  "cells": [
+    "Restoration",
+    "Alteration",
+    "Destruction",
+    "Illusion",
+    "Conjuration",
+    "Active Effects",
+    "Shouts",
+    "Powers"
+  ],
+  "schoolOrderToCell": [
+    2,
+    1,
+    4,
+    3,
+    0,
+    6,
+    7,
+    5
+  ],
+  "source": "User-provided spell tome sigils, five silhouettes retained; three companion sigils authored in the same material",
+  "renderTarget": [
+    2560,
+    1440
+  ],
+  "nativeRasterSize": [
+    1774,
+    887
+  ],
+  "shapeCorrections": [
+    "Illusion: three inward spirals, not three rings",
+    "Conjuration: inner curling spiral and pointed Oht outer form",
+    "Alteration: branch openings, trunk diamond and teardrop",
+    "Restoration: hooked head, stepped feathers, split curling tail"
+  ],
+  "referencePolicy": "User close-ups are the shape authority; only the weathered silver and charcoal surface is restyled."
+}

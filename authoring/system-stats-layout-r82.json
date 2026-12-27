@@ -1,0 +1,208 @@
+{
+  "revision": 82,
+  "designSize": [
+    1672,
+    941
+  ],
+  "sidebar": [
+    112,
+    191,
+    298,
+    418
+  ],
+  "sidebarRowHeight": 49,
+  "quitGap": 26,
+  "sidebarHeading": [
+    119,
+    117,
+    266,
+    36
+  ],
+  "primaryHeading": [
+    476,
+    117,
+    505,
+    36
+  ],
+  "identity": [
+    1070,
+    115,
+    488,
+    40
+  ],
+  "headerRules": [
+    [
+      119,
+      158,
+      262,
+      9
+    ],
+    [
+      476,
+      156,
+      500,
+      13
+    ],
+    [
+      1070,
+      156,
+      490,
+      13
+    ]
+  ],
+  "banners": [
+    [
+      399,
+      88,
+      58,
+      150
+    ],
+    [
+      998,
+      88,
+      58,
+      150
+    ]
+  ],
+  "standingStone": [
+    120,
+    645,
+    290,
+    185
+  ],
+  "landscape": [
+    1062,
+    700,
+    506,
+    140
+  ],
+  "saveList": [
+    470,
+    192,
+    530,
+    627
+  ],
+  "saveRowHeight": 104.5,
+  "saveVisibleRows": 6,
+  "saveThumbnail": [
+    13,
+    8,
+    167,
+    90
+  ],
+  "saveBody": [
+    197,
+    8,
+    325,
+    90
+  ],
+  "saveShot": [
+    1048,
+    185,
+    535,
+    285
+  ],
+  "saveName": [
+    1065,
+    471,
+    500,
+    39
+  ],
+  "saveRace": [
+    1068,
+    510,
+    500,
+    33
+  ],
+  "saveDetailsRule": [
+    1066,
+    547,
+    490,
+    13
+  ],
+  "saveFactRows": [
+    [
+      1075,
+      568,
+      480,
+      40
+    ],
+    [
+      1075,
+      610,
+      480,
+      40
+    ],
+    [
+      1075,
+      651,
+      480,
+      40
+    ]
+  ],
+  "statsColumns": [
+    480,
+    1068
+  ],
+  "statsSectionY": [
+    192,
+    406,
+    610
+  ],
+  "statsWidth": 492,
+  "statsHeaderHeight": 38,
+  "statsRowHeight": 36,
+  "statsVisibleRows": 4,
+  "statsDividers": [
+    [
+      475,
+      388,
+      510,
+      13
+    ],
+    [
+      475,
+      592,
+      510,
+      13
+    ],
+    [
+      1065,
+      388,
+      510,
+      13
+    ],
+    [
+      1065,
+      592,
+      510,
+      13
+    ]
+  ],
+  "footer": [
+    768,
+    844,
+    136,
+    30
+  ],
+  "categories": [
+    "General",
+    "Quest",
+    "Combat",
+    "Magic",
+    "Crafting",
+    "Crime"
+  ],
+  "dataOwnership": {
+    "preview": "Explicit sample data and independent whole-image screenshot fixtures only",
+    "native": "Existing StatsPage category/stat arrays and native SaveLoad list/selection/screenshot/callback owners",
+    "nativeRowThumbnails": "Only a real entry.ouroborosThumbnail URL; provider is still absent, never substitute selected capture"
+  },
+  "saveLocationHeading": [
+    1078,
+    117,
+    482,
+    36
+  ],
+  "frameFitNote": "R84: positions measured from the approved System and General Stats references (1672x941 design px) after the thin frame replaced the thick R82 frame; headings sit directly under the top rail (centre y135), footer centre y859. Frame pixels remain uniformly fitted without crop."
+}

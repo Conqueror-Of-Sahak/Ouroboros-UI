@@ -1,0 +1,1 @@
+class OuroborosR22JournalWell { static function main(mc:MovieClip):Void { mc.__journalBody20=false;mc.__fit52=new OuroborosFittedArt(mc,"housing",false); } }

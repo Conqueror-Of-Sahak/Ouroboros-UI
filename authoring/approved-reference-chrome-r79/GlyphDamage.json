@@ -1,0 +1,43 @@
+{
+  "name": "GlyphDamage",
+  "bounds": [
+    1253,
+    481,
+    39,
+    39
+  ],
+  "keep": [
+    [
+      [
+        1253,
+        481
+      ],
+      [
+        1292,
+        481
+      ],
+      [
+        1292,
+        520
+      ],
+      [
+        1253,
+        520
+      ]
+    ]
+  ],
+  "holes": [],
+  "target": [
+    1314.0,
+    360.0,
+    21.0,
+    21.0
+  ],
+  "notes": "Original monochrome damage symbol. Separate draw owner; no baked caption/value included. Resistance medallion rim remains in Stats component.",
+  "sourceImage": "authoring/reference-approved/20_inventory_tooltip.png",
+  "sourceSize": [
+    1585,
+    992
+  ],
+  "sourcePixelsChanged": false
+}

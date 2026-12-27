@@ -1,0 +1,43 @@
+{
+  "revision": 79,
+  "background": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/loading-world-r79.png",
+  "backgroundSha256": "dd417e1965b84ed45f1a93486d585f7e4f67bd5d86341ce42241eb6090d437f2",
+  "generated": true,
+  "generator": "built-in imagegen",
+  "generatedPixels": [
+    1672,
+    941
+  ],
+  "maximumDisplayTarget": [
+    2560,
+    1440
+  ],
+  "backgroundFit": "uniform contain; no pixel resampling",
+  "renderOrder": [
+    "dark generated landscape",
+    "existing reflected-water caustics",
+    "native MistMenu 3D model",
+    "live loading labels/lore/spinner"
+  ],
+  "modelOwnerUnchanged": true,
+  "causticTimingUnchanged": true,
+  "loreTitle": [
+    914,
+    506,
+    660,
+    44
+  ],
+  "loreBody": [
+    914,
+    566,
+    660,
+    180
+  ],
+  "loreBodyFont": 24,
+  "messageCornerUnits": 64,
+  "dialogueCornerUnits": 36,
+  "portraitCornerUnits": 32,
+  "mainPlaqueInset": 12,
+  "mainPlaqueScale": 0.9744952178533475,
+  "transitionScope": "changed content only; background, frames and standing controls persist"
+}

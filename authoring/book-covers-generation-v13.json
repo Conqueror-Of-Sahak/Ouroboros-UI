@@ -1,0 +1,67 @@
+{
+  "version": 13,
+  "tool": "image_gen.imagegen",
+  "reference": "authoring/book-cover-v13-reference.png",
+  "notes": "Latest user instruction requires generated dark background variants. All seven material masters are generated already dark and display at natural exposure (1.0), without runtime darkening, brightness filters or book-material dark overlays. Original generated PNG bytes are preserved. Silver frame masters retain authored exposure. The wide master supplies complete proportional corners joined by continuous metal rails. Upper material retains requested 0.8 opacity and four-edge transparency feather. The authoritative asset paths, dimensions, hashes and fit contract are in book-cover-variants.json.",
+  "records": [
+    {
+      "id": "frame-silver-bindings",
+      "prompt": "Use case: background-extraction.\nAsset type: transparent PNG game UI frame atlas for the user's Oroboros UI.\nInput image: the attached four-panel black-leather and weathered-silver atlas is the EDIT TARGET, not loose inspiration.\nPrimary request: extract ONLY its existing silver metal frames and their complete ornament onto true transparent alpha. Preserve the thin double/triple silver rails, exact sweeping leaf flourishes, curled serpent heads and braided serpent sides on the middle-left party panel, and the extremely slim bottom footer. Preserve the four panels' exact arrangement, relative dimensions, complete silhouettes, rough antique silver texture, realistic shadows within the metal, restrained highlights, and original warm silver colour.\nRemove all dark leather interiors and all surrounding blank background, making both the panel interiors and outside canvas genuinely transparent. Do not add any fill, coloured matte, checkerboard, new frame, symbols, gems, text or other elements. Do not make the silver smooth or chrome. Do not thicken the rails. Do not crop any curl, leaf, serpent or footer tip. Keep the entire metal artwork visually the same as this reference, crisp and cleanly separated from the leather. No horizontal or vertical stretching. Output one transparent atlas, matching the input's wide 2048-by-717 composition as closely as supported.",
+      "generated_source_filename": "exec-e652f389-6c4c-4b52-bd67-cbb099428e9c.png"
+    },
+    {
+      "id": "frame-silver-wide",
+      "prompt": "Use case: precise-object-edit. Edit the attached transparent silver fantasy UI frame. Produce one finished transparent wide frame, same weathered warm-silver metal, thin paired rails and graceful leaf-scroll craftsmanship. This is a functional UI frame with exact empty-content clearances. Do not include leather or any filled centre. Keep ALL corner ornaments complete. Redesign the geometry; do not squash or crop the existing artwork. Canvas 1728 by 910; visible outer frame bounding box MUST be approximately x=9 through1719, y=5 through905: 1710 wide by900 high, aspect1.900. All straight rails through the middle of each side must be only8 pixels total thickness, including both fine silver lines, no fat backing strip. Top straight rail lies within y5..13 and bottom straight rail within y897..905. Side straight rails x9..17 and x1711..1719. Top-left ornament: a beautiful sweeping leaf filigree reaching horizontally about220pixels and vertically about150pixels, but all the large leaves and horizontal curls stay above y100 whenever x>70; any vertical tail below y100 stays STRICTLY within x<62. There must be completely transparent negative space at x>=80,y>=110. Top-right is its reflected equivalent. Beyond x=275 and before x=1453 the top must be only the8pixel rail, to clear portrait tops. Lower-left ornament: slender elegant upward leaves contained in x9..62,y830..905, curling long horizontal tail confined within y890..905. At x>70 there must be absolutely no ornament above y890. Lower-right mirrored. This keeps the inventory's bottom row unobstructed. Corner leaves still ornate, sculpted and natural, not geometric blocks. Sharp fine metal scratches, dark tarnished recesses, pale warm silver edge highlights. No blur, no tiling, no huge corner plates, no symbols, no text, no leather, no checkerboard, no background. Fully alpha-transparent outside and centre. Leave no disconnected specks or colour fringe. The frame is a REPLACEMENT, one single set of rails.",
+      "generated_source_filename": "exec-35646949-f88f-4048-8097-8d2575b2f0ba.png"
+    },
+    {
+      "id": "ash-silver",
+      "prompt": "Use case: texture-generation / dark material variant. Generate a NEW inherently dark ash-black weathered leather background, using the attached borderless material as the texture-character reference. The image itself must be ready to use at FULL brightness, with no black overlay and no runtime dimming. Recreate the fine pebbled grain, scratches, uneven rubbed patches and ancient wear in deeply black-pigmented leather, approximately60% darker overall than the reference while retaining crisp local texture contrast. Most of the material should be near charcoal-black #111110 through #1d1b19; tiny worn grain edges may reach subdued warm-grey #37332f. Keep rich, readable microtexture and natural dirt, with no crushed empty black regions. This is authored dark material, not a flat transparent darkening layer. All pixels opaque. Edge-to-edge1728 by910 landscape. NO frame, rails, corners, ornament, text, symbols, embossing motifs, tiling, repeated wear, blur, strong directional light, vignette, haze or border shadow. Sharp antique black book-cover leather, quiet enough behind light RPG UI text. Fullbleed natural irregular material to every edge.",
+      "generated_source_filename": "exec-13aee1fa-da34-41e1-811d-c9c61874a156.png",
+      "authored_dark": true,
+      "runtime_brightness": 1
+    },
+    {
+      "id": "carved-walnut",
+      "prompt": "Use case: texture-generation / dark material variant. Generate a NEW inherently dark walnut-brown weathered leather background, using the attached borderless brown material only as the texture-character reference. This PNG itself must be ready at FULL brightness: no black overlay, no runtime dimming, no pretense of a transparent darkening layer. Recreate fine uneven pebbled grain, small creases, scratches, old rubbed tooling and natural dirt as very dark walnut-pigmented leather, roughly60%darker overall than the reference. Dominant dark chocolate-walnut #21160f through #2d1e14, with fine worn grain edges in restrained #493327 and a few rubbed highpoints #584437. The brown material identity must remain visible, with sharp local texture contrast rather than a featureless black fill. Make a full opaque edge-to-edge1728 by910 landscape background. No frame, rails, corner ornaments, motifs, text, logos, tiling, repeated wear, blur, large light spots, vignette, haze or rectangular border shadow. Antique brown leather book-cover material with irregular weathering, no new decoration. The darkness is authored into the actual material colours.",
+      "generated_source_filename": "exec-be8cf0f6-9d79-4806-8489-8e9c284826af.png",
+      "authored_dark": true,
+      "runtime_brightness": 1
+    },
+    {
+      "id": "broken-umber",
+      "prompt": "Use case: texture-generation / dark material variant. Generate a NEW inherently dark broken-umber weathered leather background, using the attached borderless material for its grain and irregular damage character. This PNG must be directly usable at FULL brightness with no black overlay and no runtime dimming. Recreate the worn black-brown crust, fine deep cracks, scratches and rubbed copper-brown patches in much darker material pigments, approximately60%darker overall than the reference. Dominant near-black umber #1c140e and #241910; damaged crust #0f0e0b; sparse rubbed exposed brown #48301d to #573e28. Maintain sharp grain, readable old damage and uneven dirt. No featureless crushed black, no bright copper glow. Full opaque edge-to-edge1728 by910 landscape. No frames, rails, ornament, corner knots, symbols, text, tiling, repeated patterns, blur, strong directional lighting, vignette, haze or border shadow. Authored dark ancient book leather, suitable behind light fantasy inventory labels, naturally continuous to all edges.",
+      "generated_source_filename": "exec-25d8fadf-cbdd-49f6-a48a-c6efd7c3b554.png",
+      "authored_dark": true,
+      "runtime_brightness": 1
+    },
+    {
+      "id": "moss-emerald",
+      "prompt": "Use case: texture-generation / dark material variant. Generate a NEW inherently dark moss-emerald weathered leather background, using the attached borderless green material for fine grain and damage character. The PNG itself must be usable at FULL brightness, no black overlay and no runtime dimming. Recreate the aged moss green pebbled leather in deeply dark pigments, approximately60%darker overall than the reference: near-black forest-green #081b11 to #10281b, restrained worn raised grain #233e2b and tiny aged olive-green rubbed accents #3d5036. Maintain clear sharp microtexture, creases, dirt, scratches and uneven worn patches; no featureless black areas and no luminous green. Full opaque edge-to-edge1728 by910 landscape material. No border, frame, rails, knotwork, leaf motifs, symbols, text, logos, tiling, repeated wear, blur, directional light, vignette, haze or rectangular shadow. Quiet deeply dark green antique book-cover leather with natural irregular weathering. Author the darkness into the material colours themselves.",
+      "generated_source_filename": "exec-73c6ee2f-550f-4307-a6e2-5087f353e2da.png",
+      "authored_dark": true,
+      "runtime_brightness": 1
+    },
+    {
+      "id": "storm-slate",
+      "prompt": "Use case: texture-generation / dark material variant. Generate a NEW inherently dark storm-slate weathered leather background, using the attached borderless slate-blue material as the fine-grain and aging reference. The finished opaque PNG must work at FULL brightness, with no dark overlay and no runtime dimming. Recreate the fine pebbled blue-grey leather in deeply dark slate pigments, approximately60%darker overall than the reference. Dominant blue charcoal #111b20 to #19262c, worn raised grains #304047, small dusty rubbed traces #465158. Keep crisp local contrast and legible scratches, creases and naturally uneven wear. Retain the cool slate identity without flattening it to plainblack or adding luminous blue. Full edge-to-edge1728 by910 landscape. No frame, rails, corners, ornaments, central emblem, text, logos, tiles, repeated wear, blur, strong directional light, vignette, haze or border shadow. Sharp ancient dark blue-grey leather book material. Author darkness in the material colours themselves.",
+      "generated_source_filename": "exec-dba222c0-fabc-4e54-afc8-7a9271de3aaf.png",
+      "authored_dark": true,
+      "runtime_brightness": 1
+    },
+    {
+      "id": "ember-codex",
+      "prompt": "Use case: texture-generation / dark material variant. Generate a NEW inherently dark ember-codex weathered leather background, using the attached borderless old smoke-brown leather as the aging and grain reference. The opaque PNG itself must be ready to use at FULL brightness with NO black overlay and NO runtime dimming. Recreate ancient soot-brown leather in much darker pigments, approximately60%darker overall: dominant warm black #17130f through #211912, restrained smoky worn grain #34271c, sparse muted ochre or rusty scuffs #4a392a. Keep fine raised grain, tiny scratches, creases, natural dust and irregular heavily rubbed patches sharp and readable. No plainblack voids, no glowing embers, no illuminated spots. Fullbleed1728 by910 landscape, naturally continuing to each edge. No frame, border, rail, raven, knot, central motif, text, symbol, logo, tiling, repeated wear, blur, vignette, haze or border shadow. Inherently dark antique leather book material, quiet enough behind light fantasy UI text.",
+      "generated_source_filename": "exec-beddd41e-6584-4445-8fdb-6bf48894319b.png",
+      "authored_dark": true,
+      "runtime_brightness": 1
+    },
+    {
+      "id": "dusk-parchment",
+      "prompt": "Use case: texture-generation / dark material variant. Generate a NEW inherently dark dusk-parchment background using the attached borderless aged material as the weathering reference. The opaque PNG itself must work at FULL brightness, with no dark overlay and no runtime dimming. Recreate aged dirty parchment in deep dusk-sepia and smoke-stained ochre pigments, about60%darker overall than the bright honey reference. Dominant dark dry sepia #493820 to #58452b, subtle raised or rubbed fibres #685438, tiny worn edges #766044, stains in #292218. Preserve rich fine irregular texture, dry creases, grime, scattered stains and uneven old wear. This must feel like old parchment at dusk, without bright yellow or orange; keep crisp local detail rather than a flat dark fill. Fullbleed1728 by910 landscape, all pixels opaque. No frame, borders, rail, knotwork, motifs, symbols, text, logos, tiled/repeated wear, blur, strong directional lighting, vignette, haze or rectangular shadow. Authored dark weathered material naturally continuous to every edge.",
+      "generated_source_filename": "exec-7b513047-5858-432b-b2be-fff0ea5d72a4.png",
+      "authored_dark": true,
+      "runtime_brightness": 1
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "name": "Grid",
+  "bounds": [
+    121,
+    265,
+    443,
+    684
+  ],
+  "sourceSize": [
+    1585,
+    992
+  ],
+  "asset": "r79/approved-inventory-reference.png",
+  "keep": [
+    [
+      [
+        149,
+        265
+      ],
+      [
+        535,
+        265
+      ],
+      [
+        548,
+        268
+      ],
+      [
+        557,
+        277
+      ],
+      [
+        562,
+        290
+      ],
+      [
+        564,
+        308
+      ],
+      [
+        564,
+        918
+      ],
+      [
+        561,
+        933
+      ],
+      [
+        552,
+        944
+      ],
+      [
+        537,
+        949
+      ],
+      [
+        148,
+        949
+      ],
+      [
+        134,
+        945
+      ],
+      [
+        125,
+        936
+      ],
+      [
+        121,
+        921
+      ],
+      [
+        121,
+        306
+      ],
+      [
+        124,
+        285
+      ],
+      [
+        133,
+        273
+      ]
+    ]
+  ],
+  "holes": [
+    [
+      [
+        166,
+        281
+      ],
+      [
+        517,
+        281
+      ],
+      [
+        532,
+        284
+      ],
+      [
+        543,
+        291
+      ],
+      [
+        550,
+        304
+      ],
+      [
+        551,
+        914
+      ],
+      [
+        547,
+        923
+      ],
+      [
+        537,
+        928
+      ],
+      [
+        149,
+        928
+      ],
+      [
+        140,
+        922
+      ],
+      [
+        134,
+        911
+      ],
+      [
+        134,
+        310
+      ],
+      [
+        138,
+        296
+      ],
+      [
+        149,
+        286
+      ]
+    ]
+  ],
+  "target": [
+    106.448225,
+    249.170118,
+    541.134365,
+    433.2432123529412
+  ],
+  "notes": [
+    "Original continuous braided top and bottom rails with rounded corners.",
+    "All item fixtures, lock fixtures, baked grid lines, and content pixels are removed with a single interior hole.",
+    "The live grid, including runtime capacity locks and square cells, is drawn independently."
+  ],
+  "liveInterior": [
+    135,
+    285,
+    415,
+    642
+  ],
+  "targetFrameMode": "nine-slice",
+  "targetCornerScale": 0.9485887090643276
+}

@@ -1,0 +1,228 @@
+{
+  "version": "UI Fix 20",
+  "scope": "Twelve selected artwork assets for the existing Ouroboros Crimson HUD. Runtime values, masks and text remain separate.",
+  "source_pngs_preserved_byte_for_byte": true,
+  "raster_postprocessing": false,
+  "material_reference": {
+    "filename": "02-2967.jpg",
+    "sha256": "e9e716595f3263652c5c0a4b37f7a6658f69db2a71bf8bb59eefc47a443deb78"
+  },
+  "final_visual_reference": {
+    "filename": "PoE2_Exact_Health_HUD.png",
+    "sha256": "9bf381b1f1ed127a2fa27132fd326972fd2f65198208ba3866fba5e9bf44ce91"
+  },
+  "assets": [
+    {
+      "filename": "hud-character-dragon.png",
+      "role": "weathered marble figure",
+      "method": "Built-in image generation / material edit",
+      "exact_prompt": "Use case: style-transfer. Asset type: production transparent Skyrim HUD statue sprite, not a mockup. Image 1 is the EXACT character edit target. Image 2 is a material and lighting reference ONLY; do not borrow its woman or its HUD elements. Refinish only the statue's material and lighting to match the aged, subdued statue in image 2. The current bright ivory statue is rejected. Make the ENTIRE sculpture genuinely weathered, faded, darker grey-taupe MARBLE with subtle smoky grey/brown mineral mottling, fine natural veins, accumulated soot in deep carved recesses, gently eroded edges, small old chips, uneven worn polish, and realistic shaded relief. Midtone stone, approximately half the brightness of the current white image; muted warm-grey and olive-grey shadows, not white marble, not uniform grey paint and not shiny bronze. Raised edges catch restrained pale stone highlights, not every contour white. Directional low-key neutral illumination must keep face and ornament readable at small HUD size. Keep every part sculptural stone, with no skin, colored cloth, gold or metal. Keep the exact Skyrim Nordic dragon identity, swept horns, S-curved neck, scales, right-facing head and lower foreclaw. All horns, eyes, scales and claws remain stone. Preserve the exact pose, composition, silhouette, anatomy, framing and all transparent negative spaces. Preserve a genuinely transparent background: no scenery, vignette, studio backdrop, pedestal, ground, orb, frame, UI, labels or text. Full sculpture contained with the current small transparent margin. No added crimson on the sculpture; crimson trim belongs on the separate HUD frame. Output crisp high-resolution 1024x1536-or-larger PNG with alpha. The result must look like an ancient hand-carved marble relic with material depth, not a bright clean showroom render.",
+      "generated_source": "exec-aaa145e8-0b83-4170-8f52-99365d7c132a.png",
+      "source_bytes_preserved": true,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "bytes": 2820576,
+      "sha256": "91881e690aa70e30ff693e74c165bff2b2fb7e7b36cf5b6ab9e2dc51bad7cbe0",
+      "edit_target": {
+        "baseline": "UI Fix 19",
+        "path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-character-dragon.png",
+        "sha256": "0883019ab65c63f293b2a620edb1ba96c838c1c75fd395b326f5f0a20243f8be"
+      }
+    },
+    {
+      "filename": "hud-character-paladin.png",
+      "role": "weathered marble figure",
+      "method": "Built-in image generation / material edit",
+      "exact_prompt": "Use case: style-transfer. Asset type: production transparent Skyrim HUD statue sprite, not a mockup. Image 1 is the EXACT character edit target. Image 2 is a material and lighting reference ONLY; do not borrow its woman or its HUD elements. Refinish only the statue's material and lighting to match the aged, subdued statue in image 2. The current bright ivory statue is rejected. Make the ENTIRE sculpture genuinely weathered, faded, darker grey-taupe MARBLE with subtle smoky grey/brown mineral mottling, fine natural veins, accumulated soot in deep carved recesses, gently eroded edges, small old chips, uneven worn polish, and realistic shaded relief. Midtone stone, approximately half the brightness of the current white image; muted warm-grey and olive-grey shadows, not white marble, not uniform grey paint and not shiny bronze. Raised edges catch restrained pale stone highlights, not every contour white. Directional low-key neutral illumination must keep face and ornament readable at small HUD size. Keep every part sculptural stone, with no skin, colored cloth, gold or metal. Keep the exact adult male paladin, recognizable bearded face, armor silhouette, downward sword, hands and stance. All skin, hair, armor, cloak and sword remain carved marble. Preserve the exact pose, composition, silhouette, anatomy, framing and all transparent negative spaces. Preserve a genuinely transparent background: no scenery, vignette, studio backdrop, pedestal, ground, orb, frame, UI, labels or text. Full sculpture contained with the current small transparent margin. No added crimson on the sculpture; crimson trim belongs on the separate HUD frame. Output crisp high-resolution 1024x1536-or-larger PNG with alpha. The result must look like an ancient hand-carved marble relic with material depth, not a bright clean showroom render.",
+      "generated_source": "exec-3e608b8a-830e-4640-9f89-6620d2535634.png",
+      "source_bytes_preserved": true,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "bytes": 2631484,
+      "sha256": "b99ef3a379f50c7e5f05b462bdb06718b93b03f58bd9522cfee14182bb54e06e",
+      "edit_target": {
+        "baseline": "UI Fix 19",
+        "path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-character-paladin.png",
+        "sha256": "9eedfd41d4ed381a7e76865e1021e9f6670aa27e706ea5b760539a972c022ee5"
+      }
+    },
+    {
+      "filename": "hud-character-kawa.png",
+      "role": "weathered marble figure",
+      "method": "Built-in image generation / material edit",
+      "exact_prompt": "Use case: style-transfer. Asset type: production transparent Skyrim HUD statue sprite, not a mockup. Image 1 is the EXACT character edit target. Image 2 is a material and lighting reference ONLY; do not borrow its woman or its HUD elements. Refinish only the statue's material and lighting to match the aged, subdued statue in image 2. The current bright ivory statue is rejected. Make the ENTIRE sculpture genuinely weathered, faded, darker grey-taupe MARBLE with subtle smoky grey/brown mineral mottling, fine natural veins, accumulated soot in deep carved recesses, gently eroded edges, small old chips, uneven worn polish, and realistic shaded relief. Midtone stone, approximately half the brightness of the current white image; muted warm-grey and olive-grey shadows, not white marble, not uniform grey paint and not shiny bronze. Raised edges catch restrained pale stone highlights, not every contour white. Directional low-key neutral illumination must keep face and ornament readable at small HUD size. Keep every part sculptural stone, with no skin, colored cloth, gold or metal. Keep the exact Kawa man's face, windswept hair, facial scars, gaze, armor, diagonal patterned textile, cloak, sword handle and radiant SUN behind his head. Every sun ray and all clothing remain carved marble. No woman. Preserve the exact pose, composition, silhouette, anatomy, framing and all transparent negative spaces. Preserve a genuinely transparent background: no scenery, vignette, studio backdrop, pedestal, ground, orb, frame, UI, labels or text. Full sculpture contained with the current small transparent margin. No added crimson on the sculpture; crimson trim belongs on the separate HUD frame. Output crisp high-resolution 1024x1536-or-larger PNG with alpha. The result must look like an ancient hand-carved marble relic with material depth, not a bright clean showroom render.",
+      "generated_source": "exec-ffd1b1d8-27a9-4bd1-89a1-972a0d1931d5.png",
+      "source_bytes_preserved": true,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "bytes": 3052267,
+      "sha256": "cae2ad6061e2d5f9b98334daf1a336dd61f82ae1e16392a5feddbc1763957779",
+      "edit_target": {
+        "baseline": "UI Fix 19",
+        "path": "native/OuroborosHUD/mod/PrismaUI/views/OuroborosHUD/assets/hud-character-kawa.png",
+        "sha256": "6acabb3989f144467aeeb7b0f527932294c78ad4d6723c5be31e87205d3cc4c6"
+      }
+    },
+    {
+      "filename": "hud-blood-depth-v20.png",
+      "role": "separate material layer",
+      "method": "Built-in image generation",
+      "exact_prompt": "Use case: stylized-concept. Asset type: high-fidelity production texture for a dark-fantasy Skyrim HUD. Crisp true material detail suitable for a major-budget game interface, not a flat graphic, diagram, illustration or UI mockup. No text, no numbers, no labels, no scene, no character, no watermarks. Create ONLY a perfectly circular, fully filled volume of dark viscous blood seen straight on, centered in a square1024x1024 canvas; circle diameter1000px with a tiny transparent outer margin. This will be the LIQUID layer beneath a separate glass shell, and its live height will be clipped in code. Deep black-cherry, burgundy and realistic blood-red translucency with irregular soft suspended cloudy currents, darker coagulated wisps, subtle internal depth and a few extremely fine microbubbles. Its rich dark red center has mottled transmitted light, with naturally deeper near-black shading around the edges. Match the blood volume's photographic depth in the supplied material reference, but do not copy its frame or woman. No bright magenta, orange lava, flat smooth gradient, fake gem facets or solid painted red ball. NO rim, container, metal, glass reflections, outer glow or shiny white highlight: those are a separate layer. No horizontal liquid boundary baked in; the disc is completely filled. Beyond the perfect circular silhouette must be genuinely transparent.",
+      "generated_source": "exec-463c5052-45ed-4f01-89a5-3fe500c337a2.png",
+      "source_bytes_preserved": true,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "bytes": 1723458,
+      "sha256": "41fea8138bf8957f0e1c832c2d6dc6674965b19ec1ec84574a2fe9fa45d788f1"
+    },
+    {
+      "filename": "hud-orb-glass-v20.png",
+      "role": "separate material layer",
+      "method": "Built-in image generation",
+      "exact_prompt": "Use case: stylized-concept. Asset type: high-fidelity production texture for a dark-fantasy Skyrim HUD. Crisp true material detail suitable for a major-budget game interface, not a flat graphic, diagram, illustration or UI mockup. No text, no numbers, no labels, no scene, no character, no watermarks. Create ONLY the transparent reflection/highlight layer of one aged convex circular glass orb, seen exactly straight on, centered in a1024x1024square canvas, circular diameter1000px. A production compositing overlay: genuinely transparent center and background, with low-opacity smoke-grey refraction around the curved edge, a broad soft but distinct off-white upper-left curved reflection, one dim narrow right-edge reflection, very restrained tiny old surface scratches and slight cloudy glass wear. Rich dimensional curved glass similar to the supplied reference. No colored liquid, no opaque grey/black fill, no visible environment or room, no metal frame, no rings, no scene, no typography. The central80% stays almost entirely clear so a separate blood layer and live numbers are visible. All reflections must have partial alpha, with blank areas alpha0; this image will be placed OVER a dark blood texture. Glass must feel thick, smoky and old, not a flat gradient or a neon/glowing ring.",
+      "generated_source": "exec-613a1232-3ff1-456a-b5cd-41ae627802fd.png",
+      "source_bytes_preserved": true,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "bytes": 1242566,
+      "sha256": "962bfa6a23155caac46dd17941c6ff70ab103d76177c7c2f89dfb40d3790aaf8"
+    },
+    {
+      "filename": "hud-aged-metal-v20.png",
+      "role": "separate material layer",
+      "method": "Built-in image generation",
+      "exact_prompt": "Use case: stylized-concept. Asset type: high-fidelity production texture for a dark-fantasy Skyrim HUD. Crisp true material detail suitable for a major-budget game interface, not a flat graphic, diagram, illustration or UI mockup. No text, no numbers, no labels, no scene, no character, no watermarks. A seamless tileable square1024x1024 material texture, filling the whole image edge to edge, of aged blackened bronze and graphite metal used for thick antique Gothic/Nordic UI framing. Straight-on macro material, no object shape and no perspective. Subdued charcoal-grey and dark desaturated olive-brown metal, irregular old oxidation, compressed mottling, fine cross-direction wear scratches, tiny rare dents and realistic naturally rubbed bronze-grey high spots. Strong local material variation but no large directional lighting or vignette. Dark crevices and gently polished irregular patches; overall mid-dark with readable texture. No orange rust, no bright gold, no pink/red surfaces, no regular dotted pattern, no repetitive embossed symbols, no text and no flat uniform grey. Thin crimson inlay is applied separately in the actual HUD. Not a photograph of a sheet on a table: ONLY the seamless surface.",
+      "generated_source": "exec-fa83b2e4-5631-4d3d-9d67-6eb249e98f3f.png",
+      "source_bytes_preserved": true,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "bytes": 4159611,
+      "sha256": "f73ee83c69872778a576a293f883833fc6123730b84bc27028cf12d5b4aa30a6"
+    },
+    {
+      "filename": "hud-energy-liquid-v20.png",
+      "role": "separate material layer",
+      "method": "Built-in image generation",
+      "exact_prompt": "Use case: stylized-concept. Asset type: high-fidelity production texture for a dark-fantasy Skyrim HUD. Crisp true material detail suitable for a major-budget game interface, not a flat graphic, diagram, illustration or UI mockup. No text, no numbers, no labels, no scene, no character, no watermarks. A seamless tileable square1024x1024 VFX material of luminous liquid magic, filling the image edge to edge. Smoky flowing currents and turbulent translucent cloud filaments intertwined with delicate glassy caustics, varied fine-to-medium detail; cinematic magical fluid that looks energized and alive. Predominantly neutral pearl-white/silver grey filaments over deep charcoal-transparent-looking channels, with at most an extremely faint icy cyan cast. Keep true grayscale-compatible luminance because game code will tint copies blue and green. Diagonal broad flowing direction and bright local pearlescent currents with darker depth, no uniform wave pattern. No distinct container, orb, border, gems, facets, grid, icons, scene, stars or literal lightning bolts. No brightly saturated rainbow colors. Avoid a plain smooth gradient or a water photograph; this is a fluid magic special-effect texture to animate inside narrow curved gauges.",
+      "generated_source": "exec-9ce62369-1813-42c1-9d6c-699b6e25730b.png",
+      "source_bytes_preserved": true,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "bytes": 2853740,
+      "sha256": "235d411b2a06003d0103a73ae7b2ac17607c5ab35f778bccf54a562eb9b0a435"
+    },
+    {
+      "filename": "hud-flask-health-v20.png",
+      "role": "HUD-only live potion sprite",
+      "method": "Built-in image generation",
+      "exact_prompt": "Use case: stylized-concept. Asset type: production transparent potion icon for a high-fidelity Skyrim HUD. The supplied image is a MATERIAL/QUALITY reference only. Create one standalone flask only, photographed/rendered straight-on as richly textured major-budget dark fantasy game UI artwork. Health flask: a broad, tall rectangular phial with rounded beveled cut-glass corners and a thick antique metal sleeve along its left/right edges and foot. A short modest stopper above the broad shoulder. The large clear front chamber is filled with dark translucent BLOOD RED liquid, brighter red transmitted light in its depth, tiny suspended bubbles and irregular viscous cloudy currents. Like the broad red rectangular flask in the reference, but original Skyrim-style engravings. Chamber starts about24% down canvas and ends92% down. The red liquid remains unmistakably red; no orange or magenta. Composition: full bottle centered on a portrait1024x1536 canvas, small transparent margins, entire silhouette including stopper and base visible. The broad body should span about70\u201380% of the canvas width and75% of its height. Small stopper/short neck, with plentiful visible glass and liquid, not a tiny bulb dangling from a long neck. Materials: heavy aged graphite-grey/blackened bronze metal, real carved Gothic/Nordic interlace relief, worn edges, fine patina and scratches, recessed shadow, dim rubbed bronze highlights. Restrained thin oxblood/crimson inlaid trim along metal edges only. No bright gold or smooth pink metal. Crystal-clear convex glass with realistic reflections and internal dimensional liquid; richly shaded but legible at small HUD size. Do not add outer HUD frame, rack, background, numbers, labels, letters, stars, icon badges, characters, skulls, weapons, scene or watermark. Genuinely transparent background including all gaps, no black/grey studio backdrop, pedestal, ground or surrounding glow. Sharp detailed realistic surface texture, not flat vector art or cartoon gradient. Preserve a large continuous fluid chamber for a live fill overlay in code.",
+      "generated_source": "exec-71def00e-4e43-4077-ad22-73db94b70ff9.png",
+      "source_bytes_preserved": true,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "bytes": 2841224,
+      "sha256": "725967fe05654a97ed68cd0570620f4389d228361bf0b0f5e46b620951a5280a"
+    },
+    {
+      "filename": "hud-flask-magicka-v20.png",
+      "role": "HUD-only live potion sprite",
+      "method": "Built-in image generation",
+      "exact_prompt": "Use case: stylized-concept. Asset type: production transparent potion icon for a high-fidelity Skyrim HUD. The supplied image is a MATERIAL/QUALITY reference only. Create one standalone flask only, photographed/rendered straight-on as richly textured major-budget dark fantasy game UI artwork. Magicka flask: a broad oval/teardrop-shaped cut-glass decanter, wide through its body, with a short stout neck and an ornate modest stopper. A carved circular metal seal at the upper shoulder and elegant chunky cage straps hugging the outer edges, leaving a large continuous clear liquid chamber visible. Filled with deep BLUE magical liquid and pearlescent cyan internal swirling currents, dimensional glow and tiny suspended motes, like the blue flask in the reference. Chamber starts about30% down canvas and ends92% down. The blue body dominates the lower two thirds; no long empty narrow neck. Composition: full bottle centered on a portrait1024x1536 canvas, small transparent margins, entire silhouette including stopper and base visible. The broad body should span about70\u201380% of the canvas width and75% of its height. Small stopper/short neck, with plentiful visible glass and liquid, not a tiny bulb dangling from a long neck. Materials: heavy aged graphite-grey/blackened bronze metal, real carved Gothic/Nordic interlace relief, worn edges, fine patina and scratches, recessed shadow, dim rubbed bronze highlights. Restrained thin oxblood/crimson inlaid trim along metal edges only. No bright gold or smooth pink metal. Crystal-clear convex glass with realistic reflections and internal dimensional liquid; richly shaded but legible at small HUD size. Do not add outer HUD frame, rack, background, numbers, labels, letters, stars, icon badges, characters, skulls, weapons, scene or watermark. Genuinely transparent background including all gaps, no black/grey studio backdrop, pedestal, ground or surrounding glow. Sharp detailed realistic surface texture, not flat vector art or cartoon gradient. Preserve a large continuous fluid chamber for a live fill overlay in code.",
+      "generated_source": "exec-e469190f-3991-4852-bc9d-be299ab16672.png",
+      "source_bytes_preserved": true,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "bytes": 2768098,
+      "sha256": "e46a6fa732dcebede59742eec12a08e07cb3ed26551c44374df66f4632088d22"
+    },
+    {
+      "filename": "hud-flask-stamina-v20.png",
+      "role": "HUD-only live potion sprite",
+      "method": "Built-in image generation",
+      "exact_prompt": "Use case: stylized-concept. Asset type: production transparent potion icon for a high-fidelity Skyrim HUD. The supplied image is a MATERIAL/QUALITY reference only. Create one standalone flask only, photographed/rendered straight-on as richly textured major-budget dark fantasy game UI artwork. Stamina flask: a broad squared-oval, subtly faceted glass restorative bottle, with a short stout neck and modest worn stopper. Thick ancient metal foot and slim carved vine/interlace supports along the outside edges, leaving a large clear central chamber. Filled with rich translucent EMERALD GREEN magical liquid, pale jade flowing wisps and glassy refracted depth, tiny suspended bubbles. Chamber starts about27% down canvas and ends92% down. The substantial green liquid body dominates the sprite; no long skinny neck. Composition: full bottle centered on a portrait1024x1536 canvas, small transparent margins, entire silhouette including stopper and base visible. The broad body should span about70\u201380% of the canvas width and75% of its height. Small stopper/short neck, with plentiful visible glass and liquid, not a tiny bulb dangling from a long neck. Materials: heavy aged graphite-grey/blackened bronze metal, real carved Gothic/Nordic interlace relief, worn edges, fine patina and scratches, recessed shadow, dim rubbed bronze highlights. Restrained thin oxblood/crimson inlaid trim along metal edges only. No bright gold or smooth pink metal. Crystal-clear convex glass with realistic reflections and internal dimensional liquid; richly shaded but legible at small HUD size. Do not add outer HUD frame, rack, background, numbers, labels, letters, stars, icon badges, characters, skulls, weapons, scene or watermark. Genuinely transparent background including all gaps, no black/grey studio backdrop, pedestal, ground or surrounding glow. Sharp detailed realistic surface texture, not flat vector art or cartoon gradient. Preserve a large continuous fluid chamber for a live fill overlay in code.",
+      "generated_source": "exec-8266479a-8251-4751-b304-0d9605b80497.png",
+      "source_bytes_preserved": true,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "bytes": 3305616,
+      "sha256": "c3c1b4d4c64508a55775e3340f539b4dcd63aeca450e0ad86baaa6cbeaeddb7e"
+    },
+    {
+      "filename": "hud-orb-cage-v20.png",
+      "role": "foreground structural artwork",
+      "method": "Built-in image generation from code-native guide",
+      "exact_prompt": "Use case: sketch-to-render / precise-object-edit. Asset type: final high-detail fantasy RPG HUD foreground cage PNG, with real alpha. Image 1 is the EXACT GEOMETRY EDIT TARGET, a 1536 x 1536 transparent guide. Image 2 is a MATERIAL REFERENCE ONLY; do not copy its composition, statue, blood, bottles, text, glass or colored liquid. Replace only the flat guide metal with richly rendered aged graphite and worn pale bronze metal. Preserve image 1 canvas, center, scale, concentric ring silhouettes, every open channel gap, the exact central circular transparent health aperture, and the same chunky cross-support positions. Front-facing orthographic view, zero perspective or oval distortion. The center hole and both curved channel spaces must remain completely transparent, so live liquids can be drawn behind this image. The metal should have substantial carved relief within the guide footprint, recessed gothic engraving, deep joint and undercut shadows, irregular patina, tiny chips, hammered grain, hairline abrasion, and selectively polished bronze edges lit from upper left. Restrained thin dark oxblood/crimson inlay seams only, less than five percent of the visible material. Main faces are aged smoky graphite and taupe-bronze, not pink or bright copper. High-end realistic texture detail should be visible at medium scale as well as fine scale, not generic noise or flat vector shading. Preserve the guide's supported open C-shaped arc rails around the central complete ring. Output a square transparent PNG at 1536 x 1536 or higher exact-square detail. Do not add any liquid, glass, portrait, scenery, numbers, letters, symbols, labels, glow, drop shadow outside the object, backing plate in a hole, opaque checkerboard or additional geometry. All the empty guide pixels remain alpha-transparent.",
+      "generated_source": "exec-1c9d6321-f84c-44c9-89ce-d9086d880f51.png",
+      "source_bytes_preserved": true,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "bytes": 1232499,
+      "sha256": "7afd6b48167af31b83abaa1538ff6ed1dc05c157db7dc840e44dd48210ec1488",
+      "guide": "orb-cage-guide.png",
+      "references": [
+        {
+          "filename": "orb-cage-guide.png",
+          "sha256": "e8f79c80d4ea2c833cd4a039659d61c4abbae40592789d1fd6424c7c3407fb4d"
+        },
+        {
+          "filename": "02-2967.jpg",
+          "sha256": "e9e716595f3263652c5c0a4b37f7a6658f69db2a71bf8bb59eefc47a443deb78"
+        }
+      ],
+      "integration": "Use the exact orb-cage-guide alpha/silhouette as code-native foreground clipping. Preserve the r98 health aperture and all intended open arc channels. Preserve this raster's original bytes; do not ship the correction."
+    },
+    {
+      "filename": "hud-potion-rack-v20.png",
+      "role": "foreground structural artwork",
+      "method": "Built-in image generation from code-native guide",
+      "exact_prompt": "Use case: sketch-to-render / precise-object-edit. Asset type: final high-detail fantasy RPG three-compartment potion rack PNG. Image 1 is the EXACT GEOMETRY EDIT TARGET, a 2048 x 800 wide rack guide. Image 2 is a MATERIAL REFERENCE ONLY; do not copy its composition, statue, circular gauge, potions or text. Replace only image 1's flat placeholder materials with a realistically rendered gothic rack constructed from thick, aged graphite iron and worn pale bronze. Preserve the exact wide 2048 x 800 canvas ratio, outer silhouette, three equal arched well positions and sizes, separator positions, arch apexes and the three blank lower counter/name plaques. Keep the three wells as deep nearly black opaque interiors with subtle dark material detail, not transparent holes. Only the background outside the existing cut-corner outline is alpha-transparent. Front-facing orthographic view with no perspective skew or extra margins. Make the frame a substantial three-dimensional artifact: carved recessed relief across the broad upper metal face, strongly beveled worn edges, ornamented gothic ribs, deep contact shadows in joints, pitting, scratches, small edge chips, layered soot/mineral patina and irregular bronze polish from use. Lighting comes softly from upper left. Materials are faded taupe, smoky graphite and subdued pale bronze; allow only very thin worn oxblood/crimson seam inlays, never a smooth pink or burgundy coating. Keep ornament integrated into existing frame faces and separators, leaving the three well interiors and lower blank plaques unobstructed for live bottles and text. Texture needs convincing medium-scale sculpted detail, not flat vector gradients or uniform repeating noise. Output a real-alpha PNG matching the 2048 x 800 layout at the best possible resolution. Absolutely no bottles, liquid, objects in the wells, numbers, letters, words, fake interface labels, glass, halo, glow, scenery, or any new panels. Do not resize the individual compartments or redraw the layout.",
+      "generated_source": "exec-83b943fe-a377-4c7f-8d3b-d113ed6c1a96.png",
+      "source_bytes_preserved": true,
+      "dimensions": [
+        2007,
+        784
+      ],
+      "bytes": 3256639,
+      "sha256": "9552568ca15c2a5a8aee48feeedc3c1c6be27334c717da1d0b7e4f1906f35f7d",
+      "guide": "potion-rack-guide.png",
+      "references": [
+        {
+          "filename": "potion-rack-guide.png",
+          "sha256": "2a32ab87853efa5c4dc814c54fc57e6a39749c19e800848090fdb5b8ba0990d5"
+        },
+        {
+          "filename": "02-2967.jpg",
+          "sha256": "e9e716595f3263652c5c0a4b37f7a6658f69db2a71bf8bb59eefc47a443deb78"
+        }
+      ],
+      "integration": "Root/native_visuals may adjust displayed rack height/base alignment to the later clear reference; source raster remains unchanged."
+    }
+  ],
+  "structural_authoring_guides": [
+    "HUD-FIX-20-GUIDES/orb-cage-guide.svg",
+    "HUD-FIX-20-GUIDES/potion-rack-guide.svg"
+  ],
+  "unshipped_iteration": "One image-generated cage aperture correction was rejected for geometry mismatch; its PNG is excluded. The selected original cage is clipped in code to the precise guide silhouette."
+}

@@ -1,0 +1,126 @@
+// Shared R73 weathered-silver material; source geometry is generated below.
+class OuroborosNordicFrame71 {
+    static function find(scene:String,r:Object):Object {
+/* GENERATED_FIND */
+        return undefined;
+    }
+
+    static function box(mc:MovieClip,x:Number,y:Number,w:Number,h:Number,colour:Number):Void {
+        mc.beginFill(colour,100);mc.moveTo(x,y);mc.lineTo(x+w,y);
+        mc.lineTo(x+w,y+h);mc.lineTo(x,y+h);mc.lineTo(x,y);mc.endFill();
+    }
+
+    static function piece(lib:MovieClip,symbol:String,name:String,depth:Number,
+                          x:Number,y:Number,w:Number,h:Number,sw:Number,sh:Number):MovieClip {
+        var art:MovieClip=lib.attachMovie(symbol,name,depth);
+        if(art==undefined)return undefined;
+        OuroborosConceptArt62.passive(art);art._x=x;art._y=y;
+        art._xscale=100*w/sw;art._yscale=100*h/sh;
+        lib.__silver73Pieces.push(art);return art;
+    }
+
+    static function rail(lib:MovieClip,depth:Number,x:Number,y:Number,w:Number,h:Number,vertical:Boolean):Number {
+        var thick:Number=vertical?w:h,length:Number=vertical?h:w;
+        if(!(thick>0&&length>0))return depth;
+        var sw:Number=vertical?8:2048,sh:Number=vertical?2024:8;
+        var scale:Number=Math.max(w/sw,h/sh),iw:Number=sw*scale,ih:Number=sh*scale;
+        var art:MovieClip=piece(lib,vertical?"FrameRail_V":"FrameRail_H","Rail"+depth,depth++,x+(w-iw)/2,y+(h-ih)/2,iw,ih,sw,sh);
+        if(art==undefined){lib.__silver73Failed=true;return depth;}
+        var clip:MovieClip=lib.createEmptyMovieClip("RailClip"+depth,depth++);
+        OuroborosConceptArt62.passive(clip);box(clip,x,y,w,h,0xFFFFFF);
+        art.setMask(clip);lib.__silver73Pieces.push(clip);return depth;
+    }
+
+    static function layout(mc:MovieClip):Void {
+        var lib:MovieClip=mc.WeatheredSilver73,g:Object=mc.__silver73Geometry;
+        if(lib==undefined||lib.__silver73Ready!=true||g==undefined)return;
+        if(lib.__silver73Pieces!=undefined)for(var i:Number=0;i<lib.__silver73Pieces.length;++i)
+            lib.__silver73Pieces[i].removeMovieClip();
+        lib.__silver73Pieces=[];lib.__silver73Failed=false;
+        var depth:Number=1,c:Number=g.c,t:Number=g.t,j:Number=c*.82;
+        depth=rail(lib,depth,g.x+j,g.y,g.w-2*j,t,false);
+        depth=rail(lib,depth,g.x+j,g.y+g.h-t,g.w-2*j,t,false);
+        depth=rail(lib,depth,g.x,g.y+j,t,g.h-2*j,true);
+        depth=rail(lib,depth,g.x+g.w-t,g.y+j,t,g.h-2*j,true);
+        var names:Array=["TL","TR","BL","BR"];
+        for(var n:Number=0;n<4;++n) {
+            var right:Boolean=n%2==1,bottom:Boolean=n>=2;
+            if(piece(lib,"FrameCorner_"+names[n],"Corner"+names[n],depth++,
+                g.x+(right?g.w-c:0),g.y+(bottom?g.h-c:0),c,c,256,256)==undefined)lib.__silver73Failed=true;
+        }
+        mc.__silver73Failed=lib.__silver73Failed;
+        lib._visible=!lib.__silver73Failed;
+        mc.clear();
+        if(lib.__silver73Failed)fallback(mc,g);
+    }
+
+    static function fallback(mc:MovieClip,g:Object):Void {
+        if(mc==undefined||g==undefined)return;
+        var t:Number=g.t,q:Number=t/2;
+        // A subdued bevel only on load failure. No wire-outline loading flash.
+        var points:Array=[[g.x+q,g.y+q],[g.x+g.w-q,g.y+q],
+            [g.x+g.w-q,g.y+g.h-q],[g.x+q,g.y+g.h-q],[g.x+q,g.y+q]];
+        for(var pass:Number=0;pass<3;++pass) {
+            var widths:Array=[t,t*.64,t*.18],colours:Array=[0x23272B,0x797E83,0xB4B8BB];
+            var shift:Number=pass==2?t*.14:0;
+            mc.lineStyle(widths[pass],colours[pass],100);
+            mc.moveTo(points[0][0]-shift,points[0][1]-shift);
+            for(var i:Number=1;i<points.length;++i)mc.lineTo(points[i][0]-shift,points[i][1]-shift);
+        }
+    }
+
+    static function draw(mc:MovieClip,x:Number,y:Number,w:Number,h:Number,corner:Number):Void {
+        if(mc==undefined)return;
+        if(!(w>0&&h>0&&corner>0)||!isFinite(x)||!isFinite(y)||!isFinite(w)||!isFinite(h)||!isFinite(corner)) {
+            // A temporarily collapsed surface must not leave its old frame
+            // visible. Keep the library for reuse when valid geometry returns.
+            mc.clear();mc.__silver73Geometry=undefined;mc.__silver73Stamp=undefined;
+            if(mc.WeatheredSilver73!=undefined)mc.WeatheredSilver73._visible=false;
+            return;
+        }
+        var c:Number=Math.min(corner,Math.min(w*.22,h*.48));
+        var stamp:String=x+":"+y+":"+w+":"+h+":"+c;
+        if(mc.__silver73Stamp==stamp)return;
+        mc.__silver73Stamp=stamp;mc.__silver73Geometry={x:x,y:y,w:w,h:h,c:c,t:Math.min(8,c*.16)};
+        mc.clear();OuroborosConceptArt62.passive(mc);
+        if(mc.WeatheredSilver73!=undefined) {
+            if(mc.__silver73Failed==true)fallback(mc,mc.__silver73Geometry);
+            else layout(mc);
+            return;
+        }
+        // One external library load per persistent frame holder, never per fit
+        // or per animation tick. The SWF exports all six bitmap-backed symbols
+        // from one atlas and has no artwork on its root timeline.
+        var library:MovieClip=mc.createEmptyMovieClip("WeatheredSilver73",12);
+        OuroborosConceptArt62.passive(library);library._visible=false;
+        var loader:MovieClipLoader=new MovieClipLoader(),listener:Object={};
+        mc.__silver73Loader=loader;mc.__silver73Listener=listener;
+        listener.onLoadInit=function(target:MovieClip):Void {
+            if(mc.WeatheredSilver73!=target)return;
+            OuroborosConceptArt62.passive(target);target.__silver73Ready=true;
+            OuroborosNordicFrame71.layout(mc);
+        };
+        listener.onLoadError=function():Void {
+            if(mc.WeatheredSilver73!=library)return;
+            mc.__silver73Failed=true;OuroborosNordicFrame71.fallback(mc,mc.__silver73Geometry);
+        };
+        loader.addListener(listener);loader.loadClip("Ouroboros/r73/weathered-silver-frame.swf",library);
+    }
+
+    static function attach(holder:MovieClip,source:Object,spec:Object):Void {
+        var r:Array=spec.rect;
+        if(spec.transparent!=true&&spec.groundOwned!=true) {
+            // Source artwork is depth 1. One continuous material owner at 0
+            // fills every retired edge and corner without square patch seams.
+            var ground:MovieClip=holder.createEmptyMovieClip("NordicGround71",0);
+            OuroborosConceptArt62.passive(ground);
+            box(ground,r[0]-source.x,r[1]-source.y,r[2],r[3],0x080A0C);
+            var material:MovieClip=OuroborosConceptArt62.material(ground,
+                {x:r[0]-source.x,y:r[1]-source.y,w:r[2],h:r[3]});
+            ground.__silver73Material=material;
+        }
+        var frame:MovieClip=holder.createEmptyMovieClip("NordicFrame71",4);
+        OuroborosConceptArt62.passive(frame);
+        draw(frame,r[0]-source.x,r[1]-source.y,r[2],r[3],spec.corner);
+    }
+}

@@ -1,0 +1,9 @@
+{
+  "revision": "R12",
+  "method": "Built-in Image Generation reference edit; deterministic production material compiler retains original geometry and alpha",
+  "prompt": "Edit the existing three-arched potion housing to match the approved Ultra Silver book border. Change only the metal finish to lustrous weathered neutral silver: pale highlights, dark gunmetal recesses, sculptural edge wear and fine scratches; no pink/brown coating or yellow gold. Preserve all arches, columns, carvings, silhouette, proportions, decorative motifs and dark matte marble wells. No new text, emblems, glow or rearrangement.",
+  "edit_target": "fix36-silver-reference.png",
+  "style_reference": "ouroboros_loading_main_ultra-silver_r7.png",
+  "output": "ultra-silver-material-reference-r12.png",
+  "use": "Colour/material reference only; generated geometry and background are not installed"
+}

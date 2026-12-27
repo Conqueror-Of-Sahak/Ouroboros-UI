@@ -1,0 +1,22 @@
+{
+  "revision": "R80-approved-full-screen",
+  "canonicalStage": [
+    1672,
+    941
+  ],
+  "nativeReferenceWidth": 1536,
+  "visibleBounds": [
+    28,
+    4,
+    1616,
+    930
+  ],
+  "gutterFraction": 0.006,
+  "mode": "uniform contain visible bounds",
+  "formula": "scale=min(width*(1-2*gutter)/bounds.w,height*(1-2*gutter)/bounds.h); offset=(viewport-bounds.size*scale)/2-bounds.xy*scale",
+  "previewLogicalStage": [
+    1280,
+    720
+  ],
+  "note": "Uniform 2K viewport fit, fixed centered tabs, no compressed inventory height."
+}

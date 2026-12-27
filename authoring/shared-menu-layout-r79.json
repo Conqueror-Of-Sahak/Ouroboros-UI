@@ -1,0 +1,84 @@
+{
+  "revision": "R82-approved-menu-alignment",
+  "canonicalStage": [
+    1672,
+    941
+  ],
+  "outer": [
+    56,
+    70,
+    1560,
+    860
+  ],
+  "content": [
+    92,
+    116,
+    1488,
+    728
+  ],
+  "navigation": [
+    536,
+    5,
+    610,
+    74
+  ],
+  "fitSpec": "inventory-fit-r79.json",
+  "tabGeometry": "Six tabs; selected tab rises; General Stats belongs to System",
+  "sourceBounds": {
+    "inventory": [
+      56,
+      70,
+      1560,
+      860
+    ],
+    "magic": [
+      92,
+      116,
+      1488,
+      728
+    ],
+    "perks": [
+      0,
+      71,
+      1672,
+      857
+    ],
+    "map": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "journal": [
+      92,
+      116,
+      1488,
+      728
+    ],
+    "stats": [
+      92,
+      116,
+      1488,
+      728
+    ],
+    "system": [
+      92,
+      116,
+      1488,
+      728
+    ],
+    "mcm": [
+      153.5,
+      111,
+      1367,
+      763
+    ]
+  },
+  "mapping": "Uniformly contain route sourceBounds in content, then apply the fixed inventory visible-bounds fit. Inventory retains its authored content. Outer frame/navigation remain in the fixed shell transform.",
+  "approvedMenuFooter": [
+    102,
+    804,
+    1488,
+    36
+  ]
+}

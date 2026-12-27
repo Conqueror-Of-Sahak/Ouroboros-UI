@@ -1,0 +1,31 @@
+{
+  "revision": 83,
+  "status": "frame thickness candidate; awaiting visual review; not a release",
+  "approvedDesignAuthority": "authoring/approved-designs-r82/frame-bottom-approved.png",
+  "thicknessReference": "R81 frame at canonical target [56,70,1560,860]",
+  "master": "authoring/frame-thickness-review-r83/frame-thickness-candidate-master.png",
+  "masterSize": [
+    1672,
+    941
+  ],
+  "masterSha256": "12506ceb82f7170fd5133181ea5733481f07b0c2efc461232c10458513e95774",
+  "export": "authoring/frame-thickness-review-r83/frame-thickness-candidate-2k.png",
+  "exportSize": [
+    2048,
+    1152
+  ],
+  "exportSha256": "8e37b868198d8198f137389a7005ace9f6af42b474b7cfbfb65d9902ab56af1e",
+  "native2KSource": false,
+  "exportMethod": "uniform Lanczos fit within2048x1152 with transparent rounding margin; no nonuniform stretch, crop, recolour or sharpening",
+  "artwork": "New thickness-only ImageGen edit based on the approved R82 frame; visually reviewed, not pixel-identical to that approved master",
+  "sharedMenus": [
+    "inventory",
+    "magic",
+    "journal",
+    "system",
+    "stats"
+  ],
+  "frameDisplay": "complete PNG; full UV0..1; uniform aspect-preserving fit",
+  "layout": "Inventory numeric geometry restored from preserved R81; Magic final R81-visible rectangles restored; all actions/data retained. Journal/System/Stats interior layout not redesigned in this review.",
+  "verification": "static source renders; live browser blocked by automatic approval review; Windows native build and Skyrim testing not performed"
+}

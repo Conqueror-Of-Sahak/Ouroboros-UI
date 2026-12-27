@@ -1,0 +1,3073 @@
+{
+  "revision": 81,
+  "files": [
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/carved-walnut-material.png",
+      "sha256": "41e66726f53dd2af34ad3b4fa70fee8c715ba97dbf9e86605f26151771c4b36c",
+      "bytes": 2311049,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/dusk-parchment-material.png",
+      "sha256": "f6464fe73b7c5a4c3e53d06879d332753cbfcf660b829e25d3090a762d2ebff4",
+      "bytes": 2343940,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/ember-codex-material.png",
+      "sha256": "ec768da325d327eb397187dbba1cfc0fe7ecba4c4f756f591d10c918b6c241bb",
+      "bytes": 2311978,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/broken-umber-material.png",
+      "sha256": "f13c612f178e0ec663066ca7635b234943902ec70377ba05c950ce2cc8d8af24",
+      "bytes": 2315205,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/moss-emerald-material.png",
+      "sha256": "a8a0d8332d11e48372acb096fbcfca914688e22cc468d35bb92cef722ebc13ed",
+      "bytes": 2483782,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/storm-slate-material.png",
+      "sha256": "7e009d97591feb846e6fe99c1e64fae33b19024c4141489effa25407fd9580fc",
+      "bytes": 2715065,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/book-covers/ash-silver-material.png",
+      "sha256": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+      "bytes": 2754527,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/modern-arpg/leather-dark.png",
+      "sha256": "b13cc408eb6194fe1f859275d12a63737f57649c01f58f14b7e589a2e1b1e75c",
+      "bytes": 2587455,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/equipment-arch.png",
+      "sha256": "b8aba9b4ea1b310feb56dd23675c4bee6c971b77369f2fb05a0fcd11da75872a",
+      "bytes": 986535,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/approved-outer-frame.png",
+      "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+      "bytes": 1303020,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/stats.png",
+      "sha256": "ddb6adfdc5808466b5574422bb6114831420ab7ee616be0920073b181f301880",
+      "bytes": 1957373,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/r79/party.png",
+      "sha256": "45eb7cf866050a1778991fa82fce2fddb68dc8e5b22e0d6552de265157774532",
+      "bytes": 980469,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/concepts-v2/02_Inventory.png",
+      "sha256": "eee4a59e8831e22041953858fc603273ede3f011b4a9f33c4a9fbb14cd4fce8b",
+      "bytes": 3135541,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/concepts-v2/06_Journal.png",
+      "sha256": "7e799b49958619de3427925180938a88028ed70474ac01a7fb1765fd4830f5ea",
+      "bytes": 2708296,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/concepts-v2/08_System_Load.png",
+      "sha256": "4c000652f6fb93370328ca60815a642b65f002892a0bee2fd6a39329b109315e",
+      "bytes": 2603238,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/concepts-v2/03_Magic.png",
+      "sha256": "3a719995fa81d8e274258a30e1a2e18752bcd7aaa9a0ebdc938a3f4d654b5d56",
+      "bytes": 2564049,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/concepts-v2/07_General_Stats.png",
+      "sha256": "7fff449a4d797d3170f2d8d6374e2651b3011defe03b4efd33818f8598bd3a19",
+      "bytes": 2470210,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/concepts-v2/black-leather-r62.png",
+      "sha256": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+      "bytes": 2754527,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/carved-walnut-material.png",
+      "sha256": "41e66726f53dd2af34ad3b4fa70fee8c715ba97dbf9e86605f26151771c4b36c",
+      "bytes": 2311049,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/dusk-parchment-material.png",
+      "sha256": "f6464fe73b7c5a4c3e53d06879d332753cbfcf660b829e25d3090a762d2ebff4",
+      "bytes": 2343940,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/ember-codex-material.png",
+      "sha256": "ec768da325d327eb397187dbba1cfc0fe7ecba4c4f756f591d10c918b6c241bb",
+      "bytes": 2311978,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/broken-umber-material.png",
+      "sha256": "f13c612f178e0ec663066ca7635b234943902ec70377ba05c950ce2cc8d8af24",
+      "bytes": 2315205,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/moss-emerald-material.png",
+      "sha256": "a8a0d8332d11e48372acb096fbcfca914688e22cc468d35bb92cef722ebc13ed",
+      "bytes": 2483782,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/storm-slate-material.png",
+      "sha256": "7e009d97591feb846e6fe99c1e64fae33b19024c4141489effa25407fd9580fc",
+      "bytes": 2715065,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/inventory-tooltip-material.png",
+      "sha256": "4d9ccf707d81724afca6abde49ec6546f3c19d1774a882002992f35347163221",
+      "bytes": 3230158,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/book-covers/ash-silver-material.png",
+      "sha256": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+      "bytes": 2754527,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/modern-arpg/leather-dark.png",
+      "sha256": "b13cc408eb6194fe1f859275d12a63737f57649c01f58f14b7e589a2e1b1e75c",
+      "bytes": 2587455,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r80/menu-frame.png",
+      "sha256": "06460c91d6de37913854d0b52a94388796a85119d6ba85cccc366de4b391ccf4",
+      "bytes": 628101,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r80/quest-artwork.png",
+      "sha256": "49d87e118e5749487a72ec366c1d2873085c8917102cda648d75556d741f5fb4",
+      "bytes": 2389781,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r80/menu-ornaments.png",
+      "sha256": "7ad4a39f874a39a948a9e5da05a44d3df8f76728d1a0b841473fcb2d360cae8a",
+      "bytes": 3453643,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/equipment-arch.png",
+      "sha256": "b8aba9b4ea1b310feb56dd23675c4bee6c971b77369f2fb05a0fcd11da75872a",
+      "bytes": 986535,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/approved-inventory-reference.png",
+      "sha256": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+      "bytes": 3495122,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/approved-outer-frame.png",
+      "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+      "bytes": 1303020,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/stats.png",
+      "sha256": "ddb6adfdc5808466b5574422bb6114831420ab7ee616be0920073b181f301880",
+      "bytes": 1957373,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r79/party.png",
+      "sha256": "45eb7cf866050a1778991fa82fce2fddb68dc8e5b22e0d6552de265157774532",
+      "bytes": 980469,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2/02_Inventory.png",
+      "sha256": "eee4a59e8831e22041953858fc603273ede3f011b4a9f33c4a9fbb14cd4fce8b",
+      "bytes": 3135541,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2/06_Journal.png",
+      "sha256": "7e799b49958619de3427925180938a88028ed70474ac01a7fb1765fd4830f5ea",
+      "bytes": 2708296,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2/08_System_Load.png",
+      "sha256": "4c000652f6fb93370328ca60815a642b65f002892a0bee2fd6a39329b109315e",
+      "bytes": 2603238,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2/03_Magic.png",
+      "sha256": "3a719995fa81d8e274258a30e1a2e18752bcd7aaa9a0ebdc938a3f4d654b5d56",
+      "bytes": 2564049,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2/07_General_Stats.png",
+      "sha256": "7fff449a4d797d3170f2d8d6374e2651b3011defe03b4efd33818f8598bd3a19",
+      "bytes": 2470210,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2/black-leather-r62.png",
+      "sha256": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+      "bytes": 2754527,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/storm-slate.swf",
+      "sha256": "89b8217293d95cf89dc1b39d0c79fd8a9998001a80f29e558af984218ea7d9da",
+      "bytes": 5339242,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/carved-walnut.swf",
+      "sha256": "8adc11246ebdd3560fe9ecf4532be95e0c327eb3d8512c953a23b5d212a1f248",
+      "bytes": 2534638,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/broken-umber.swf",
+      "sha256": "69b4a31ee71b197173f056a45c18a02b6e1c521496ad359ad79cd58a147c74fc",
+      "bytes": 2315345,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/moss-emerald.swf",
+      "sha256": "827bc069e640a9bc90ae8e68e771f02bcf4d7932ba9e29879101279b8259e0bf",
+      "bytes": 2553280,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/ember-codex.swf",
+      "sha256": "f108469000bf09648e1b42940728b6ed17bddcfe51029bd28bcbbb9a4859c3db",
+      "bytes": 4986842,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/book-covers/dusk-parchment.swf",
+      "sha256": "87d6919ce567b1b6e43dc3dc21ded47e71e4e59b5383c92af8bbf25fca1a3e02",
+      "bytes": 2763778,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r80/menu-chrome.swf",
+      "sha256": "e073f92e0b181273e0616e02dfb0ecc94d78157a499757e64199e34a5c1050ae",
+      "bytes": 3504313,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r80/menu-frame.png",
+      "sha256": "06460c91d6de37913854d0b52a94388796a85119d6ba85cccc366de4b391ccf4",
+      "bytes": 628101,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r80/menu-ornaments.png",
+      "sha256": "7ad4a39f874a39a948a9e5da05a44d3df8f76728d1a0b841473fcb2d360cae8a",
+      "bytes": 3453643,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/equipment-arch.png",
+      "sha256": "b8aba9b4ea1b310feb56dd23675c4bee6c971b77369f2fb05a0fcd11da75872a",
+      "bytes": 986535,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/approved-inventory-reference.png",
+      "sha256": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+      "bytes": 3495122,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/approved-outer-frame.png",
+      "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+      "bytes": 1303020,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/stats.png",
+      "sha256": "ddb6adfdc5808466b5574422bb6114831420ab7ee616be0920073b181f301880",
+      "bytes": 1957373,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r79/party.png",
+      "sha256": "45eb7cf866050a1778991fa82fce2fddb68dc8e5b22e0d6552de265157774532",
+      "bytes": 980469,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/07_General_Stats.swf",
+      "sha256": "2313b8925c4c66e50ec64da3cb1f8772bf3f9aa0f6600105e0ec17d93f6d4f86",
+      "bytes": 3074088,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/08_System_Load.swf",
+      "sha256": "3de5e1d0f6c24961fdffe7fa5a710efb782acc8fd27c18be796d4e6ce2af4a84",
+      "bytes": 3307564,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/02_Inventory.png",
+      "sha256": "eee4a59e8831e22041953858fc603273ede3f011b4a9f33c4a9fbb14cd4fce8b",
+      "bytes": 3135541,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/06_Journal.swf",
+      "sha256": "59e5214a36caee7416a1b7753bbf4cbe69d580dee267ac271ab42f0e0c593b18",
+      "bytes": 3125922,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/06_Journal.png",
+      "sha256": "7e799b49958619de3427925180938a88028ed70474ac01a7fb1765fd4830f5ea",
+      "bytes": 2708296,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/08_System_Load.png",
+      "sha256": "4c000652f6fb93370328ca60815a642b65f002892a0bee2fd6a39329b109315e",
+      "bytes": 2603238,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/03_Magic.png",
+      "sha256": "3a719995fa81d8e274258a30e1a2e18752bcd7aaa9a0ebdc938a3f4d654b5d56",
+      "bytes": 2564049,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/black-leather-r62.swf",
+      "sha256": "b8bd18db6b740e7793d19e196c23c3d5c710e65790e446b9b649cfd2a0df45a7",
+      "bytes": 2352333,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/03_Magic.swf",
+      "sha256": "a590c5963ccd7e9a3af74185ec60963d030af9d02fafa03ec9a55e0c1797567e",
+      "bytes": 3340307,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/07_General_Stats.png",
+      "sha256": "7fff449a4d797d3170f2d8d6374e2651b3011defe03b4efd33818f8598bd3a19",
+      "bytes": 2470210,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/black-leather-r62.png",
+      "sha256": "aa9065ca2ad325b0f95b5fbf6844d96be07621ae5db2344c2914b733a5e43742",
+      "bytes": 2754527,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/QuestArtwork80.swf",
+      "sha256": "a96f94a2b475fcf327582ee58b5bd148f8e2f6f8ced62f6b419a5ffdbb7e5dd4",
+      "bytes": 3023738,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2/02_Inventory.swf",
+      "sha256": "ef2495189aea6bdfc7545e4e9777edd1da0d7da8cafa3a65e018d6103c6fd097",
+      "bytes": 3932286,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "PC-Preview/preview-assets/book-covers/ash-silver-material.png",
+      "sha256": "b13cc408eb6194fe1f859275d12a63737f57649c01f58f14b7e589a2e1b1e75c",
+      "bytes": 2587455,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "PC-Preview/preview-assets/modern-arpg/leather-dark.png",
+      "sha256": "b13cc408eb6194fe1f859275d12a63737f57649c01f58f14b7e589a2e1b1e75c",
+      "bytes": 2587455,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r79/approved-inventory-reference.png",
+      "sha256": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+      "bytes": 3495122,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "PC-Preview/preview-assets/r79/approved-outer-frame.png",
+      "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+      "bytes": 1303020,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "installer/fomod/images/book-covers/storm-slate.png",
+      "sha256": "e80fae86dec3e9e1a857dea5cad5a5a7b0e17599dfb716a24ea6a48ddee90fe2",
+      "bytes": 5417372,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "installer/fomod/images/book-covers/moss-emerald.png",
+      "sha256": "1eea0f32b86742ce0349a5e85b5764d84a5ce48a642c8024e4e02bbfa7654668",
+      "bytes": 5174505,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "installer/fomod/images/book-covers/dusk-parchment.png",
+      "sha256": "fe433de608df82cc53f6c80a9ec3869556e30905d629def59100b019bb2b1362",
+      "bytes": 5266966,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "installer/fomod/images/book-covers/broken-umber.png",
+      "sha256": "b917f4e7044c90518c30b7b46130ee1c66ace0a866f92e0519ae1d05ccbda88e",
+      "bytes": 5194134,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "installer/fomod/images/book-covers/ember-codex.png",
+      "sha256": "5f60f9132c679a5224256594e74a83d996788c91a422102c035c9e19fdc9e3b7",
+      "bytes": 5099812,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "installer/fomod/images/book-covers/carved-walnut.png",
+      "sha256": "3a7718d378ae9f9cd81b8a69576d585e51af5a81d33d06e7836c5ecda94827d5",
+      "bytes": 5093118,
+      "reason": "Superseded menu image; R81 has a complete original replacement"
+    },
+    {
+      "path": "installer/options/background-60/PrismaUI/views/OuroborosDialogue/background-option.js",
+      "sha256": "cfaf83e8649964aee76c6ead9dc9c4ed09cc2e95a9883b8633c1b3b191a8b1bc",
+      "bytes": 41,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/options/background-60/SKSE/Plugins/OuroborosSurface.ini",
+      "sha256": "dccc31fb2d9a7513c198214c9ba0e288ef633b0f2577f27b3e1ff06097c49d4d",
+      "bytes": 29,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/options/book-cover-carved-walnut/SKSE/Plugins/OuroborosBookCovers.ini",
+      "sha256": "dab690dc6adca98348d1e05f4cfbeae998b118667160e08fa2a22f315d4fdedd",
+      "bytes": 33,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/options/background-80/PrismaUI/views/OuroborosDialogue/background-option.js",
+      "sha256": "afd6a2ce75e6e72f06367c5550e8c2103834dfdcabaa79e300864ff726d6199c",
+      "bytes": 41,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/options/background-80/SKSE/Plugins/OuroborosSurface.ini",
+      "sha256": "4e7a6dda115692d3ff0c93be05a2fb7f4fd5e4b45f7ed262a62aaf040db69a90",
+      "bytes": 29,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/options/book-cover-storm-slate/SKSE/Plugins/OuroborosBookCovers.ini",
+      "sha256": "802a7fa2714a8526d8782abffb3d31f02a40dc95040d802099557f40a8c087c8",
+      "bytes": 31,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/options/book-cover-moss-emerald/SKSE/Plugins/OuroborosBookCovers.ini",
+      "sha256": "64d9d64e387c178235501ee311bbeafa3fd1998ffae999645e4462ec8016ffd9",
+      "bytes": 32,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/options/background-50/PrismaUI/views/OuroborosDialogue/background-option.js",
+      "sha256": "f77b6dcede2458150e1350401a09c283fa9d889bfb6a59164a51c09cc089bf81",
+      "bytes": 42,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/options/background-50/SKSE/Plugins/OuroborosSurface.ini",
+      "sha256": "baba7d2678f44d2785db1592e17cb852f585810f2b8a72c0e72ae93410fd140b",
+      "bytes": 29,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/options/book-cover-dusk-parchment/SKSE/Plugins/OuroborosBookCovers.ini",
+      "sha256": "a76330685a4e7866e963c068de2bde7595fac1592ece20746e62bbb5188af3f4",
+      "bytes": 34,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/options/background-70/PrismaUI/views/OuroborosDialogue/background-option.js",
+      "sha256": "9e7ddce24eaf7f77b3f5e6a11cb685c243c40250e35a866be9dcbf7ed7e42ff5",
+      "bytes": 42,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/options/background-70/SKSE/Plugins/OuroborosSurface.ini",
+      "sha256": "0fc84ebd582a9476e3e707c16c40afa39f0840be6daccd12e311f687adb87efb",
+      "bytes": 29,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/options/book-cover-ember-codex/SKSE/Plugins/OuroborosBookCovers.ini",
+      "sha256": "514aa005ec59e6673d3a942fcfff4d94ace41ebfd6a089af5be9b415432c2136",
+      "bytes": 31,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/options/book-cover-broken-umber/SKSE/Plugins/OuroborosBookCovers.ini",
+      "sha256": "95d78f35e9e563d53040f513ee66ad43cf1a63c11e2d0117f3b741f613004a16",
+      "bytes": 32,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/options/book-cover-ash-silver/SKSE/Plugins/OuroborosBookCovers.ini",
+      "sha256": "805d88da793d30e1083a2a01ff99a6f7d0e054342792781578dc51992cfa7132",
+      "bytes": 30,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/options/background-original/PrismaUI/views/OuroborosDialogue/background-option.js",
+      "sha256": "42dca30b9ff4886adffc20cbc27e4b8bc88afc85893becab2471e6fe7e1ede2f",
+      "bytes": 41,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/options/background-original/SKSE/Plugins/OuroborosSurface.ini",
+      "sha256": "7d9a7d8fe5fd6e2f1e9466a95928fb113c1f556a8bc4b6dcd5e378aa23ffa6d9",
+      "bytes": 29,
+      "reason": "Removed background installer option"
+    },
+    {
+      "path": "installer/fomod/images/book-covers/ash-silver.png",
+      "sha256": "9568e922646671f96f546f133c10b76d0bc808ddb54c780a36a30d145ab301f6",
+      "bytes": 5057525,
+      "reason": "Removed background choice thumbnail"
+    },
+    {
+      "path": "build-tools/R55-Update/fomod/ModuleConfig.xml",
+      "sha256": "62e527b56f5989a34cd6a639d685fe0e22853dbe7385459e4216e02090d5816c",
+      "bytes": 1859,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R55-Update/fomod/info.xml",
+      "sha256": "937bbfe1894d0c6ad2fca3bd3d89e4b8d00bbbfbdc0ecda410b8572a9a29ff09",
+      "bytes": 158,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R60-Update/fomod/ModuleConfig.xml",
+      "sha256": "ee1f980a483d495cb2a7f0e4fc2ae3be8f68cfeb1755644063d28b81a549c283",
+      "bytes": 8703,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R60-Update/fomod/info.xml",
+      "sha256": "8c888ad29594d9ee459ec7fa0861a7627624cfc9c3516ed0a0c74b025e74ca1a",
+      "bytes": 158,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R58-Update/fomod/ModuleConfig.xml",
+      "sha256": "9bce05125985a825e262787b3860e559400a6584ca9dbe4b24ab7ad436762cea",
+      "bytes": 1920,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R58-Update/fomod/info.xml",
+      "sha256": "7c2520dd0a73973f0742f297cdcc929ab8606782eaf456d5baf7d85e9412a98f",
+      "bytes": 158,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R56-Update/fomod/ModuleConfig.xml",
+      "sha256": "7b000062c185bffa16d02239d2f7c319a16aa056984d559423cf2f151e5c35f4",
+      "bytes": 1907,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R56-Update/fomod/info.xml",
+      "sha256": "82ecc7b84796b8ef9c800b75fa5eb4c20ecf78478043fd882cbab296ea541f5d",
+      "bytes": 158,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R62-Update/fomod/ModuleConfig.xml",
+      "sha256": "a47485cfd8fef6118eea28cc15929820ce7847d8827534e272d79851cab6b385",
+      "bytes": 13526,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R62-Update/fomod/info.xml",
+      "sha256": "34bcffac7959194f8833c3bd9f01733ae7d1cf976505e7da96df915418ecafab",
+      "bytes": 457,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R64-Update/fomod/ModuleConfig.xml",
+      "sha256": "448858133ea20d2b1cb023259b1063d207bfa98ef1887f24a9032e22b0d4f0a8",
+      "bytes": 13535,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R64-Update/fomod/info.xml",
+      "sha256": "32b5283cc0cc8e19875e080907cccf955fd74b134bb01c50ca47ad4a34059354",
+      "bytes": 470,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R61-Update/fomod/ModuleConfig.xml",
+      "sha256": "ee6bc37f65588f842e87de1608aaf7a2553bdb8a8fdbf256672eb3b6431204d6",
+      "bytes": 13522,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R61-Update/fomod/info.xml",
+      "sha256": "011add591df55c6e1632977833629db2431a461655f26893a9c35051a3cb1eed",
+      "bytes": 453,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R63-Update/fomod/ModuleConfig.xml",
+      "sha256": "2e62d4094f671c8870ad28229a9ba13d0859f148ded2384f9c4b67828eb00478",
+      "bytes": 13529,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R63-Update/fomod/info.xml",
+      "sha256": "fc8ebfd46b85453dcc618fb7acb783f81084264bad01c72964be7eaa76907b75",
+      "bytes": 460,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R59-Update/fomod/ModuleConfig.xml",
+      "sha256": "909475b8ba19076950d69620b9b626e8ea9c4a0e97ed1a6a68b8e574f712345e",
+      "bytes": 1924,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R59-Update/fomod/info.xml",
+      "sha256": "4e400491d2f2db162f5697769842044f863638b99c34b4acabf40f827c6bc89d",
+      "bytes": 158,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R57-Update/fomod/ModuleConfig.xml",
+      "sha256": "55ecc5fa68fb1bef211d24fc3fadd16989706824c5e60adf2f9703e71cf6816d",
+      "bytes": 1899,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "build-tools/R57-Update/fomod/info.xml",
+      "sha256": "fec6ce9ed0623746055170f98d48c9c99dfbf50fc3018d5761bcd25e7190e9dc",
+      "bytes": 158,
+      "reason": "Retired generated update payload; rebuild the current package"
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/background-20.png",
+      "sha256": "81edfe8dc8d474db61215f7f440972e957a41a265985a707db259f6532b11c29",
+      "bytes": 460619,
+      "reason": "Removed background installer option thumbnail"
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/background-15.png",
+      "sha256": "a593dc8c4ebb7fe140f3b6b9fd2a319666d150254224da135dd245c3d2e07ce5",
+      "bytes": 464971,
+      "reason": "Removed background installer option thumbnail"
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/background-25.png",
+      "sha256": "aebaaf09d83f77bdb60cf0c61935a37aeac3ca5c8557af225559b78ab488993d",
+      "bytes": 451233,
+      "reason": "Removed background installer option thumbnail"
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/background-10.png",
+      "sha256": "606f150654e8ebe3c7abb07b0c5bac1c4b96dc290af95728f33e84aab87accb1",
+      "bytes": 472684,
+      "reason": "Removed background installer option thumbnail"
+    },
+    {
+      "path": "installer/fomod/images/fix62/ultra-silver/background-30.png",
+      "sha256": "484643e32058abe3e40837a5a5d7e716a0c75004eef005f11298cda1ed0356d5",
+      "bytes": 456629,
+      "reason": "Removed background installer option thumbnail"
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/background-20.png",
+      "sha256": "ec9bdaeb90247cdc0b0085951c94397508e745f8e2ee198e72269b23ebb443b6",
+      "bytes": 611508,
+      "reason": "Removed background installer option thumbnail"
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/background-15.png",
+      "sha256": "8c0bf31e273bb0df7ebd9be79a2847e32c11a16b7044844326f69538efc27c73",
+      "bytes": 600408,
+      "reason": "Removed background installer option thumbnail"
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/background-25.png",
+      "sha256": "31554597203531e18ed68525aab9c14eda1271e71dd60f87be6576d02244bf6d",
+      "bytes": 610496,
+      "reason": "Removed background installer option thumbnail"
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/background-10.png",
+      "sha256": "fdc5e7f6a4f5ec0d23fdd549b1ad5ac1e24fad0ef38a8c0a3ae00f76b71caa21",
+      "bytes": 600663,
+      "reason": "Removed background installer option thumbnail"
+    },
+    {
+      "path": "installer/fomod/images/fix62/crimson/background-30.png",
+      "sha256": "ab81db60597115e842affece5e81a08a240177fe23bdfc21d145dbcec3ea39dd",
+      "bytes": 595409,
+      "reason": "Removed background installer option thumbnail"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/caustics-r40/leather-response.png",
+      "bytes": 928877,
+      "sha256": "03a8a5de01cf5c9d67e9bd3017ff7a73e6051fa395e91f154a1c539f7f4a72fb",
+      "reason": "No application source, compiled SWF/DLL or dynamic loader family uses this image."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/caustics-r39/leather-response.png",
+      "bytes": 861163,
+      "sha256": "8db22a8d0a729ef64e6b1f3a43edd1eea5644fcd04f93694b3b098fe63c382f8",
+      "reason": "No application source, compiled SWF/DLL or dynamic loader family uses this image."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r51/intro-book.png",
+      "bytes": 5551495,
+      "sha256": "96cbd6bc3dc11ab841086081e469ac132824eb71a05cc5b63099b12d9cdd5d43",
+      "reason": "No application source, compiled SWF/DLL or dynamic loader family uses this image."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r51/upper-weight.png",
+      "bytes": 18855,
+      "sha256": "d29541e3cd8426db8b760413a72a2edff794b6bd248ac09e75dd532730fc8699",
+      "reason": "No application source, compiled SWF/DLL or dynamic loader family uses this image."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/window-inventory-2k.png",
+      "bytes": 196405,
+      "sha256": "21db0285b3f7b8397642aacbf0cdda87a70a7a4b211037691129d69c4343a803",
+      "reason": "No application source, compiled SWF/DLL or dynamic loader family uses this image."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/paper.png",
+      "bytes": 2869,
+      "sha256": "8469e31b0784023ee0d87e07c6b7ff21d5df0e7c9f7e1e81ceaff45cf10c57ec",
+      "reason": "No application source, compiled SWF/DLL or dynamic loader family uses this image."
+    },
+    {
+      "path": "docs/qa-r79/main-load-chrome.png",
+      "sha256": "e704a5c2873691f56707f21597daabac7c1d25c1accff913435b6b4e0bc2d1bc",
+      "bytes": 241992,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79/static-main-menu-layout.svg",
+      "sha256": "71203f4a5fabde1831049dbbf4ea219428e7784ecaf1ec280a4c482349998223",
+      "bytes": 12869970,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79/static-main-load-layout.svg",
+      "sha256": "274172cfe202c1ba2ee5045ef7d8c13d93c691836a76a1fc43e0ce2a4431095f",
+      "bytes": 15773105,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79/static-tooltip-content.svg",
+      "sha256": "ad3677b9fb2e8a7d4ca70a7d787573a7e7fbd7409a954870d9c1bbedf6c88c7c",
+      "bytes": 7642066,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79/static-main-menu-layout.png",
+      "sha256": "c8541ba948bddf7d17307781badb9341e1602e6d5a01bcd503a1fffcd5a62477",
+      "bytes": 4050392,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79/static-inventory-locked-bottom.png",
+      "sha256": "1a0451cd307676de10b45d116f796ddf8023043f59403b8edeb3e18712fa0a70",
+      "bytes": 2392826,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79/static-inventory-layout.png",
+      "sha256": "0e805a3981c2b01fa2ff39f35e379362ade31324dbcb3611df1b14ed0d77671f",
+      "bytes": 2415766,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79/static-tooltip-content.png",
+      "sha256": "edcc6bc849b9f99015cd6530a486eee11aaaf7b180b3ac76485d74e7f8a47123",
+      "bytes": 1141794,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79/static-main-load-layout.png",
+      "sha256": "c127640f5794578fe64b259aa511d0d4f146c6b58bb3c57facb2e505c9fbfa3a",
+      "bytes": 3719674,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79/static-tooltip-scroll-end.png",
+      "sha256": "3bc2dfad00e202e762f90d48428b4095c75bf237e8d03d61fa3792b80e4327d0",
+      "bytes": 1054202,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79/static-tooltip-scroll-end.svg",
+      "sha256": "629ade6b891f2de92b91bd80056df6f2b4e9c5aec048118cce085bb3e9e1847a",
+      "bytes": 7558275,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79/main-load-chrome.svg",
+      "sha256": "e143264a6594847258b2dd2bd362b6bac15c5f72df5ec56d51804370b056a35c",
+      "bytes": 4144,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79/static-inventory-layout.svg",
+      "sha256": "9280d3471653e97e08c84c121a2818b154c6174b5756aee26c988040e70e5e42",
+      "bytes": 28165381,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79/static-inventory-locked-bottom.svg",
+      "sha256": "88497e27a3a423e8fc731aa693578507029974ce9ec38662dd0dead5ea188946",
+      "bytes": 28197787,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-reference-tooltip/static-tooltip-content.svg",
+      "sha256": "e14f3017fdbd2a95542f83b3df8088b762cee04fc6a310267eb4352ac687023e",
+      "bytes": 5421014,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-reference-tooltip/static-tooltip-content.png",
+      "sha256": "5eb1491f59e0eb7a68d5538621c81c43717e6d9050a217b888aeb246ab20afd2",
+      "bytes": 408457,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-reference-tooltip/static-tooltip-scroll-end.png",
+      "sha256": "ae15755126dda39beb7267b66ae222078f0b8fb7ae8083acf01c5fc9800cb521",
+      "bytes": 213735,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-reference-tooltip/static-tooltip-scroll-end.svg",
+      "sha256": "e3ffb86f7f108cad6758edc14b6d310a9a6e08ec731b9c07d3ef367397bd4d34",
+      "bytes": 5341300,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-reviewed.png",
+      "sha256": "88fb706003fa12de917b900954a4ae71efa758c93f431a414e707d1837173883",
+      "bytes": 3903782,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-fixed-storage.png",
+      "sha256": "77b15e0c6200e3875a0f61e376387217450050a7bcb0bbdbe1330b76ebdaca3d",
+      "bytes": 3577814,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-storage-pages.png",
+      "sha256": "ea8136d539942e13eed980c639793f06da52b5fb54f32028621b4dc3851513c2",
+      "bytes": 3680012,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-frame-fit.svg",
+      "sha256": "14f31b9a37229ee6d12242a914f6ce2182cb4cde99657c13e729eabfa39e998c",
+      "bytes": 23024170,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-journal-reviewed.png",
+      "sha256": "7aa9ccc71a93405f33a54196a4f6c362306939c8501ed06d9932de77e507d923",
+      "bytes": 1308017,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-storage-pages.svg",
+      "sha256": "975fca28f2459a2ca25c0ae40bf6681696a3d94160ec89dcbc7a727b061bcf0c",
+      "bytes": 26413971,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-tooltip-content.svg",
+      "sha256": "13a98b53d73caad62434360d1511fae96ee5270656dd63335024d2116f09245f",
+      "bytes": 7657195,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-frame-fit.png",
+      "sha256": "740d2d263615f6be3662157568500a0e4e02074d719c15978be706d57bbca54e",
+      "bytes": 3616336,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-paged.png",
+      "sha256": "e51ca19c5e93fd988de1af3ffd825127fdb14daeb8618db039e456a74837a442",
+      "bytes": 3213619,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-paged.svg",
+      "sha256": "a963fc476d94adc19850c04adac4ae0bbf2fd3377776422a26417ef47502a1ea",
+      "bytes": 20400159,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-layout.png",
+      "sha256": "bd89f07768ff6159991136562e620bd0848b5d9040ff55edaa7f98002b423bfe",
+      "bytes": 2417170,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-tooltip-content.png",
+      "sha256": "7ec0d89533e56bac599f4f88bf5464b64bace15c9c513d79f27d118617f15925",
+      "bytes": 1364753,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-stats-reviewed.png",
+      "sha256": "903356b4aca698923240cf94068ec77b36e5aea7cccf998f02d170318d017f46",
+      "bytes": 1320625,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-tooltip-scroll-end.png",
+      "sha256": "d4458c0d69ab74be122e8225497f5663c9584c56cd6acfd98a353c06ec8b7bf7",
+      "bytes": 1193027,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-tooltip-scroll-end.svg",
+      "sha256": "a4cd71af565024f73869275384b83c027ae9f65aaaffb27a889fb3d4b3c44820",
+      "bytes": 7564719,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-layout.svg",
+      "sha256": "c1a333deb817dc92f49b75be3957d010dc8f2d1e3901a67d25aa9c880a07c831",
+      "bytes": 25657331,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-reference-restored.svg",
+      "sha256": "2646894ec9a0dd8e55c23e48b7d04d931a4797209283179522f00106a228ae64",
+      "bytes": 21264789,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-reference-restored.png",
+      "sha256": "6f6ac4605fabfae8dddbb2cd7f6cd5f417628014b86ca6f0e0cc5cde038620ed",
+      "bytes": 3680516,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-inventory-fixed-cells.png",
+      "sha256": "4a45385b21005ce5eace6c9309b4ac15e2e0e9add022dc71e9ec04f792fbd4fc",
+      "bytes": 3146361,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/static-system-reviewed.png",
+      "sha256": "a743a4155c455591608a88949fcebbe75a89fe44f140bbf217b9ca1eddb61f73",
+      "bytes": 1282410,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/approved-stats-mask-proof.png",
+      "sha256": "623860ce774ac4efabd45e23ebe34e03c9ed8046141260b66eb969c4226dd9dd",
+      "bytes": 918938,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-ui-fixes/approved-stats-mask-proof.svg",
+      "sha256": "7fe6de4e0d0119c074ac719b032e59c7b731f618d68c8824d602da920d121a70",
+      "bytes": 4674476,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-menu-fixes/shared-menu-geometry.svg",
+      "sha256": "ad8e5d0115609566425bfca1f010cc3a1ab99d36eb73f8d53ede25be243c7fac",
+      "bytes": 12942,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-reviewed-tooltips/static-tooltip-content.png",
+      "sha256": "ac2ea922ad351e2a1412d238939e0a07ead99fcb8979f7278af75d13b579c399",
+      "bytes": 345238,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-reviewed-tooltips/static-tooltip-scroll-end.png",
+      "sha256": "3195ec203b5f8969d2d94bd023d59e2b1f74c4678db59f2c027c3b4106d32d7f",
+      "bytes": 228501,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-loading/static-main-load-loading-review.png",
+      "sha256": "5a811f0115e3d06f628d2b394a51be876c8ab943d93ebb10075c483753caace6",
+      "bytes": 3065838,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-loading/static-dialogue-loading-review.png",
+      "sha256": "a1d46ebfd2a60163418b0013c65d993b80e04b0db12ac25e9d3f75748b325876",
+      "bytes": 668843,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-loading/static-loading-loading-review.png",
+      "sha256": "a14f4322182a10598d62cbe475b54d8904fbc4b1fa60690be6d1c3f74e62550f",
+      "bytes": 2408832,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-loading/static-hud-loading-review.png",
+      "sha256": "611c3b7747f6f3d89f4778ab24e1ae0535247407f57c1bbc602fa3343c941ca5",
+      "bytes": 79203,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-loading/static-message-loading-review.png",
+      "sha256": "297b55cb30982d3f097262448ef47920bfff7ff832f3bea3a9000b828ef0eca1",
+      "bytes": 3401095,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-gem-tooltip/static-tooltip-content.svg",
+      "sha256": "d0b04f21a38bde1de082f8ae8c03c7317c875c3454c39672494b82c6f41e08c5",
+      "bytes": 9896911,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-gem-tooltip/static-tooltip-content.png",
+      "sha256": "34e6210a803679bd3ce95c2c50249460d2a655af35a5d4f8299347215fa50aea",
+      "bytes": 423246,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-gem-tooltip/static-tooltip-scroll-end.png",
+      "sha256": "87278de32467bf5c5d847314d368b6f88a270d567d5c7dfedf3e3dec96271f58",
+      "bytes": 245313,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-gem-tooltip/static-tooltip-scroll-end.svg",
+      "sha256": "385e3dbc638a9729774a56233a399b430c324d0b5133ef0e3e0dbc2fb4e35be4",
+      "bytes": 9568020,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-correction/before-locked-slot-fix/static-inventory-layout.png",
+      "sha256": "afe3dd2aaf42cb9d22ee59d07d76aacf75908ad9eda272fcb516b7c9d28877ad",
+      "bytes": 2416397,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "docs/qa-r79-correction/before-locked-slot-fix/static-inventory-layout.svg",
+      "sha256": "c5d48d57c1c32cedb5be7eb145f1ea7960d31cfa880c21665e8c03237903228c",
+      "bytes": 28161083,
+      "blockHash": false,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "authoring/approved-silver-r79/approved-outer-frame.png",
+      "sha256": "f6465be015b5e241743a51170b3303ea4d4953a834f816f23e2705c47ca8b37b",
+      "bytes": 1303020,
+      "blockHash": true,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "authoring/reference-concepts-v2/02_Inventory.png",
+      "sha256": "eee4a59e8831e22041953858fc603273ede3f011b4a9f33c4a9fbb14cd4fce8b",
+      "bytes": 3135541,
+      "blockHash": true,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "authoring/reference-concepts-v2/06_Journal.png",
+      "sha256": "7e799b49958619de3427925180938a88028ed70474ac01a7fb1765fd4830f5ea",
+      "bytes": 2708296,
+      "blockHash": true,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "authoring/reference-concepts-v2/08_System_Load.png",
+      "sha256": "4c000652f6fb93370328ca60815a642b65f002892a0bee2fd6a39329b109315e",
+      "bytes": 2603238,
+      "blockHash": true,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "authoring/reference-concepts-v2/03_Magic.png",
+      "sha256": "3a719995fa81d8e274258a30e1a2e18752bcd7aaa9a0ebdc938a3f4d654b5d56",
+      "bytes": 2564049,
+      "blockHash": true,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "authoring/reference-concepts-v2/07_General_Stats.png",
+      "sha256": "7fff449a4d797d3170f2d8d6374e2651b3011defe03b4efd33818f8598bd3a19",
+      "bytes": 2470210,
+      "blockHash": true,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "authoring/reference-approved/20_inventory_tooltip.png",
+      "sha256": "3cd25649893f34a0071bc8856d10734b6a3290fcfc4269cfca3340d0faeeedf1",
+      "bytes": 3495122,
+      "blockHash": true,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "authoring/approved-r80/menu-frame.png",
+      "sha256": "06460c91d6de37913854d0b52a94388796a85119d6ba85cccc366de4b391ccf4",
+      "bytes": 628101,
+      "blockHash": true,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "authoring/approved-r80/quest-artwork.png",
+      "sha256": "49d87e118e5749487a72ec366c1d2873085c8917102cda648d75556d741f5fb4",
+      "bytes": 2389781,
+      "blockHash": true,
+      "reason": "Unused historical QA/reference image; previous releases retain their own recovery copy."
+    },
+    {
+      "path": "installer/options/material-crimson/SKSE/Plugins/GridInventory_ink/r60/window-inventory-2k.png",
+      "sha256": "2d389b40aa1ae85ce7e4e7d2b326cfbd93aebae05f75939e2c3e9d7a23cc4c3e",
+      "bytes": 187442,
+      "reason": "Installer variant of retired runtime artwork."
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-029e68792e5399d7726036ba.png",
+      "bytes": 129432,
+      "sha256": "029e68792e5399d7726036ba79a0c256618dfb48c0e5c3e85f0189c1fdc639f7",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-036ceec17dbd33a9b029df57.png",
+      "bytes": 66091,
+      "sha256": "036ceec17dbd33a9b029df5773d56c40bc9a2aaca74426aa715139901287637f",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-048bda87aed8829e48d6dfdc.png",
+      "bytes": 4001,
+      "sha256": "048bda87aed8829e48d6dfdc73f7772710c0e6ba6d36d4fcc9089c1f5509dbec",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-0b41a2e7dcc79a86d7477e9c.png",
+      "bytes": 24275,
+      "sha256": "0b41a2e7dcc79a86d7477e9cca150be64fba925abdd82a4ad4e7fedfce710ad2",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-11e1407f7e5cac6b2216c267.png",
+      "bytes": 73705,
+      "sha256": "11e1407f7e5cac6b2216c26718e815708c0a5baccc6c1b5dca01d4d940591c48",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-11e6696b6b2e4c52b47fdd35.png",
+      "bytes": 53293,
+      "sha256": "11e6696b6b2e4c52b47fdd354aa3d464efd61a22c20ea40e680761cda9c4bd00",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-1705b1cea5aa49368a33a9bb.png",
+      "bytes": 86714,
+      "sha256": "1705b1cea5aa49368a33a9bb32e7185c6ba1fca64528175a4da5d514ece56573",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-17e80ea7d612c0a1eaf4a1f4.png",
+      "bytes": 143974,
+      "sha256": "17e80ea7d612c0a1eaf4a1f45530997db1d951fbf2fce5238d02178b7bfd0438",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-1dc208684840c8f7d57ba84f.png",
+      "bytes": 47191,
+      "sha256": "1dc208684840c8f7d57ba84fc336a1fbcabb4fe5c85fcb708d789829eb82957d",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-2385d821570f0467486da67e.png",
+      "bytes": 44376,
+      "sha256": "2385d821570f0467486da67ec1d8b725821c9269c411373c7194cd2f430338ae",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-25b9c671f06d6f450f3eca60.png",
+      "bytes": 51851,
+      "sha256": "25b9c671f06d6f450f3eca600a7f80681f71c260bbf207fc82d856ae0155d5d4",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-27166fadcbba6e4f85161eb0.png",
+      "bytes": 61151,
+      "sha256": "27166fadcbba6e4f85161eb0fb7acf30804e33554db96d894002e70628ae8242",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-272ded62e84996d709402ee4.png",
+      "bytes": 16980,
+      "sha256": "272ded62e84996d709402ee481911d6768262e4c168f96e5d8a5e21d1566e7ab",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-277ece79617abd7cfbae4148.png",
+      "bytes": 3835,
+      "sha256": "277ece79617abd7cfbae414870cd0d564662606dcf0f5989816ad6d0dbaf522d",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-2c7ba90cafc60c8d9025ad7f.png",
+      "bytes": 6577,
+      "sha256": "2c7ba90cafc60c8d9025ad7f41595409d97f28e422c8543d15584365d54f1231",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-2fffdb8dbe68a3837e12cf37.png",
+      "bytes": 87319,
+      "sha256": "2fffdb8dbe68a3837e12cf37fd7ee84e0518f5d1634894fb6db56815ebe323e4",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-30bf8c1d27058703eef211e6.png",
+      "bytes": 83616,
+      "sha256": "30bf8c1d27058703eef211e6ea50903db9d3215ac1a6c03b88bcf4f451f769f0",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-3341b27430f152199d93f5fb.png",
+      "bytes": 57330,
+      "sha256": "3341b27430f152199d93f5fbf61745aff9d2b768d163f07caac2c3a9628a43f0",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-437e50f9a8b632fcfefd7ad9.png",
+      "bytes": 16235,
+      "sha256": "437e50f9a8b632fcfefd7ad9a70728ad7a80e6c197f0e61f8890a1fff978e494",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-4b8daacbfcb6d5b3d12e49cd.png",
+      "bytes": 1787950,
+      "sha256": "4b8daacbfcb6d5b3d12e49cdbb085290a2905e950e2617b75176b2069734a7a7",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-4de68c404cb99e01dd949ed9.png",
+      "bytes": 7114,
+      "sha256": "4de68c404cb99e01dd949ed9897f98dd077dfb8845e425e54ab9a450228ad281",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-4ea98b63bafaeaf780a50987.png",
+      "bytes": 43253,
+      "sha256": "4ea98b63bafaeaf780a509879a769a2a1d51a53ff4a9ca70363bf17e1c268840",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-52114f7b7a52746ae3f9b6bb.png",
+      "bytes": 42130,
+      "sha256": "52114f7b7a52746ae3f9b6bb1e55b430a5fb59eddb7dff16303911adf79ef355",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-53f616e7290403c15a188947.png",
+      "bytes": 19371,
+      "sha256": "53f616e7290403c15a1889471478de8e90f1ca6dda863e12df19997febc4b845",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-55bcc3c2bca8ad90687bc0e4.png",
+      "bytes": 18522,
+      "sha256": "55bcc3c2bca8ad90687bc0e4a1269205c2baf692fca4c858c6f8caf76e499321",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-5b05eec9e7847c089861419e.png",
+      "bytes": 3755,
+      "sha256": "5b05eec9e7847c089861419ef3d27a740c62480187f732a3f017519761b1d69c",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-5b7633275e523ab955c6b440.png",
+      "bytes": 24395,
+      "sha256": "5b7633275e523ab955c6b440a043a6cbcaaecff73d571b2adce943200c6d6be6",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-5f9aa54b1a03cc8bb7c57bea.png",
+      "bytes": 43945,
+      "sha256": "5f9aa54b1a03cc8bb7c57beadd813b488278e16f9b45d469ff93c03ba482c1c5",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-6a28ad3b239e15821f302725.png",
+      "bytes": 3908,
+      "sha256": "6a28ad3b239e15821f3027253a98b177513f42fe009e043a2f44f66c8e4cfb65",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-6ab8fc2e38f1cfac8e6c8d49.png",
+      "bytes": 52502,
+      "sha256": "6ab8fc2e38f1cfac8e6c8d49c48196649c0bc8649382a8cc1f5c11ddecde19a9",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-6d9ba0a988a3e152298f5f19.png",
+      "bytes": 58538,
+      "sha256": "6d9ba0a988a3e152298f5f1988c0aca017af29e6b26461e26015a70bcd673129",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-6f98ceb2121603402a3c8a26.png",
+      "bytes": 128307,
+      "sha256": "6f98ceb2121603402a3c8a265825248e9283a94a934ef496e3d463fa21ec82a9",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-715864bf2ed7c4f709af513b.png",
+      "bytes": 43028,
+      "sha256": "715864bf2ed7c4f709af513bccfaff96e14d6d7899525b1d423e71a79c6779b4",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-772edb4e8c50ed16beba817e.png",
+      "bytes": 121627,
+      "sha256": "772edb4e8c50ed16beba817eb7ec64299470624b52505eabc59bcb86665695d4",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-788ec4c1a17fbd56f082d380.png",
+      "bytes": 48131,
+      "sha256": "788ec4c1a17fbd56f082d380dc25dc82ce9b1d8000ac9d31ecfe144702046d14",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-78a9a3a94e8ad2e0f144fb89.png",
+      "bytes": 3776,
+      "sha256": "78a9a3a94e8ad2e0f144fb89197843611d472ff43c765c32c2e88d34acb93b2a",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-7c6d945804b510ffb54cd1d5.png",
+      "bytes": 56837,
+      "sha256": "7c6d945804b510ffb54cd1d5a6cbfe471618f9df5e9857339bd93dd52d91a7fe",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-7ce81c24433c8b5d02a273e6.png",
+      "bytes": 3820,
+      "sha256": "7ce81c24433c8b5d02a273e6fbd15138683f5690c662a4fd0404f31b0fe3ef09",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-8037e323eb22d0d400e51cc3.png",
+      "bytes": 16847,
+      "sha256": "8037e323eb22d0d400e51cc348e7e0a118a274e4e3767856a535f73bcf34ca6b",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-831cfd455e4014dcaeaceb0b.png",
+      "bytes": 50743,
+      "sha256": "831cfd455e4014dcaeaceb0b6001b212c24971c80f6f57214b81ff52764e42e6",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-8c54eb2fb46ecd239a4b74c1.png",
+      "bytes": 25576,
+      "sha256": "8c54eb2fb46ecd239a4b74c17eec5f730ca572236a53ba72227aacc987ff0599",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-8d256fb179151194f67b6a9d.png",
+      "bytes": 78121,
+      "sha256": "8d256fb179151194f67b6a9d59f7bbdde161d2311309dec7ee846de4ff99d6b4",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-8f7b2edfa70f2ee5ef54a1e8.png",
+      "bytes": 25452,
+      "sha256": "8f7b2edfa70f2ee5ef54a1e8075a71b68e1fd56f66de1ea4c0297166a17e7c64",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-922d8f7d2efd6528923efb9e.png",
+      "bytes": 348654,
+      "sha256": "922d8f7d2efd6528923efb9ef4509a5fa4774678b709dca0eaa763d5b9097dc4",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-928ca10b66b5149b0a75b68e.png",
+      "bytes": 42976,
+      "sha256": "928ca10b66b5149b0a75b68e37e3cf8c1a6a95895e4603caeb277ff0b6dc8d96",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-94190093bd45a57bcf19ca35.png",
+      "bytes": 20515,
+      "sha256": "94190093bd45a57bcf19ca35eeca81a1b05146ac7f224c85694c72551f430882",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-9d951f71e5b5fd3fa4e46d8c.png",
+      "bytes": 17840,
+      "sha256": "9d951f71e5b5fd3fa4e46d8cc88cadbc220c119240ce03cd5ad3d6bfc2e4c100",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-9ed41c4902446a017aa3fa3f.png",
+      "bytes": 1725053,
+      "sha256": "9ed41c4902446a017aa3fa3fa0f90ef6c70d8939109903eb2d9dbd4c0adb8adc",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-9ee7c6ffe59675e378fb797c.png",
+      "bytes": 16911,
+      "sha256": "9ee7c6ffe59675e378fb797ceebe18f7130f9dae016695970d025d22f8bee61c",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-a0c5cfc381067cd2b0fc6e37.png",
+      "bytes": 6836,
+      "sha256": "a0c5cfc381067cd2b0fc6e376775024dad8cb7dfa132219dc4fa5edfa6fd0102",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-a5034bf637a464e5d54f8120.png",
+      "bytes": 137973,
+      "sha256": "a5034bf637a464e5d54f8120341b1c1c1c20c37843b77910fec22613b016e98a",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-a88a85a1979fe1906df29acf.png",
+      "bytes": 3639,
+      "sha256": "a88a85a1979fe1906df29acf5dd8008e159bb02045e50893db2964b9d013cebb",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-ab651ff603f1719cf2b8245a.png",
+      "bytes": 7325,
+      "sha256": "ab651ff603f1719cf2b8245a98452d98c53051802d9ed3724f10759a62890b2c",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-ae29e4534ff681df86b33b22.png",
+      "bytes": 26926,
+      "sha256": "ae29e4534ff681df86b33b22ceaca3f50722ad69e98eef408ac64a86cea81324",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-aedccf7d9ba4074f2d0c05e0.png",
+      "bytes": 18528,
+      "sha256": "aedccf7d9ba4074f2d0c05e06291d326924e9ca305bfd958282e2fe59708f6c2",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-afd16948eaa7444639852329.png",
+      "bytes": 23557,
+      "sha256": "afd16948eaa7444639852329356af23875673de76e69f3d58fa391bc3905582a",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-b588cce94e808620d402cec0.png",
+      "bytes": 16204,
+      "sha256": "b588cce94e808620d402cec07a854714756153909b04bfee2cda5732833ed18a",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-bc122df799cd769a7596eb04.png",
+      "bytes": 19350,
+      "sha256": "bc122df799cd769a7596eb041b314f1dcb2f34ebbcaa80902dd61e5b0ed4747f",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-c17975b5f5e71e7dee92d670.png",
+      "bytes": 24307,
+      "sha256": "c17975b5f5e71e7dee92d6702072ee73d81a25db67c5491715cf2b780b825906",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-c19e105bdbd4d86a7a2b1715.png",
+      "bytes": 51253,
+      "sha256": "c19e105bdbd4d86a7a2b1715f280f83601100d3a762db347eb49b58343116cfe",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-c38c46ef49e1f89f0903e065.png",
+      "bytes": 43625,
+      "sha256": "c38c46ef49e1f89f0903e065fb50eac5c3005c96808860b1687c4708793c5370",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-cc60c861863337c960e07e63.png",
+      "bytes": 16982,
+      "sha256": "cc60c861863337c960e07e639a0b3e059192c13a721777a6825954bed8672556",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-ccd9f76940826798903445aa.png",
+      "bytes": 16115,
+      "sha256": "ccd9f76940826798903445aaceb968ac8c3a39ac42843276ba7f720a07305236",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-ce6e9913f41c339a1abfbde4.png",
+      "bytes": 44432,
+      "sha256": "ce6e9913f41c339a1abfbde4fc356c86237c64656c244c5f210837882ec49382",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-d074dcc374ce541df89c5b74.png",
+      "bytes": 21494,
+      "sha256": "d074dcc374ce541df89c5b740318321bd1eb517bc88cf27b52cd0a81ba4fa6f5",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-d23f7d36837d0f7b71910d67.png",
+      "bytes": 57009,
+      "sha256": "d23f7d36837d0f7b71910d67dff79286adc854cc45fe62150abb05c1767ecf2b",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-d418866477954bd0def0d852.png",
+      "bytes": 30795,
+      "sha256": "d418866477954bd0def0d85246ba5ec188b527fdfd7a7ee61b8f5090880c7da4",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-d4394f0bc67ec6464e5d281e.png",
+      "bytes": 43905,
+      "sha256": "d4394f0bc67ec6464e5d281e9c9f30f9f9b01c618ded68a55606e79f8a686551",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-d8e9ca4a8bba1d9de3ec0d1d.png",
+      "bytes": 1790237,
+      "sha256": "d8e9ca4a8bba1d9de3ec0d1dc310c65c67e6be6265b81094f72b753ea60faab7",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-e146f00928440dd0adfd4220.png",
+      "bytes": 77527,
+      "sha256": "e146f00928440dd0adfd4220a44c12f4702da37a4e388be0ef34d33e4a8ccd66",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-e6b1a26354b78ec3d857c391.png",
+      "bytes": 66021,
+      "sha256": "e6b1a26354b78ec3d857c391b5991db21f1166286c4cf2333cdc4485a76563ea",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-e91193b47792b8d131a12364.png",
+      "bytes": 15900,
+      "sha256": "e91193b47792b8d131a12364a9b7fb9309ec76b969ffd8320257acf1c9a9f0fd",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-ec88a666231154b89be66210.png",
+      "bytes": 3944,
+      "sha256": "ec88a666231154b89be66210edaa5882b78c834e9ac119e661b3b161f7683413",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-ec9cd580ad4a8a221ddfe33d.png",
+      "bytes": 18522,
+      "sha256": "ec9cd580ad4a8a221ddfe33dea96afba8db90dd139b5c01b51555eb8fe81e33f",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-efd559ddd276136fc8e84c71.png",
+      "bytes": 31727,
+      "sha256": "efd559ddd276136fc8e84c7127344fed6b1abc3e445e29597ea567673f0cda8b",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-f35fa9d0ea0040713d5d75cd.png",
+      "bytes": 57027,
+      "sha256": "f35fa9d0ea0040713d5d75cdcb16ba392d60a445b498ca4698d9d69344f920cb",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-f667076ecfd16fafbffe2ace.png",
+      "bytes": 142944,
+      "sha256": "f667076ecfd16fafbffe2acea233fe6a90a45c0ab92c5eab756ac8ad4148052b",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-f7b4ced8b286ca5c0ad17856.png",
+      "bytes": 80608,
+      "sha256": "f7b4ced8b286ca5c0ad178563f75eec7a500c9a74c21b59258efa840dc530227",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "PC-Preview/preview-assets/art-fbc031d17de42e0bd29a917f.png",
+      "bytes": 21605,
+      "sha256": "fbc031d17de42e0bd29a917f760a4c516d705abc191edbd75ddfec9efc68b0a3",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-armor.png",
+      "bytes": 101225,
+      "sha256": "7eea49aa8bfb1d88906d95340700cd285dcdc0408e999830cde7feae0863e9a1",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-carry.png",
+      "bytes": 107456,
+      "sha256": "9416312cc923a9bf1a3b542f2353ac4510186c0dc1debed47d98ceb313f9af8c",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-damage.png",
+      "bytes": 88149,
+      "sha256": "50dabcf06d9cecbc40078a5769834170bad0cd79f4ee9df5835fc7e3c0166a32",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-fire.png",
+      "bytes": 70706,
+      "sha256": "7a5c3e5e00e44f02b2614a6d7ac3606399b84af4ed7e6754f1156a35d0ecc758",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-frost.png",
+      "bytes": 97562,
+      "sha256": "1bf4c4c6ae1f3bc8f5ebf40ea0e86d135bc6357072c81394edf13b607573e1d3",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-gold.png",
+      "bytes": 102494,
+      "sha256": "279304f2ab2f68547682669c1ab6f35535dfce34a71cdf30b296223525b960f2",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-health.png",
+      "bytes": 89834,
+      "sha256": "374b9197931e79fc46b6d887e9b1fc8d4e41aac569742936e54864271e3ca977",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-magicka.png",
+      "bytes": 87565,
+      "sha256": "cb8b40fba5518e310ee1c4b1f8be4503da213b384edbe9d483df5b95651d4c1d",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-necklace.png",
+      "bytes": 58653,
+      "sha256": "e82b5b7ac8e44a8a6ef83c4829603a4a5b8cf1714a4064b67a4dba303f07ee4f",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-poison.png",
+      "bytes": 89447,
+      "sha256": "2e7dbc166ad8f77ca5848c982d31c57a04184c603682f3142fc4ec004d3fbd7e",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-regen_health.png",
+      "bytes": 89035,
+      "sha256": "60e348efc0ed0c1b82b99443bfe94b56229a286c03e9050a6f3104af44f3d920",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-regen_magicka.png",
+      "bytes": 56120,
+      "sha256": "f73be49ff449caf934fe6b82f39fe436873f700f31c4cb4cae4ffaee8435cc28",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-regen_stamina.png",
+      "bytes": 67572,
+      "sha256": "b2bad9ffb7dd112b34abc089add709743463c23d8216bc80239dc43826af5a17",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-ring.png",
+      "bytes": 105238,
+      "sha256": "e2430710d19c7195b0bff1741efc2ac336983f16fdbb1ed7342530e1c24e2c72",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-rule.png",
+      "bytes": 31352,
+      "sha256": "a33d225507fe7ac72d589a0e2444c5fbe185d958eb87d5ae4740c754c17d9028",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-shock.png",
+      "bytes": 60222,
+      "sha256": "aa97aef384c3977cf10a9676f975bdebff3ee11bf5db3440bf915448086bd1bf",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/nordic-stamina.png",
+      "bytes": 92562,
+      "sha256": "73c5c14aab6e3e82b5af679e47261a0c14e3853433a66f5bb6455bbbb6915f84",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-armor.png",
+      "bytes": 103963,
+      "sha256": "8a15fed0f9df0911293c732e2516a106eeb6f64e754510f9ab498abb20f8cac6",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-carry.png",
+      "bytes": 99847,
+      "sha256": "316606f4fb7d261386e4580f572e8548dbcf9873a7dab3b701b2068e90c57870",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-damage.png",
+      "bytes": 92359,
+      "sha256": "de67383683a962b3dbdbbad3730afe2f5f2e7433c77aaede9b0c6d9ea8bfd388",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-fire.png",
+      "bytes": 68446,
+      "sha256": "52ac4b188bb3fa5d72552293b8822a480c6abcda4f08e1a6c6ed2e1551543c09",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-frost.png",
+      "bytes": 120705,
+      "sha256": "e3aacb79b20e14ffeff192db906a3fda8bf1318fd6d025a4bc9cfa9dcfbe3d4f",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-gold.png",
+      "bytes": 98750,
+      "sha256": "345de7c378a5b767311a1d44c0db5bab1e66d6290c1ff5cdcf39d14ae08aa226",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-health.png",
+      "bytes": 91887,
+      "sha256": "dbbc376cff8293072f12af09d298dcdd24f00dc5352dd5fb446e6bc8b33c77f9",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-magicka.png",
+      "bytes": 92896,
+      "sha256": "51c82d28cab76a4bda38eb3ccd1f6ff2aca16c0a852b27004e959900dc11dabe",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-necklace.png",
+      "bytes": 53829,
+      "sha256": "2ce64937e0726e8901e9a118d1c399107c56d2831d14cfc0543235494b83c5bb",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-poison.png",
+      "bytes": 91303,
+      "sha256": "72b97ace4381ba78b4b9a30f92be4875f99bf7ee73c72e4b460c1037037367ea",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-regen_health.png",
+      "bytes": 80238,
+      "sha256": "7392e6f513d0d4be5571ec8f24418c9e80eb7e904be4217d9b9e4f902cbff6b0",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-regen_magicka.png",
+      "bytes": 73697,
+      "sha256": "c61a335b33e0f9554631e890fbdf91461806a37531d3baea10ea0ca77a7b1dc0",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-regen_stamina.png",
+      "bytes": 72002,
+      "sha256": "2246ad981507d38f264781328396ada1cf9d7d7574f76a608bebcc1f45a27edc",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-ring.png",
+      "bytes": 100576,
+      "sha256": "c116915c763f0f13e34e6c509fcef78bf571456b8bf4c435bd4e2edba3c174a8",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-rule.png",
+      "bytes": 26235,
+      "sha256": "e5b4c8f29be47597027098900b7fb042c0b454ba59e0fc0cfd260b3db70ed623",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-shock.png",
+      "bytes": 59688,
+      "sha256": "6ac68f5cda942651faed2e767d4e532ed3bbef384ab8ed2ab9b9cb464c6c9475",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/deep/relic-stamina.png",
+      "bytes": 92071,
+      "sha256": "159a8895aaff064f18f652d910c5c77401c7912d83a6c795b68466ba66814077",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-armor.png",
+      "bytes": 97754,
+      "sha256": "0c7f0b20268aa2d55bbe5f9f8c07237cc6781be063b2435553839bd4e8bb21b5",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-carry.png",
+      "bytes": 105763,
+      "sha256": "acfa3d96563c26a3fee7da91be1152a725c91c0cf3deeafa3b1f5153593919f5",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-damage.png",
+      "bytes": 83037,
+      "sha256": "cd2e3d4cb5c7e468a720e79a6ee7bd9caf6082fc98670faa7f71ef31f5af6a0e",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-fire.png",
+      "bytes": 67062,
+      "sha256": "3b86edf34ecc4ce8750d5314127fd8bfc9b5fa9020e9ce84269494ab23de4e08",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-frost.png",
+      "bytes": 93887,
+      "sha256": "256ed08f2f4d6c63f025a7e72afddb40fad6ceedd3758e8e2a7a2ee4598b178c",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-gold.png",
+      "bytes": 99698,
+      "sha256": "6a46cef3d4257b155beebadfe5cccbe3832c6d6c75eadcad56f3d9797083d547",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-health.png",
+      "bytes": 86681,
+      "sha256": "aeeb5e1c1aa691518794a9430caf55b6a78c9e190c611bf0f16a8721c6bffdaf",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-magicka.png",
+      "bytes": 84337,
+      "sha256": "e85e9443874ff17154b1288a66057dab2eabf52e61d6f742f2f3e7ff33f4fc5a",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-necklace.png",
+      "bytes": 53871,
+      "sha256": "9dcf25fcea1b2f434ffa692a2150673939968ca295284675b35907433b2c5531",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-poison.png",
+      "bytes": 87249,
+      "sha256": "2bf01f416b27916cd39dbc94f3b0ec1bf320f353776afd8ed3b510d53593db74",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-regen_health.png",
+      "bytes": 87405,
+      "sha256": "e5fa50314313c690613d2a0dafbaebcbe8b63fd0a5931f68cd3cca18000ae56d",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-regen_magicka.png",
+      "bytes": 53086,
+      "sha256": "1d4f10f746e7061ada284c68633d739d444b57966ae0df44dc68517bc8381a37",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-regen_stamina.png",
+      "bytes": 65784,
+      "sha256": "9ce4a6e53280e942bd6b05135829adcb1981089217ee920a064f70b1ea8885b0",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-ring.png",
+      "bytes": 103295,
+      "sha256": "ba111daea6554e2cc30190db8c3da49680b34181ae221c08acf4cacd7811c78a",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-rule.png",
+      "bytes": 30426,
+      "sha256": "032b48a383c06c68189952b15cd91a7a973d56b8716f850a42ef5854fbcfd391",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-shock.png",
+      "bytes": 57462,
+      "sha256": "165b11bbfe3440174172198a69cd413e070974fd0b3531faf1c8dcba7c3d9ac9",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/nordic-stamina.png",
+      "bytes": 91156,
+      "sha256": "04cdff330abf873add7dcd7e62b5c3dc9d8846db8dbd4448f872037c457ff124",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-armor.png",
+      "bytes": 100441,
+      "sha256": "1c8c60c89d3c1d46f77be72e41b0f8bbe96cba4e3698091dda23ce7e726ea30e",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-carry.png",
+      "bytes": 97546,
+      "sha256": "0efdc662917fa5f3b9efdb46b8a7ae7a7788d3882ab9bb3b6ddd45208e259a13",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-damage.png",
+      "bytes": 86632,
+      "sha256": "710cc4097df0157a27d3ab938da6177d4a79b8cd71debdba39fcb8d5fedc1046",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-fire.png",
+      "bytes": 64399,
+      "sha256": "b90ccf7544078ad8e55e812976e2ea7987e6c15cfef9f3b69d1339da8766408a",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-frost.png",
+      "bytes": 117797,
+      "sha256": "c80a9e2ca808051b9e77e6552238b527e7434bc2953fbde8508ea9714366b8d5",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-gold.png",
+      "bytes": 95817,
+      "sha256": "6018f8789828ca37419e906885ece003380d5d7266000e3a04c23dd3913d55fa",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-health.png",
+      "bytes": 88741,
+      "sha256": "44f0f6c6fa89e849b4bd0eaaa0068cf2049b7445926c0c98284bbb7bf5262803",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-magicka.png",
+      "bytes": 90264,
+      "sha256": "04d287e1fb09071ccee019adce800f55250dac4623542f94ac5a3c23eff7fa1b",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-necklace.png",
+      "bytes": 49165,
+      "sha256": "532b2e66c2c0f4e355d333197cf1801466f61b6d2ffdf186d3290b682d2a46c0",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-poison.png",
+      "bytes": 88371,
+      "sha256": "6c82d6cf3e69582935805fa22ec55f522e21c81c18b078ece367ce166115635c",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-regen_health.png",
+      "bytes": 78550,
+      "sha256": "7eff9cc16d6d08b49373d0072effe5497be0d0d48199ee47836275c33218ac03",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-regen_magicka.png",
+      "bytes": 68858,
+      "sha256": "7e0bd969679fc994af975569aa86aae44ecc3e1fdfd77dcaab5a619abff55cc3",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-regen_stamina.png",
+      "bytes": 69026,
+      "sha256": "97c423cc204394639cca25f3429c9de1f4e72391df6060fdb1b72cfec26db381",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-ring.png",
+      "bytes": 98473,
+      "sha256": "09dccfe89d0ffa556fa5983fed1a6bdc2aacdd949e61eeac7cc06888141e6d42",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-rule.png",
+      "bytes": 25265,
+      "sha256": "93e62f3186b0dcc0d43e93c04821db845865ae2fcf4f71d90e901a5167e87412",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-shock.png",
+      "bytes": 56460,
+      "sha256": "be9c2b3d7045e800b3f2052afd17242585215aaa97be2455f64bd5c066468134",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/relic-stamina.png",
+      "bytes": 90490,
+      "sha256": "c6f8d8a1901a16c614adbe0fec25d34da80488250a84399691006f65565af450",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-armor.png",
+      "bytes": 100557,
+      "sha256": "c5f608933a174bebb0685a4f0da00095a29b2b69cbb2e0bfc72db867b4a257eb",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-carry.png",
+      "bytes": 106947,
+      "sha256": "2313f995b1ff3d5743713aed72f336b11f38aaaa37f510934587cb440ad5055e",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-damage.png",
+      "bytes": 87926,
+      "sha256": "9c443c29160509f7ec762cdb63439f8233c9a7996054aaacfd9ff05c2ddeb914",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-fire.png",
+      "bytes": 70216,
+      "sha256": "7837879650d95d0cde53899f8a366505d11d31284bc0d3026dabb8196a32a8c7",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-frost.png",
+      "bytes": 96949,
+      "sha256": "17b8ad40b0d293af690de5849ae8844f7b69ca8c2da7f50e6777f9985bdfe0c4",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-gold.png",
+      "bytes": 101918,
+      "sha256": "b1ec841d141ba5cb4581297716aa60ec60fade4264c1ec917b1f56edd71e6590",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-health.png",
+      "bytes": 89414,
+      "sha256": "493092e4982682ea4d8a214bac07c536e7f7156866c7e2e6465d248c77b2a861",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-magicka.png",
+      "bytes": 87253,
+      "sha256": "ba383df4adab01eb663d3d42e216965a44de58da2d4e647349a99a70bc422a58",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-necklace.png",
+      "bytes": 58262,
+      "sha256": "997adf56c60f00a5c39179f405724c4b13a41c58481996607e10287c71b9108f",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-poison.png",
+      "bytes": 89121,
+      "sha256": "73b66eacbb9fb59803c20bd3ed73ba6742255e878163b7753e46589a2d3a1b41",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-regen_health.png",
+      "bytes": 88856,
+      "sha256": "67203b56c2647961baf04bee375ab44c010d9b8204d20b65e40a2980a7f091b7",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-regen_magicka.png",
+      "bytes": 55810,
+      "sha256": "b2531d9704564f8db99e3da87b9c33428beba1afe37b2c0564992edac1d4e1c5",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-regen_stamina.png",
+      "bytes": 67564,
+      "sha256": "02e1b7e30231e17145a902206cc592d2c82053bc41df6b83da573b48690e7cf6",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-ring.png",
+      "bytes": 104925,
+      "sha256": "80734ae29192975f9497ddbcb6befe6e39eea927aa41527b7020bda0c81b3ec1",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-rule.png",
+      "bytes": 31354,
+      "sha256": "4de88960f5e7fd13fd6cb56c02ec0263ad38c90f1d593dd4e2dbf31c3bbfc71f",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-shock.png",
+      "bytes": 59567,
+      "sha256": "379bf7ab20c3b875595639fdfb5f9966e11ac4a492a4b1f8bd304a3e6f96ecc7",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/nordic-stamina.png",
+      "bytes": 92187,
+      "sha256": "40b1de8a5fbd8cba9d6c735f8e9cb76aadbca74f06a5e111c901a8342e82e89a",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-armor.png",
+      "bytes": 103113,
+      "sha256": "f80893e67fd1395ae7dd8dad3a5f7c1e19f8af9821fd4116aef09ab4103e187b",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-carry.png",
+      "bytes": 99373,
+      "sha256": "b114a8e2c07b02fd9be3b56e3bc8a4ce634256dd94201f380dfdd300e7b9298e",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-damage.png",
+      "bytes": 91805,
+      "sha256": "276f396901aa4212a48da12b339cfba365250521bde2196371a3ea62f83a7fbf",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-fire.png",
+      "bytes": 67789,
+      "sha256": "a5d38791610cd73c4c63efe0f61505c8da602c5674fa6d852634360bed113308",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-frost.png",
+      "bytes": 120047,
+      "sha256": "9b9e0ae99980ee9f1c5bc3bc8c0031f8fcb2dcd2a70db94e6fe1c400d23af99b",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-gold.png",
+      "bytes": 98153,
+      "sha256": "df07abbd7aaf63d5d0fcc4329e85d0e09f3dea6bb07eea06e039b8ce7760a593",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-health.png",
+      "bytes": 91352,
+      "sha256": "e65b8efed3ddba1fb39d7941920dde518a901f80d6456a472a2b6017f3d96306",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-magicka.png",
+      "bytes": 92597,
+      "sha256": "52398e115274756d0ac37fc9265459032f407e5ea0bd4e42058a23088a8a7f7b",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-necklace.png",
+      "bytes": 53282,
+      "sha256": "a274f5938d0224f72a60dcecfa40fb533fa8cca783a1ba1b663e7853e7be5db5",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-poison.png",
+      "bytes": 90735,
+      "sha256": "c4b327e9dc34b7b255ac21e075bfef3357b00f2561c6758c7a3bf02970c923aa",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-regen_health.png",
+      "bytes": 79920,
+      "sha256": "192854ca8fdc4062281a87feeb7db0c778fb1c5eb36e027f11e621ae18a1d3e8",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-regen_magicka.png",
+      "bytes": 73003,
+      "sha256": "b2fb12428f8e79d790a32bb01f19f3f586b0746cbb9424f849cefb3882f34c7d",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-regen_stamina.png",
+      "bytes": 71736,
+      "sha256": "2b726126c9e31f4c625971983f8615a538351a98d7a710eea092512a4af1bf35",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-ring.png",
+      "bytes": 100328,
+      "sha256": "2fd9b15bca98f5b19711c96e8133e2b706296b259ab750869da9f72d100ae263",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-rule.png",
+      "bytes": 26312,
+      "sha256": "aac797c699220d94b092423a47488a8aa04366996138e3c43152c08867aafab1",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-shock.png",
+      "bytes": 59120,
+      "sha256": "956682530d783788a52b3fcbf6dd60cd2c1fb255bdf9c96f82150357e7d5aeb4",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r50/soft/relic-stamina.png",
+      "bytes": 91744,
+      "sha256": "4ce7c7edc8a8fc99ed28713a43cac753846b48b9a23b6cf731e94c7ea49360bb",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/nordic-nameplate.png",
+      "bytes": 108465,
+      "sha256": "5d2110c81a5415f9af4036cff7e852bff44c8e32bd47c60599b58db412cbf685",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-armor-icon.png",
+      "bytes": 6470,
+      "sha256": "da4799aabcf209c9515bac35f529d943f5037f9188ebdd613a489610b28aec71",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-carry-icon.png",
+      "bytes": 6909,
+      "sha256": "4cdc6a8478e47136741a3cc369df8ad5782a8d2bad071b7b65356fa2dc0ecd29",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-damage-icon.png",
+      "bytes": 6898,
+      "sha256": "75bf82c443ff9ea13e87d5cfeb747eec389bc5efafdc538032d5781c4f47d855",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-fire-icon.png",
+      "bytes": 4264,
+      "sha256": "6c4218e8c86e5962acf2bfa59ea3d1d7dffd1fa003f3668aa93c94a4c397446d",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-frost-icon.png",
+      "bytes": 4793,
+      "sha256": "23430ff8211b44d8bc967850d6103739c14a7a5dcd0562b07cb36167f15539a8",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-health-icon.png",
+      "bytes": 3614,
+      "sha256": "92a4a27d5fa8ad2bc2b0ac078a0541c10983b1ca8fb38584d7f824e09190add8",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-magicka-icon.png",
+      "bytes": 4532,
+      "sha256": "e5ba3111b46e97113553154d70092c5415eafdc27b42588be5e2d30f3a14843e",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-poison-icon.png",
+      "bytes": 4800,
+      "sha256": "b6be583721fad488478b17f6f094855ed2ef171f94757a835fff95832c637410",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-regen_health-icon.png",
+      "bytes": 2064,
+      "sha256": "59985d3d22a7eb41b41b402c3d4910e73bb5f3c570973e0ff26028af7f574132",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-regen_magicka-icon.png",
+      "bytes": 2170,
+      "sha256": "649db63d1de80d1b17bf665ed31b77815d69aa4c7ef02fd73f263514909d3ba2",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-regen_stamina-icon.png",
+      "bytes": 2104,
+      "sha256": "16afb3fc1aab99b13bb3f6d64a2e28d228aa681f0477e0ba3dbdf99d48d117f3",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-resistance-heading.png",
+      "bytes": 31581,
+      "sha256": "ca52c625544c453e6f37ad45646dbbd98dd2b2fe94ed0360513ea51c82e2b020",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-shock-icon.png",
+      "bytes": 4135,
+      "sha256": "7e5672f9562ac21c6b592bbbdd96a0242bee195d443559eca85fdb98d44a0c5c",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/deep/ref-stamina-icon.png",
+      "bytes": 4536,
+      "sha256": "1654d0dbe9a1b01dc192e1acd85698369ac8f58bd63dbff91d42257575ad0dcd",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-health.png",
+      "bytes": 3092,
+      "sha256": "b7c4c19f67b6040df9b6b9d65ee9633bc905ad3173d17076b2ec105079538585",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-magicka.png",
+      "bytes": 3028,
+      "sha256": "ae91ac2dc7b8a57e480b8106bd456c5b223eecd6014e9611a2eb64227875bb36",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-stamina.png",
+      "bytes": 3538,
+      "sha256": "40470775d1075e6f0c42074b405afcb32d9b7a051375915f529cef69e3a03fd9",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/fill-xp.png",
+      "bytes": 6749,
+      "sha256": "ec33619a606d791d7a93c815d261122c38e7713e99e8d97f95704f68ae6817de",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/nordic-nameplate.png",
+      "bytes": 108811,
+      "sha256": "aeb990e546fd15955a30e4b5387d50efd64062759be82dd526a16cec1f9f4087",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-armor-icon.png",
+      "bytes": 8068,
+      "sha256": "5dfce5fffd77cbf4c7fc5ce314c58d428fdc8fc52716a79d69ff66a8c39bf641",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-carry-icon.png",
+      "bytes": 7779,
+      "sha256": "80acd49af789d81dac3997650639581a1c3c94bd7932dab74ac96ae775c3b54f",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-damage-icon.png",
+      "bytes": 8128,
+      "sha256": "0e5354e7c083c0de45ad5e6b1c96695ef94553f7e463aa409444119a3ac7ace8",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-fire-icon.png",
+      "bytes": 6819,
+      "sha256": "b998c8db8721faa32c100a365cd7fc16402f0fda799653f1540f179b67785f54",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-frost-icon.png",
+      "bytes": 7071,
+      "sha256": "7a316a00f7720d111865c6d72fd976d7e83d0c2a1cdddb231456354f2dcdd972",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-health-icon.png",
+      "bytes": 4411,
+      "sha256": "743493e3b29dca814a1c7c12eb9bc42db8ccbc7aa14299bea0b28989e077256c",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-magicka-icon.png",
+      "bytes": 5683,
+      "sha256": "72c1a874167ed8a0d459ae8a9c4838d3a4bae179f1cbecb81a331d0b2788a7c6",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-poison-icon.png",
+      "bytes": 7291,
+      "sha256": "f5fd8054a3b74a11247dca825fbbd4fc83c1bd2208e14073763bdd75bd9a031f",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-regen_health-icon.png",
+      "bytes": 2221,
+      "sha256": "89729fa932debfdfbecb087059388eb75e1f9c5394f9055c8be240acc4b885f8",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-regen_magicka-icon.png",
+      "bytes": 2328,
+      "sha256": "912674c9c8958138ac943dfaf3a43a2b04159e8fbde70b06be6d0bd2ffbeed76",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-regen_stamina-icon.png",
+      "bytes": 2178,
+      "sha256": "69228dc92c27a0fc49d18ea8740d83dfd0c5f3e64c96e59b4fef08c68e4b6f97",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-resistance-heading.png",
+      "bytes": 31394,
+      "sha256": "ac0dd3a1aa60483d29d8ad598f24011bb8577060e5c32b8737ee47406aef6e1d",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-shock-icon.png",
+      "bytes": 6555,
+      "sha256": "b2f2d73b05f6d69bf589c1154206f76255154167c1c45f0e5b8c6298db349044",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/ref-stamina-icon.png",
+      "bytes": 5264,
+      "sha256": "6eee935410fed979dfd2543118e52c6192dd9b032de5f8b4ce3612a79ad3c380",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/nordic-nameplate.png",
+      "bytes": 109068,
+      "sha256": "c0bad9ce891d1e9c022ea56a614157b6fb3bae8c6f18e422e1fa0de405106146",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-armor-icon.png",
+      "bytes": 6405,
+      "sha256": "3a22bd37a9c73bb69b1b242acb00206d96dccb61ac3839f5b33302f404a4ab1d",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-carry-icon.png",
+      "bytes": 6818,
+      "sha256": "4b01e389104d27e8d3bd0a078033511bebbea89347784d4c31f6ae14abc7886f",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-damage-icon.png",
+      "bytes": 6756,
+      "sha256": "cb2472987df9b5619c6ab135766c55e87f9619021bdb3dd777d418a7a78249c9",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-fire-icon.png",
+      "bytes": 4134,
+      "sha256": "ae0e2db5439c7d52ef1c4c6a56248bf68b2dfe8166a9daf769c2f403ee0004c5",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-frost-icon.png",
+      "bytes": 4707,
+      "sha256": "17635f1ab65837637c40f2fd6f7b2f93d72729168064f8106b5ca15b99ba21c4",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-health-icon.png",
+      "bytes": 3556,
+      "sha256": "d3412d051a90f7c7d7917023e54fc4e815f1aa585cc213a1b125c9c858eb76bc",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-magicka-icon.png",
+      "bytes": 4479,
+      "sha256": "50452d75ea92fe50f3a89ec4e6dffbd4992e93b66ab6bec4fbc7914ad04ac433",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-poison-icon.png",
+      "bytes": 4695,
+      "sha256": "56463ba8baa3e682dab0c759d712c024985d636f751aa9712a36c6901671982f",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-regen_health-icon.png",
+      "bytes": 2058,
+      "sha256": "6aa65ed06b7f91a07a81676cb2a114d2fb77daf6f20d886097208274366d9bda",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-regen_magicka-icon.png",
+      "bytes": 2157,
+      "sha256": "62b748094e5c61c807ab8e20d643c8adf3a60ff1e1259377ca4c4ebc06f55959",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-regen_stamina-icon.png",
+      "bytes": 2085,
+      "sha256": "2c52da0c5ac6ed4a9035fc014ba0f369235988061defec1eba3d83f3388abc60",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-resistance-heading.png",
+      "bytes": 31569,
+      "sha256": "455165ceb9e4940be0565e9a83d573e30c5635209b56a655660849ac72d21ee1",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-shock-icon.png",
+      "bytes": 4060,
+      "sha256": "bae506332bb305eb364eb43b7a1df5e5917ea921ddb1efde7f1c572a2b6c9314",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/soft/ref-stamina-icon.png",
+      "bytes": 4465,
+      "sha256": "e03af77dcc3d95c503f1d2d70b6b354c319fe51e20863d3ac9941558b0cdf4b0",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-health.png",
+      "bytes": 639,
+      "sha256": "4dadf849cced87294f3cf12d7403e95324604073cb07f39fd9982f87ac2e017e",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-magicka.png",
+      "bytes": 630,
+      "sha256": "c62bb3b3a667b4aff7b1f7660c057909c7441af5699fc6614b7d1efe76809bf3",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-stamina.png",
+      "bytes": 452,
+      "sha256": "61da0937a801719206b42d01fb25f3aa381b2e9065e4ce9341cb7dfcf670aa73",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r52/tip-xp.png",
+      "bytes": 838,
+      "sha256": "d18399db0c7b3000ecb989396f72c0b50fdbab8f95183e9cf45fad1a9f0b907e",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/fill-health.png",
+      "bytes": 134913,
+      "sha256": "5095a546400a6eeba1b752eb96906d68ba69dd6a68a26afb9ba043fa6dce346b",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/fill-magicka.png",
+      "bytes": 155031,
+      "sha256": "4e0c0ef640b2c4d6ddc5a7aba6001f96847de45c71a6e0b3624a2e54c23d882d",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r60/fill-stamina.png",
+      "bytes": 143258,
+      "sha256": "ff32cfe32aa4e17fb5a41be7217afdc3fc22c726c9de6f46035142013aee61ba",
+      "reason": "Unused after retirement of per-placement artwork overrides and old shadow/style variants"
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/banner.png",
+      "sha256": "792259f5595c1a74600fd848be9bbb45c38011286233c5f1efedc14ffa62ae20",
+      "bytes": 1935246,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/equipment-slot.png",
+      "sha256": "d2e397df22fa8f37ef0860ad5ebcb7a65b388ae77cf5172c3cacee97fbba99d6",
+      "bytes": 2042053,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/lock.png",
+      "sha256": "df4b282be0acd750712e9a95ddc75d8e5012cd4e59fe807618f50015cb624263",
+      "bytes": 2180713,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/menu-frame.png",
+      "sha256": "66aa847db3f296494af6a9dcadd4c5ec559defab559dc4550b393707b2bc3996",
+      "bytes": 579260,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/menu-leather.png",
+      "sha256": "f665ed84eb1ea682e673799ffd0b3aadb9f205a9943a0cadf78bd24c602e04a0",
+      "bytes": 2744171,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/nordic-divider.png",
+      "sha256": "f47112182a9abab34959808f8921fe03a70cdd27e9f18979f9c14aac1e145d66",
+      "bytes": 233227,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/pedestal.png",
+      "sha256": "d9a056554ed2b48762540b8218f91439651f5643c14cba8e9898384a08bf767d",
+      "bytes": 1342937,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/portrait-frame.png",
+      "sha256": "e4288761d81340599b12f2092a9ec7f7c356bf95543bd4ff23a82b3adfceff39",
+      "bytes": 383501,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-book.png",
+      "sha256": "e6b3d07845f9cc324541b7c0a516aa51990d96fcab52c74f2f1734b36294d849",
+      "bytes": 1796543,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-brotherhood.png",
+      "sha256": "7a9750dc9f69e1c13dece883e7c0e6edef2ecfded811aed59b306b33f138c0d7",
+      "bytes": 3270449,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-civilwar.png",
+      "sha256": "303fe03571e08c44ec63c613851b9709656d1b39a773d2d372469949b7f4e781",
+      "bytes": 2949426,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-college.png",
+      "sha256": "8e05e5c5d393c1a764114fa7078a8c0e0cf3871d88956b39ed8a11389409ad13",
+      "bytes": 2892388,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-companions.png",
+      "sha256": "ac558bd4acab21508fc08ee703f03a913d712ac0ac4bb90b20488131c96d5d29",
+      "bytes": 3409363,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-daedric.png",
+      "sha256": "3e14b345cb5cd2f80944f258d2d894f788e56ca0c4d3bc98952d3418c9217037",
+      "bytes": 2637229,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-dawnguard.png",
+      "sha256": "03b1c0f7195a1a1dd56d7491fb5bab6bca8000c45d0ea32c0ee577cf8629491f",
+      "bytes": 3276624,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-dragonborn.png",
+      "sha256": "75ac71b77135c76aa0cd8295bbb1c05441c02aaafefb05f39b08db5157c8bee3",
+      "bytes": 2897894,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-main.png",
+      "sha256": "63378291f558a74b6e2a110ddc21f12c56452ce6c1a9bbfe9064230e67c13fc8",
+      "bytes": 3129323,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-side.png",
+      "sha256": "3078ba8a06f79f9f5caee9a4fe0e369de453a4343b688dce10ca6565baa942ee",
+      "bytes": 3403896,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/quest-thieves.png",
+      "sha256": "2da645bb30d9b5deda5f0ffa4a1b0d3c06e3b4d623fdd35d99c85eec2855ad07",
+      "bytes": 2918754,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/resist-frame.png",
+      "sha256": "adb19d6a52eae998ffe8b667224c86f5780a9a8c6ea5fcd23ba85adee301c197",
+      "bytes": 509898,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/stat-frame.png",
+      "sha256": "921dc38ef64e6229e0f9c3487e8772a63d739cc8f42307da738b9f1e9cfcc7d2",
+      "bytes": 801964,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-inventory.png",
+      "sha256": "54cd5176ab0eb009dc49b1f56f8fd0170a373aa8d0c62ebd8b887a0366ccbd42",
+      "bytes": 1987055,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-journal.png",
+      "sha256": "bdd6753d33a4d56285b6fa3f83fcc47fafcf66ecc73cdf5407ec1156fc94c31d",
+      "bytes": 2122458,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-magic.png",
+      "sha256": "265ca79d5f036eb811c17f6a82dafaf2f01fb7b7faee8a47f7c04723dcf1590f",
+      "bytes": 1874737,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-map.png",
+      "sha256": "25d691aaf40b5a2c8efc2f3a9107797e13437b6e3d430fbc17d54499b3166ad8",
+      "bytes": 2236022,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-perks.png",
+      "sha256": "ef46abfc8f7cf23db2b99cb13948c7b38e4c938c93c66ea61affcafb8e1ef8ee",
+      "bytes": 1953094,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tab-system.png",
+      "sha256": "3527245e61ffe2a61ebd0c338d30aa6a31b6c7bfb06f26207b00894b63c49b22",
+      "bytes": 2131927,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/tooltip-ink.png",
+      "sha256": "cf47a9f0bffff1369c3387d8657c7adce7f6633385ca3d321b70003cf54fbd84",
+      "bytes": 1037231,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r81/xp-frame.png",
+      "sha256": "9cc6097d67d152d4a5a8827f709f652b8a8ad7a4fecb1b0a36460d9edf4db24b",
+      "bytes": 586936,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/banner.png",
+      "sha256": "792259f5595c1a74600fd848be9bbb45c38011286233c5f1efedc14ffa62ae20",
+      "bytes": 1935246,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/equipment-slot.png",
+      "sha256": "d2e397df22fa8f37ef0860ad5ebcb7a65b388ae77cf5172c3cacee97fbba99d6",
+      "bytes": 2042053,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/lock.png",
+      "sha256": "df4b282be0acd750712e9a95ddc75d8e5012cd4e59fe807618f50015cb624263",
+      "bytes": 2180713,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/menu-frame.png",
+      "sha256": "66aa847db3f296494af6a9dcadd4c5ec559defab559dc4550b393707b2bc3996",
+      "bytes": 579260,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/menu-leather.png",
+      "sha256": "f665ed84eb1ea682e673799ffd0b3aadb9f205a9943a0cadf78bd24c602e04a0",
+      "bytes": 2744171,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/nordic-divider.png",
+      "sha256": "f47112182a9abab34959808f8921fe03a70cdd27e9f18979f9c14aac1e145d66",
+      "bytes": 233227,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/pedestal.png",
+      "sha256": "d9a056554ed2b48762540b8218f91439651f5643c14cba8e9898384a08bf767d",
+      "bytes": 1342937,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/portrait-frame.png",
+      "sha256": "e4288761d81340599b12f2092a9ec7f7c356bf95543bd4ff23a82b3adfceff39",
+      "bytes": 383501,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-book.png",
+      "sha256": "e6b3d07845f9cc324541b7c0a516aa51990d96fcab52c74f2f1734b36294d849",
+      "bytes": 1796543,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-brotherhood.png",
+      "sha256": "7a9750dc9f69e1c13dece883e7c0e6edef2ecfded811aed59b306b33f138c0d7",
+      "bytes": 3270449,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-civilwar.png",
+      "sha256": "303fe03571e08c44ec63c613851b9709656d1b39a773d2d372469949b7f4e781",
+      "bytes": 2949426,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-college.png",
+      "sha256": "8e05e5c5d393c1a764114fa7078a8c0e0cf3871d88956b39ed8a11389409ad13",
+      "bytes": 2892388,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-companions.png",
+      "sha256": "ac558bd4acab21508fc08ee703f03a913d712ac0ac4bb90b20488131c96d5d29",
+      "bytes": 3409363,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-daedric.png",
+      "sha256": "3e14b345cb5cd2f80944f258d2d894f788e56ca0c4d3bc98952d3418c9217037",
+      "bytes": 2637229,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-dawnguard.png",
+      "sha256": "03b1c0f7195a1a1dd56d7491fb5bab6bca8000c45d0ea32c0ee577cf8629491f",
+      "bytes": 3276624,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-dragonborn.png",
+      "sha256": "75ac71b77135c76aa0cd8295bbb1c05441c02aaafefb05f39b08db5157c8bee3",
+      "bytes": 2897894,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-main.png",
+      "sha256": "63378291f558a74b6e2a110ddc21f12c56452ce6c1a9bbfe9064230e67c13fc8",
+      "bytes": 3129323,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-side.png",
+      "sha256": "3078ba8a06f79f9f5caee9a4fe0e369de453a4343b688dce10ca6565baa942ee",
+      "bytes": 3403896,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/quest-thieves.png",
+      "sha256": "2da645bb30d9b5deda5f0ffa4a1b0d3c06e3b4d623fdd35d99c85eec2855ad07",
+      "bytes": 2918754,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/resist-frame.png",
+      "sha256": "adb19d6a52eae998ffe8b667224c86f5780a9a8c6ea5fcd23ba85adee301c197",
+      "bytes": 509898,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/stat-frame.png",
+      "sha256": "921dc38ef64e6229e0f9c3487e8772a63d739cc8f42307da738b9f1e9cfcc7d2",
+      "bytes": 801964,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-inventory.png",
+      "sha256": "54cd5176ab0eb009dc49b1f56f8fd0170a373aa8d0c62ebd8b887a0366ccbd42",
+      "bytes": 1987055,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-journal.png",
+      "sha256": "bdd6753d33a4d56285b6fa3f83fcc47fafcf66ecc73cdf5407ec1156fc94c31d",
+      "bytes": 2122458,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-magic.png",
+      "sha256": "265ca79d5f036eb811c17f6a82dafaf2f01fb7b7faee8a47f7c04723dcf1590f",
+      "bytes": 1874737,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-map.png",
+      "sha256": "25d691aaf40b5a2c8efc2f3a9107797e13437b6e3d430fbc17d54499b3166ad8",
+      "bytes": 2236022,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-perks.png",
+      "sha256": "ef46abfc8f7cf23db2b99cb13948c7b38e4c938c93c66ea61affcafb8e1ef8ee",
+      "bytes": 1953094,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tab-system.png",
+      "sha256": "3527245e61ffe2a61ebd0c338d30aa6a31b6c7bfb06f26207b00894b63c49b22",
+      "bytes": 2131927,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/tooltip-ink.png",
+      "sha256": "cf47a9f0bffff1369c3387d8657c7adce7f6633385ca3d321b70003cf54fbd84",
+      "bytes": 1037231,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    },
+    {
+      "path": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/r81/xp-frame.png",
+      "sha256": "9cc6097d67d152d4a5a8827f709f652b8a8ad7a4fecb1b0a36460d9edf4db24b",
+      "bytes": 586936,
+      "blockHash": true,
+      "reason": "Replaced by approved R82 2K texture; historical master remains under authoring only."
+    }
+  ],
+  "note": "Exact retired identities; never wildcard-delete user files."
+}

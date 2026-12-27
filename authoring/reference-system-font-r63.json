@@ -1,0 +1,57 @@
+{
+  "revision": 63,
+  "fontFamily": "Liberation Serif",
+  "browserAlias": "OuroborosConceptSystemRoman",
+  "nativeAlias": "Ouroboros System Reference",
+  "sourceBytesUnchanged": true,
+  "scope": "Main, General Stats, System, MCM, Loading and Confirmation live text only; static captions remain source art. Tooltip/Inventory font unchanged.",
+  "owners": [
+    "PC-Preview/preview-assets/concepts-v2",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/concepts-v2",
+    "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/concepts-v2",
+    "runtime/45-Dialogue/PrismaUI/views/OuroborosDialogue/assets/concepts-v2"
+  ],
+  "faces": [
+    {
+      "alias": "ConceptSystemRoman-Regular.ttf",
+      "source": "LiberationSerif-Regular.ttf",
+      "sha256": "058ea80864aef09a23f45cbec2bb5400bc3dfbdea01c3f10538a21fcb497fb74"
+    },
+    {
+      "alias": "ConceptSystemRoman-Italic.ttf",
+      "source": "LiberationSerif-Italic.ttf",
+      "sha256": "0e3dea9f8d613e006ccfa62201f33e265d19167bd0907725c3e145368b04fc2e"
+    }
+  ],
+  "measurements": {
+    "Save 118 \u2014 Whiterun": {
+      "fontSize": 24,
+      "advance": 214.0,
+      "sourceInkWidthApprox": 212
+    },
+    "Autosave 117 \u2014 Dragonsreach": {
+      "offlineReferenceRowFontSize": 21.5,
+      "advance": 269.7,
+      "sourceInkWidthApprox": 271
+    },
+    "loadingSecondLine": {
+      "fontSize": 42.5,
+      "advance": 634.1,
+      "availableSourceWidth": 650,
+      "browserAvailableSourceWidth": 660
+    }
+  },
+  "limitations": [
+    "The AI-generated reference has differing glyph shapes/sizes across rows. This is a metric approximation for dynamic text; fixed chrome/captions retain original pixels."
+  ],
+  "licenseFile": "ConceptSystemRoman-Font-License.txt",
+  "embedding": {
+    "helper": "authoring/embed_system_font_r63.py",
+    "destination": "runtime/15-Ouroboros-Menu-Theme/Interface/Ouroboros/fonts_reference_r37.swf",
+    "order": "Run after global reference font embedding and before copying the shared library to override owners.",
+    "retainsGlobalReferenceFace": true,
+    "regularGlyphs": 2321,
+    "italicGlyphs": 2329,
+    "requiredNativeFieldMarker": "__crConceptFace63 = \"Ouroboros System Reference\""
+  }
+}

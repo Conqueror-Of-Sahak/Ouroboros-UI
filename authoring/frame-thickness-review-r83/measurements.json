@@ -1,0 +1,95 @@
+{
+  "method": "Median alpha>=128 span over middle50% of each edge; common target [56,70,1560,860] canonical units; same uniform whole-image fit in each case",
+  "rows": [
+    {
+      "key": "old",
+      "path": "/workspace/scratch/dd0598cc2770/Ouroboros_UI_R81/authoring/original-assets-r81/menu-frame.png",
+      "size": [
+        1672,
+        941
+      ],
+      "opticalBounds": [
+        54,
+        47,
+        1565,
+        882
+      ],
+      "scale": 0.9750566893424036,
+      "fittedImage": [
+        20.36507936507936,
+        24.172335600907026,
+        1630.2947845804988,
+        917.5283446712018
+      ],
+      "opticalRect": [
+        73.01814058956916,
+        70.0,
+        1525.9637188208617,
+        860.0
+      ],
+      "top": 35.10204081632653,
+      "left": 26.3265306122449,
+      "right": 27.3015873015873
+    },
+    {
+      "key": "thick",
+      "path": "/workspace/scratch/dd0598cc2770/Ouroboros_UI_R82/authoring/original-assets-r82/menu-frame.png",
+      "size": [
+        2048,
+        1152
+      ],
+      "opticalBounds": [
+        32,
+        83,
+        1984,
+        999
+      ],
+      "scale": 0.7862903225806451,
+      "fittedImage": [
+        30.838709677419356,
+        41.98588709677419,
+        1610.3225806451612,
+        905.8064516129032
+      ],
+      "opticalRect": [
+        56.0,
+        107.24798387096774,
+        1560.0,
+        785.5040322580645
+      ],
+      "top": 65.26209677419355,
+      "left": 35.38306451612903,
+      "right": 36.95564516129032
+    },
+    {
+      "key": "corrected",
+      "path": "/workspace/scratch/dd0598cc2770/Ouroboros_UI_R83/authoring/frame-thickness-review-r83/frame-thickness-candidate-2k.png",
+      "size": [
+        2048,
+        1152
+      ],
+      "opticalBounds": [
+        63,
+        61,
+        1922,
+        1058
+      ],
+      "scale": 0.8116545265348595,
+      "fittedImage": [
+        4.865764828303853,
+        21.12382934443289,
+        1662.2684703433922,
+        935.0260145681581
+      ],
+      "opticalRect": [
+        56.0,
+        70.63475546305932,
+        1560.0,
+        858.7304890738814
+      ],
+      "top": 36.524453694068676,
+      "left": 27.59625390218522,
+      "right": 28.40790842872008
+    }
+  ]
+}

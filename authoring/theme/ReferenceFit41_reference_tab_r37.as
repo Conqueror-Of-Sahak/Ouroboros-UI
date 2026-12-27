@@ -1,0 +1,1 @@
+class ReferenceFit41_reference_tab_r37 { static function main(mc:MovieClip):Void { mc.__fit41=new OuroborosReferenceFitR41(mc,{corner:330,edge:170,rw:594,rh:594,scale:0.05652173913043478,fill:false,frame:true,iw:1254,ih:1254}); }}

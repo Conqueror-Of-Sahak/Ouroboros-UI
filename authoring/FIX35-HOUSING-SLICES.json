@@ -1,0 +1,51 @@
+{
+  "source": "authoring/approved-art-source/ouroboros_housing_approved_v035.png",
+  "source_size": [
+    1024,
+    683
+  ],
+  "regions": {
+    "ouroboros_housing_cap_top_v035.png": [
+      8,
+      26,
+      134,
+      178
+    ],
+    "ouroboros_housing_cap_bottom_v035.png": [
+      8,
+      529,
+      134,
+      649
+    ],
+    "ouroboros_housing_side_v035.png": [
+      8,
+      178,
+      134,
+      529
+    ],
+    "ouroboros_housing_rail_v035.png": [
+      134,
+      35,
+      948,
+      87
+    ],
+    "ouroboros_housing_surface_v035.png": [
+      155,
+      250,
+      327,
+      534
+    ],
+    "ouroboros_housing_finial_v035.png": [
+      231,
+      72,
+      274,
+      125
+    ]
+  },
+  "opacity": {
+    "locked_x": 0.6,
+    "selection_frame": 0.6,
+    "panel_surface": 0.4
+  },
+  "source_art_unchanged": true
+}

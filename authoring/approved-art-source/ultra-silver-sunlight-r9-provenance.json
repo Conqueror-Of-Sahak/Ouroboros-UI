@@ -1,0 +1,25 @@
+{
+  "purpose": "Ultra Silver background with narrow dappled sunlight across weathered silver plate",
+  "tool": "built-in image generation",
+  "date": "2026-10-28",
+  "edit_target": "ouroboros_loading_main_ultra-silver_r7.png",
+  "tone_reference": "ouroboros_loading_main_nologo_r7.png",
+  "output": "ouroboros_loading_main_ultra-silver_sunlight_r9.png",
+  "dimensions": [
+    1672,
+    941
+  ],
+  "mode": "RGB",
+  "native_4k": false,
+  "sha256": "c5398e4136970f122e2d46ea033bd6347c86d4e34fa487cdd7ee07e8d74136cb",
+  "post_generation_pixel_processing": "none; byte-for-byte copies only",
+  "presentation": "Base wallpaper at identity RGB, with separately rendered, user-requested animated perimeter light and glints",
+  "consumed_by": [
+    "Ultra Silver main wallpaper",
+    "Ultra Silver loading wallpaper",
+    "Ultra Silver PC preview main and loading wallpapers"
+  ],
+  "original_assets_retained": true,
+  "prompt_file": "ultra-silver-sunlight-r9-prompt.txt",
+  "animation_spec": "authoring/frame_light_animation_r9.json"
+}

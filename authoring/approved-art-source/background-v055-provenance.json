@@ -1,0 +1,23 @@
+{
+  "method": "Built-in image_gen editing",
+  "source": "skyrim_wallpaper_user_reference_v055.jpg",
+  "asset": "ouroboros_skyrim_background_v055.png",
+  "original_dimensions": [
+    1920,
+    1080
+  ],
+  "delivered_dimensions": [
+    1672,
+    941
+  ],
+  "requested_dimensions": [
+    3840,
+    2160
+  ],
+  "resolution_request_satisfied": false,
+  "notes": "The image generator returned 1672x941 on both attempts. The authored placement and enhanced image were integrated at their actual pixel resolution; no 4K detail or true upscale is claimed.",
+  "prompts": [
+    "Use case: precise-object-edit. Asset type: production Skyrim mod main-menu background, landscape 16:9, highest available resolution, target 3840x2160. Edit target: supplied dark Skyrim dragon-symbol wallpaper. Preserve the EXACT recognizable metallic dragon emblem contour and inner dragon silhouette, its worn cold-silver metal and restrained crimson accents, and the dark etched-rune stone texture / near-black palette. Improve resolution and edge/texture clarity with natural detailed metal, no blur or compression artifacts. Composition change: reduce and move the emblem to the TOP CENTRE, centered horizontally; its entire silhouette must occupy only x=42% to58% and y=3% to36% of the canvas. This leaves the central and lower 60% of the image quiet and dark for a save list and menu buttons. Continue the existing dark textured background naturally behind its old position. Maintain the original subtle low-light coloring and avoid bright glow. Only one emblem. No title, no Skyrim words, no new text, no frieze, no border, no UI, no buttons. This is the final background artwork itself, not a menu mockup. Preserve the shape of the provided emblem exactly.",
+    "Edit this completed Skyrim menu background. Deliver the final image at EXACTLY 3840 x 2160 pixels (4K UHD), 16:9 landscape. Increase actual output resolution and restore fine worn-metal and stone detail; do not make a smaller preview. Preserve the supplied dragon emblem silhouette precisely. Shrink ONLY the emblem by 25% around its top center anchor so its bottom ends at 32% of image height, its top remains at 3%, and it stays horizontally centered. Keep all background coloring, low light, stone/rune texture and dark lower 60% as they are. Inpaint the removed emblem area naturally with matching dark stone. No new graphics, no text, no words, no frieze, no UI. Intended use: one final high resolution main-menu background whose emblem clears a save list beginning at 43% image height."
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Tab1",
+  "bounds": [
+    244,
+    76,
+    71,
+    60
+  ],
+  "keep": [
+    [
+      [
+        244.75,
+        136
+      ],
+      [
+        244.75,
+        101
+      ],
+      [
+        246.25,
+        94.6
+      ],
+      [
+        250.25,
+        88.6
+      ],
+      [
+        256.25,
+        83.6
+      ],
+      [
+        263.25,
+        80.1
+      ],
+      [
+        271.25,
+        78.1
+      ],
+      [
+        279.25,
+        77.6
+      ],
+      [
+        287.65,
+        78.1
+      ],
+      [
+        295.65,
+        80.1
+      ],
+      [
+        302.65,
+        83.1
+      ],
+      [
+        308.65,
+        87.6
+      ],
+      [
+        312.15,
+        93.6
+      ],
+      [
+        313,
+        101
+      ],
+      [
+        313,
+        136
+      ]
+    ]
+  ],
+  "holes": [],
+  "target": [
+    224.76923,
+    72.384615,
+    61.248521,
+    58.464497
+  ],
+  "capMode": "bottomStem5",
+  "stemSourcePixels": 5,
+  "referenceNote": "Original rim, leather and icon pixels; exterior silhouette excludes the source world. Tab 0 uses its original raised proportions; other selected tabs extend only the lower straight stem."
+}

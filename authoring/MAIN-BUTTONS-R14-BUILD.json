@@ -1,0 +1,269 @@
+{
+  "crimson": {
+    "buttons": [
+      {
+        "key": "continue",
+        "plate": 801,
+        "holder": 30268,
+        "component": 30267,
+        "light_surfaces": [
+          30247,
+          30261
+        ],
+        "frame_shapes": [
+          30232,
+          30233,
+          30235,
+          30236,
+          30237,
+          30238
+        ],
+        "wallpaper_bitmap": 30131,
+        "label_bitmap": 30108,
+        "selector": 30269
+      },
+      {
+        "key": "new_game",
+        "plate": 29001,
+        "holder": 30298,
+        "component": 30297,
+        "light_surfaces": [
+          30282,
+          30291
+        ],
+        "frame_shapes": [
+          30273,
+          30274,
+          30275,
+          30276,
+          30277,
+          30278
+        ],
+        "wallpaper_bitmap": 30131,
+        "label_bitmap": 30115,
+        "selector": 30299
+      },
+      {
+        "key": "load",
+        "plate": 29002,
+        "holder": 30328,
+        "component": 30327,
+        "light_surfaces": [
+          30312,
+          30321
+        ],
+        "frame_shapes": [
+          30303,
+          30304,
+          30305,
+          30306,
+          30307,
+          30308
+        ],
+        "wallpaper_bitmap": 30131,
+        "label_bitmap": 30122,
+        "selector": 30329
+      },
+      {
+        "key": "quit",
+        "plate": 29003,
+        "holder": 30358,
+        "component": 30357,
+        "light_surfaces": [
+          30342,
+          30351
+        ],
+        "frame_shapes": [
+          30333,
+          30334,
+          30335,
+          30336,
+          30337,
+          30338
+        ],
+        "wallpaper_bitmap": 30131,
+        "label_bitmap": 30129,
+        "selector": 30359
+      }
+    ],
+    "sha256": "4788948499c957fe303f448455b8635a7ce7ea1546eea1352253bc440bb8c348"
+  },
+  "silver": {
+    "buttons": [
+      {
+        "key": "continue",
+        "plate": 801,
+        "holder": 30268,
+        "component": 30267,
+        "light_surfaces": [
+          30247,
+          30261
+        ],
+        "frame_shapes": [
+          30232,
+          30233,
+          30235,
+          30236,
+          30237,
+          30238
+        ],
+        "wallpaper_bitmap": 30131,
+        "label_bitmap": 30108,
+        "selector": 30269
+      },
+      {
+        "key": "new_game",
+        "plate": 29001,
+        "holder": 30298,
+        "component": 30297,
+        "light_surfaces": [
+          30282,
+          30291
+        ],
+        "frame_shapes": [
+          30273,
+          30274,
+          30275,
+          30276,
+          30277,
+          30278
+        ],
+        "wallpaper_bitmap": 30131,
+        "label_bitmap": 30115,
+        "selector": 30299
+      },
+      {
+        "key": "load",
+        "plate": 29002,
+        "holder": 30328,
+        "component": 30327,
+        "light_surfaces": [
+          30312,
+          30321
+        ],
+        "frame_shapes": [
+          30303,
+          30304,
+          30305,
+          30306,
+          30307,
+          30308
+        ],
+        "wallpaper_bitmap": 30131,
+        "label_bitmap": 30122,
+        "selector": 30329
+      },
+      {
+        "key": "quit",
+        "plate": 29003,
+        "holder": 30358,
+        "component": 30357,
+        "light_surfaces": [
+          30342,
+          30351
+        ],
+        "frame_shapes": [
+          30333,
+          30334,
+          30335,
+          30336,
+          30337,
+          30338
+        ],
+        "wallpaper_bitmap": 30131,
+        "label_bitmap": 30129,
+        "selector": 30359
+      }
+    ],
+    "sha256": "c5ace681e6bd22ff81cf5ca4144606ba1d331fb0a8f1a81f9da747a8384f4d9f"
+  },
+  "ultraSilver": {
+    "buttons": [
+      {
+        "key": "continue",
+        "plate": 801,
+        "holder": 30267,
+        "component": 30266,
+        "light_surfaces": [
+          30246,
+          30260
+        ],
+        "frame_shapes": [
+          30231,
+          30232,
+          30234,
+          30235,
+          30236,
+          30237
+        ],
+        "wallpaper_bitmap": 30131,
+        "label_bitmap": 30108,
+        "selector": 30268
+      },
+      {
+        "key": "new_game",
+        "plate": 29001,
+        "holder": 30297,
+        "component": 30296,
+        "light_surfaces": [
+          30281,
+          30290
+        ],
+        "frame_shapes": [
+          30272,
+          30273,
+          30274,
+          30275,
+          30276,
+          30277
+        ],
+        "wallpaper_bitmap": 30131,
+        "label_bitmap": 30115,
+        "selector": 30298
+      },
+      {
+        "key": "load",
+        "plate": 29002,
+        "holder": 30327,
+        "component": 30326,
+        "light_surfaces": [
+          30311,
+          30320
+        ],
+        "frame_shapes": [
+          30302,
+          30303,
+          30304,
+          30305,
+          30306,
+          30307
+        ],
+        "wallpaper_bitmap": 30131,
+        "label_bitmap": 30122,
+        "selector": 30328
+      },
+      {
+        "key": "quit",
+        "plate": 29003,
+        "holder": 30357,
+        "component": 30356,
+        "light_surfaces": [
+          30341,
+          30350
+        ],
+        "frame_shapes": [
+          30332,
+          30333,
+          30334,
+          30335,
+          30336,
+          30337
+        ],
+        "wallpaper_bitmap": 30131,
+        "label_bitmap": 30129,
+        "selector": 30358
+      }
+    ],
+    "sha256": "f6fac77fdcf004a6b000499a29c872860c18b8ad321f9afe1c6cab418baa146e"
+  }
+}

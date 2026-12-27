@@ -1,0 +1,2055 @@
+{
+  "revision": "R12 complete Ultra Silver",
+  "reference": "authoring/approved-art-source/ultra-silver-material-reference-r12.png",
+  "reference_sha256": "50b54d1f2f3666e73e4015dbf796af710ac31bfcd9640873a0975b83beba98a0",
+  "palette": [
+    0.0,
+    0.75,
+    1.5,
+    2.25,
+    3.0,
+    3.75,
+    4.5,
+    5.25,
+    6.0,
+    6.75,
+    7.5,
+    8.25,
+    9.0,
+    10.36,
+    11.72,
+    13.08,
+    14.44,
+    15.8,
+    17.16,
+    18.52,
+    19.88,
+    21.6667,
+    22.6667,
+    24.3333,
+    25.8333,
+    27.0,
+    28.6667,
+    30.6667,
+    31.8333,
+    33.3333,
+    35.0,
+    36.5,
+    38.5,
+    40.0,
+    41.6667,
+    43.3333,
+    44.8333,
+    46.3333,
+    48.1667,
+    50.0,
+    51.5,
+    52.9455,
+    54.3333,
+    55.8333,
+    57.6667,
+    58.6667,
+    60.3333,
+    62.0,
+    63.4444,
+    64.8333,
+    66.3333,
+    68.0,
+    69.3333,
+    71.0,
+    72.8333,
+    74.6667,
+    76.5,
+    78.3333,
+    80.0,
+    81.6667,
+    83.6667,
+    85.6667,
+    88.0,
+    90.0,
+    92.0,
+    94.6667,
+    97.0,
+    99.0,
+    101.3385,
+    104.5,
+    106.4444,
+    109.5,
+    111.4444,
+    114.0,
+    116.6667,
+    119.6667,
+    121.6667,
+    124.7778,
+    127.1111,
+    129.8333,
+    132.5556,
+    134.8889,
+    137.4444,
+    140.3333,
+    143.3333,
+    145.6667,
+    148.0,
+    150.75,
+    153.0,
+    155.5,
+    158.0,
+    160.4167,
+    162.6667,
+    165.4167,
+    167.8,
+    170.0,
+    172.2,
+    174.4,
+    176.6,
+    178.5556,
+    180.3889,
+    182.0476,
+    183.619,
+    185.2778,
+    187.1111,
+    189.0,
+    191.0,
+    192.7917,
+    194.1667,
+    195.5417,
+    197.1429,
+    198.8571,
+    200.5417,
+    202.1667,
+    203.7917,
+    205.2222,
+    206.5556,
+    207.8889,
+    209.1333,
+    210.3333,
+    211.5333,
+    212.7273,
+    213.9091,
+    215.0909,
+    216.2727,
+    217.2857,
+    218.2143,
+    219.1429,
+    220.0714,
+    221.0,
+    222.0,
+    223.0,
+    224.0,
+    225.0,
+    225.9524,
+    226.881,
+    227.8095,
+    228.7381,
+    229.6667,
+    230.4792,
+    231.2917,
+    232.1042,
+    232.9167,
+    233.7292,
+    234.4444,
+    235.1111,
+    235.7778,
+    236.4444,
+    237.1111,
+    237.7778,
+    238.3175,
+    238.7937,
+    239.2698,
+    239.746,
+    240.2222,
+    240.6984,
+    241.1746,
+    241.619,
+    242.0476,
+    242.4762,
+    242.9048,
+    243.3333,
+    243.7619,
+    244.1905,
+    244.5455,
+    244.8636,
+    245.1818,
+    245.5,
+    245.8182,
+    246.1364,
+    246.4545,
+    246.7308,
+    246.9231,
+    247.1154,
+    247.3077,
+    247.5,
+    247.6923,
+    247.8846,
+    248.0769,
+    248.2692,
+    248.4309,
+    248.5772,
+    248.7236,
+    248.8699,
+    249.0163,
+    249.1626,
+    249.3089,
+    249.4553,
+    249.6016,
+    249.748,
+    249.8943,
+    250.0407,
+    250.187,
+    250.3333,
+    250.4196,
+    250.5059,
+    250.5922,
+    250.6784,
+    250.7647,
+    250.851,
+    250.9373,
+    251.0235,
+    251.1098,
+    251.1961,
+    251.2824,
+    251.3687,
+    251.4549,
+    251.5412,
+    251.6275,
+    251.7138,
+    251.8,
+    251.8863,
+    251.9726,
+    252.0746,
+    252.1839,
+    252.2932,
+    252.4025,
+    252.5118,
+    252.621,
+    252.7303,
+    252.8396,
+    252.9489,
+    253.0582,
+    253.1675,
+    253.2768,
+    253.3861,
+    253.4954,
+    253.6047,
+    253.714,
+    253.8233,
+    253.9326,
+    254.0419,
+    254.1512,
+    254.2605,
+    254.3438,
+    254.375,
+    254.4062,
+    254.4375,
+    254.4688,
+    254.5,
+    254.5312,
+    254.5625,
+    254.5938,
+    254.625,
+    254.6562,
+    254.6875,
+    254.7188,
+    254.75,
+    254.7812,
+    254.8125,
+    254.8438,
+    254.875,
+    254.9062,
+    254.9375,
+    254.9688,
+    255.0
+  ],
+  "textures": [
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_carved_brown.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_carved_brown.png",
+      "source_sha256": "5e5aa46fcc7f7a451d892f780d0144b31ee7125bf3346b0a20b0856617ebed1a",
+      "sha256": "4657397d4106cbe5c48f13c6e03c8a30eda1044df2228881d87a4453c8d233aa",
+      "size": [
+        1111,
+        1416
+      ],
+      "alpha_sha256": "7fe0f2a660ee5e97eef00e2c789a38b258fc5ed60bc67af57d7daa4fad179699",
+      "changed_pixels": 410232
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_equipment_knot_dial.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_equipment_knot_dial.png",
+      "source_sha256": "478ba6cc5ee3e462a872d821e4fe360a496c756b54ee3686bc16fca4d4248b8f",
+      "sha256": "e325b4dbd5638995c9a985c40c7a6f6a13af8c95209bc47983f330d84416f232",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_sha256": "ebbadc5ab2558de8a76d71f6af2417e4ef25110e20e74ddade7476ec4491f841",
+      "changed_pixels": 2225754
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_equipment_rune_brown.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_equipment_rune_brown.png",
+      "source_sha256": "5e5aa46fcc7f7a451d892f780d0144b31ee7125bf3346b0a20b0856617ebed1a",
+      "sha256": "4657397d4106cbe5c48f13c6e03c8a30eda1044df2228881d87a4453c8d233aa",
+      "size": [
+        1111,
+        1416
+      ],
+      "alpha_sha256": "7fe0f2a660ee5e97eef00e2c789a38b258fc5ed60bc67af57d7daa4fad179699",
+      "changed_pixels": 410232
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_frame_small_ice.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_frame_small_ice.png",
+      "source_sha256": "881dfd0bc4e7b92ea9015949016757ef0715e7be22a05a379be66e7329c1b90e",
+      "sha256": "81dafe12900cc8c91faea7252d3d71f5d40297c66efb8c829f6f359f58334f42",
+      "size": [
+        931,
+        2048
+      ],
+      "alpha_sha256": "381af0ede51b4508714d762b7225a4dcb9a8fda118775cf10a1ff3ed74785419",
+      "changed_pixels": 275531
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_grape_leaf_centre.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_grape_leaf_centre.png",
+      "source_sha256": "9790ba3599c3a9769f75f3fe3ebeab076ee4b0e5921e1c6d57956f54ed342798",
+      "sha256": "128c13ae185e7715e5f5046b43835bab9416c761af8980cd2fc5787b90406501",
+      "size": [
+        2048,
+        1100
+      ],
+      "alpha_sha256": "1c93b1831560eeb519a3bba53fcb0b5bca80c60a7cdd44eae343484fd7c1ad94",
+      "changed_pixels": 1320915
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_arch.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_arch.png",
+      "source_sha256": "fb1f2c2f82790f11d557d6bde0403d36d0be45ee8ccbbe05217825046d6f632f",
+      "sha256": "d74e9007d0650a2a4495a7fbf59be97cd53ba5f4f9be32fc8c0892490ccb2e1f",
+      "size": [
+        1361,
+        2048
+      ],
+      "alpha_sha256": "324e0df56e3c0cf07e756d267a9741eb99dc24dba85e19f791015e0ac97872fc",
+      "changed_pixels": 877220
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_cap_bottom_v035.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_cap_bottom_v035.png",
+      "source_sha256": "04d50ec344b7ddbcdcb3cd0d9ff504fe1e8599c1a800cf1e8e5ced823b782e62",
+      "sha256": "96a4f5300c5ff9e9b8338168d8521bc02ad6fae29b6e7732a0d34a30260ccd0a",
+      "size": [
+        252,
+        240
+      ],
+      "alpha_sha256": "83b83ae9d663a22c3246fd1f23a9a75c8b81c6691877bbd8290e717f1d97755b",
+      "changed_pixels": 32953
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_cap_top_v035.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_cap_top_v035.png",
+      "source_sha256": "956e71b7b02296e346f91bd5ccdd0101405317067c0918a6aef22e95c9eb3484",
+      "sha256": "2840540cc64aecd3c761d80e70eae09167dafcca8443a7325705c0ea5a8a7b1a",
+      "size": [
+        252,
+        304
+      ],
+      "alpha_sha256": "9707fe502af907ec6585a4c87940b7597d84285b3eaf86b6dcaba15773c29d7e",
+      "changed_pixels": 43860
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_finial_v035.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_finial_v035.png",
+      "source_sha256": "9051300b2e5461a77d51a1740fb970c090a2dd679823cc909bf462760e1e80f3",
+      "sha256": "a53c87d7606431ae66085b023ca5d06799d8473bcc8a2b527a59bcd5944afb55",
+      "size": [
+        86,
+        106
+      ],
+      "alpha_sha256": "86dacf50ed6728ddf259d76850a5ad74f30d3f906bcf1cf531e8148fe08dc30d",
+      "changed_pixels": 5855
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_frame.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_frame.png",
+      "source_sha256": "2c691a9d7f67d065cb227a97d58c612375f2076ca85f0875cb9797067fd067bd",
+      "sha256": "54b90586a7429ef1d184f984a3cbdfa72fdeee8b25f73e98831572faab6b9251",
+      "size": [
+        2048,
+        1975
+      ],
+      "alpha_sha256": "cfa44d384ca3c5786eb039bf635a6d688fb5899bb2c2651954a89e22032d4308",
+      "changed_pixels": 1067595
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_rail_v035.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_rail_v035.png",
+      "source_sha256": "9b987215510288ceb9a8bc08b8f443728c08bd1e0b9f398ad4186dd4b7c27106",
+      "sha256": "9bdba1115b71d58b56e5e2339ebed502df7f695c4c33eccb65cf73a4b869fa43",
+      "size": [
+        1628,
+        104
+      ],
+      "alpha_sha256": "dc59d5cfec1de63880066165551ce221e1a0f324c46b2b480b943280a9ca53e4",
+      "changed_pixels": 131664
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_side_v035.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_side_v035.png",
+      "source_sha256": "f871aed1fbc76c232d8b6e612c0b46b78062fb965637ae67696fc480617e8abb",
+      "sha256": "c00e68bdd0d646d5c7136e793080634827c85b4809aaf9591e3ee6752c137419",
+      "size": [
+        252,
+        702
+      ],
+      "alpha_sha256": "0b29f8a1c8400e0e02f62dac6582766739830b88dcd7e4a864d2e0947397f7d9",
+      "changed_pixels": 106824
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_surface_v035.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_housing_surface_v035.png",
+      "source_sha256": "5e5aa46fcc7f7a451d892f780d0144b31ee7125bf3346b0a20b0856617ebed1a",
+      "sha256": "4657397d4106cbe5c48f13c6e03c8a30eda1044df2228881d87a4453c8d233aa",
+      "size": [
+        1111,
+        1416
+      ],
+      "alpha_sha256": "7fe0f2a660ee5e97eef00e2c789a38b258fc5ed60bc67af57d7daa4fad179699",
+      "changed_pixels": 410232
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_lock_x_v035.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_lock_x_v035.png",
+      "source_sha256": "e1b9f4bcb7bb1f0995c89b79565225a74223ad7869a2c271ed7bd859f6909535",
+      "sha256": "f45dcc6ce926275455afe4b9f91a3d38322aa88f1a1ae97f2870f849d348fdde",
+      "size": [
+        192,
+        192
+      ],
+      "alpha_sha256": "6a427f7e1415c1e2623500729815cf3b5140a13df6d7bb8fbf5b86fa5499a0da",
+      "changed_pixels": 5386
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_menu_carved_v030.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_menu_carved_v030.png",
+      "source_sha256": "5e5aa46fcc7f7a451d892f780d0144b31ee7125bf3346b0a20b0856617ebed1a",
+      "sha256": "4657397d4106cbe5c48f13c6e03c8a30eda1044df2228881d87a4453c8d233aa",
+      "size": [
+        1111,
+        1416
+      ],
+      "alpha_sha256": "7fe0f2a660ee5e97eef00e2c789a38b258fc5ed60bc67af57d7daa4fad179699",
+      "changed_pixels": 410232
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_quest_metal_v035.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_quest_metal_v035.png",
+      "source_sha256": "d73d4a2a80fa6ebceb1d5630ec0e396e1b46f8ffabb8d9dcb4f29b7e4910ce6e",
+      "sha256": "2439b8635bb950d2486501ba4c5bfd20b3d170f6c60efaf0ddf22851692e6708",
+      "size": [
+        1598,
+        80
+      ],
+      "alpha_sha256": "ea05eb13a2082f27a9f07c31b19671ad3434032a9054344ad90bf130680574de",
+      "changed_pixels": 109695
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_raster_equipment_source.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_raster_equipment_source.png",
+      "source_sha256": "8ddb340d140ccc2e27cce8eddb55fc99fe5eca0c3fb8e44b8e75b60a8be48d57",
+      "sha256": "c3e3a3961f9096846f860f9bf8e033b06035c7c1238ffbb154de6c9afd798a48",
+      "size": [
+        2048,
+        482
+      ],
+      "alpha_sha256": "c4e4e171b4938eed4703912febddbccad447c727773baeddb0d56b131b7c9570",
+      "changed_pixels": 134557
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_down_v036.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_down_v036.png",
+      "source_sha256": "6476060e18aad25e5816abd6b4ce53b11bdac842a3ad4c0f57e2ce6da20f92c1",
+      "sha256": "27bf9298858ab054bf7657d1a99139d5595996be176fcd9e474605ee00218f8c",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_sha256": "0c91d3ce4786b7923f5972c0085e77bd8201b99a11990fa956755f7b5a22418c",
+      "changed_pixels": 1374
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_thumb_v036.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_thumb_v036.png",
+      "source_sha256": "4fabfabd23979e6726e0f2ae3615e9d530a2fe07b0e677fda3c8cb8cedd95756",
+      "sha256": "7b8330471edf48bad5da12568b11f65b7ac4ab4066e003f69e539ff247a7a165",
+      "size": [
+        96,
+        232
+      ],
+      "alpha_sha256": "9d8f9b37010103440dfde3e32ef4ce0c432f5bd282497e327f98421990f3bb35",
+      "changed_pixels": 11059
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_track_v036.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_track_v036.png",
+      "source_sha256": "4af00b7a76d9674b4092df36434a7f3532fbdb68e1513aadb39754c98891dc21",
+      "sha256": "29282053494ab91e7466d6456e7b25c21c94f1f31b2c71d2e9ef708ff471238c",
+      "size": [
+        48,
+        512
+      ],
+      "alpha_sha256": "fc543b7b7e0d59a9fcf4375974648cfc9eaed1e2a04a8c347ec46e164b896016",
+      "changed_pixels": 3992
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_up_v036.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_scroll_up_v036.png",
+      "source_sha256": "60b7367d5298be57f5310cbe32e6e751d7bfc7a166cdf50ee15f35ad818a4668",
+      "sha256": "f62c18f368c0ab15dd375ed6a82b8d9300006317160ef8ce14c362b7a447d6ff",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_sha256": "161b1b0f1553ddbaf7058c7efec37415660e0348e606dade11eb1836ece00bbe",
+      "changed_pixels": 1374
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_vine_rail.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_vine_rail.png",
+      "source_sha256": "9b987215510288ceb9a8bc08b8f443728c08bd1e0b9f398ad4186dd4b7c27106",
+      "sha256": "9bdba1115b71d58b56e5e2339ebed502df7f695c4c33eccb65cf73a4b869fa43",
+      "size": [
+        1628,
+        104
+      ],
+      "alpha_sha256": "dc59d5cfec1de63880066165551ce221e1a0f324c46b2b480b943280a9ca53e4",
+      "changed_pixels": 131664
+    },
+    {
+      "path": "PrismaUI/views/OuroborosDialogue/assets/ouroboros_worn_metal_face.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosDialogue/assets/ouroboros_worn_metal_face.png",
+      "source_sha256": "d73d4a2a80fa6ebceb1d5630ec0e396e1b46f8ffabb8d9dcb4f29b7e4910ce6e",
+      "sha256": "2439b8635bb950d2486501ba4c5bfd20b3d170f6c60efaf0ddf22851692e6708",
+      "size": [
+        1598,
+        80
+      ],
+      "alpha_sha256": "ea05eb13a2082f27a9f07c31b19671ad3434032a9054344ad90bf130680574de",
+      "changed_pixels": 109695
+    },
+    {
+      "path": "PrismaUI/views/OuroborosHUD/assets/hud-aged-metal-v20.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosHUD/assets/hud-aged-metal-v20.png",
+      "source_sha256": "8e00ca0d4756d66a1ad05797a838cdd913b064ff2eb8c602c1d7a2696093e99a",
+      "sha256": "c68d487671ba0398d8527cdd6ec2ab22a0d0e388b9f2398c3c0b3cf2d882f399",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_sha256": "cd3517473707d59c3d915b52a3e16213cadce80d9ffb2b4371958fb7acb51a08",
+      "changed_pixels": 1148496
+    },
+    {
+      "path": "PrismaUI/views/OuroborosHUD/assets/hud-bars-frame-v31.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosHUD/assets/hud-bars-frame-v31.png",
+      "source_sha256": "7f3ea83423e5551f330caeece57a7a19f5d25ff9e700aa1d3c0afdf5acbf6e46",
+      "sha256": "61a3cbaff04f6b073dca8731f13c47d4878c1b4f32995247484f1d73e9539eee",
+      "size": [
+        2048,
+        1122
+      ],
+      "alpha_sha256": "788e4534b6e89abe8f65763e1fc4ae418088faad0a08348ac2e05e0ebe41d2a0",
+      "changed_pixels": 76698
+    },
+    {
+      "path": "PrismaUI/views/OuroborosHUD/assets/hud-endcap-v042.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosHUD/assets/hud-endcap-v042.png",
+      "source_sha256": "9977c052b02eaddd15247464b8e73587059cbb234ff8b0f3c49216ebed092326",
+      "sha256": "a6f233920e332a18c79c37df887fb24eb37189e2f3232617145a5c81bae4a699",
+      "size": [
+        128,
+        192
+      ],
+      "alpha_sha256": "cb912b47642155c696fd9f7c9e30e350dfb279fc90da200c481d1c2da0d57110",
+      "changed_pixels": 10603
+    },
+    {
+      "path": "PrismaUI/views/OuroborosHUD/assets/hud-journal-bars-v31.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosHUD/assets/hud-journal-bars-v31.png",
+      "source_sha256": "5e3a96a6f8a7ae9adec94906e8b48258cbd652b5406dca895a09b5c14f49db99",
+      "sha256": "464636c87faa06d01b7b55ec05b19e128e31f739599b3507c8abc7c228e9d3ad",
+      "size": [
+        2048,
+        1055
+      ],
+      "alpha_sha256": "027eb102f6a86c0d81251a8e071497f6ff5826f0874e20c83c33987fe942b32c",
+      "changed_pixels": 63238
+    },
+    {
+      "path": "PrismaUI/views/OuroborosHUD/assets/hud-journal-orb-v31.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosHUD/assets/hud-journal-orb-v31.png",
+      "source_sha256": "adabd83ac59297280921333f11f1026998fd7f4de82c0ea26ce2a19507dfbaca",
+      "sha256": "65a81c778f46315cacc1123404a14aeaaeb7a251434957b2523f9af6554e35e7",
+      "size": [
+        2048,
+        1055
+      ],
+      "alpha_sha256": "54429ddd646caa2e5f48794f571e4d7118ac781f559f0a7f52af917532dbb8ab",
+      "changed_pixels": 73233
+    },
+    {
+      "path": "PrismaUI/views/OuroborosHUD/assets/hud-orb-cage-v20.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosHUD/assets/hud-orb-cage-v20.png",
+      "source_sha256": "620b45a434da51ffa2ceb673686bb62c873713c09abb73bc22bfc05c3a4ef9bf",
+      "sha256": "68e9110490a17d1ab9f9cd3427f233174416ea45b7233038fa09232c89795fb6",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_sha256": "2647937d6a25f77b79b51ead7f27da229dbf9272249237af8b34f96ba6df7e05",
+      "changed_pixels": 751083
+    },
+    {
+      "path": "PrismaUI/views/OuroborosHUD/assets/hud-orb-fittings-v31.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosHUD/assets/hud-orb-fittings-v31.png",
+      "source_sha256": "2b62e5a32e8da426a0a52d5cced80f9cab5712505fc80a81d033b23d2bf7c29b",
+      "sha256": "338472ee8dda2e36e424422b925d4b4d1fb85ddfc8cd3175a272a25a1ef15126",
+      "size": [
+        2048,
+        1680
+      ],
+      "alpha_sha256": "cb58c4a37acf8eb1dc5c908bfff0d2f47a1fdc3572be60c7ba5b9581853bf820",
+      "changed_pixels": 10542
+    },
+    {
+      "path": "PrismaUI/views/OuroborosHUD/assets/hud-orb-metal-v31.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosHUD/assets/hud-orb-metal-v31.png",
+      "source_sha256": "babf8262f1d1d5941f02e56591df3bd351d39caf21f287ae6b0f751dfbe017d8",
+      "sha256": "f1e27983bd4de16b6d275a943e36158444b52ec015708716e6f28956a3aa33d7",
+      "size": [
+        2048,
+        1680
+      ],
+      "alpha_sha256": "f6f68412335aca07eb458bb7079126d8825df4cc97130b08b4f474eb3eac4dab",
+      "changed_pixels": 181391
+    },
+    {
+      "path": "PrismaUI/views/OuroborosHUD/assets/hud-orb-rim-v22.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosHUD/assets/hud-orb-rim-v22.png",
+      "source_sha256": "503d764e525f9b5e94d0049206967639c1611ef4c9953561435f385b84b2a299",
+      "sha256": "947ab90a2c4dec0496b52bb9cd7863b45219075f9a652726bc1a3c7be5810db1",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_sha256": "fda301737bf4ae7b68fc1764029ab26712f166f34ffac9cbe589878887473e30",
+      "changed_pixels": 646382
+    },
+    {
+      "path": "PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-leaf-v22.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-leaf-v22.png",
+      "source_sha256": "54cc8e7e260376dac3903bc2b3275094f9c193826483e00f5a9fd80ccebaa8d5",
+      "sha256": "718adc6bd6753a3990f2139b7c92722514c9a4ec1e385bb3d54ba0cab730bc4b",
+      "size": [
+        2048,
+        1100
+      ],
+      "alpha_sha256": "789c4d94474ebaffc642c9c0ee4c047b699d1c5c07fe52eaf96cac698cb58cbe",
+      "changed_pixels": 338295
+    },
+    {
+      "path": "PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-vine-rail-v22.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosHUD/assets/hud-ouroboros-vine-rail-v22.png",
+      "source_sha256": "155cbb024a69a52eb21669440cbec25192f5b691745c05acded00962a9271058",
+      "sha256": "d6b733961548e883d49fa629017424ae68130a430ff286a48ce8142f8f8c47e5",
+      "size": [
+        2048,
+        385
+      ],
+      "alpha_sha256": "66e0dfb17f34ac83ee30de33e63028b5aa3f5da52791a066c8f00e0344fdb694",
+      "changed_pixels": 425386
+    },
+    {
+      "path": "PrismaUI/views/OuroborosHUD/assets/hud-potion-rack-v20.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosHUD/assets/hud-potion-rack-v20.png",
+      "source_sha256": "13e512104d4fc512785469dbf2180cdc762d32cb111fd608640ac46b9809bb7c",
+      "sha256": "c44572a4126b61e76a9272076c0ba8828b8e5e34a8ef22a5a99646a34219a6d5",
+      "size": [
+        2048,
+        800
+      ],
+      "alpha_sha256": "5ec2be8b3c9cc967050febdf9f1aac6cd4a97cbfa2e29648b5f466b2cd3faa3b",
+      "changed_pixels": 520121
+    },
+    {
+      "path": "PrismaUI/views/OuroborosHUD/assets/hud-potion-shrine-v22.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosHUD/assets/hud-potion-shrine-v22.png",
+      "source_sha256": "9fafbd53ae10853e649d94708634326aecff779f5b6df48adc5d94c7a03bab4a",
+      "sha256": "fe7d1f9d776129112804e352b4711c2d59bb3f401629f302de44e0e65fc345c4",
+      "size": [
+        2048,
+        1365
+      ],
+      "alpha_sha256": "9985280c63398bcb4c630489060d7dacf3626cf0e7ab5e01771957e824737f38",
+      "changed_pixels": 831883
+    },
+    {
+      "path": "PrismaUI/views/OuroborosHUD/assets/hud-statue-corbel-v22.png",
+      "source_path": "installer/options/material-crimson-silver/PrismaUI/views/OuroborosHUD/assets/hud-statue-corbel-v22.png",
+      "source_sha256": "4bc4dd95f28108ca2168e1be94dd1e9492da1ab3d4f23afc3cb77bef5228d8b7",
+      "sha256": "87d0eba8d7d5ce77d2a789e05e1cd0fcbf6f1623a759cb6f16e653347a8621d1",
+      "size": [
+        2048,
+        1365
+      ],
+      "alpha_sha256": "9305c2faf11642f96f7ce701b343e90423b4ec772efa026aeb779c687151f027",
+      "changed_pixels": 548836
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_carved_brown.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_carved_brown.png",
+      "source_sha256": "5e5aa46fcc7f7a451d892f780d0144b31ee7125bf3346b0a20b0856617ebed1a",
+      "sha256": "4657397d4106cbe5c48f13c6e03c8a30eda1044df2228881d87a4453c8d233aa",
+      "size": [
+        1111,
+        1416
+      ],
+      "alpha_sha256": "7fe0f2a660ee5e97eef00e2c789a38b258fc5ed60bc67af57d7daa4fad179699",
+      "changed_pixels": 410232
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_compass_dial_frame.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_compass_dial_frame.png",
+      "source_sha256": "b06ab8b4ae171629969253addf297ad29267b1cba4d0562f979233282af5889d",
+      "sha256": "168969ce67d0f9a5b45cd66463bebc596408fd68b7778e294b746da57dcca986",
+      "size": [
+        2048,
+        2007
+      ],
+      "alpha_sha256": "85938814ad7cded373062c4f9b8650032fa68a33476bc7f0d793378c12d1fc47",
+      "changed_pixels": 974722
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_continue_idle_approved.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_continue_idle_approved.png",
+      "source_sha256": "9ac35da2a13e5c3df3caf77db55bb00177b68acc6e6b6aca742c22edfd23d8f7",
+      "sha256": "5fc801a6f9128fd4377a9a56c5778df2d9c762a509112d0d8c588d8bd7f1ce3f",
+      "size": [
+        2048,
+        744
+      ],
+      "alpha_sha256": "3ae8c2edf0621fe4047dba6e732878b7f25aef303753463d772d480b309d608f",
+      "changed_pixels": 370938
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_continue_pressed_approved.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_continue_pressed_approved.png",
+      "source_sha256": "4eeb2fd21b032554382c557f8fd3729588d6ee46e39dedbe8536d5cb7d5ab215",
+      "sha256": "384dded8fd2568dab1255b3bb06ec68112230e864ef6e6ebc557c5f9d4be6e43",
+      "size": [
+        2048,
+        744
+      ],
+      "alpha_sha256": "3ae8c2edf0621fe4047dba6e732878b7f25aef303753463d772d480b309d608f",
+      "changed_pixels": 353142
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_endcap_v042.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_endcap_v042.png",
+      "source_sha256": "9977c052b02eaddd15247464b8e73587059cbb234ff8b0f3c49216ebed092326",
+      "sha256": "a6f233920e332a18c79c37df887fb24eb37189e2f3232617145a5c81bae4a699",
+      "size": [
+        128,
+        192
+      ],
+      "alpha_sha256": "cb912b47642155c696fd9f7c9e30e350dfb279fc90da200c481d1c2da0d57110",
+      "changed_pixels": 10603
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_equipment_knot_dial.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_equipment_knot_dial.png",
+      "source_sha256": "478ba6cc5ee3e462a872d821e4fe360a496c756b54ee3686bc16fca4d4248b8f",
+      "sha256": "e325b4dbd5638995c9a985c40c7a6f6a13af8c95209bc47983f330d84416f232",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_sha256": "ebbadc5ab2558de8a76d71f6af2417e4ef25110e20e74ddade7476ec4491f841",
+      "changed_pixels": 2225754
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_equipment_rune_brown.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_equipment_rune_brown.png",
+      "source_sha256": "5e5aa46fcc7f7a451d892f780d0144b31ee7125bf3346b0a20b0856617ebed1a",
+      "sha256": "4657397d4106cbe5c48f13c6e03c8a30eda1044df2228881d87a4453c8d233aa",
+      "size": [
+        1111,
+        1416
+      ],
+      "alpha_sha256": "7fe0f2a660ee5e97eef00e2c789a38b258fc5ed60bc67af57d7daa4fad179699",
+      "changed_pixels": 410232
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_folio_leather_v033.png",
+      "source_path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_folio_leather_v033.png",
+      "source_sha256": "5e5aa46fcc7f7a451d892f780d0144b31ee7125bf3346b0a20b0856617ebed1a",
+      "sha256": "4657397d4106cbe5c48f13c6e03c8a30eda1044df2228881d87a4453c8d233aa",
+      "size": [
+        1111,
+        1416
+      ],
+      "alpha_sha256": "7fe0f2a660ee5e97eef00e2c789a38b258fc5ed60bc67af57d7daa4fad179699",
+      "changed_pixels": 410232
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_frame_main_ice.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_frame_main_ice.png",
+      "source_sha256": "26c02580b933d56a1b75c99d10400ac2148603a796c45a40b9cfe7a87b5e93e0",
+      "sha256": "d7d3cdc2e72e16c0210359f741405685ff84fe4a7e98cdc31d81eed1efc92ae6",
+      "size": [
+        2048,
+        785
+      ],
+      "alpha_sha256": "dc43b5b53c000ae54a0fd9ae9279b7abf780cf1bfdc90123af9a078184528cec",
+      "changed_pixels": 272810
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_frame_small_ice.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_frame_small_ice.png",
+      "source_sha256": "881dfd0bc4e7b92ea9015949016757ef0715e7be22a05a379be66e7329c1b90e",
+      "sha256": "81dafe12900cc8c91faea7252d3d71f5d40297c66efb8c829f6f359f58334f42",
+      "size": [
+        931,
+        2048
+      ],
+      "alpha_sha256": "381af0ede51b4508714d762b7225a4dcb9a8fda118775cf10a1ff3ed74785419",
+      "changed_pixels": 275531
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_centre.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_centre.png",
+      "source_sha256": "9790ba3599c3a9769f75f3fe3ebeab076ee4b0e5921e1c6d57956f54ed342798",
+      "sha256": "128c13ae185e7715e5f5046b43835bab9416c761af8980cd2fc5787b90406501",
+      "size": [
+        2048,
+        1100
+      ],
+      "alpha_sha256": "1c93b1831560eeb519a3bba53fcb0b5bca80c60a7cdd44eae343484fd7c1ad94",
+      "changed_pixels": 1320915
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_clasp.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_grape_leaf_clasp.png",
+      "source_sha256": "78ece28c136c0cb8be81499f158b74ba50801c029e7beb1d8ce195ba60264761",
+      "sha256": "1634e82530e3593be087ceefaa470bd42979489b8ac41d856a6343f2ac974059",
+      "size": [
+        2048,
+        412
+      ],
+      "alpha_sha256": "ecc6f72965cd30b80e48ceedaabd48c5b6f2b055c80ed9b4aca75e65a644f3fe",
+      "changed_pixels": 317962
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_grid_metal_strip.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_grid_metal_strip.png",
+      "source_sha256": "b3f18dbf1f208eb790903f85ec2607c63ea566fbb797404c5529dc5838503a9f",
+      "sha256": "8ee9b0623719ec11e5f838e2e5b136bfcca50af5fd902abf438eace14d375fe6",
+      "size": [
+        2048,
+        32
+      ],
+      "alpha_sha256": "cb5c59983da5d89211a66d70e8734994025fc3a4d3ceda9b8945d76648bad3a0",
+      "changed_pixels": 62982
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_housing_arch.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_arch.png",
+      "source_sha256": "fb1f2c2f82790f11d557d6bde0403d36d0be45ee8ccbbe05217825046d6f632f",
+      "sha256": "d74e9007d0650a2a4495a7fbf59be97cd53ba5f4f9be32fc8c0892490ccb2e1f",
+      "size": [
+        1361,
+        2048
+      ],
+      "alpha_sha256": "324e0df56e3c0cf07e756d267a9741eb99dc24dba85e19f791015e0ac97872fc",
+      "changed_pixels": 877220
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_housing_cap_bottom_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_cap_bottom_v035.png",
+      "source_sha256": "04d50ec344b7ddbcdcb3cd0d9ff504fe1e8599c1a800cf1e8e5ced823b782e62",
+      "sha256": "96a4f5300c5ff9e9b8338168d8521bc02ad6fae29b6e7732a0d34a30260ccd0a",
+      "size": [
+        252,
+        240
+      ],
+      "alpha_sha256": "83b83ae9d663a22c3246fd1f23a9a75c8b81c6691877bbd8290e717f1d97755b",
+      "changed_pixels": 32953
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_housing_cap_top_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_cap_top_v035.png",
+      "source_sha256": "956e71b7b02296e346f91bd5ccdd0101405317067c0918a6aef22e95c9eb3484",
+      "sha256": "2840540cc64aecd3c761d80e70eae09167dafcca8443a7325705c0ea5a8a7b1a",
+      "size": [
+        252,
+        304
+      ],
+      "alpha_sha256": "9707fe502af907ec6585a4c87940b7597d84285b3eaf86b6dcaba15773c29d7e",
+      "changed_pixels": 43860
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_housing_finial_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_finial_v035.png",
+      "source_sha256": "9051300b2e5461a77d51a1740fb970c090a2dd679823cc909bf462760e1e80f3",
+      "sha256": "a53c87d7606431ae66085b023ca5d06799d8473bcc8a2b527a59bcd5944afb55",
+      "size": [
+        86,
+        106
+      ],
+      "alpha_sha256": "86dacf50ed6728ddf259d76850a5ad74f30d3f906bcf1cf531e8148fe08dc30d",
+      "changed_pixels": 5855
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_housing_frame.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_frame.png",
+      "source_sha256": "2c691a9d7f67d065cb227a97d58c612375f2076ca85f0875cb9797067fd067bd",
+      "sha256": "54b90586a7429ef1d184f984a3cbdfa72fdeee8b25f73e98831572faab6b9251",
+      "size": [
+        2048,
+        1975
+      ],
+      "alpha_sha256": "cfa44d384ca3c5786eb039bf635a6d688fb5899bb2c2651954a89e22032d4308",
+      "changed_pixels": 1067595
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_housing_rail_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_rail_v035.png",
+      "source_sha256": "9b987215510288ceb9a8bc08b8f443728c08bd1e0b9f398ad4186dd4b7c27106",
+      "sha256": "9bdba1115b71d58b56e5e2339ebed502df7f695c4c33eccb65cf73a4b869fa43",
+      "size": [
+        1628,
+        104
+      ],
+      "alpha_sha256": "dc59d5cfec1de63880066165551ce221e1a0f324c46b2b480b943280a9ca53e4",
+      "changed_pixels": 131664
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_housing_side_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_side_v035.png",
+      "source_sha256": "f871aed1fbc76c232d8b6e612c0b46b78062fb965637ae67696fc480617e8abb",
+      "sha256": "c00e68bdd0d646d5c7136e793080634827c85b4809aaf9591e3ee6752c137419",
+      "size": [
+        252,
+        702
+      ],
+      "alpha_sha256": "0b29f8a1c8400e0e02f62dac6582766739830b88dcd7e4a864d2e0947397f7d9",
+      "changed_pixels": 106824
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_housing_surface_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_housing_surface_v035.png",
+      "source_sha256": "5e5aa46fcc7f7a451d892f780d0144b31ee7125bf3346b0a20b0856617ebed1a",
+      "sha256": "4657397d4106cbe5c48f13c6e03c8a30eda1044df2228881d87a4453c8d233aa",
+      "size": [
+        1111,
+        1416
+      ],
+      "alpha_sha256": "7fe0f2a660ee5e97eef00e2c789a38b258fc5ed60bc67af57d7daa4fad179699",
+      "changed_pixels": 410232
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_backpack_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_backpack_hover_v035.png",
+      "source_sha256": "d00fe29a377c7f5d2690d7f6584e10578060cf863c859ade69a336f4b7fa481e",
+      "sha256": "6f03e199e25e2501beab9ba9b867acbdab62ea66713421f5a75a19888a569b7b",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "2ec95cb0a09bada88e777654fd2ca94aa4bc4329cd27b30478ad71fda33f3adb",
+      "changed_pixels": 41753
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_backpack_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_backpack_v035.png",
+      "source_sha256": "956bb1bbda73d4ba86aad1c4377520f3d69bb2793a7e55d307a8acf5877d54b4",
+      "sha256": "8793f7ae0fac4b3e62fc973d8b1ebea228225885465222ec2fce3385115a6032",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "97cd6d44398fb2edf127680faeeda72cbcbe41a601aa9acf3f2128b23887d1cb",
+      "changed_pixels": 41753
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_continue_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_continue_hover_v035.png",
+      "source_sha256": "a8cfe6eb7ac56729e8d285c848510285d52012e82036e7c98f22708de620d959",
+      "sha256": "d8f91fb4f407ec5ba8ac80a2d1db579cf059795c35babe51e52d26d9bbe734b4",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "f24601bfc158fc144ce54d6ad6c9aaf40cb99ccdf4b2a3f98c6fca01c67ed839",
+      "changed_pixels": 42511
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_continue_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_continue_v035.png",
+      "source_sha256": "fe0e70f17a337f26d0776477f8baafa2637c22e528472382df7e8e7f3cd44d25",
+      "sha256": "7bf0dc524c5e14afe16e8189f69504fb3b493cd74db157da673761e4de8dd7bc",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "e4e2e078c48e96a7f7b6836b003990519a5f0eac70e2c5645bace6adc1a8df7b",
+      "changed_pixels": 42511
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_effects_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_effects_hover_v035.png",
+      "source_sha256": "40d284bca8f605d62185b0964a4e36b2dce9bc5b3687aac1c6b3da9bd93f4cde",
+      "sha256": "2a85e2a5e5c451ea428ba36b8f8168551122489b14e60000b7f56da417fff405",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "14ab45b813cfd84497ef06fc79185b524e03156614d036b7980942a2acaa54bd",
+      "changed_pixels": 36927
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_effects_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_effects_v035.png",
+      "source_sha256": "d7774420cfe0342f7d97075cdc53b613aad57d89d2c39e978aa6bb7be06ca8b0",
+      "sha256": "e8969918f51c3d4f5fccf93fc228da046bd771c895d90206f0b79de9b22d4d2b",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "c5f6ba7a7a1656632ff7443ff1fb6fe7c4b573bf0610d707fab044dbf6a700ce",
+      "changed_pixels": 36927
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_general_stats_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_general_stats_hover_v035.png",
+      "source_sha256": "09bc1266c885c59181f2cc515974f6fc42b029e9c41ca9c7a67052062716b92f",
+      "sha256": "03ea2fcbc0b73180ebb8046a12602b5e500ad5673e12b8c0dbb66df4630f5447",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "b640af6a3f44fb800215627c987876ec648e0cec2bbbd0ba6207fd7081db1c51",
+      "changed_pixels": 47388
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_general_stats_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_general_stats_v035.png",
+      "source_sha256": "ee9ee48362398c8d531c62325a634b7da8bc0912516b53975fc2a54a78595397",
+      "sha256": "bbace2a1c86c1bc096185f4318e46ee46817f213527d5727c6128cb2fdf76cba",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "7b1d8f421a36c24d75cc3d51f82b8a8971d8a8bd587781ca3ab47f92a1484042",
+      "changed_pixels": 47388
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_inventory_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_inventory_hover_v035.png",
+      "source_sha256": "a76ebce6694126f6869974a2f78fff0de9c84c794df79ed45520a3f36e247d1d",
+      "sha256": "27f8be8869398684d530dc1985dd2ed25f94f3b94e4e9eaaa6de939b5bfe0595",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "f8d4d2d4136e67b2d3c1c5e1a217e7e0cf0e40e9b30f784092961209e7995cea",
+      "changed_pixels": 45154
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_inventory_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_inventory_v035.png",
+      "source_sha256": "96ae8c02c5d61e92e30cbad3f14f070bec0beb5973bd7eca90f382ff0088fb30",
+      "sha256": "15c9ef0c7ebe42fd3e6c0f5c8c827b0b23791751a7ba6b886315722c7d6cfec7",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "463222d1460860b6fc542bf7c1322b91ad3f5b1d9f1becba7f5c3e17c68c3497",
+      "changed_pixels": 45154
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_journal_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_journal_hover_v035.png",
+      "source_sha256": "51655f1ae983e4a0c4fa2c8fce6a1f5c21e9d1de0bb1ee78507bac61d952198f",
+      "sha256": "85bbddbad2bd17cdc5aca14a29d8a677d1d060f79372d6a0d2f70ed9055fce67",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "a067dfa6a32ac24d5a7ef4e03e355f13f65469d3d3aaa3eab4929d86e451fdb9",
+      "changed_pixels": 38707
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_journal_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_journal_v035.png",
+      "source_sha256": "7e2f73b3ad85e28f96005e08d6106d40f3a0d6661cc81da5689508c9315bba5c",
+      "sha256": "fcf01173cae74a6ee4389597be39d53893f93c7bc3228e9fe9ee51fcff7a782d",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "1d70d270397051917fc1cc01f2c4f8c51d19c3a5ccd3ed4b54ec07928af4ad3b",
+      "changed_pixels": 38707
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_load_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_load_hover_v035.png",
+      "source_sha256": "24b9758685ae0fce18ce17620704241bac9a1fc59147c73cead5f02e17247d58",
+      "sha256": "b6924ae5dc983294a0e3d812d281823573f694710423fd7153c6fb26b41393f5",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "1a9a6a3bede667cacd8cc22b9abb133aa3c8721a631487949a06571cc157d9f0",
+      "changed_pixels": 35209
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_load_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_load_v035.png",
+      "source_sha256": "14acda1b0a652d0910814568b879b4c359d1bb98260c9866596bea8353a3a097",
+      "sha256": "8ae8366eef6ff43227b643f8c3fee5dd7c1f8be3c570cd9c4a435edcc3ee984b",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "24f76ed10e506ab222509835b122c973feaa2db9602e1c2a0a7f55430261ec8c",
+      "changed_pixels": 35209
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_magic_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_magic_hover_v035.png",
+      "source_sha256": "3c2cdc717c01fdee3a17e4d7f6bfefa1e8590ccddcfc95dc18c83bf9ca46372c",
+      "sha256": "55d83da94af1585e4062c52098c83b48f761a19f2515103fc1f7268456c084c1",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "3888de6895270aa8bb8b0134befb66a829917dabee826c605a58a62f63a1c008",
+      "changed_pixels": 37042
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_magic_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_magic_v035.png",
+      "source_sha256": "2e4dce8cfb3f55795f3bce62d2713bc130641cc63529fb2000a44f8e65abbea8",
+      "sha256": "8c68286bdd83b09544eeece962187d5b3f73950fc9e953b33c2293f04d38190b",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "f96574d23772ccaa069f1ccf4160654a0c8123a58ca79343e2e812f390932bee",
+      "changed_pixels": 37042
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_map_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_map_hover_v035.png",
+      "source_sha256": "c4c88d9cdc67de51b5aa9becaf6ba87b4c38551d9106d1cbdcf02425262a97f4",
+      "sha256": "8fb45275fa3e82794fb8fff404b0eff74106d94d65bb12e7744dea10457ee255",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "f11e94e790f3497483a14023798cdc5bec40d29bc0d13e9c117d3003f2c872e1",
+      "changed_pixels": 34130
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_map_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_map_v035.png",
+      "source_sha256": "399b4634e2dc4ac60d3394671588cb88494b3f019412348c7fe77b387b51fd45",
+      "sha256": "e3dad75108d3bb7c00525937aafb76aabcd187ab06539fef649e7d39d567ca88",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "15aa86e2d0a036efb9b0ce536691b007a427e1dfe8e079bab704795abda44009",
+      "changed_pixels": 34130
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_new_game_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_new_game_hover_v035.png",
+      "source_sha256": "34bf29f3f29d1df67992a2b076035ecab4072ecc54ab450f35528070fb80af70",
+      "sha256": "03dd9687793fb76e70ca5d053ba588222b4c50d1b837a8d23348d7f17becd4b6",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "8bedc0fc5daebf450446fc058b4e05e21cf9ca6c4371d3f8ef162ec1b6dcdd7a",
+      "changed_pixels": 42249
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_new_game_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_new_game_v035.png",
+      "source_sha256": "fdcbbdc21daf381819d032967fb3420a7334426cbc31ec7423cc08a9ee6350af",
+      "sha256": "3257d29e1cd05811b85a22f504e3a9418565f78a3e9f10c093c70ad0d615bdf0",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "7b0b816da22dbc94508ec212e8fd2905be0d10cdb3676d654fce15db2e62897f",
+      "changed_pixels": 42249
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_powers_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_powers_hover_v035.png",
+      "source_sha256": "975033c8ae62e2f3d19211ec518ed5b4be986c3ddbf73cae8dcddaf1de19e59d",
+      "sha256": "3d9845383a8811bbe286bb53157a7a7f57ecb7ea26977d2a16595f380bc81762",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "d9e2dec721a4fbe051761df4454c5a17c85dbc3274f0343819ae2f0275a7c913",
+      "changed_pixels": 39791
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_powers_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_powers_v035.png",
+      "source_sha256": "f2e08e5f1ca8d439e760eee743583f87023ab4d49ad39912a0ff81865bdc4c18",
+      "sha256": "61f9f0f950af89675d7eac008379ba42528ba053faed25329103ad4c9c6da82b",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "6a96f8912781039bed939241c7499a929262a3d9e17dd3f63586e0f3023c81dd",
+      "changed_pixels": 39791
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_quit_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_quit_hover_v035.png",
+      "source_sha256": "76f58ce4cd22617fd0b835e92728cf7e975146886d3c32492e686fd12d58100c",
+      "sha256": "11540be896d77bd89c2737d8da9bda90f6e253be043351070a58dd9b3ab7fda8",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "7287da6862f3b0a0e4a0c03d2a8cb8cfdc748c380e2041902d3e4f0a3c6fbee8",
+      "changed_pixels": 34519
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_quit_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_quit_v035.png",
+      "source_sha256": "64c27480a9f182d0407bea1b041410e3a88be50314e394123516084780de8a30",
+      "sha256": "98fb0cb075f975ea13b64888970331267366e4b12c7f88be8c76c998c52ac37b",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "904e19978777adc14da6512f831bdc03599f30ab81dc2ad1dd2581d47caab88f",
+      "changed_pixels": 34519
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_shouts_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_shouts_hover_v035.png",
+      "source_sha256": "1b85d005b9f328f75f89d55a7867bd768522b392280eba5a970011d0dfafeb7c",
+      "sha256": "4b1c8bf7f2e8edf3e3936f1f655c5a148b5b8ba82bbddfc40951cc55c4f1aa1b",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "2ce7b688fb8fa5befb38805efb8e3c7da41d83a3692630a72890217c4f9323f9",
+      "changed_pixels": 38327
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_shouts_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_shouts_v035.png",
+      "source_sha256": "903bb14269cf434b3cc39bdb2f2fc7e998c839ecd731737ad1b251fe305cbab3",
+      "sha256": "ec5414215c5f593e99b6660e5568402cdf6c31ca2c8c221bee0eadc1d0ebd21e",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "a33a633ccb70e609d7ff9ea5e9bb06eee82db70d8ba4df4b1c937c8c91e74b5c",
+      "changed_pixels": 38327
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_skill_tree_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_skill_tree_hover_v035.png",
+      "source_sha256": "756e5ec96ce8a79e66d3eb45a078e948edd0ed03356b43de729698f92d7e27ee",
+      "sha256": "3d773f0224fddc788ca0aaa3e3011d0ae19764380e774b511785ea6bbaa242f2",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "a6575e7cd085ed5362304a52d879eb3f6c0f510de9e207690d582e1d22de3e7a",
+      "changed_pixels": 41424
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_skill_tree_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_skill_tree_v035.png",
+      "source_sha256": "bddf36132c7a11fdea19247054f8b110bc9999b1c49846fed463c4e506c3a2b9",
+      "sha256": "5e6860fb5f5d52dd40127e963877b2f588bcfff7dfe3355df408b6e1b8ae4d37",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "87913e4870ba8b1c35d24300848b3cffc7313ec792d03327c4d8e5145304dd0b",
+      "changed_pixels": 41424
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_skills_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_skills_hover_v035.png",
+      "source_sha256": "04b3fd8f9b248afd8b169571b6f029a5adf6c85a3c1b6837cf84587f0ac8ac42",
+      "sha256": "9861f0638a0fbf026cbe40cf5b6bbc4f483b3e952279d0c0d2e806dda3678ee7",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "528aca53a183e65b25968fe32b4e44b443537494ec1f20915b9c4670c90655da",
+      "changed_pixels": 36446
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_skills_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_skills_v035.png",
+      "source_sha256": "f08e21e05c06d7ef949d1b00c384ababfa870681e38e7c634665deca82ee9de0",
+      "sha256": "25ada374835d4bb0eaf6cfc0750afba708ffc6b458565d3878b18df9ab62efbe",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "b7bba3572c103b09b6ee3c231fce2b6146a825453fd0e0898e3864f21dd6c394",
+      "changed_pixels": 36446
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_spells_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_spells_hover_v035.png",
+      "source_sha256": "94f44ed54c8b2511185876bf24af8ffbfff15a2bf1c6c9fc47082df87168e81f",
+      "sha256": "2e4fc8b50d63f4a1e67fd3dd8ecc8151f6eb164bd0f5b1b5988fcf7b410e164d",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "55dd850eb11ed179e29e7cb11067ecea30733b3e120da470125444f9b79438b3",
+      "changed_pixels": 36688
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_spells_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_spells_v035.png",
+      "source_sha256": "ea1c11243ff7a18c9f8b7b32c6ab0171f8232d6ec2bf7182a1d060b7954c804e",
+      "sha256": "6f7a13b5ae7127fb0437864e249a03fe372e0f6c9f055f92a5a916fed523fd93",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "167af008ed89a618a3700332e3fceeca35d90450232dc090faf040ba45867fd9",
+      "changed_pixels": 36688
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_system_hover_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_system_hover_v035.png",
+      "source_sha256": "66ad4d7446f2a3eababf2ca55acf550c2e32eb8c3a3041f880623384ab9e423a",
+      "sha256": "c230b1f0c2bc24534f049b491856fc50020f96d28cef4a24cdcb45c19f29a62d",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "ec344d695dc78b623f221e4c8e3c41bfbba57fae83a3529841a2906fe2e1ed5f",
+      "changed_pixels": 39563
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_label_system_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_label_system_v035.png",
+      "source_sha256": "cb64a1e41819a61854efe90b8c4a988d48c609cfd38c5bb7c271f8a7a06bdd20",
+      "sha256": "36397c7a2951d26883330e8c7fbd27b3e45f48f5b0167dc4aa92622a3233ab70",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "b94d87cfccd0421ef2c3d586513fd28ec797ee4d15ee3d52e1dbb06971e0b804",
+      "changed_pixels": 39563
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_lock_x_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_lock_x_v035.png",
+      "source_sha256": "e1b9f4bcb7bb1f0995c89b79565225a74223ad7869a2c271ed7bd859f6909535",
+      "sha256": "f45dcc6ce926275455afe4b9f91a3d38322aa88f1a1ae97f2870f849d348fdde",
+      "size": [
+        192,
+        192
+      ],
+      "alpha_sha256": "6a427f7e1415c1e2623500729815cf3b5140a13df6d7bb8fbf5b86fa5499a0da",
+      "changed_pixels": 5386
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_lore_frame_v024.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_lore_frame_v024.png",
+      "source_sha256": "2b57ab734df1b281cbc7e149b6e9808b54e933cf77448d089b89c37ac5e1a51b",
+      "sha256": "6b48c7ec805a6b0af1587f3ae9162a9e40a6a15446c061aa904885c74c0d50f2",
+      "size": [
+        2048,
+        1536
+      ],
+      "alpha_sha256": "d2171e39c66d006756bc19b9b70074b8030d2169f71faf8bde4e3721d56b327f",
+      "changed_pixels": 558528
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_main_button_continue_pc.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_main_button_continue_pc.png",
+      "source_sha256": "fe0e70f17a337f26d0776477f8baafa2637c22e528472382df7e8e7f3cd44d25",
+      "sha256": "7bf0dc524c5e14afe16e8189f69504fb3b493cd74db157da673761e4de8dd7bc",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "e4e2e078c48e96a7f7b6836b003990519a5f0eac70e2c5645bace6adc1a8df7b",
+      "changed_pixels": 42511
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_main_button_load_pc.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_main_button_load_pc.png",
+      "source_sha256": "14acda1b0a652d0910814568b879b4c359d1bb98260c9866596bea8353a3a097",
+      "sha256": "8ae8366eef6ff43227b643f8c3fee5dd7c1f8be3c570cd9c4a435edcc3ee984b",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "24f76ed10e506ab222509835b122c973feaa2db9602e1c2a0a7f55430261ec8c",
+      "changed_pixels": 35209
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_main_button_new_game_pc.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_main_button_new_game_pc.png",
+      "source_sha256": "fdcbbdc21daf381819d032967fb3420a7334426cbc31ec7423cc08a9ee6350af",
+      "sha256": "3257d29e1cd05811b85a22f504e3a9418565f78a3e9f10c093c70ad0d615bdf0",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "7b0b816da22dbc94508ec212e8fd2905be0d10cdb3676d654fce15db2e62897f",
+      "changed_pixels": 42249
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_main_button_quit_pc.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_main_button_quit_pc.png",
+      "source_sha256": "64c27480a9f182d0407bea1b041410e3a88be50314e394123516084780de8a30",
+      "sha256": "98fb0cb075f975ea13b64888970331267366e4b12c7f88be8c76c998c52ac37b",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "904e19978777adc14da6512f831bdc03599f30ab81dc2ad1dd2581d47caab88f",
+      "changed_pixels": 34519
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_main_title_v040.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_main_title_v040.png",
+      "source_sha256": "7d5534723d886305ba22fd3cb939cddc0c053d1330626ad79562bbe703029120",
+      "sha256": "389f55487a23377b4eee3f61f851ec9c65035714e9ac40754b14075c95a4c2a7",
+      "size": [
+        1280,
+        712
+      ],
+      "alpha_sha256": "52ba362e480fba7b20c2673e28b482d339388068afdd19a45fc8da4ae97835dd",
+      "changed_pixels": 98357
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_main_title_v050.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_main_title_v050.png",
+      "source_sha256": "f66c87372ba965a9093818a672d86ad23f1a94558f57e4887a5d0f381a1bc200",
+      "sha256": "480c53f6f85fca1539502310cc3117e74ddf56a4e718e4910ffa7c83dbf58380",
+      "size": [
+        1760,
+        712
+      ],
+      "alpha_sha256": "b40dfa89dc3e6ad6f418cfa3d6484242060c7130fba1876eaf8cf4534ae5596c",
+      "changed_pixels": 114266
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_menu_carved_v030.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_menu_carved_v030.png",
+      "source_sha256": "5e5aa46fcc7f7a451d892f780d0144b31ee7125bf3346b0a20b0856617ebed1a",
+      "sha256": "4657397d4106cbe5c48f13c6e03c8a30eda1044df2228881d87a4453c8d233aa",
+      "size": [
+        1111,
+        1416
+      ],
+      "alpha_sha256": "7fe0f2a660ee5e97eef00e2c789a38b258fc5ed60bc67af57d7daa4fad179699",
+      "changed_pixels": 410232
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_menu_logo_approved.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_menu_logo_approved.png",
+      "source_sha256": "e2dff0ee25a3fe5030af5146fdab4e9deeb2f893c6c0dfe0b9d5265023c03afa",
+      "sha256": "413ea98ade083cd30b5c1c5de4a80eb85c14a36befa78d11da10cf7ee654016e",
+      "size": [
+        2560,
+        1440
+      ],
+      "alpha_sha256": "af24ff82f80a2564fd01504ce7cac610f29754a0e0dd083dfd1946f2a35e2b80",
+      "changed_pixels": 431043
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_menu_logo_pc_reflow.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_menu_logo_pc_reflow.png",
+      "source_sha256": "e2dff0ee25a3fe5030af5146fdab4e9deeb2f893c6c0dfe0b9d5265023c03afa",
+      "sha256": "413ea98ade083cd30b5c1c5de4a80eb85c14a36befa78d11da10cf7ee654016e",
+      "size": [
+        2560,
+        1440
+      ],
+      "alpha_sha256": "af24ff82f80a2564fd01504ce7cac610f29754a0e0dd083dfd1946f2a35e2b80",
+      "changed_pixels": 431043
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_nordic_brown_translucent.png",
+      "source_path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_nordic_brown_translucent.png",
+      "source_sha256": "5e5aa46fcc7f7a451d892f780d0144b31ee7125bf3346b0a20b0856617ebed1a",
+      "sha256": "4657397d4106cbe5c48f13c6e03c8a30eda1044df2228881d87a4453c8d233aa",
+      "size": [
+        1111,
+        1416
+      ],
+      "alpha_sha256": "7fe0f2a660ee5e97eef00e2c789a38b258fc5ed60bc67af57d7daa4fad179699",
+      "changed_pixels": 410232
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_panel_grit.png",
+      "source_path": "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_panel_grit.png",
+      "source_sha256": "5e5aa46fcc7f7a451d892f780d0144b31ee7125bf3346b0a20b0856617ebed1a",
+      "sha256": "4657397d4106cbe5c48f13c6e03c8a30eda1044df2228881d87a4453c8d233aa",
+      "size": [
+        1111,
+        1416
+      ],
+      "alpha_sha256": "7fe0f2a660ee5e97eef00e2c789a38b258fc5ed60bc67af57d7daa4fad179699",
+      "changed_pixels": 410232
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_panel_joint_bracket.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_panel_joint_bracket.png",
+      "source_sha256": "ad039e9f0e8d2b1b21eb7620fa8c8bcf56ad804139e7d602bdc534ed6e21eeb3",
+      "sha256": "b5d27b8bf400805e7da0f8d9e9db8b4d56392e17c328c896b102ea071c32e687",
+      "size": [
+        819,
+        2048
+      ],
+      "alpha_sha256": "d149d8d962261c1de5e18fd7cdec992bb522596556ac077c5d18388a55501783",
+      "changed_pixels": 1270976
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_pose_star_v038.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_pose_star_v038.png",
+      "source_sha256": "65dad129267efd7f0de3d07bc33ba8c77111fab7ec03dfdbc7b0ddfd80e74513",
+      "sha256": "c32e10793ac1479256ede6b64f162ed283c0af3f316f337ee0fd9ee56526dd7f",
+      "size": [
+        256,
+        256
+      ],
+      "alpha_sha256": "211cb1da676d50bf3b881c9da4d1df3e606af8d251dc9609deb33dc0780929fa",
+      "changed_pixels": 15715
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_progress_frame_v033.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_progress_frame_v033.png",
+      "source_sha256": "7bf013ac55b514d1629f9a7d67876832b58a49521586dfbec3ee227f6b0ee5d6",
+      "sha256": "097e63686688a90344cea77f9e94162f844b92e75cc37a4ca2581e494215fc0a",
+      "size": [
+        2048,
+        683
+      ],
+      "alpha_sha256": "174a903ab0a53cf3004bebf7edfe50c71856937f2f69e759df61f91b4db8e35f",
+      "changed_pixels": 147359
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_quest_metal_v035.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_quest_metal_v035.png",
+      "source_sha256": "d73d4a2a80fa6ebceb1d5630ec0e396e1b46f8ffabb8d9dcb4f29b7e4910ce6e",
+      "sha256": "2439b8635bb950d2486501ba4c5bfd20b3d170f6c60efaf0ddf22851692e6708",
+      "size": [
+        1598,
+        80
+      ],
+      "alpha_sha256": "ea05eb13a2082f27a9f07c31b19671ad3434032a9054344ad90bf130680574de",
+      "changed_pixels": 109695
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_raster_bar_source.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_raster_bar_source.png",
+      "source_sha256": "ae26b22d237b92c6bbbde91be131baebdf5c3f77bffe1bf52f2784457f78de97",
+      "sha256": "ad6c954cd97788311b4e7c37240f30e8b9a3158cdb1a51bb310e1c9615edd3d2",
+      "size": [
+        2048,
+        126
+      ],
+      "alpha_sha256": "cefe136430237a82ec57c569780fc8d505ce5257650bef69f5b5190159a2b06f",
+      "changed_pixels": 42917
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_raster_equipment_source.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_raster_equipment_source.png",
+      "source_sha256": "8ddb340d140ccc2e27cce8eddb55fc99fe5eca0c3fb8e44b8e75b60a8be48d57",
+      "sha256": "c3e3a3961f9096846f860f9bf8e033b06035c7c1238ffbb154de6c9afd798a48",
+      "size": [
+        2048,
+        482
+      ],
+      "alpha_sha256": "c4e4e171b4938eed4703912febddbccad447c727773baeddb0d56b131b7c9570",
+      "changed_pixels": 134557
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_raster_main_source.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_raster_main_source.png",
+      "source_sha256": "0661c03467e5f1b78c330caa46bc779aa1d3965b88066a21b8a7e0ee8b8dc978",
+      "sha256": "93d3aa5a7c5ff584a3408277f2d575efac6b8194dea4c51ab97f24bf78a87137",
+      "size": [
+        2048,
+        1328
+      ],
+      "alpha_sha256": "98a3d34abb2b4d05de3a16da38afcf12f10636cdce711d044ad7c162afa2ff9e",
+      "changed_pixels": 270487
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_raster_portrait_source.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_raster_portrait_source.png",
+      "source_sha256": "dcf7683c215f5727898fd49679b04bd57a7af52eda4cc0c4e95f2014a8802ece",
+      "sha256": "ba90a147fc4f2368bbd7cfb260a0d4ff7767dad68ec84854b0ec4a6b566a4c05",
+      "size": [
+        1496,
+        2048
+      ],
+      "alpha_sha256": "7a4e968eec5950c90ef11699cd423cced61b102d00e1d0fdcdce4ba89314c1bc",
+      "changed_pixels": 960766
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_raster_slot_source.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_raster_slot_source.png",
+      "source_sha256": "3ab1c18bbb2a4aec1de8760c49ab1053bfdaf0f7a88fa3d3187fda1a5e60a8c6",
+      "sha256": "2f9ce0f24b1fd108f68d18ad4bab477716ed247974cf031cd867f9096f52d162",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_sha256": "d74801c6fd10f32bac4ac5f0a90f17476f6aaedeb727ee3a210eb086230fbaa6",
+      "changed_pixels": 1034792
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_scroll_down_v036.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_scroll_down_v036.png",
+      "source_sha256": "6476060e18aad25e5816abd6b4ce53b11bdac842a3ad4c0f57e2ce6da20f92c1",
+      "sha256": "27bf9298858ab054bf7657d1a99139d5595996be176fcd9e474605ee00218f8c",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_sha256": "0c91d3ce4786b7923f5972c0085e77bd8201b99a11990fa956755f7b5a22418c",
+      "changed_pixels": 1374
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_scroll_thumb_v036.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_scroll_thumb_v036.png",
+      "source_sha256": "4fabfabd23979e6726e0f2ae3615e9d530a2fe07b0e677fda3c8cb8cedd95756",
+      "sha256": "7b8330471edf48bad5da12568b11f65b7ac4ab4066e003f69e539ff247a7a165",
+      "size": [
+        96,
+        232
+      ],
+      "alpha_sha256": "9d8f9b37010103440dfde3e32ef4ce0c432f5bd282497e327f98421990f3bb35",
+      "changed_pixels": 11059
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_scroll_track_v036.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_scroll_track_v036.png",
+      "source_sha256": "4af00b7a76d9674b4092df36434a7f3532fbdb68e1513aadb39754c98891dc21",
+      "sha256": "29282053494ab91e7466d6456e7b25c21c94f1f31b2c71d2e9ef708ff471238c",
+      "size": [
+        48,
+        512
+      ],
+      "alpha_sha256": "fc543b7b7e0d59a9fcf4375974648cfc9eaed1e2a04a8c347ec46e164b896016",
+      "changed_pixels": 3992
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_scroll_up_v036.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_scroll_up_v036.png",
+      "source_sha256": "60b7367d5298be57f5310cbe32e6e751d7bfc7a166cdf50ee15f35ad818a4668",
+      "sha256": "f62c18f368c0ab15dd375ed6a82b8d9300006317160ef8ce14c362b7a447d6ff",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_sha256": "161b1b0f1553ddbaf7058c7efec37415660e0348e606dade11eb1836ece00bbe",
+      "changed_pixels": 1374
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_selection_book_v048.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_selection_book_v048.png",
+      "source_sha256": "2aaf956e1ba2addc82468bc6c40b89b2cc1061d149d3641c0c62a211e84ee1d5",
+      "sha256": "56540f6f0719c0fa773a7b5860d9c644c1d973cc8f044888f98ba9b3442f51f7",
+      "size": [
+        1111,
+        1416
+      ],
+      "alpha_sha256": "7fe0f2a660ee5e97eef00e2c789a38b258fc5ed60bc67af57d7daa4fad179699",
+      "changed_pixels": 410203
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_stats_equipment_joint.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_stats_equipment_joint.png",
+      "source_sha256": "aef68e7e3fd2aa3b4694a2f31bf3c435aca486b5570fc165cd214f3451954902",
+      "sha256": "36fe5ff60f28b71b507afd8cbc74edd572b1e60629d1b5c5771e8adfca5e2872",
+      "size": [
+        2048,
+        226
+      ],
+      "alpha_sha256": "31b2b8d424619a91f2f720556f9c96e7a9c9fabe028d04c80ca0cd6b49214c41",
+      "changed_pixels": 434440
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_tab_bolt_v024.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_tab_bolt_v024.png",
+      "source_sha256": "4964775347ec2f5aaceea2a30ce05770fcb7fd4c531ab060c7e98c4c3500f6ae",
+      "sha256": "dce3622990d36c96a09f34666f11219a109f9dedd769b87d27cba3e6d482f29f",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_sha256": "f6bd1ceb61304f91a0c2a1805b79cc1a29c0ab0312a2f1a5dc3e18f68a5665b8",
+      "changed_pixels": 2262495
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_tab_face_v023.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_tab_face_v023.png",
+      "source_sha256": "5e5aa46fcc7f7a451d892f780d0144b31ee7125bf3346b0a20b0856617ebed1a",
+      "sha256": "4657397d4106cbe5c48f13c6e03c8a30eda1044df2228881d87a4453c8d233aa",
+      "size": [
+        1111,
+        1416
+      ],
+      "alpha_sha256": "7fe0f2a660ee5e97eef00e2c789a38b258fc5ed60bc67af57d7daa4fad179699",
+      "changed_pixels": 410232
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_tab_mount_v025.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_tab_mount_v025.png",
+      "source_sha256": "b6df76dab19373b92f5270e9a96c0a5ae3927984c7e740fa91a4500bc66ee991",
+      "sha256": "c6d64300c5e0a781f27356de3d76de0545c8e77a24a13104db7e710633120d6a",
+      "size": [
+        2048,
+        410
+      ],
+      "alpha_sha256": "3ee4c56534791f237bc74e4a5d77d93d024eb653991836cc02866121e00a4877",
+      "changed_pixels": 293634
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_tab_plate_v024.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_tab_plate_v024.png",
+      "source_sha256": "e60a869a358311538b3be97a030c5a9be2d7f151b11696ac4cf103b05b17e678",
+      "sha256": "51b7d065daef93ecf3c5ce09ad13fcd5bbdd35e4c501d72f36a9bcf85f5896bf",
+      "size": [
+        800,
+        200
+      ],
+      "alpha_sha256": "e2b1c34979639b4e436e7075b136fedde4ea128a7359bdfdb6035cd919ba449f",
+      "changed_pixels": 28082
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_tab_rim.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_tab_rim.png",
+      "source_sha256": "39581eff89fab4f77d2e1b30727615562829e6da388c57704809659be2773210",
+      "sha256": "79d44fc228eebdb129d4d7c29c7af994f26169d4eb7a25cba6d4a68e40f3aa0a",
+      "size": [
+        2048,
+        298
+      ],
+      "alpha_sha256": "c4c8a7b244393651ae9f2e75401ccbb6312d8c39e37f8e7c375c5ff10e01fab5",
+      "changed_pixels": 142613
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_title_medallion_v030.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_title_medallion_v030.png",
+      "source_sha256": "dcd09dac4a68cf904a0a77763572ee131afa807b6864bc6b04e8fdaa75937016",
+      "sha256": "6ea8e93958851e128bc9ce46837145c40619f9be25322935ea042906e43f6526",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_sha256": "72dcde35e3b26cd2727c2a2c6b2b9f18b896468e9943992c8632c4eb60ad4943",
+      "changed_pixels": 2224205
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_vine_rail.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_vine_rail.png",
+      "source_sha256": "9b987215510288ceb9a8bc08b8f443728c08bd1e0b9f398ad4186dd4b7c27106",
+      "sha256": "9bdba1115b71d58b56e5e2339ebed502df7f695c4c33eccb65cf73a4b869fa43",
+      "size": [
+        1628,
+        104
+      ],
+      "alpha_sha256": "dc59d5cfec1de63880066165551ce221e1a0f324c46b2b480b943280a9ca53e4",
+      "changed_pixels": 131664
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_face.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_face.png",
+      "source_sha256": "d73d4a2a80fa6ebceb1d5630ec0e396e1b46f8ffabb8d9dcb4f29b7e4910ce6e",
+      "sha256": "2439b8635bb950d2486501ba4c5bfd20b3d170f6c60efaf0ddf22851692e6708",
+      "size": [
+        1598,
+        80
+      ],
+      "alpha_sha256": "ea05eb13a2082f27a9f07c31b19671ad3434032a9054344ad90bf130680574de",
+      "changed_pixels": 109695
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_strip.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_worn_metal_strip.png",
+      "source_sha256": "7a4da0db6e90fdb63e9e91efc04beccf01f1cf5f598f4c1cdc099e98d7386c7f",
+      "sha256": "9a9f812957dd0f45e50abed48aba1cf32997e7452771a95a3660459ff025bc30",
+      "size": [
+        2048,
+        128
+      ],
+      "alpha_sha256": "5d93d9d54631de5233f11cb013bb7e477cf3cc4e4e59b7be1cd49da87b036a98",
+      "changed_pixels": 246870
+    },
+    {
+      "path": "SKSE/Plugins/GridInventory_ink/ouroboros_xp_frame_source.png",
+      "source_path": "installer/options/material-crimson-silver/SKSE/Plugins/GridInventory_ink/ouroboros_xp_frame_source.png",
+      "source_sha256": "ae26b22d237b92c6bbbde91be131baebdf5c3f77bffe1bf52f2784457f78de97",
+      "sha256": "ad6c954cd97788311b4e7c37240f30e8b9a3158cdb1a51bb310e1c9615edd3d2",
+      "size": [
+        2048,
+        126
+      ],
+      "alpha_sha256": "cefe136430237a82ec57c569780fc8d505ce5257650bef69f5b5190159a2b06f",
+      "changed_pixels": 42917
+    }
+  ],
+  "movies": {
+    "Interface/InfinityUI/HUDMenu/HUDMovieBaseInstance/QuestItemList.swf": [
+      "ouroboros_worn_metal_face.png"
+    ],
+    "Interface/Ouroboros/dialogue_choices.swf": [
+      "ouroboros_housing_cap_top_v035.png",
+      "ouroboros_housing_cap_bottom_v035.png",
+      "ouroboros_housing_side_v035.png",
+      "ouroboros_vine_rail.png",
+      "ouroboros_tab_face_v023.png"
+    ],
+    "Interface/Ouroboros/dialogue_exit.swf": [
+      "ouroboros_tab_plate_v024.png",
+      "ouroboros_tab_face_v023.png"
+    ],
+    "Interface/Ouroboros/dialogue_selection.swf": [
+      "ouroboros_selection_book_v048.png"
+    ],
+    "Interface/Ouroboros/engraved_backpack.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_label_backpack_v035.png",
+      "ouroboros_label_backpack_hover_v035.png"
+    ],
+    "Interface/Ouroboros/engraved_continue.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_main_button_continue_pc.png",
+      "ouroboros_label_continue_hover_v035.png"
+    ],
+    "Interface/Ouroboros/engraved_effects.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_label_effects_v035.png",
+      "ouroboros_label_effects_hover_v035.png"
+    ],
+    "Interface/Ouroboros/engraved_general_stats.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_label_general_stats_v035.png",
+      "ouroboros_label_general_stats_hover_v035.png"
+    ],
+    "Interface/Ouroboros/engraved_inventory.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_label_inventory_v035.png",
+      "ouroboros_label_inventory_hover_v035.png"
+    ],
+    "Interface/Ouroboros/engraved_journal.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_label_journal_v035.png",
+      "ouroboros_label_journal_hover_v035.png"
+    ],
+    "Interface/Ouroboros/engraved_load.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_main_button_load_pc.png",
+      "ouroboros_label_load_hover_v035.png"
+    ],
+    "Interface/Ouroboros/engraved_magic.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_label_magic_v035.png",
+      "ouroboros_label_magic_hover_v035.png"
+    ],
+    "Interface/Ouroboros/engraved_map.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_label_map_v035.png",
+      "ouroboros_label_map_hover_v035.png"
+    ],
+    "Interface/Ouroboros/engraved_new_game.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_main_button_new_game_pc.png",
+      "ouroboros_label_new_game_hover_v035.png"
+    ],
+    "Interface/Ouroboros/engraved_powers.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_label_powers_v035.png",
+      "ouroboros_label_powers_hover_v035.png"
+    ],
+    "Interface/Ouroboros/engraved_quit.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_main_button_quit_pc.png",
+      "ouroboros_label_quit_hover_v035.png"
+    ],
+    "Interface/Ouroboros/engraved_shouts.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_label_shouts_v035.png",
+      "ouroboros_label_shouts_hover_v035.png"
+    ],
+    "Interface/Ouroboros/engraved_skill_tree.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_label_skill_tree_v035.png",
+      "ouroboros_label_skill_tree_hover_v035.png"
+    ],
+    "Interface/Ouroboros/engraved_skills.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_label_skills_v035.png",
+      "ouroboros_label_skills_hover_v035.png"
+    ],
+    "Interface/Ouroboros/engraved_spells.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_label_spells_v035.png",
+      "ouroboros_label_spells_hover_v035.png"
+    ],
+    "Interface/Ouroboros/engraved_system.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_label_system_v035.png",
+      "ouroboros_label_system_hover_v035.png"
+    ],
+    "Interface/Ouroboros/journal_footer.swf": [
+      "ouroboros_vine_rail.png",
+      "ouroboros_grape_leaf_centre.png"
+    ],
+    "Interface/Ouroboros/journal_frame.swf": [
+      "ouroboros_housing_cap_top_v035.png",
+      "ouroboros_housing_cap_bottom_v035.png",
+      "ouroboros_housing_side_v035.png",
+      "ouroboros_vine_rail.png"
+    ],
+    "Interface/Ouroboros/journal_panel.swf": [
+      "ouroboros_housing_cap_top_v035.png",
+      "ouroboros_housing_cap_bottom_v035.png",
+      "ouroboros_housing_side_v035.png",
+      "ouroboros_vine_rail.png",
+      "ouroboros_tab_face_v023.png"
+    ],
+    "Interface/Ouroboros/journal_surface.swf": [
+      "ouroboros_tab_face_v023.png"
+    ],
+    "Interface/Ouroboros/journal_well.swf": [
+      "ouroboros_housing_cap_top_v035.png",
+      "ouroboros_housing_cap_bottom_v035.png",
+      "ouroboros_housing_side_v035.png",
+      "ouroboros_vine_rail.png"
+    ],
+    "Interface/Ouroboros/message_panel.swf": [
+      "ouroboros_housing_cap_top_v035.png",
+      "ouroboros_housing_cap_bottom_v035.png",
+      "ouroboros_housing_side_v035.png",
+      "ouroboros_vine_rail.png",
+      "ouroboros_tab_face_v023.png"
+    ],
+    "Interface/Ouroboros/meter.swf": [
+      "ouroboros_raster_equipment_source.png",
+      "ouroboros_vine_rail.png",
+      "ouroboros_grape_leaf_centre.png"
+    ],
+    "Interface/Ouroboros/ornate_rail_centre.swf": [
+      "ouroboros_grape_leaf_centre.png"
+    ],
+    "Interface/Ouroboros/ornate_rail_h.swf": [
+      "ouroboros_vine_rail.png"
+    ],
+    "Interface/Ouroboros/ornate_rail_tile.swf": [
+      "ouroboros_vine_rail.png"
+    ],
+    "Interface/Ouroboros/ornate_rail_v.swf": [
+      "ouroboros_vine_rail.png"
+    ],
+    "Interface/Ouroboros/prompt_plate.swf": [
+      "ouroboros_tab_plate_v024.png",
+      "ouroboros_tab_face_v023.png"
+    ],
+    "Interface/Ouroboros/quest_emblems.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_selection_book_v048.png",
+      "ouroboros_worn_metal_face.png"
+    ],
+    "Interface/Ouroboros/quest_tracked_knot.swf": [
+      "ouroboros_worn_metal_face.png"
+    ],
+    "Interface/Ouroboros/quest_tracker_heading.swf": [
+      "ouroboros_selection_book_v048.png",
+      "ouroboros_tab_face_v023.png"
+    ],
+    "Interface/Ouroboros/scroll_down.swf": [
+      "ouroboros_scroll_down_v036.png"
+    ],
+    "Interface/Ouroboros/scroll_thumb.swf": [
+      "ouroboros_housing_side_v035.png"
+    ],
+    "Interface/Ouroboros/scroll_track.swf": [
+      "ouroboros_housing_side_v035.png"
+    ],
+    "Interface/Ouroboros/scroll_up.swf": [
+      "ouroboros_scroll_up_v036.png"
+    ],
+    "Interface/Ouroboros/selection_plate.swf": [
+      "ouroboros_selection_book_v048.png"
+    ],
+    "Interface/loadingmenu.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_housing_cap_top_v035.png",
+      "ouroboros_housing_cap_bottom_v035.png",
+      "ouroboros_housing_side_v035.png",
+      "ouroboros_vine_rail.png",
+      "ouroboros_raster_equipment_source.png",
+      "ouroboros_vine_rail.png",
+      "ouroboros_grape_leaf_centre.png",
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_housing_cap_top_v035.png",
+      "ouroboros_housing_cap_bottom_v035.png",
+      "ouroboros_housing_side_v035.png",
+      "ouroboros_vine_rail.png",
+      "ouroboros_raster_equipment_source.png",
+      "ouroboros_vine_rail.png",
+      "ouroboros_grape_leaf_centre.png",
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_selection_book_v048.png",
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_housing_cap_top_v035.png",
+      "ouroboros_housing_cap_bottom_v035.png",
+      "ouroboros_housing_side_v035.png",
+      "ouroboros_vine_rail.png",
+      "ouroboros_raster_equipment_source.png",
+      "ouroboros_vine_rail.png",
+      "ouroboros_grape_leaf_centre.png"
+    ],
+    "Interface/startmenu.swf": [
+      "ouroboros_tab_face_v023.png",
+      "ouroboros_housing_cap_top_v035.png",
+      "ouroboros_housing_cap_bottom_v035.png",
+      "ouroboros_housing_side_v035.png",
+      "ouroboros_vine_rail.png",
+      "ouroboros_main_button_continue_pc.png",
+      "ouroboros_main_button_new_game_pc.png",
+      "ouroboros_main_button_load_pc.png",
+      "ouroboros_main_button_quit_pc.png"
+    ]
+  },
+  "preview": {
+    "html": "PC-Preview/Ouroboros_Ultra_Silver_Fix62_PC_Preview.html",
+    "assets": 107
+  },
+  "geometry_and_alpha_preserved": true,
+  "semantic_art_preserved": true
+}

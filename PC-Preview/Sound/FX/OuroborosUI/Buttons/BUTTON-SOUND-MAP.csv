@@ -1,0 +1,73 @@
+Menu,Button or action,Relative WAV path
+main,continue,main/continue.wav
+main,new game,main/new_game.wav
+main,load,main/load.wav
+main,quit,main/quit.wav
+main,load save,main/load_save.wav
+main,back,main/back.wav
+main,confirm,main/confirm.wav
+main,cancel,main/cancel.wav
+inventory,open,inventory/open.wav
+inventory,exit,inventory/exit.wav
+inventory,backpack,inventory/backpack.wav
+inventory,spells,inventory/spells.wav
+inventory,skills,inventory/skills.wav
+inventory,effects,inventory/effects.wav
+inventory,map,inventory/map.wav
+inventory,sort,inventory/sort.wav
+inventory,pose,inventory/pose.wav
+inventory,settings,inventory/settings.wav
+inventory,edit,inventory/edit.wav
+inventory,bag open,inventory/bag_open.wav
+inventory,bag close,inventory/bag_close.wav
+inventory,favorite,inventory/favorite.wav
+inventory,equip,inventory/equip.wav
+inventory,unequip,inventory/unequip.wav
+inventory,use,inventory/use.wav
+inventory,drop,inventory/drop.wav
+inventory,select spell,inventory/select_spell.wav
+inventory,select effect,inventory/select_effect.wav
+inventory,equip left,inventory/equip_left.wav
+inventory,equip right,inventory/equip_right.wav
+inventory,equip both,inventory/equip_both.wav
+inventory,equip shout,inventory/equip_shout.wav
+inventory,level up,inventory/level_up.wav
+inventory,choose attribute,inventory/choose_attribute.wav
+inventory,close attribute,inventory/close_attribute.wav
+inventory,later,inventory/later.wav
+inventory,health,inventory/health.wav
+inventory,magicka,inventory/magicka.wav
+inventory,stamina,inventory/stamina.wav
+inventory,confirm,inventory/confirm.wav
+inventory,cancel,inventory/cancel.wav
+inventory,reset,inventory/reset.wav
+inventory,save,inventory/save.wav
+inventory,load,inventory/load.wav
+inventory,delete,inventory/delete.wav
+inventory,addlt,inventory/addlt.wav
+inventory,withdraw,inventory/withdraw.wav
+inventory,recharge,inventory/recharge.wav
+inventory,collect,inventory/collect.wav
+inventory,take all,inventory/take_all.wav
+inventory,search,inventory/search.wav
+inventory,clear,inventory/clear.wav
+journal,journal,journal/journal.wav
+journal,general stats,journal/general_stats.wav
+journal,system,journal/system.wav
+journal,quicksave,journal/quicksave.wav
+journal,quick save,journal/quick_save.wav
+journal,save,journal/save.wav
+journal,load,journal/load.wav
+journal,settings,journal/settings.wav
+journal,controls,journal/controls.wav
+journal,help,journal/help.wav
+journal,quit,journal/quit.wav
+journal,mcm,journal/mcm.wav
+journal,mod configuration,journal/mod_configuration.wav
+journal,quest select,journal/quest_select.wav
+journal,load save,journal/load_save.wav
+journal,back,journal/back.wav
+journal,confirm,journal/confirm.wav
+journal,cancel,journal/cancel.wav
+journal,scroll up,journal/scroll_up.wav
+journal,scroll down,journal/scroll_down.wav

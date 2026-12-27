@@ -1,0 +1,10 @@
+{
+  "purpose": "Main-menu artwork with emblem removed for loading background",
+  "edit_source": "ouroboros_book_main_4k_v062r3.png",
+  "output": "ouroboros_loading_main_nologo_r7.png",
+  "width": 1672,
+  "height": 941,
+  "native_4k": false,
+  "post_generation_processing": "none; byte-for-byte copies only",
+  "sha256": "47495c16d0dba551e2d3fbe962a6dda1367f040215bf5ccffccdb589f839a88e"
+}

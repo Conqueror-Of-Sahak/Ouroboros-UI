@@ -1,0 +1,1 @@
+class OuroborosR20DialogueChoices { static function main(mc:MovieClip):Void { mc.__frameBody20=5463400;mc.__frameEdge20=13490662;mc.__journalBody20=false;mc.__fit52=new OuroborosFittedArt(mc,"housing",true); } }

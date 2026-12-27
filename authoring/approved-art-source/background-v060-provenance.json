@@ -1,0 +1,9 @@
+{
+  "source_fix": 60,
+  "tool": "built-in image_gen",
+  "role": "runtime main-menu wallpaper",
+  "source": "ouroboros_skyrim_background_v055.png",
+  "edit": "Move the original silver/crimson dragon emblem from upper centre to upper left above the vertical controls; retain black engraved stone and crimson accents. No baked buttons or text.",
+  "sha256": "b725cac54d23e81bfbb5fd2ac79a9ea718bcceca02c94cc2e7c53c79352fe6e6",
+  "original_fix55_bytes_preserved": true
+}

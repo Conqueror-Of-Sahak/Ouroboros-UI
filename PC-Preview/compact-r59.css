@@ -1,0 +1,35 @@
+/* Only the shared menu book shrinks. The renderer, pointer space and world keep their full viewport. */
+#screen:has(>#menuWindow48:not([hidden])){background:#182025 url("art-r59/valley.jpg") center/cover no-repeat!important}
+#screen #menuWindow48{transform:scale(.78);transform-origin:center}
+#screen #menuWindow48::before{content:"";pointer-events:none;position:absolute;left:-6.7513020833%;right:-6.7513020833%;top:2.315%;bottom:5.09%;background:#080808;box-shadow:0 9px 32px #080c10c9}
+#screen #menuWindow48 #scene-inventory,#screen #menuWindow48 #scene-pause{background:transparent!important}
+#screen #menuWindow48 #scene-inventory #invCanvas.concept43 #characterPanel46{left:538px!important;top:84px!important;width:440px!important;height:732px!important}
+#screen #menuWindow48 #scene-inventory #invCanvas.concept43 #equipment{left:438px!important;top:84px!important;width:640px!important;height:732px!important;z-index:5!important}
+#screen #menuWindow48 #scene-inventory #invCanvas.concept43 #equipment>.slot42[data-slot-label]:after{content:attr(data-slot-label)!important;position:absolute!important;display:block!important;inset:calc(100% + 5px) -9px auto!important;width:auto!important;height:21px!important;text-align:center;background:none!important;border:0!important;pointer-events:none;font-size:17px!important;font-weight:normal!important;letter-spacing:.25px!important;line-height:20px!important;color:#d7cfc1!important;text-shadow:0 1px 3px #000}
+html[data-review-edition="ultraSilver"] #screen #menuWindow48 #scene-inventory #invCanvas.concept43 #characterPanel46:not(:has(>.oa50-art[data-original="0"][data-ready="1"])){background:url("../runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r59/arch.png") center/100% 100% no-repeat!important}
+#screen #menuWindow48 #scene-inventory #invCanvas.concept43 #nativePage .study59{display:block!important;isolation:isolate;background:linear-gradient(118deg,#141517,#090a0b 57%,#0a0a0b)!important;border:1px solid #64625c!important;box-shadow:inset 0 0 20px #0009!important}
+#screen #menuWindow48 #nativePage .study59:before,#screen #menuWindow48 #nativePage .study59:after{display:none!important}
+#screen #menuWindow48 #nativePage .study59>.study-plate59{position:absolute!important;left:auto!important;right:1%!important;top:0!important;bottom:0!important;width:57%!important;height:100%!important;object-fit:contain!important;max-width:none!important;max-height:none!important;filter:none!important;opacity:1!important;mask-image:linear-gradient(90deg,transparent,#000 17%,#000 92%,transparent);pointer-events:none}
+#screen #menuWindow48 #nativePage .study-copy59{position:absolute;left:7%;top:0;bottom:0;width:38%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px;pointer-events:none}
+#screen #menuWindow48 #nativePage .study-copy59 small{font-size:18px!important;letter-spacing:2.4px!important;color:#b5a991}
+#screen #menuWindow48 #nativePage .study-copy59 b{font-size:44px!important;font-weight:400!important;color:#eee8db;line-height:1}
+#screen #menuWindow48 #nativePage .study-copy59 span{border-top:1px solid #77746a;padding-top:11px;font-size:21px!important;color:#c7bfae}
+#screen #menuWindow48 #nativePage .magic42-info .effect-art59{position:absolute;right:3%;top:1%;width:33%;height:26%;background:url("../runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/r59/power.png") right center/contain no-repeat;opacity:.28;pointer-events:none;mask-image:linear-gradient(90deg,transparent,#000 32%)}
+#screen #menuWindow48 .folio59{position:absolute;left:27px;right:27px;top:76px;height:95px;overflow:hidden;pointer-events:none;background:#10100f;border-top:1px solid #777169;border-bottom:1px solid #68635d;box-shadow:0 2px 6px #0008}
+#screen #menuWindow48 .folio59:before{content:"";position:absolute;inset:0 0 0 22%;background:var(--folio59) 50% 54%/cover no-repeat;mask-image:linear-gradient(90deg,transparent,#000 25%)}
+#screen #menuWindow48 .folio59>div{position:absolute;inset:0 auto 0 28px;display:flex;justify-content:center;align-items:flex-start;flex-direction:column;gap:3px}
+#screen #menuWindow48 .folio59 small{font-size:15px!important;letter-spacing:2px!important;color:#b6ab95}
+#screen #menuWindow48 .folio59 strong{font-size:32px!important;line-height:1.12!important;letter-spacing:.6px!important;font-weight:normal!important;color:#efe9da}
+#screen #menuWindow48 #scene-pause .pause-content{top:183px!important;bottom:78px!important}
+#screen #menuWindow48 #scene-pause #pauseRight{overflow-y:auto;scrollbar-width:thin;scrollbar-color:#817e73 #151513}
+#screen #menuWindow48 #scene-pause #pauseRight,#screen #menuWindow48 #scene-pause #pauseSide{scroll-padding-block:5px}
+
+html[data-interior-motion="off"] #screen #menuWindow48 *,
+html[data-interior-motion="off"] #screen #menuWindow48 *::before,
+html[data-interior-motion="off"] #screen #menuWindow48 *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html[data-interior-motion="off"] #menuWindow48 .water-animated64{display:none!important}
+html[data-menu-fog="off"] [data-fog-replay]{display:none!important}
+
+#screen #menuWindow48 #scene-inventory #invCanvas.concept43 #referenceControls34{border:0!important;background:linear-gradient(90deg,transparent,#080a0de8 11%,#080a0de8 89%,transparent)!important}
+#screen #menuWindow48 #unifiedNav44{margin-top:4px!important}
+#screen #menuWindow48 .folio59{top:82px;height:88px}

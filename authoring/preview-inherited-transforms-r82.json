@@ -1,0 +1,72 @@
+{
+  "revision": 82,
+  "baselineRevision": 81,
+  "purpose": "Exact inherited Silver palette transformations retained byte-for-byte in both preview editions. No other bundled/source mismatch is allowed.",
+  "hashDefinition": "SHA-256 of the complete UTF-8 source file and the exact HTML tag body, including whitespace.",
+  "baselineEditions": {
+    "Silver": {
+      "path": "PC-Preview/Ouroboros_Silver_Fix62_PC_Preview.html",
+      "sha256": "bc25ba461cc70f78a3e6d177004b9380a79c0eb82b97b241c94fff05a6cb2f14"
+    },
+    "Crimson": {
+      "path": "PC-Preview/Ouroboros_Crimson_Fix62_PC_Preview.html",
+      "sha256": "82b193439dfb16ba3ceb78ad3e53e5b29fad90d99b528132a6b00b9531b3ef5b"
+    }
+  },
+  "entries": [
+    {
+      "source": "fix45-character.js",
+      "type": "script",
+      "sourceSha256": "56f2f2aa1dda236497ccb2b82db54f8fd207e6170bbdaa729afbd1a35d883169",
+      "editionBodySha256": {
+        "Silver": "aed2d302ff662f3d3b6dc1277dafef8beaeb8148f401fa379f22fe7ed933d6bc",
+        "Crimson": "aed2d302ff662f3d3b6dc1277dafef8beaeb8148f401fa379f22fe7ed933d6bc"
+      }
+    },
+    {
+      "source": "fix48-loading-selection.js",
+      "type": "script",
+      "sourceSha256": "3dc7e3c8c4b26b0419e4d59b229980c9b8dc4c896fe3bbe91c42c4377d86e89b",
+      "editionBodySha256": {
+        "Silver": "9a6e95a5596adc1326dc81e5bcd672682f166b06683d2f9ce4793f62d4810660",
+        "Crimson": "9a6e95a5596adc1326dc81e5bcd672682f166b06683d2f9ce4793f62d4810660"
+      }
+    },
+    {
+      "source": "fix60-main-menu.js",
+      "type": "script",
+      "sourceSha256": "cf8a4a866687bd6ccb74fbb372fc31ccb2b96db246eab331dc412d7e7bf8297c",
+      "editionBodySha256": {
+        "Silver": "d4b073c4e2d66e14f0717fd90f9d805d351850a25f55612f01c0e4037de0d189",
+        "Crimson": "d4b073c4e2d66e14f0717fd90f9d805d351850a25f55612f01c0e4037de0d189"
+      }
+    },
+    {
+      "source": "review-r7.js",
+      "type": "script",
+      "sourceSha256": "dce802061c0634121537448c80feec683d8ffda59ff162ee2e7f311adccb4224",
+      "editionBodySha256": {
+        "Silver": "58e99a2e505dd33b905a9064507b7c8ed9cc4c0471570f67194160ad3b19b542",
+        "Crimson": "58e99a2e505dd33b905a9064507b7c8ed9cc4c0471570f67194160ad3b19b542"
+      }
+    },
+    {
+      "source": "header-panels-r52.js",
+      "type": "script",
+      "sourceSha256": "3690b6f0c6cca80c499b9017ff2fd2a9c7c5b99d7d0243478e4abe7711a95dd2",
+      "editionBodySha256": {
+        "Silver": "c610e4d7c4883d214a54c7f2095a9167a15ab7a4a4fd29258356dd27857a422d",
+        "Crimson": "c610e4d7c4883d214a54c7f2095a9167a15ab7a4a4fd29258356dd27857a422d"
+      }
+    },
+    {
+      "source": "inventory-fittings-r57.js",
+      "type": "script",
+      "sourceSha256": "067b1a76bbbecc21163c1451726b642ad9832f3c2f3fcaf41310f911da689ee3",
+      "editionBodySha256": {
+        "Silver": "c923943885befd17de7ef77e132ec6b1992328735ca2b689a04094fb9b0ee768",
+        "Crimson": "c923943885befd17de7ef77e132ec6b1992328735ca2b689a04094fb9b0ee768"
+      }
+    }
+  ]
+}

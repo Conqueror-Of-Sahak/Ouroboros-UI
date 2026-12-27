@@ -1,0 +1,12 @@
+{
+  "default": "journey",
+  "order": ["continue", "new", "load", "quit"],
+  "sets": [
+    {"id":"journey","name":"Your journey (default)","description":"Your requested wording, with a matching farewell.","lines":["Continue your journey","The road ahead calls to you","Remember your path","Rest until the road calls again"]},
+    {"id":"road","name":"The Long Road","description":"Original journey and homecoming lines inspired by the atmosphere of The Lord of the Rings; not Tolkien quotations.","lines":["The road remembers your footsteps","Beyond the hearth, the world awaits","Return to a tale unfinished","Rest awhile; the road will wait"]},
+    {"id":"veil","name":"Beyond the Veil","description":"Original gothic lines about darkness, memory and the unknown; not attributed quotations.","lines":["The dark has kept your place","Step softly beyond the veil","Wake the echoes of another life","Let the night keep its secrets"]},
+    {"id":"embers","name":"Embers in the Dark","description":"Original adventurous lines about carrying light into darkness.","lines":["Carry your fire a little farther","Where the light ends, your story begins","Gather the embers of a former hour","Leave one ember for your return"]},
+    {"id":"poe","name":"Edgar Allan Poe","description":"Short excerpts from Eldorado and Dream-Land. Attribution and source links are included in Docs/OuroborosUI/MAIN-MENU-TEXT.txt.","lines":["Ride, boldly ride","I have reached these lands but newly","Sheeted memories of the past","Out of space — out of time"],"sources":[{"buttons":["continue"],"author":"Edgar Allan Poe","work":"Eldorado","url":"https://eapoe.org/WorkS/poems/eldrdoa.htm"},{"buttons":["new","load","quit"],"author":"Edgar Allan Poe","work":"Dream-Land","url":"https://eapoe.org/WORKS/poems/drmlandd.htm"}]},
+    {"id":"off","name":"No companion text","description":"Keep the vertical menu and artwork, with only the engraved button labels.","lines":["","","",""]}
+  ]
+}

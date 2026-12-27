@@ -1,0 +1,30 @@
+R85 GENERATION BRIEF AND EXPORT PROVENANCE
+
+This records the design direction used for the generated assets. It is a
+reconstruction of the generation briefs, not a verbatim tool-call transcript.
+The original generated PNGs are kept untouched in this directory.
+
+GRID CELL
+Use the supplied 6831.jpg grid as the material/depth reference. Create one
+complete square cell with dark mottled leather, deep recessed inner edges,
+subdued worn bevels and a shallow dark bottom highlight. No contents, locks,
+text, white specks, light grey lattice, raised bright silver outline, or glass.
+Keep a crisp high-fidelity texture which remains legible at small game UI size.
+
+EQUIPMENT PAD
+Use the same dark leather/recessed treatment in one complete tall pad matching
+the existing 76 x 94 equipment slot proportions. Rounded worn edges, transparent
+outside, blackened rim and restrained metallic wear. Do not redesign or move
+any menu geometry. Avoid broad bright silver borders and dripping lower edges.
+
+SCULPTED DIVIDER
+A thin horizontal weathered silver metal shelf matching the Magic fact bars
+and Journal Objectives reference. Crisp subdued silver along the upper ridge,
+blackened underside, transparent outside. No white flecks, repeating diamonds,
+knot bands, stone crackle, chrome glare, labels or surrounding interface.
+
+OUTPUT
+Image generation supplied three masters with actual dimensions recorded in
+generation-provenance-r85.json. Exporter uses the complete images, proportional
+scaling and a 2048-pixel longest edge. It makes no creative edits, crops or
+stretching. The existing approved R84 outer-frame pixels are preserved exactly.

@@ -1,0 +1,22 @@
+{
+  "version": "UI Fix 30",
+  "baseline": "User-supplied UI Fix 27",
+  "rgb_gain": 0.3,
+  "opacity": 0.4,
+  "composition": "One aspect-preserving cover crop, no repeats or mirrors; title circle separate",
+  "masters": [
+    {
+      "path": "authoring/generated/engraved_brown_master.png",
+      "sha256": "4ab6ed7f8a9f77c04393de27108bec1779953cbdee825fb3d04a584a39a5d60e"
+    },
+    {
+      "path": "authoring/generated/vine_medallion_master.png",
+      "sha256": "187130d9d95f9cd9ac4f48ce5b2282eaed2e2753270f00ca1ab0ff2cc4c0a3fe"
+    }
+  ],
+  "outputs": [
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_menu_carved_v030.png",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_journal_centered.png",
+    "runtime/10-Ouroboros-Inventory/SKSE/Plugins/GridInventory_ink/ouroboros_title_medallion_v030.png"
+  ]
+}
