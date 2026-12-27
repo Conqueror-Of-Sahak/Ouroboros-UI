@@ -36,8 +36,9 @@ repository, you agree to the following terms:
      permission from Amanj Yadgar (Conqueror-Of-Sahak).
    - Amanj Yadgar (Conqueror-Of-Sahak) retains the exclusive right to upload
      the finished working version of Ouroboros UI to Nexus Mods (and other
-     platforms) and receive Donation Points or other monetization from the
-     official release.
+     platforms) and receive Donation Points or other donations from the
+     official release. Any money earned through donations or Donation Points
+     is used to help cover the creator's disabilities and living expenses.
 
 4. Third-Party Components
    - Any third-party libraries or open-source dependencies inside `native/licenses/`
